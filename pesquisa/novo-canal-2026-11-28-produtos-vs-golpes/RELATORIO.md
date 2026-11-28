@@ -315,3 +315,7 @@ Fora da 1ª leva: remédios (YMYL; o topo do formato tem 29 mil) e bebê (casos 
 | Menores (toe tag ~10×, molde do UMSATZ "maioria", sensibilidade) | MENOR | Corrigidos |
 
 **Onde discordamos:** o revisor manteria a **ideia 4 primeiro, "por pouco"**, pelo encaixe com o Dossier. Eu inverti por um dado que ele não tinha: **o Lord Draugr** (es, 1,46 mi de inscritos, ativo) já contou os clássicos de fraude e cripto com 1–2,5 mi cada (`anexos/search-casos-es.txt`). Isso derruba a concorrência do es de 6 para 5 e tira da ideia 4 o espaço do caso perene. Sobra o caso recente, que pede uma velocidade que não temos. Fica registrada a discordância, e o gatilho de troca está na §7.2.
+
+## 12. Decisões do Rodrigo (28/11/2026)
+- Gostou do canal "Pulled From Shelves" (ideia 2, en) e do ângulo "o que mudou depois".
+- **Hook: seguir o padrão dos modelos** (Steve Talks Food / ToyAutopsy): 2–3 extremos concretos numa frase ("From X that … to Y that …") → título falado ("these are the most dangerous [X] ever sold") → "But first…" e entra direto no item 1, em ~10 s. A nostalgia ("you probably had this one…") fica só como abertura de item, se couber. Levar para a bíblia do canal quando ele for criado.
