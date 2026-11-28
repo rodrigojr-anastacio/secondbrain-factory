@@ -1,0 +1,207 @@
+{
+ "fonte": "NASA GPM IMERG V07 (GES DISC)",
+ "credito": "Chuva: NASA GPM IMERG (GES DISC), domínio público",
+ "licenca": "domínio público (dados da NASA)",
+ "produtos": [
+  "GPM_3IMERGDL.07"
+ ],
+ "arquivos": [
+  "3B-DAY-L.MS.MRG.3IMERG.20261001-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261002-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261003-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261004-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261005-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261006-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261007-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261008-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261009-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261010-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261011-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261012-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261013-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261014-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261015-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261016-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261017-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261018-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261019-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261020-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261021-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261022-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261023-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261024-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261025-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261026-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261027-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261028-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261029-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261030-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261031-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261101-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261102-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261103-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261104-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261105-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261106-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261107-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261108-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261109-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261110-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261111-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261112-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261113-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261114-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261115-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261116-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261117-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261118-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261119-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261120-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261121-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261122-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261123-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261124-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261125-S000000-E235959.V07C.nc4"
+ ],
+ "dias_sem_arquivo": [],
+ "periodo": {
+  "inicio": "2026-10-01",
+  "fim": "2026-11-25",
+  "dias": 56,
+  "texto_tela": "1 out – 25 nov 2026"
+ },
+ "regiao": "RS",
+ "bbox_pedido": [
+  -57.9,
+  -34.0,
+  -49.4,
+  -26.8
+ ],
+ "bbox": [
+  -58.0,
+  -34.0,
+  -49.4,
+  -26.8
+ ],
+ "grade": {
+  "resolucao_graus": 0.1,
+  "linhas": 72,
+  "colunas": 86
+ },
+ "mm": {
+  "max": 587.5,
+  "max_lat": -27.25,
+  "max_lon": -52.85,
+  "medio_bbox": 267.5,
+  "max_terra": 587.5,
+  "max_terra_lat": -27.25,
+  "max_terra_lon": -52.85,
+  "medio_RS": 267.5
+ },
+ "escala": {
+  "vmin": 0,
+  "vmax": 600,
+  "unidade": "mm",
+  "transparente_abaixo_mm": 18.0,
+  "paradas": [
+   {
+    "frac": 0.0,
+    "mm": 0.0,
+    "rgb": [
+     159,
+     232,
+     255
+    ],
+    "alfa": 0
+   },
+   {
+    "frac": 0.03,
+    "mm": 18.0,
+    "rgb": [
+     159,
+     232,
+     255
+    ],
+    "alfa": 90
+   },
+   {
+    "frac": 0.15,
+    "mm": 90.0,
+    "rgb": [
+     63,
+     216,
+     255
+    ],
+    "alfa": 170
+   },
+   {
+    "frac": 0.35,
+    "mm": 210.0,
+    "rgb": [
+     47,
+     123,
+     255
+    ],
+    "alfa": 205
+   },
+   {
+    "frac": 0.6,
+    "mm": 360.0,
+    "rgb": [
+     124,
+     58,
+     237
+    ],
+    "alfa": 225
+   },
+   {
+    "frac": 0.82,
+    "mm": 492.0,
+    "rgb": [
+     232,
+     64,
+     160
+    ],
+    "alfa": 238
+   },
+   {
+    "frac": 1.0,
+    "mm": 600.0,
+    "rgb": [
+     255,
+     210,
+     63
+    ],
+    "alfa": 245
+   }
+  ]
+ },
+ "arquivos_saida": {
+  "camada": "imerg-RS-camada.png",
+  "camada_px": [
+   2048,
+   1715
+  ],
+  "world_file": "imerg-RS-camada.pgw",
+  "tela": "imerg-RS-tela.png"
+ },
+ "georreferencia": "plate carrée: lon = oeste + (x+0,5)·(leste−oeste)/largura; lat = norte − (y+0,5)·(norte−sul)/altura",
+ "mascara": true,
+ "anomalia": {
+  "climatologia": "IMERG mensal GPM_3IMERGM.07, 2001–2020 (anos com dado por mês: {10: 20, 11: 20})",
+  "metodo": "esperado = soma, dia a dia, da média diária do mês na climatologia; anomalia = acumulado − esperado",
+  "mm_esperado_medio_bbox": 317.7,
+  "mm_anomalia_max": 187.8,
+  "mm_anomalia_media_bbox": -74.4,
+  "pct_da_media_max": 153.0,
+  "escala_mm": [
+   -250,
+   250
+  ],
+  "arquivos": [
+   "imerg-RS-anomalia-camada.png",
+   "imerg-RS-anomalia-tela.png"
+  ],
+  "pct_da_media_area": 78.0
+ }
+}
