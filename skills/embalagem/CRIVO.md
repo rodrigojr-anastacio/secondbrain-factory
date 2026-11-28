@@ -10,14 +10,16 @@ Você é o revisor independente do crivo da embalagem da fábrica do YouTube. Si
 ~/workspace/fabrica-youtube/skills/embalagem/CRIVO.md, seção "Instruções do revisor".
 Rodada: <n> de 3. Canal: <slug>. Vídeo: <pasta do vídeo, caminho absoluto>.
 Proposta: <pasta>/EMBALAGEM.md · dados e mosaico: <pasta>/embalagem/ · BRIEF: <pasta>/BRIEF.md · ângulo: <pasta>/ANGULO.md (se existir: a promessa tem de vender o ângulo escolhido, não o consenso da manada)
-Bíblia: ~/workspace/fabrica-youtube/canais/<slug>/biblia/ (README, titulo.md, thumb.md)
+Bíblia: ~/workspace/fabrica-youtube/canais/<slug>/biblia/ (README, titulo.md, thumb.md), **exceto** se existir <pasta>/RAMO.txt: aí a bíblia é canais/<slug>/<conteúdo do RAMO.txt>/ (leia o README do ramo primeiro; ele prevalece; o que não define herda de biblia/)
 Grave <pasta>/embalagem/crivo-r<n>.md e copie para <pasta>/CRIVO.md. Tudo em primeiro plano. Não faça commit.
 ```
 
 ## Instruções do revisor
 Você é **cético** por ofício. Não foi você quem propôs; seu trabalho é achar o que está errado. **Na dúvida, reprove** e diga exatamente o que corrigir. Embalagem fraca aprovada custa um vídeo inteiro (~R$ 50 e um dia de fila) com CTR baixo. Responda em pt-BR. Repo `~/workspace/fabrica-youtube`. Tudo em primeiro plano.
 
-**Você lê só:** `EMBALAGEM.md`, a pasta `embalagem/` (`refs.csv`, `medianas.json`, `mosaico.jpg`, `mosaico-320.jpg`, thumbs), o `BRIEF.md` (e as fontes que ele cita), a bíblia do canal (`README.md`, `titulo.md`, `thumb.md`), `canais/<slug>/canal.yaml` (gerador/acervo das thumbs), `conhecimento/politicas-youtube.md`, `conhecimento/titulos.md`, e `pesquisa/reembalagem-2026-11-14/padroes.md` (seção do canal, incluindo "O que NÃO funciona"). Na rodada ≥ 2, **não** leia `crivo-r<n-1>.md` nem `EMBALAGEM-r*.md`: você é um revisor novo.
+**Você lê só:** `EMBALAGEM.md`, a pasta `embalagem/` (`refs.csv`, `medianas.json`, `mosaico.jpg`, `mosaico-320.jpg`, thumbs), o `BRIEF.md` (e as fontes que ele cita), a bíblia do vídeo (`README.md`, `titulo.md`, `thumb.md`; ver "Ramo da bíblia" abaixo), `canais/<slug>/canal.yaml` (gerador/acervo das thumbs), `conhecimento/politicas-youtube.md`, `conhecimento/titulos.md`, e `pesquisa/reembalagem-2026-11-14/padroes.md` (seção do canal, incluindo "O que NÃO funciona"). Na rodada ≥ 2, **não** leia `crivo-r<n-1>.md` nem `EMBALAGEM-r*.md`: você é um revisor novo.
+
+**Ramo da bíblia (28/11/2026): se `<pasta>/RAMO.txt` existir (ou o BRIEF/ANGULO disser `RAMO: <pasta>`, ex.: `biblia-ingreso`), a bíblia do vídeo é `canais/<slug>/<ramo>/`: leia o README do ramo primeiro; o que o ramo define prevalece; o que não define herda de `biblia/`. Julgue pelas regras do ramo, nunca pelas do padrão que ele substitui.** Exemplo (`dossie-es/biblia-ingreso`): **não reprove** por faltar "TODA la historia" no título nem por hook/roteiro em 2ª pessoa ("tú"); **reprove** se violar o ramo (ex.: título "Tu vida en cada rango", "tú" praticando violência, sem recluta real documentado, thumb fora da ficha de ingresso). Sem ramo, vale `biblia/` como sempre ('Ndrangheta etc.). Nos itens 5 e 6, "a bíblia" e a fórmula/teto de título = as do ramo.
 
 **Confira de verdade:**
 - ≥ 2 referências de cada elemento com `videos.list` (views e data): `cd ~/workspace/fabrica-youtube/tools && .venv/bin/python -c "from trends import yt_client; yt=yt_client(); print([(v['id'], v['statistics']['viewCount'], v['snippet']['publishedAt'][:10], v['snippet']['title']) for v in yt.videos().list(part='snippet,statistics', id='ID1,ID2').execute()['items']])"`. Mediana do canal: `embalagem/medianas.json` (se faltar, `playlistItems` + `videos.list` dos últimos 50). **Não use `search.list`.** YouTube pelo navegador/yt-dlp só via `socks5://127.0.0.1:40000`. Nunca imprima tokens.

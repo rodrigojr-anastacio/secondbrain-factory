@@ -70,3 +70,6 @@ Conferir: `hermes skills list | grep fabrica-youtube` e `hermes -p produtor skil
 ## Depois de publicar (fora do Produtor)
 - O **Métricas** roda `playbooks/revisar-metricas.md`, pede o CTR ao Rodrigo e atualiza a **bíblia do canal** (`thumb.md`, `titulo.md`, `roteiro.md`); só o que for geral vai para `conhecimento/`.
 - O **Tendências** registra o padrão de um formato na bíblia do canal que usa esse formato (ou no `LEVANTAMENTO` de um nicho novo); só o que for geral vai para `conhecimento/`.
+
+## Ramo da bíblia (28/11/2026)
+Ramo da bíblia (28/11/2026): se `<pasta>/RAMO.txt` existir (ou o BRIEF/ANGULO disser `RAMO: <pasta>`, ex.: `biblia-ingreso`), a bíblia do vídeo é `canais/<slug>/<ramo>/`: leia o README do ramo primeiro; o que o ramo define prevalece; o que não define herda de `biblia/`. Julgue pelas regras do ramo, nunca pelas do padrão que ele substitui. A noturna grava `RAMO.txt` na pasta do vídeo quando o item do backlog tem a tag `RAMO: <pasta>` (`tools/rotinas/noturna.py`, `ramo_do_item`); `tools/preqa_visual.py` também o lê.

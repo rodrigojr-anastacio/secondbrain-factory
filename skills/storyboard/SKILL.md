@@ -10,6 +10,7 @@ Procedimento-base: `playbooks/produzir-video.md` §4. Modelo recomendado: **opus
 
 ## Antes de agir
 0. **Primeiro a bíblia do canal** (caixinha): `canais/<slug>/biblia/README.md` (canal-modelo e "o que NÃO fazer aqui") e `biblia/visual.md` (imagens, ritmo, reuso, texto na tela) e `biblia/roteiro.md` (capítulos). A bíblia **prevalece** sobre `conhecimento/` (só regras gerais). Nunca aplique padrão de outro canal.
+   **Ramo da bíblia (28/11/2026):** se `<pasta do vídeo>/RAMO.txt` existir, ou o brief/ângulo do vídeo disser `RAMO: <pasta>` (ex.: `biblia-ingreso`), a bíblia do vídeo é `canais/<slug>/<pasta>/`: leia o README do ramo primeiro; o que o ramo define prevalece; o que ele não define herda de `biblia/`. Avalie o vídeo pelas regras do ramo, nunca pelas regras do padrão que o ramo substitui. Sem ramo = `biblia/`. Onde este texto diz `biblia/`, leia "a bíblia do vídeo".
 1. Leia `$V/BRIEF.md` (teto de custo → nº máximo de imagens), `$V/SCRIPT.md` e `$V/blocos.json`.
 2. Leia o bloco `visual` de `canais/<slug>/canal.yaml` (o `estilo_prompt` é aplicado pela tool: **não** repita estilo nos prompts).
 3. Leia `conhecimento/anti-padroes.md` (reuso, fidelidade, lugar real × fictício, código desenhando cidade, frames de filme): regras gerais.

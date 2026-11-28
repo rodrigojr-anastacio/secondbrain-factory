@@ -10,6 +10,7 @@ Procedimento-base: checklist de `playbooks/produzir-video.md` §6 e §7. Modelo 
 
 ## Antes de agir
 0. **Primeiro a bíblia do canal** (caixinha): `canais/<slug>/biblia/README.md` (canal-modelo e "o que NÃO fazer aqui") e **todos** os arquivos de `canais/<slug>/biblia/` (roteiro, título, thumb, visual, voz): é contra eles que o vídeo é julgado. A bíblia **prevalece** sobre `conhecimento/` (só regras gerais). Nunca aplique padrão de outro canal.
+   **Ramo da bíblia (28/11/2026):** se `<pasta do vídeo>/RAMO.txt` existir, ou o brief/ângulo do vídeo disser `RAMO: <pasta>` (ex.: `biblia-ingreso`), a bíblia do vídeo é `canais/<slug>/<pasta>/`: leia o README do ramo primeiro; o que o ramo define prevalece; o que ele não define herda de `biblia/`. Avalie o vídeo pelas regras do ramo, nunca pelas regras do padrão que o ramo substitui. Sem ramo = `biblia/`. Onde este texto diz `biblia/`, leia "a bíblia do vídeo".
 1. Regras gerais: todo `conhecimento/` (sobretudo `anti-padroes.md` e `erros-qa.md`, a base de erros já pegos e o checklist de pré-render).
 2. Leia `canais/<slug>/canal.yaml`.
 3. Leia `$V/BRIEF.md` (meta e critérios de pronto), `$V/ETAPA*.md` e o `QA.md` do vídeo anterior do canal (formato).
@@ -22,7 +23,9 @@ Procedimento-base: checklist de `playbooks/produzir-video.md` §6 e §7. Modelo 
 3b. **Visual:** olhe só o `out/contact-sheet.jpg` e **1 frame de cada cena com nome próprio** (extraia com `ffmpeg -ss <t> -i out/video.mp4 -frames:v 1`, tempos em `src/timeline.json`), montados numa grade única. Nada de revisar frame a frame.
 4. **Legenda:** 3 pontos (início, meio, fim) do `.srt` batem com a fala.
 5. **Pacote:** valide `out/youtube.txt` e `out/thumbnail.jpg` pelos critérios da skill `pacote-youtube`.
-6. **Segue a bíblia do canal?** (obrigatório) Confira o vídeo contra cada arquivo de `canais/<slug>/biblia/`:
+6. **Segue a bíblia do vídeo?** (obrigatório) Confira o vídeo contra cada arquivo de `canais/<slug>/biblia/` (ou do ramo, se `$V/RAMO.txt` existir: `canais/<slug>/$(cat $V/RAMO.txt)/`, que prevalece; o que ele não define herda de `biblia/`):
+   - Exemplo (`dossie-es/biblia-ingreso`): **não reprove** por faltar "TODA la historia" no título nem por hook/roteiro em 2ª pessoa ("tú"); **reprove** se violar o ramo (ex.: título "Tu vida en cada rango", "tú" praticando violência, sem recluta real documentado, thumb fora da ficha de ingresso). Sem ramo, vale `biblia/` como sempre ('Ndrangheta etc.).
+   Nos itens abaixo, `biblia/` = a bíblia do vídeo.
    - **roteiro:** o checklist de `biblia/roteiro.md` item por item, lendo o `SCRIPT.md` (ex.: historia-ptbr = eras ligadas, nenhum capítulo-objeto, teste da troca; dossie-es = expedientes encadeados, hook ≤ 35 s);
      - **historia-ptbr: v2 vale a partir do 006; vídeos 001–005 seguem a v1 em `biblia/roteiro-v1.md`** (julgue o 005 e anteriores pela v1). Em vídeo ≥ 006, rode o checklist v2 com os tempos reais da legenda: `python3 ~/workspace/fabrica-youtube/canais/historia-ptbr/tools/checklist_roteiro_v2.py $V` (usa `out/legendas.srt`), cole a saída no `QA.md` e confira `biblia_versao='v2'` em `youtube.videos`. Item obrigatório reprovado = roteiro reprovado (volta à skill `roteiro`), exceto o ritmo 140–145 ppm, que é Hipótese: anote o desvio sem reprovar. Não vale para outros canais;
    - **título** na fórmula de `biblia/titulo.md`; **thumb** no template de `biblia/thumb.md`; **visual** (contact sheet) com a identidade de `biblia/visual.md`; **voz** = a de `biblia/voz.md`;

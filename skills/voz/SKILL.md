@@ -10,6 +10,7 @@ Procedimento-base: `playbooks/produzir-video.md` §3. Modelo recomendado: **sonn
 
 ## Antes de agir
 0. **Primeiro a bíblia do canal** (caixinha): `canais/<slug>/biblia/README.md` (canal-modelo e "o que NÃO fazer aqui") e `biblia/voz.md` (voz, tom, pausas, tags, pronúncia e o estado atual das decisões do Rodrigo). A bíblia **prevalece** sobre `conhecimento/` (só regras gerais). Nunca aplique padrão de outro canal.
+   **Ramo da bíblia (28/11/2026):** se `<pasta do vídeo>/RAMO.txt` existir, ou o brief/ângulo do vídeo disser `RAMO: <pasta>` (ex.: `biblia-ingreso`), a bíblia do vídeo é `canais/<slug>/<pasta>/`: leia o README do ramo primeiro; o que o ramo define prevalece; o que ele não define herda de `biblia/`. Avalie o vídeo pelas regras do ramo, nunca pelas regras do padrão que o ramo substitui. Sem ramo = `biblia/`. Onde este texto diz `biblia/`, leia "a bíblia do vídeo".
 1. Leia `canais/<slug>/canal.yaml` (bloco `voz`: `motor`, `voz`, `modelo`, `velocidade`, `modo`).
 2. Leia `conhecimento/anti-padroes.md` (comportamento geral do Fish: narração corrida, frase curta cortada depois de `[break]`).
 3. Leia `$V/BRIEF.md` (teto) e confira que `$V/blocos.json` é o gerado pela versão final do `roteiro.py`.

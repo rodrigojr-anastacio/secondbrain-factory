@@ -15,7 +15,7 @@ Leia:
 - <pasta>/SCRIPT.md (ou ROTEIRO.md) e <pasta>/SOURCES.md (ou FATOS/FONTES)
 - <pasta>/EMBALAGEM.md (a promessa)
 - as transcrições da manada em <pasta>/ref/manada-*.txt (para conferir; leia ao menos as 2 de maior nota no detector)
-- a bíblia de roteiro do canal: <caminho da bíblia>/roteiro.md, seções "Forma (modelada)" e "Conteúdo (nosso)"
+- a bíblia de roteiro do vídeo: <caminho da bíblia>/roteiro.md (se <pasta>/RAMO.txt existir, o caminho é canais/<slug>/<ramo>/ e o README do ramo vale primeiro; julgue pelas regras do ramo: ex. biblia-ingreso = 2ª pessoa e recluta-fio, sem "TODA la historia" nem hook-anedota em 3ª pessoa; o que o ramo não define herda de biblia/roteiro.md), seções "Forma (modelada)" e "Conteúdo (nosso)"
 
 Avalie, com evidência (bloco do roteiro × trecho da transcrição):
 1. Detector: nota máxima < limite de CÓPIA? (≥ limite = REPROVADO automático.) Se em "atenção", os trechos

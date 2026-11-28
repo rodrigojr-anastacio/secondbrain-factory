@@ -10,6 +10,7 @@ Procedimento-base: `playbooks/produzir-video.md` §7. Modelo recomendado: **sonn
 
 ## Antes de agir
 0. **Primeiro a bíblia do canal** (caixinha): `canais/<slug>/biblia/README.md` (canal-modelo e "o que NÃO fazer aqui") e `biblia/thumb.md` (template do canal, CTR medido, thumbs no ar) e `biblia/titulo.md`. A bíblia **prevalece** sobre `conhecimento/` (só regras gerais). Nunca aplique padrão de outro canal.
+   **Ramo da bíblia (28/11/2026):** se `<pasta do vídeo>/RAMO.txt` existir, ou o brief/ângulo do vídeo disser `RAMO: <pasta>` (ex.: `biblia-ingreso`), a bíblia do vídeo é `canais/<slug>/<pasta>/`: leia o README do ramo primeiro; o que o ramo define prevalece; o que ele não define herda de `biblia/`. Avalie o vídeo pelas regras do ramo, nunca pelas regras do padrão que o ramo substitui. Sem ramo = `biblia/`. Onde este texto diz `biblia/`, leia "a bíblia do vídeo".
 1. Veja as thumbs no ar **do mesmo canal** em `conhecimento/thumbnails/<slug>-*.jpg` (a galeria; a análise está na bíblia).
 2. Regras gerais: `conhecimento/thumbnails/README.md` e `conhecimento/anti-padroes.md`.
 3. Leia o bloco `visual` do `canal.yaml`.

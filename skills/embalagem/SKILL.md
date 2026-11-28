@@ -21,6 +21,7 @@ Modelo: **opus** (etapa 1 do lote). O crivo roda num **Task separado** (revisor 
 
 ## Antes de agir
 0. **Bíblia do canal primeiro:** `canais/<slug>/biblia/README.md` (o que NÃO fazer aqui), `titulo.md` e `thumb.md` (fórmula, template, padrões medidos, Hipóteses da reembalagem). A bíblia **prevalece**; desvio só explícito ("**desvio da bíblia:** … porque …") e com evidência.
+   **Ramo da bíblia (28/11/2026):** se `<pasta do vídeo>/RAMO.txt` existir, ou o brief/ângulo do vídeo disser `RAMO: <pasta>` (ex.: `biblia-ingreso`), a bíblia do vídeo é `canais/<slug>/<pasta>/`: leia o README do ramo primeiro; o que o ramo define prevalece; o que ele não define herda de `biblia/`. Avalie o vídeo pelas regras do ramo, nunca pelas regras do padrão que o ramo substitui. Sem ramo = `biblia/`. Onde este texto diz `biblia/`, leia "a bíblia do vídeo".
 1. Regras gerais: `conhecimento/titulos.md`, `conhecimento/thumbnails/README.md`, `conhecimento/politicas-youtube.md`, `conhecimento/decisao-do-clique.md`.
 2. Padrões já medidos: `pesquisa/reembalagem-2026-11-14/padroes.md` (seção do canal), `pesquisa/benchmark-2026-11-14/RELATORIO.md`, `pesquisa/gap-2026-11-14/RELATORIO.md` (gap 2 = embalagem igual à dos clones). **Reaproveite** antes de buscar de novo; padrão já medido só precisa ser reconferido (views de hoje).
 3. As thumbs no ar do **mesmo canal** (`conhecimento/thumbnails/<slug>-*.jpg` e `canais/<slug>/videos/*/reembalagem-2026-11-14/thumb-nova.jpg`) para a nova não ficar igual às vizinhas na grade.

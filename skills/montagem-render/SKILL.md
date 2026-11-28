@@ -10,6 +10,7 @@ Procedimento-base: `playbooks/produzir-video.md` §4–5 (sobretudo "Ambiente" e
 
 ## Antes de agir
 0. **Primeiro a bíblia do canal** (caixinha): `canais/<slug>/biblia/README.md` (canal-modelo e "o que NÃO fazer aqui") e `biblia/visual.md` (texto na tela, placas de capítulo, créditos, HUD, ritmo, trilha) e `biblia/voz.md` (pausas entre blocos). A bíblia **prevalece** sobre `conhecimento/` (só regras gerais). Nunca aplique padrão de outro canal.
+   **Ramo da bíblia (28/11/2026):** se `<pasta do vídeo>/RAMO.txt` existir, ou o brief/ângulo do vídeo disser `RAMO: <pasta>` (ex.: `biblia-ingreso`), a bíblia do vídeo é `canais/<slug>/<pasta>/`: leia o README do ramo primeiro; o que o ramo define prevalece; o que ele não define herda de `biblia/`. Avalie o vídeo pelas regras do ramo, nunca pelas regras do padrão que o ramo substitui. Sem ramo = `biblia/`. Onde este texto diz `biblia/`, leia "a bíblia do vídeo".
 1. Leia `canais/<slug>/canal.yaml`.
 2. Leia `conhecimento/anti-padroes.md` (narração corrida, texto sobreposto, versão do Telegram) e `conhecimento/erros-qa.md` (erros já pegos + **checklist de pré-render**).
 3. Leia `$V/BRIEF.md` (duração-alvo), `$V/ETAPA2.md` e confira que `$V/audio/` e `$V/imagens/` estão completos.

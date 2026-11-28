@@ -90,7 +90,17 @@ def contexto_canal(alvo):
     m = re.search(r"/canais/([^/]+)/", os.path.abspath(alvo) + "/")
     if not m:
         return ""
-    v = os.path.join(FAB, "canais", m.group(1), "biblia", "visual.md")
+    ramo = "biblia"  # ramo da bíblia (28/11/2026): RAMO.txt na pasta do vídeo; visual.md do ramo se existir, senão herda de biblia/
+    cur = os.path.abspath(alvo)
+    while cur.startswith(os.path.join(FAB, "canais")) and len(cur) > len(FAB):
+        rf = os.path.join(cur, "RAMO.txt")
+        if os.path.exists(rf):
+            ramo = open(rf, encoding="utf-8").read().strip() or "biblia"
+            break
+        cur = os.path.dirname(cur)
+    v = os.path.join(FAB, "canais", m.group(1), ramo, "visual.md")
+    if not os.path.exists(v):
+        v = os.path.join(FAB, "canais", m.group(1), "biblia", "visual.md")
     if os.path.exists(v):
         return f"Canal {m.group(1)} — trecho da bíblia visual (estilo intencional):\n" + open(v, encoding="utf-8").read()[:3500]
     return f"Canal {m.group(1)}."

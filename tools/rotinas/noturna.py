@@ -245,6 +245,12 @@ def nome_canal_curto(canal):
     return B.CANAIS[canal]["curto"]
 
 
+def ramo_do_item(canal, it):
+    """Pasta da bíblia do vídeo: tag 'RAMO: <pasta>' no ângulo do backlog (se a pasta existir), senão 'biblia'."""
+    m = re.search(r"RAMO:\s*(biblia[\w-]*)", it["angulo"] or "")
+    return m.group(1) if m and (REPO / f"canais/{canal}/{m.group(1)}").is_dir() else "biblia"
+
+
 def gerar_briefs(canal, it, vid_id, numero, pasta, noite, prazo, destino=REF):
     cfgc = B.CANAIS[canal]
     curto = cfgc["curto"]
@@ -256,14 +262,14 @@ def gerar_briefs(canal, it, vid_id, numero, pasta, noite, prazo, destino=REF):
     e1, e2 = destino / f"{base}-ETAPA1.md", destino / f"{base}-ETAPA2.md"
     # Ramo da bíblia por vídeo (28/11/2026, Rodrigo): tag "RAMO: <pasta>" no ângulo do backlog (ex.: "RAMO: biblia-ingreso")
     # aponta os briefs e1/e2 para canais/<canal>/<pasta>/ (que herda do padrão o que não define); sem tag = biblia/.
-    m_ramo = re.search(r"RAMO:\s*(biblia[\w-]*)", it["angulo"] or "")
-    ramo = m_ramo.group(1) if m_ramo and (REPO / f"canais/{canal}/{m_ramo.group(1)}").is_dir() else "biblia"
+    ramo = ramo_do_item(canal, it)
     biblia = f"canais/{canal}/{ramo}/"
     nota_ramo = ("" if ramo == "biblia" else
                  f"- **Ramo da bíblia deste vídeo: `{biblia}`** (tag `RAMO: {ramo}` no backlog). Leia **primeiro** `{biblia}README.md`: "
                  f"os arquivos do ramo prevalecem sobre `canais/{canal}/biblia/` no que definem (roteiro, título, thumb); o resto "
                  f"(visual, voz, CTAs, políticas, carimbos/SFX) vem de `canais/{canal}/biblia/`. Onde as regras do canal abaixo "
-                 f"disserem `biblia/` ou \"hook por anedota\"/\"TODA la historia\", vale o ramo.\n")
+                 f"disserem `biblia/` ou \"hook por anedota\"/\"TODA la historia\", vale o ramo. "
+                 f"A pasta do vídeo terá `RAMO.txt` com `{ramo}`: crivos e QA leem esse arquivo e julgam pelo ramo.\n")
     evid ="\n".join(f"  - [{e.get('tipo', '')}] {e.get('fonte', '')}: {e.get('numero', '')} ({e.get('data', '')}) {e.get('link', '')}".rstrip()
                      for e in (it["evidencias"] or []))
     entrega_drive = ("**Não rode `entregar_drive.sh` nem `rclone`.** Deixe tudo em `" + pasta + "/entrega/` (video.mp4, legendas.srt, "
@@ -355,6 +361,9 @@ def enfileirar(con, canal, it, noite, c, dry, tentativa=1, prioridade=3, prazo_h
                       (canal, numero, titulo, pasta, f"fábrica noturna {noite:%d/%m}: backlog id {it['id']}, pode ir ao ar: {B.janela(noite)}",
                        "v2" if canal == "historia-ptbr" else None)).fetchone()[0]
     (REPO / pasta).mkdir(parents=True, exist_ok=True)
+    ramo = ramo_do_item(canal, it)
+    if ramo != "biblia":  # 28/11/2026: skills/crivos/QA leem <pasta do vídeo>/RAMO.txt para achar a bíblia do vídeo
+        (REPO / pasta / "RAMO.txt").write_text(ramo + "\n")
     p, e1, e2 = gerar_briefs(canal, it, vid, numero, pasta, noite, prazo)
     res["briefs"] = [p.name, e1.name, e2.name]
     res["video_id"] = vid

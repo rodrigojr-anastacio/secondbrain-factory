@@ -10,6 +10,7 @@ Procedimento-base: `playbooks/produzir-video.md` §0–1.
 
 ## Antes de agir
 0. **Primeiro a bíblia do canal** (caixinha): `canais/<slug>/biblia/README.md` (canal-modelo e "o que NÃO fazer aqui") e toda a `biblia/` (sobretudo `roteiro.md` e `titulo.md`: canal-modelo, fórmula, duração). A bíblia **prevalece** sobre `conhecimento/` (só regras gerais). Nunca aplique padrão de outro canal.
+   **Ramo da bíblia (28/11/2026):** se `<pasta do vídeo>/RAMO.txt` existir, ou o brief/ângulo do vídeo disser `RAMO: <pasta>` (ex.: `biblia-ingreso`), a bíblia do vídeo é `canais/<slug>/<pasta>/`: leia o README do ramo primeiro; o que o ramo define prevalece; o que ele não define herda de `biblia/`. Avalie o vídeo pelas regras do ramo, nunca pelas regras do padrão que o ramo substitui. Sem ramo = `biblia/`. Onde este texto diz `biblia/`, leia "a bíblia do vídeo".
 1. Leia `MAPA.md`, `canais/<slug>/canal.yaml` e `canais/<slug>/backlog.md`.
 2. Regras gerais: `conhecimento/titulos.md`, `conhecimento/hooks.md`, `conhecimento/roteiros.md` e `conhecimento/anti-padroes.md`.
 3. Veja o que já foi garimpado: o relatório mais recente em `pesquisa/tendencias/*-analise.md` e
