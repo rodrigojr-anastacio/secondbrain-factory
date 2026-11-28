@@ -1,0 +1,157 @@
+{
+ "pasta": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962",
+ "roteiro": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/blocos.json",
+ "idioma": "es",
+ "blocos": 51,
+ "nota": 1.2,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [],
+ "referencias": [
+  {
+   "cobertura": 0.0196078431372549,
+   "ordem": 0.0,
+   "ngramas": 0.0011248593925759281,
+   "sim_media": 0.11084478880491255,
+   "gemeos": 1,
+   "blocos": 51,
+   "posicoes": [
+    [
+     25,
+     67
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 25,
+     "cos": 0.3,
+     "nosso": "Siguen las demás: no explotar la prostitución, no pelear entre ellos, callar ante los extraños. Y nunca presentarte solo a otro miembro: debe presentarlos un tercero, con una fórmula como «Este es como tú y como yo».",
+     "ref": "pueden ser presentados por un tercero para mantener la organización a salvo de impostores un miembro de la mafia no puede simplemente acercarse a otro y presentarse debe encontrar a un tercer miembro al que ambos conozcan"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/ref/manada-WQqPL9KkNpQ.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1626,
+   "nota": 1.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.10179980933307367,
+   "gemeos": 0,
+   "blocos": 51,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/ref/manada-24VpqQN2gfY.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 1628,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.1126296365099078,
+   "gemeos": 0,
+   "blocos": 51,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/ref/manada-4f81xw6r_q0.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3680,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12034460226492248,
+   "gemeos": 0,
+   "blocos": 51,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/ref/manada-ZLIvZ41zkEE.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 4521,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.11113920909351048,
+   "gemeos": 0,
+   "blocos": 51,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/ref/manada-fc-GrwCeQzY.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3055,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.11474407527553647,
+   "gemeos": 0,
+   "blocos": 51,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/ref/manada-pFZRKckAYGo.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2291,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12307540642399353,
+   "gemeos": 0,
+   "blocos": 51,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/ref/manada-y6MPv0BFjc8.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3886,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12855189163256442,
+   "gemeos": 0,
+   "blocos": 51,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/ref/manada-zsTlxKY1gaU.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 4164,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
