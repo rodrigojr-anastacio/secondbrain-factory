@@ -55,7 +55,7 @@ def b_escala():
     ol = Image.new("RGBA", (W, H), (0, 0, 0, 0)); do = ImageDraw.Draw(ol)
     for r in br: pts = [Q(x, y) for x, y in r]; do.line(pts + [pts[0]], fill=(255, 255, 255, 255), width=7, joint="curve")
     im.alpha_composite(ol)
-    texto.palavra(im, "E SOBRA?", (W * 0.50, H * 0.83), tam=190, cor=G.AMARELO, contorno=G.TINTA, ancora="mm", esp=16)
+    texto.palavra(im, "E NO BRASIL?", (W * 0.50, H * 0.83), tam=190, cor=G.AMARELO, contorno=G.TINTA, ancora="mm", esp=16)
     salva(im, "previa-b")
 
 def c_curva():
@@ -86,10 +86,19 @@ def c_curva():
     texto.palavra(im, "2026", (x1 + 22, pts[-1][1] - 10), tam=180, cor=(228, 34, 24), contorno=(255, 255, 255), esp=12, ancora="lm")
     salva(im, "previa-c")
 
+def c_foto():
+    """r2: cena-acao — foto AEN (CC0) da cheia em Pitanga (PR), 05/11/2026, IAT; recorte 16:9, sem texto."""
+    im = Image.open(f"{V}/dl/fotos-candidatas/01-pitanga-aereo-cheia-2.jpg").convert("RGB")
+    w, h = im.size; nh = int(w * 9 / 16); y0 = int((h - nh) * 0.30)
+    im = im.crop((0, y0, w, y0 + nh)).resize((W, H), Image.LANCZOS)
+    from PIL import ImageEnhance
+    im = ImageEnhance.Color(im).enhance(1.15); im = ImageEnhance.Contrast(im).enhance(1.08)
+    salva(im.convert("RGBA"), "previa-c")
+
 def a_copia():
     src = f"{R}/canais/em-relevo/temporada-el-nino/thumbs/e1-A-costa-encostou.jpg"
     im = Image.open(src).convert("RGB"); im.save(f"{OUT}/previa-a-1280.jpg", quality=90)
     im.resize((320, 180), Image.LANCZOS).save(f"{OUT}/previa-a-320.jpg", quality=92); print("previa-a")
 
 if __name__ == "__main__":
-    for q in (sys.argv[1:] or ["a_copia", "b_escala", "c_curva"]): globals()[q]()
+    for q in (sys.argv[1:] or ["a_copia", "b_escala", "c_foto"]): globals()[q]()
