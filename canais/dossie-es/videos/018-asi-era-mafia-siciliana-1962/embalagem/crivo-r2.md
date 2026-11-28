@@ -1,0 +1,50 @@
+# Crivo dossie-es/018-asi-era-mafia-siciliana-1962 · rodada 2 · 28/11/2026
+Ramo: `biblia-ingreso` (RAMO.txt) — julgado pelo README/titulo/thumb do ramo; herda de `biblia/` o nome que diz o que é, paleta, ícone cultural e políticas.
+Conferido: videos.list (17 ids: 0YyeY3NAfTQ, 5hA3VrAFiYk, cL3BGFHFZuM, p0HP-P9qKXA, fc-GrwCeQzY, GhLkkvcNDbY, EXS9SvQvHVI, EdrwT1QTSbM, HGObMknz2_A, oQnQtiwOFLs, 1qn-0eDJYGg, 3M6xlSqu1cQ, rMvLbydNNrQ, RVoa0_8-6ng, gutXBSXvOTk, Ww0Cgc0MANU, ZbQwTQaZb8k — todos existem, views batem com o EMBALAGEM.md ±0,1%); medianas.json + medianas recalculadas (playlistItems, 30 longos) de History Latinoamérica 4.707, ESPIA INFILTRADO 238,5, Historias que Definieron el Mundo 306 — batem; mosaico-es.jpg, mosaico-320.jpg e a grade 014–017 A/B/C; fontes do BRIEF: `pesquisa/FATOS.md` e o **texto de Arlacchi, *Gli uomini del disonore*** (OCR do archive.org, `PinoArlacchiGliUominiDelDisonore`): a rosa e o "Digli di no" (l. 1698), a "mangiata" e o radiologista (l. 2094–2101), a cerimônia e as regras (l. 2235–2310). Caracteres via python.
+
+## Par A: APROVADO — "Así era formar parte de la MAFIA SICILIANA (Catania, 1962)" + Thumb A (padrão `documento-evidencia`) [MANTIDO: conferidos 0, 3, 6, 8]
+0 Assunto em < 1 s: ok — "MAFIA SICILIANA" em maiúsculas no título (palavras 6–7, logo após o molde curto) e cabeçalho "MAFIA SICILIANA" na ficha + Etna/cúpula.
+0b Nome pouco conhecido: n/a — "mafia siciliana" já é o explicador (não é nome estranho); mesmo assim está no título e na thumb.
+1 Evidência: (mantido; refs do así-era conferidas: Tercios 523.082 · 29×; Reimaginando 388.585 · 27×; 441.796 · 31×; Historia Militar 266.229 · 9×) · thumb: World View 650.204 · 18×, History Latinoamérica 96.353 · 20× (mediana 4.707).
+2 Promessa: (mantido) ok.
+3 Par como peça só: ok — título "así era formar parte" × carimbo "ACEPTADO" = o instante em que você passa a fazer parte; não repete a ideia. Continua vendendo a mesma promessa dos novos T2/T3 (entrada na família em 1962 contada por quem entrou).
+4 Celular: (mantido) ok, com as condições de execução já nas Obrigações (cabeçalho ≥ 1/10 da altura, foto 3×4 grande, carimbo cruzando).
+5 Diferenciação: (mantido) ok.
+6 Regras: ok — 58 caracteres; sem palavra proibida; molde así-era do ramo; "Catania" no lugar de "Sicilia" justificado e sem prejuízo do explicador.
+7 Faz sentido: (mantido) sim.
+Observação (não reprova): a grade recente já tem documento dominante em 015-C, 016-C e 017-B; A se separa pela foto 3×4 pessoal + carimbo-veredito, e é o objeto obrigatório do ramo. Na arte, a foto e o carimbo têm de dominar, não as linhas datilografadas.
+
+## Par B: APROVADO — "Cómo te reclutaba la mafia siciliana en 1962, según uno que dijo que sí" + Thumb B (padrão `objeto-simbolo`) [REESCRITO: avaliado inteiro]
+0 Assunto em < 1 s: ok — "mafia siciliana" nas palavras 4–5 do título; na thumb, coppola + Etna/Catania barroca + sello "MAFIA · SICILIA".
+0b Nome pouco conhecido: n/a ("mafia siciliana" é o explicador); o sello cobre a regra do ramo de explicador em ≥ 2 das 3 thumbs, sem precisar.
+1 Evidência: título ok — padrão do ramo `cómo-te` (biblia-ingreso/titulo.md) + "Cómo + organização + verbo" da bíblia padrão (Mossad 393.826 · 10,7×); conferido EXS9SvQvHVI "Cómo Un Agente De La CIA Se Infiltró En La Mafia" 842.939 · 16/10/2026 · 3,5× (mediana com n=3, fraca). As refs Te lo Pinto (fc-GrwCeQzY 1.381.847; GhLkkvcNDbY 2.015.210) só provam a demanda pela 2ª pessoa, não o padrão (e são do molde proibido) — não contei. Suficiente porque o padrão é o definido pelo ramo. · thumb ok — exploração declarada, nicho amplo: gutXBSXvOTk 125.206 · med 4.707 · 26,6×; Ww0Cgc0MANU 19.100 · med 238,5 · 80×.
+2 Promessa: ok — conferido no texto de Arlacchi: a rosa e "Digli di no" do tio em 1962 (l. 1698), a "mangiata" e o teste do radiologista (l. 2094–2101), a cerimônia de 1962. "Según uno que dijo que sí" é pago no hook (Calderone nomeado) e o recrutamento nos EXP. 1–3 até ~4:00. Risco aceito: "cómo te reclutaba" cobre ~1/3 do vídeo; passa porque é o molde B sancionado pelo ramo e porque "uno que dijo que sí" (Calderone) é o fio de todos os expedientes. O roteiro tem de deixar claro no hook que o vídeo segue o que veio depois do "sí".
+3 Par como peça só: ok — thumb "DILE QUE NO" × título "según uno que dijo que sí": contradição produtiva (por que disse sim? o que veio depois?). Não repete a ideia; mesma promessa dos outros pares.
+4 Celular: ok, no limite — 1 foco (espinhos da rosa contra o céu claro), "DILE QUE NO" 3 palavras. São muitos elementos de fundo (Etna + telhados + cúpula); na execução o fundo fica desfocado/simplificado e o sello tem de ser legível a 320×180 (não "pequeno" a ponto de sumir; ver anti-padrão "faixa pequena some").
+5 Diferenciação: título — nenhum "cómo te reclutaba" no tema; foge da escada da manada · thumb — nenhum objeto-símbolo no mosaico do tema (todos rostos cartoon/soldados/mugshots); não reusa o santinho do 004.
+6 Regras: ok — 71 caracteres; sem palavra proibida; "tú" não pratica violência; desvio do exemplo do ramo (rosa no lugar de "LA STESSA COSA"; gancho no lugar de "las 4 palabras") escrito com o porquê e a fonte (confirmei: a fórmula de apresentação tem 3 variantes, l. 21 do FATOS).
+7 Faz sentido (o par): sim — no meio de rostos cartoon e soldados SS, uma mão velha estendendo uma rosa espinhosa com "DILE QUE NO" é a única peça que conta uma história humana; o título diz que alguém disse "sim" — o clique é para saber o preço.
+
+## Par C: REPROVADO — "Las reglas de la mafia siciliana que te leían al entrar (Catania, 1962)" + Thumb C (padrão `cena-acao`) [REESCRITO: avaliado inteiro]
+0 Assunto em < 1 s: ok — "mafia siciliana" nas palavras 4–5; carimbo "MAFIA SICILIANA" na thumb.
+0b Nome pouco conhecido: n/a; explicador no título e na thumb mesmo assim.
+1 Evidência: título ok (apoio en, padrão `reglas` do ramo): HGObMknz2_A 195.576 · med 37.348 · 5,2×; oQnQtiwOFLs 230.394 · med 3.563 · 64,7×; 1qn-0eDJYGg 368.687 · 9,9× · thumb ok: ZbQwTQaZb8k 1.292.721 · 44×; 5hA3VrAFiYk 388.585 · 27×; EdrwT1QTSbM 307.392 · 10,5×.
+2 Promessa: **falha** — o fato central do par é falso na fonte. No texto de Arlacchi (l. 2251–2305) as regras **não são lidas**: o representante (zio Peppino Indelicato) as **diz de viva voz** — "Poi disse: «Ora ci sono le regole. Per prima cosa…»", "proseguì con la **spiegazione** degli altri comandamenti", "Dopo la **spiegazione** delle regole". Não há folha nenhuma (e Calderone insiste em outro trecho que a Cosa Nostra não tinha listas: "elenchi niente", l. 3799). O EMBALAGEM afirma "o representante lê as regras em voz alta" e o FATOS marca essa linha como "via subagente" (não conferida). Título ("que te **leían**") e thumb (homem de pé **lendo uma folha iluminada**, que é o foco) prometem uma cena que não aconteceu; num canal de "atribuição a documento", o roteiro teria de mentir ou desmentir o próprio título.
+3 Par como peça só: ok na forma (regras × a leitura em andamento → "o que dizia aquela folha?"), mas a pergunta que o par cria é sobre um objeto inexistente.
+4 Celular: no limite — 3 sentados + 1 de pé + ombro + lâmpada + janela/Etna numa cena noturna; aceitável só com fundo muito simples e um foco claro.
+5 Diferenciação: título — não existe em es; difere do Franzese (idioma, recorte, sem número) · thumb — nenhuma cena de rito no mosaico; não repete o 017-C (o grupo domina, não um homem de costas).
+6 Regras: ok — 71 caracteres; sem palavra proibida e sem castigo no título; "tú" de costas, sem rosto, desarmado; desvio do exemplo do ramo ("10 REGLAS" → sem número) justificado (o decálogo é de 2007).
+7 Faz sentido (o par): o conjunto clicaria, mas não pode ser aprovado vendendo um fato inventado.
+Correção pedida: trocar o verbo e o foco, mantendo o resto:
+- **T3:** "leían" → verbo verdadeiro, ex. **"Las reglas de la mafia siciliana que te dictaban al entrar (Catania, 1962)"** (dictar reglas = impor; 74 car.) ou "…que te decían la noche que entrabas…". Mantenha explicador nas 5 primeiras palavras, sem número e sem castigo.
+- **Thumb C:** tirar a folha. O foco passa a ser **o homem de pé falando**, rosto e mão erguida (contando nos dedos ou o indicador levantado) iluminados pela única lâmpada; os 3 sentados à sombra, o ombro do recluta de costas em primeiro plano, carimbo "MAFIA SICILIANA". Prompt sem "sheet of paper".
+- **EMBALAGEM/Obrigações/FATOS:** corrigir "regras lidas"/"a lista lida pelo representante" para "ditas/explicadas de viva voz pelo representante" (Arlacchi cap. 5, conferido), e marcar a linha do FATOS como conferida.
+
+## Diferenciação entre as 3 thumbs: ok
+A "ficha amarela, foto, carimbo vermelho" · B "mão velha estende rosa espinhosa" · C "grupo à mesa, homem falando (sem folha)". Composição (documento chapado / close de objeto / cena em profundidade), dominante e tipo de texto (veredito / citação / rótulo) distintos; A e C fogem do dominante da grade (objeto + SIGLA gigante + sello); nenhuma repete vizinha (A × 017-B: foto pessoal + carimbo vs. tabela "NORMA"; C × 017-C: grupo vs. homem só de costas). `variantes.json` existe com A/B/C e bate com o EMBALAGEM.md (atualizar o C após a correção). Tudo executável com Codex (`canal.yaml`: gerador codex, fallback gemini), texto no `Thumbnail.jsx`.
+
+## Obrigações para o roteiro: suficientes após uma correção
+Concretas (hook ≤ 35 s com rosa, 2–3 regras, a agulha, "Dijiste que sí", Calderone nomeado, frase-âncora; EXP. 1 até 0:40; T2 nos EXP. 1–3 até ~4:00; T3 no EXP. 4 até ~5:15; rosa no cierre; nunca "las dos únicas salidas"). Corrigir: as regras são **ditas** pelo representante, não lidas (ver Par C). Checagem de fato para o roteiro: o FATOS dá Orazio Nicotra como representante, mas Arlacchi (l. 2276) chama zio Peppino Indelicato de "il rappresentante" — resolver antes de atribuir as falas.
+
+## Veredito: REPROVADO (2 de 3) — rodada 2 de 3
+- Par C: T3 "que te leían" e a folha da Thumb C contradizem a fonte (Arlacchi: as regras foram ditas de viva voz, sem papel) → trocar o verbo (ex. "que te dictaban al entrar") e o foco da thumb para o homem de pé falando, sem folha; corrigir "lidas" nas Obrigações e no FATOS.
