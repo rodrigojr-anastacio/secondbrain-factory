@@ -81,6 +81,7 @@ async def rodar(a, prompt, chave):
     opts = ClaudeAgentOptions(
         model=A.modelo_id(a.modelo), cwd=FAB, permission_mode="bypassPermissions",
         setting_sources=["project"], max_turns=a.max_turns, max_budget_usd=a.orcamento, env=env,
+        max_buffer_size=20 * 1024 * 1024,  # 28/11/2026: Read de imagem estourava o limite padrão de 1 MB do SDK
         system_prompt={"type": "preset", "preset": "claude_code", "append": REGRAS_HEADLESS},
         stderr=lambda s: (CLI_ERR.append(s.rstrip()[:500]), print(f"[cli] {s.rstrip()}", file=sys.stderr)))
     resultado = None
