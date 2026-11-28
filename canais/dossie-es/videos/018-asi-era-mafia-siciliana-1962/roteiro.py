@@ -138,9 +138,278 @@ b("De Vitale, la sentencia del maxiproceso, redactada por el equipo de Falcone, 
 b("Y tú, ¿habrías dicho que sí? Déjalo en los comentarios.")
 
 # ───────────────────────── STORYBOARD (planos por bloco, na ordem dos blocos) ─────────────────────────
-SB = []
+SEM = ", no lettering anywhere, every sign blank"
+NOINS = ", no flags, no insignia, no badges, no emblems"
+FAR = ", seen from far away, no bodies, no blood"
+NOGUN = ", no weapons visible"
+ILEG = "the writing only as faint completely illegible blurred lines, no readable letters"
+BLANK = "completely blank sheets of paper, no writing at all"
+MAPA = "flat scan of an old printed paper map seen from directly above, muted colors, only coastlines, rivers and terrain shading, completely blank: no labels, no text, no letters, no pins, no markers, no arrows, no table, no frame, no sea names"
+# Personagens ("resembling" só para figuras públicas com foto conhecida; roupa civil; adultos realistas; o "tú" nunca armado)
+CALD = "a slim Sicilian man of about twenty-six in 1962, dark wavy hair combed back, thin serious face, dark suit and white open-collar shirt"
+TIO = "a gaunt old Sicilian man of about sixty in 1962 with a white bandage covering the middle of his face, grey stubble, in pyjamas"
+PIPPO = "a heavy-set Sicilian man of about thirty-seven in 1962, receding dark hair, dark suit and tie"
+PEPPINO = "a stern elderly Sicilian man of about seventy in 1962, white hair combed back, dark three-piece suit"
+NITTO = "a young Sicilian man of about twenty-four in 1962, thick dark hair, square jaw, dark suit, unsmiling"
+ERCO = "a wiry young Sicilian man of about twenty in 1962, flat cap, worn jacket, standing up angrily"
+VITALE60 = "a thin young Sicilian man of about nineteen in 1960, dark hair, sad wary eyes, plain worn jacket"
+VITALE73 = "a thin Sicilian man of about thirty-two in 1973, dark hair, anxious intense eyes, beige raincoat"
+TITTA = "a heavy older Sicilian man of about fifty-five in 1960, flat cap, dark jacket, hard face"
+WIFE = "a young Sicilian woman of about twenty-six in 1970, dark hair in a short bob, simple blouse and skirt"
+CALD70 = "a Sicilian man of about thirty-five in 1970, dark hair combed back, light suit"
+GENTILE = "a frail old man of about seventy-five in the late 1960s, thin white hair, worn grey cardigan"
+CALD86 = "a tired Sicilian man of about fifty in 1986, greying hair, open-collar shirt, unshaven"
+FALCONE = "an Italian magistrate of about forty-eight in 1987 resembling Giovanni Falcone, short dark hair, dark beard and moustache neatly trimmed, dark suit"
+ARLA = "an Italian sociologist of about forty in 1991 resembling Pino Arlacchi, short dark hair, glasses, dark sweater over a shirt"
 
-THUMBS = []
+SB = [
+ # N001 Milán 1962: un tío mafioso te advierte
+ ["milan_hospital|A hospital corridor in Milan in 1962, tall windows, white iron beds in a long ward, nuns in white passing" + SEM + "@@MILÁN, 1962",
+  f"tio_bed|{TIO} lying in a white iron hospital bed, speaking low to {CALD} who leans in beside the bed" + SEM],
+ # N002 «Dile que no. Es como una rosa: si la tocas, te pincha»
+ [f"tio_closeup|Close view of {TIO}, raising one thin finger in warning, a window behind him" + SEM,
+  "rose_table|Wide shot of a single red rose lying on a white hospital bedside table next to a glass of water, cool morning light, its thorns clearly visible",
+  "rose_thorn|Close detail of the stem of a red rose with long sharp thorns, a young man's fingertip about to touch one, no blood"],
+ # N003 Al pie del Etna, te dictan las reglas; una aguja te pincha un dedo; dijiste que sí
+ ["etna_night|Mount Etna at night in spring 1962 with a faint plume of smoke, a small Sicilian village of stone houses at its foot, a few lit windows" + SEM,
+  f"ceremony_glimpse|A dim room in a country house, {PEPPINO} standing and speaking to a row of young men in dark suits seated in front of him, one lamp" + SEM + NOGUN,
+  "needle_hand|Close view of an old man's hand holding a long sewing needle near a young man's open hand, dim lamp light, no blood",
+  f"cald_yes|{CALD} looking straight ahead in a dim room, jaw set, half his face in shadow" + SEM],
+ # N004 Este es el expediente… de la entrada a la salida. Lo cuenta el que dijo que sí: Antonino Calderone
+ ["dossier_open|A brown cardboard dossier folder being opened on a dark wooden desk under a green banker's lamp" + SEM,
+  "door_light|A heavy wooden door half open onto a dark room, a strip of light on a tiled floor" + SEM,
+  "door_exit|The same kind of wooden door seen from inside, opening onto a bright sunlit street, a man's silhouette walking out" + SEM,
+  f"cald_portrait|{CALD} standing on a Catania street with baroque buildings behind him, hands in his pockets" + SEM + "@@ANTONINO CALDERONE",
+  "typewriter_dark|A 1960s typewriter on a desk at night with a blank sheet in it, " + BLANK],
+ # N005 El Reclutamiento. Catania 1962. Nadie pide entrar; los mayores observan a los muchachos desde pequeños
+ ["catania_1962|Catania in 1962, the baroque cathedral square with the black lava stone elephant fountain, Mount Etna in the distance, people in 1960s clothes, old cars" + SEM + "@@CATANIA, 1962",
+  "old_men_bench|Three old Sicilian men in flat caps and dark jackets sitting on a bench in a piazza, watching the street" + SEM,
+  "boys_street|Sicilian boys of about ten playing football in a narrow stone street with laundry hanging overhead" + SEM,
+  "father_kiss|Two middle-aged Sicilian men greeting each other with a kiss on the cheek in front of a café, a small boy holding one man's hand looking up" + SEM,
+  "youths_cafe|Young Sicilian men in white shirts at café tables on a pavement, an older man watching them from a doorway" + SEM,
+  "eyes_window|An older man looking down through half-closed wooden shutters at the street below" + SEM],
+ # N006 Calderone, 26 años, la sangre adecuada; tío Luigi Saitta mafioso; Pippo hombre de honor; 30 años después, Arlacchi
+ [f"cald_mirror|{CALD} adjusting his tie in front of a small mirror in a modest bedroom" + SEM,
+  "family_photo|An old black and white family photograph lying on a lace tablecloth, a group of Sicilian men and women in 1950s clothes, faces small",
+  f"pippo_intro|{PIPPO} standing at a doorway in Catania, confident, cigarette in hand" + SEM + "@@PIPPO CALDERONE",
+  "uncle_cards|Older Sicilian men in dark suits playing cards at a table in a back room, cigarette smoke" + SEM,
+  f"arlacchi_tape|{ARLA} with a cassette tape recorder on a table, listening to a man whose face is in shadow" + SEM + "@@PINO ARLACCHI",
+  "book_1992|A thick paperback book lying on a desk, plain dark cover, no title, no lettering, a pair of glasses beside it"],
+ # N007 La familia de Catania nunca llegó a cuarenta hombres; ciudad de casi medio millón; los nombres se discuten durante meses
+ ["catania_roofs|The rooftops and domes of Catania seen from above in the 1960s, the sea on one side and Etna on the other" + SEM,
+  "small_group|A small group of men in dark suits standing in a quiet courtyard, seen from far away" + SEM,
+  "names_meeting|Five older men around a kitchen table at night, talking quietly, one shaking his head, coffee cups" + SEM,
+  "calendar_window|A window with closed shutters and a beam of afternoon light moving across a tiled floor, passing time" + SEM],
+ # N008 el mismo tío: «Una de estas noches vamos a darnos un banquete»; tú entiendes; duda de si era sincero
+ [f"tio_home|{TIO.replace('in pyjamas', 'in a dark jacket')} sitting in a chair in a Catania apartment, his hand on the knee of {CALD}" + SEM,
+  "banquet_table|A long table set for a feast in a country house, bottles of wine and bread, empty chairs, evening light" + SEM,
+  f"cald_think|{CALD} walking alone at night along a seafront promenade in Catania, thoughtful" + SEM,
+  "rose_dry|A red rose drying on a windowsill, petals beginning to curl, thorns on the stem",
+  "catania_evening|A Catania street at evening in 1962, people strolling on the corso, shop windows lit" + SEM],
+ # N009 Esta ficha nunca existió: la Cosa Nostra no deja papeles; ya lo habían puesto a prueba sin que lo notara
+ ["burned_paper|A small sheet of paper burning in a metal ashtray in a dark room, " + BLANK,
+  "empty_drawer|An empty open desk drawer, nothing inside, dust" + SEM,
+  "files_none|A dark wooden filing cabinet with all drawers closed and no labels" + SEM,
+  "street_watch|A man in a dark suit watching from a parked car across a sunny Catania street" + SEM,
+  "car_keys|A hand dropping car keys into another man's open palm, close view" + SEM],
+ # N010 La Prueba. Conducir el coche de un radiólogo extorsionado
+ ["fiat_1962|A dark 1960s Italian sedan parked outside a doctor's clinic with a frosted glass door in Catania" + SEM + "@@CATANIA, 1962",
+  f"cald_driving|{CALD} driving the dark sedan through a narrow Catania street, both hands on the wheel" + SEM,
+  "radiologist|A worried Italian doctor of about fifty in a white coat standing at the clinic window, watching the street" + SEM],
+ # N011 Calderone esperaba otra prueba; verlo al volante = el médico estaba bajo protección
+ ["car_passing|The dark sedan passing slowly in front of a café where men turn their heads to look" + SEM,
+  "shopkeepers_look|Two shopkeepers in aprons in a doorway watching the sedan pass, exchanging a glance" + SEM,
+  "xray_room|A 1960s radiology room with a large X-ray machine, empty, cool light" + SEM,
+  "clinic_plate|A clinic entrance with a polished brass plate on the wall, completely blank brass, no engraving"],
+ # N012 a otros se les pedía mucho más; a él no: familia de tradición mafiosa
+ ["dark_alley|A dark narrow alley at night in Catania, a single street lamp, two figures far away at the end" + FAR + SEM,
+  "shadow_men|The long shadows of three men on a whitewashed wall at sunset" + SEM,
+  "family_tree|An old Sicilian family in front of their house in the 1930s, a black and white photograph on a table, the faces tiny",
+  "ring_table|A heavy gold ring lying on a dark wooden table beside a coffee cup"],
+ # N013 Palermo, dos años antes: Vitale; su tío Titta (Altarello) le pregunta si sería capaz de matar un caballo; después un asesinato (1960); lo confesó
+ ["palermo_1960|The outskirts of Palermo in 1960, citrus groves and low farmhouses, mountains behind, a dusty road" + SEM + "@@PALERMO, 1960",
+  f"vitale_young|{VITALE60} standing in a citrus grove, hands in pockets" + SEM + "@@LEONARDO VITALE",
+  f"titta_vitale|{TITTA} talking to {VITALE60} beside a stone wall in the countryside, pointing towards a field" + SEM + NOGUN,
+  "horse_field|A brown horse alone in a dry field near a farmhouse at dusk, seen from far away" + SEM,
+  "farm_dusk|An empty country road between orange groves at dusk, a parked old car with its lights off" + FAR + SEM,
+  "court_papers|A thick bound volume of court papers open on a desk, " + ILEG + ", a magistrate's pen",
+  "police_hq|The stone facade of a police headquarters in Palermo in the 1970s, tall shuttered windows, a few parked cars" + SEM,
+  "orange_branch|A branch of a bitter orange tree with dark leaves, small oranges and long thorns, close view"],
+ # N014 si le hubieran pedido matar a alguien, se habría escabullido; una noche de primavera, rumbo al Etna
+ [f"cald_window|{CALD} at a window at night looking out, uneasy, smoking" + SEM,
+  "car_night|A dark 1960s sedan driving up a winding road at night, headlights on, Mount Etna's dark silhouette above" + SEM,
+  "car_inside|Inside a 1960s car at night, four men in dark suits seen from behind, the road lit by headlights" + SEM,
+  "etna_road|A country road climbing through black lava fields and vineyards toward Mount Etna under a full moon" + SEM],
+ # N015 El Juramento. Primavera 1962, un pueblo al pie del Etna, casa de un marmolista; hombres de la vida diaria, "hombres de honor"
+ ["etna_village|A small stone village on the slopes of Mount Etna at dusk, prickly pears and vineyards, the volcano smoking above" + SEM + "@@AL PIE DEL ETNA, 1962",
+  "villa_courtyard|The courtyard of a modest country villa at night, a few dark cars parked, light from the windows" + SEM,
+  "marble_yard|A marble workshop yard beside a house, blocks and slabs of white marble, a chisel on a workbench, evening" + SEM,
+  "men_arrive|Men in dark suits arriving at the door of a country villa at night, shaking hands" + SEM,
+  "known_faces|A butcher, a truck driver and a clerk, ordinary middle-aged Sicilian men, now in dark suits standing together in a room" + SEM,
+  "villa_room|A large room in a country villa with a long table, a single hanging lamp, chairs along the wall" + SEM],
+ # N016 Ustedes son ocho; entre ellos Nitto Santapaola
+ ["eight_young|Eight young Sicilian men in dark suits standing in a row against a wall in a dim room, nervous" + SEM,
+  f"nitto|{NITTO} standing among the young men, staring ahead" + SEM + "@@NITTO SANTAPAOLA",
+  f"pippo_argue|{PIPPO} arguing in a low voice with two older men in a corner of the room" + SEM],
+ # N017 Peppino Indelicato: «Esto es Cosa Nostra. No es mafia. Mafia la llaman los policías y los periódicos»
+ [f"peppino_speak|{PEPPINO} standing at the head of the table, raising his voice, one finger raised" + SEM + "@@PEPPINO INDELICATO",
+  "newspaper_stack|A stack of 1960s Italian newspapers on a kiosk counter, only photographs visible, no headlines, no readable letters",
+  "carabinieri_far|Two policemen in dark uniforms with caps standing in a piazza at night, seen from far away" + NOINS + SEM],
+ # N018 Luego las reglas y una última puerta: «Si no quieren entrar, todavía están a tiempo. Con sangre se entra, con sangre se sale». No se renuncia.
+ ["door_ajar|The door of the room standing ajar, the dark courtyard visible beyond it" + SEM,
+  "young_hesitate|Close view of the hands of a young man clenched on his knees, seated, dim light" + SEM,
+  "faces_row|The faces of three young men in a row in lamp light, serious, looking up" + SEM,
+  "door_closing|An older man's hand slowly closing a heavy wooden door from inside" + SEM],
+ # N019 la aguja: «¿Con qué mano disparas?»; la imagen de la Virgen arde; a Vitale, espina de naranjo amargo (1960)
+ [f"needle_ask|{PEPPINO} holding a long needle, leaning toward {CALD} who raises his right hand" + SEM + NOGUN,
+  "finger_prick|Close view of a fingertip and the point of a needle almost touching, dim light, no blood visible",
+  "holy_card|A small old devotional card of the Annunciation, the Virgin and an angel in faded colours, held between a young man's fingers, a match flame touching its corner",
+  "card_ash|Grey ash and a curled burnt fragment of paper in an open palm, close view",
+  "thorn_vitale|A long thorn snapped from a bitter orange branch lying on a rough wooden table in a farmhouse, close view",
+  "vitale_farmhouse|A low farmhouse in the countryside near Palermo at night with one lit window" + SEM],
+ # N020 todos te besan; hombre de honor; espumoso y pollos asados; «nunca olvidaré esa noche»; la Cosa Nostra real era distinta
+ ["kiss_cheek|An older Sicilian man kissing a young man on both cheeks in a dim room, others waiting in line" + SEM,
+  "toast_glasses|Hands raising glasses of sparkling wine over a long table, corks on the tablecloth" + SEM,
+  "roast_chicken|Platters of roast chickens and bread on a long table in a country house, men eating and laughing, seen from the end of the table" + SEM,
+  f"cald_smile|{CALD} at the table with a glass in hand, a faint uncertain smile" + SEM,
+  "table_after|The long table after the feast, empty bottles and plates, chairs pushed back, the lamp still on" + SEM,
+  f"arlacchi_listen|{ARLA} listening seriously across a table, a tape recorder turning" + SEM,
+  "etna_dawn|Mount Etna at dawn seen from the village road, cool grey light" + SEM],
+ # N021 Las Reglas: de viva voz, sin papel; 1) esconder al prófugo; la mujer o la hija de otro, jamás: hombre muerto
+ [f"peppino_rules|{PEPPINO} standing and speaking, empty hands, the young men listening in silence" + SEM + NOGUN,
+  "no_paper|An empty wooden table under a lamp, no papers, only a glass of water" + SEM,
+  "hideout_room|A man hiding in a back room of a farmhouse behind a curtain, a mattress on the floor, another man bringing food" + SEM,
+  "balcony_woman|A young woman's silhouette on a Sicilian balcony with a wrought-iron railing, seen from the street below" + SEM,
+  "averted_eyes|A man in a dark suit at a café looking down at his coffee as a woman passes, close view" + SEM],
+ # N022 2) nunca a la policía; quien lo haga debe morir; 3) prohibido robar
+ ["police_door|The closed front door of a police station at night, a lamp above it, an empty street" + SEM,
+  "wallet_table|A leather wallet lying on a café table, a man's hand stopping short of it" + SEM],
+ # N023 Natale Ercolano se levanta: «¡Alto! ¡Yo no estoy de acuerdo!»; vive de robar; casi todos los muchachos también
+ [f"ercolano_up|{ERCO} jumping to his feet in the dim room, arm raised, the other young men turning to look" + SEM + "@@NATALE ERCOLANO",
+  "market_theft|A crowded Catania street market in the 1960s, a young man's hand slipping a watch from a stall" + SEM,
+  "young_glances|Young men in dark suits exchanging nervous glances, seated in a row" + SEM],
+ # N024 Peppino sonríe; al final: «No te puedo dar un sueldo. No tengo el dinero. Roba, pero nunca a un hombre de honor…»
+ [f"peppino_smile|{PEPPINO} smiling faintly, gesturing for the young man to sit down" + SEM,
+  "empty_pockets|An old man turning out the empty pockets of his trousers, close view" + SEM,
+  f"peppino_ercolano|{PEPPINO} with a hand on the shoulder of {ERCO}, speaking to him in front of the others" + SEM],
+ # N025 las demás: no explotar la prostitución, no pelear, callar; presentación por un tercero «Este es como tú y como yo»
+ ["cafe_silence|Men in dark suits at a café table falling silent as a stranger walks past" + SEM,
+  "three_men_intro|Three Sicilian men in a piazza, one in the middle introducing the other two who shake hands" + SEM,
+  "handshake_close|Close view of two men's hands shaking while a third man's hand rests on one of their shoulders" + SEM],
+ # N026 2007: decálogo escrito a máquina en el escondite de un jefe de Palermo; «Son bonitas. Pero son una utopía»; el sueldo
+ ["arrest_2007|Italian police officers in plain dark jackets leading a grey-haired man out of a villa at night, car lights, seen from far away" + NOINS + SEM + "@@PALERMO, 2007",
+  "typed_list|A single typed sheet with a numbered list in an evidence bag on a table, " + ILEG,
+  "briefcase_open|An open brown leather briefcase on a table with papers and a small holy picture inside, " + ILEG,
+  f"cald_older|{CALD86} sitting at a table in a bare room, shaking his head slowly" + SEM],
+ # N027 El Dinero: la familia no pagaba sueldo; cada uno se ganaba la vida
+ ["empty_envelope|An empty paper envelope lying open on a kitchen table, a few coins beside it" + SEM,
+  "workers_morning|Sicilian men going to work in the morning in Catania, a tram, a bakery opening" + SEM],
+ # N028 gasolinera por los contactos de su hermano: pequeña, calle Seis de Abril; Giarre: enorme, tres lavaderos
+ ["gas_station|A small 1960s Italian petrol station on a city street in Catania, two old pumps, a little office, no logos" + SEM + "@@CATANIA",
+  f"cald_pump|{CALD} in shirtsleeves filling a customer's car at the petrol pump" + SEM,
+  "giarre_station|A large 1960s service station on a main road near the sea with several pumps and car wash bays, Etna behind" + SEM + "@@GIARRE",
+  "car_wash|A car being washed by two workers with buckets and sponges in a 1960s car wash bay" + SEM],
+ # N029 el jefe de decena quiere entrar de socio; Pippo: lo legal es tuyo, lo ilegal se consulta
+ ["capo_station|A middle-aged man in a dark suit leaning on the counter of the petrol station office, smiling, talking to the young owner" + SEM,
+  f"pippo_explain|{PIPPO} explaining something with open hands to {CALD} at a café table" + SEM,
+  "ledger_closed|A closed ledger book on an office desk, a pen on top" + SEM],
+ # N030 en Catania cobrar protección a un comerciante pequeño no era honorable (usura); el blanco: grandes empresas; favores, contrabando, mercancía robada
+ ["small_shop|A small grocer's shop in Catania in the 1960s, an old shopkeeper behind the counter" + SEM,
+  "construction_site|A large 1960s construction site with cranes and concrete frames on the edge of Catania" + SEM,
+  "smuggled_crates|Wooden crates of cigarettes being unloaded from a small boat at night on a rocky Sicilian shore" + FAR + SEM,
+  "truck_night|A truck parked in a dark warehouse yard, men moving boxes quietly" + SEM],
+ # N031 Vitale quema el coche del responsable de un consorcio de riego; lo contratan: 40.000 liras al mes; en casa había que fingir
+ ["car_burn_far|A small car burning at night at the edge of a field, flames and smoke, seen from far away, nobody around" + SEM,
+  "irrigation_canal|A concrete irrigation canal between citrus groves near Palermo, a small pump house" + SEM,
+  "lire_notes|A few old Italian lira banknotes folded on a table, close view, no readable text on them"],
+ # N032 CTA de inscrição: 2 planos de reuso calmos do expediente (sem rosto/objeto no canto superior direito)
+ ["workers_morning#médio-dir", "gas_station#detalhe-alto"],
+ # N033 Un Día Cualquiera: dos vidas. Catania, 14/12/1970: se casa a los 35 con una joven del consorcio agrario
+ ["wedding_church|The steps of a baroque church in Catania in December 1970, a wedding party coming out, rice in the air" + SEM + "@@CATANIA, 1970",
+  f"wedding_couple|{CALD70} and {WIFE} in wedding clothes standing on the church steps" + SEM,
+  "agrarian_office|A 1960s agricultural cooperative office with wooden desks, sacks of seed and a young woman typing" + SEM],
+ # N034 luna de miel: cena en Nápoles, hotel en Roma por un actor cercano; en Milán, una llamada: dispararon a un hombre de honor
+ ["naples_dinner|A seaside restaurant in Naples at night in 1970, a long table of men in suits and a young couple, the bay behind" + SEM,
+  "rome_hotel|The lobby of an elegant hotel in Rome in 1970, marble floor, a young couple with suitcases at the reception" + SEM,
+  "phone_call|A man in a dark suit answering a telephone in a hotel room in Milan, his face suddenly serious, his wife watching from the bed" + SEM,
+  "hospital_milan|The entrance of a Milan hospital at night in 1970, an ambulance parked outside" + SEM],
+ # N035 «Siempre intenté no decirle nada… Fingí… mis hijos… fingir ayuda»; cuidan lo que cuentan a sus mujeres
+ [f"dinner_family|{CALD70} at a family dinner table with {WIFE} and two small children, smiling, a quiet apartment" + SEM,
+  f"wife_window|{WIFE} at the kitchen window at night looking at the street, worried" + SEM,
+  "children_door|Two small children peeking through a half-open door at their father talking quietly with a visitor" + SEM],
+ # N036 febrero de 1975, Enna: nace la comisión regional que impulsó Pippo; escribe el estatuto; primer secretario
+ ["enna_1975|The hilltop town of Enna in winter 1975, stone houses on the ridge, a country house in the valley" + SEM + "@@ENNA, 1975",
+  "farmhouse_meeting|A dozen older men in dark coats around a long table in a country house, winter light" + SEM,
+  f"pippo_writing|{PIPPO.replace('thirty-seven in 1962', 'fifty in 1975')} writing by hand on sheets of paper at a desk, " + ILEG],
+ # N037 Pippo había escrito el estatuto…; tres años después, iba a descubrir quién lo respetaba
+ ["statute_pages|Handwritten pages stacked on a desk under a lamp, " + ILEG,
+  "sicily_map|" + MAPA + ", showing the island of Sicily alone in the center of a plain sea, no other land"],
+ # N038 La Falta: te dijeron que se sale con sangre; depende del momento
+ ["scale_balance|An old brass balance scale on a dark table, one side lower than the other",
+  "villa_room_night|The same long room of the country villa, empty now, the single lamp swinging slightly" + SEM],
+ # N039 en guerra se es más severo; en paz se deja pasar; Nick Gentile (huyó de EEUU tras colaborar, publicó un libro); Palermo pedía su muerte; nadie cumplió la orden; acabó viviendo de la pasta de los vecinos
+ [f"gentile_village|{GENTILE} sitting alone on a chair outside a poor house in a dusty village in the province of Agrigento" + SEM + "@@NICK GENTILE",
+  "ny_1930s|A New York street in the 1930s with fire escapes and old cars, seen from far away" + SEM,
+  "memoir_book|A worn paperback memoir with a plain cover lying on a rustic table, no title, no lettering",
+  "order_whisper|Two men in dark suits whispering in a doorway, one of them shaking his head" + SEM,
+  "neighbor_pasta|A neighbour woman in black handing a plate of pasta to an old man at his doorway" + SEM],
+ # N040 septiembre 1978: a Pippo le disparan en una emboscada cerca de Catania; muere tres días después
+ ["coast_road|A coastal road near Catania at night in 1978, a car stopped askew with its doors open and headlights on, seen from far away, nobody visible" + SEM + "@@CATANIA, 1978",
+  "hospital_1978|A hospital corridor in Catania at night in 1978, a few men in suits waiting on benches" + SEM,
+  "black_ribbon|A black mourning ribbon tied on the door of a house, morning light" + SEM],
+ # N041 sospecha de Nitto Santapaola (uno de los ocho), aliado de los corleoneses; no había pruebas seguras; Santapaola dijo no saber; Calderone busca la salida
+ [f"nitto_1978|{NITTO.replace('twenty-four in 1962', 'forty in 1978')} at a funeral among men in dark coats, looking sorrowful" + SEM,
+  "eight_young#detalhe-centro",
+  f"cald_alone|{CALD86.replace('fifty in 1986', 'forty-three in 1978')} standing alone on a balcony at night looking at the dark city" + SEM],
+ # N042 La Salida: con sangre se sale; antes, otro buscó otra puerta. Palermo, 30/03/1973: Vitale entra en la jefatura y lo cuenta todo; se acusa de asesinatos
+ ["palermo_1973|A Palermo street in March 1973, a police headquarters building with tall windows, 1970s cars" + SEM + "@@PALERMO, 1973",
+  f"vitale_enter|{VITALE73} walking alone up the steps of the police headquarters" + SEM,
+  f"vitale_confess|{VITALE73} seated across a desk from a police officer in a plain suit who types on a typewriter, an office lamp" + SEM,
+  "typed_statement|A typed statement page in a typewriter, " + ILEG],
+ # N043 no le creen; seminfermo mental; memorial «la mafia, con sus falsas leyes…»; casi todos absueltos, él condenado; años internado; sale en 1984; 2/12, al volver de misa, lo matan
+ [f"vitale_court|{VITALE73} standing alone in a courtroom cage in a large Italian courtroom, the benches behind him" + SEM,
+  "memorial_hand|A hand writing a long letter on lined paper with a ballpoint pen, " + ILEG,
+  "asylum|The high walls and barred windows of an old psychiatric prison in Sicily, seen from far away" + SEM,
+  "church_steps|The steps of a Palermo church on a December Sunday morning, people coming out after mass, seen from far away" + SEM,
+  "empty_steps|The same church steps empty, a few pigeons, a single dropped hat on the stone" + SEM],
+ # N044 Calderone: febrero 1983 huye solo; su mujer vende el oro de los niños; Suiza, Menton, Niza; la familia se reúne; enero 1984, lavandería; «felices, felices, felices»
+ ["train_border|A night train crossing an Alpine border in winter 1983, snow, lit carriage windows" + SEM,
+  "gold_sold|A woman's hands placing small gold chains and a child's bracelet on a jeweller's counter" + SEM,
+  "nice_1984|The seafront promenade of Nice in 1984, palm trees, the blue bay, 1980s cars" + SEM + "@@NIZA, 1984",
+  "laundromat|A small self-service laundromat in Nice in 1984 with rows of washing machines, a man and a woman folding sheets, smiling" + SEM],
+ # N045 9/5/1986 detenido en Niza; en diciembre decide hablar; 16/4/1987, Marsella, Falcone
+ ["arrest_nice|French police officers in plain clothes leading a grey-haired man out of a laundromat into a car, seen from across the street" + NOINS + SEM + "@@NIZA, 1986",
+  f"cald_cell|{CALD86} sitting on a prison bed in a French cell, looking at the floor" + SEM,
+  f"falcone_marseille|{FALCONE} seated at a table in a bare office in Marseille, facing {CALD86}, a court clerk typing" + SEM + "@@GIOVANNI FALCONE"],
+ # N046 867 páginas, más de dos mil nombres; según Arlacchi, 160 órdenes de captura; muere en 2013 con otra identidad
+ ["page_stacks|Tall stacks of typed pages on a long table in a magistrate's office, " + ILEG,
+  "names_wall|A large board covered with small pinned index cards connected by string in a dark office, the cards blank",
+  "arrests_dawn|Police cars with blue lights outside apartment blocks in Catania at dawn in 1988, seen from far away" + NOINS + SEM,
+  "unknown_house|A small anonymous house by the sea at dusk, far from everything, one lit window" + SEM],
+ # N047 Cierre. La Rosa. Milán, 1962: un tío enfermo le había dicho: dile que no. Es como una rosa
+ ["tio_bed#detalhe-centro", "rose_table#médio-dir", "rose_thorn#aberto"],
+ # N048 Calderone la tocó: 21 años entre gasolineras, obras, favores y reglas; perdió a su hermano (jefe de una organización que mataba) y su país; salió hablando
+ ["gas_station#médio-dir",
+  "black_ribbon#detalhe-centro",
+  "cald_portrait#médio-dir",
+  "rose_hand|A man's hand holding a red rose by the stem, thorns pressing into the palm, no blood, dark background"],
+ # N049 La rosa pinchaba… nadie le dijo cuánto tiempo iba a sangrar
+ ["rose_fallen|A single red rose lying on dark grey stone steps, a few petals scattered",
+  "etna_night#médio-esq"],
+ # N050 Vitale: la sentencia, el crédito que merecía; hoy, el primer arrepentido
+ ["court_papers#detalhe-alto",
+  "vitale_young#médio-dir",
+  "palermo_court|The Palace of Justice in Palermo seen from far away on a clear day" + SEM],
+ # N051 Y tú, ¿habrías dicho que sí?
+ ["dossier_close|A brown dossier being closed on a dark desk under a green lamp" + SEM,
+  "rose_table#detalhe-alto"],
+]
+
+THUMBS = [
+    {"id": "thumb-A", "prompt": "Ink graphic novel illustration: an aged yellowed membership form card lying slightly tilted on a dark wooden table, occupying the left two thirds of the frame, a large black-and-white 3x4 photograph of a serious young Sicilian man of about twenty-six in a dark suit clipped to the upper left of the card (the photo is big and clear), the card's typed lines only as faint completely illegible blurred texture, the top strip of the card left completely blank and empty for a header, behind the table a window showing Mount Etna clearly smoking and a baroque church dome of Catania against a pale sky, the upper right corner plain, no lettering, no text, no letters, no numbers, no stamp, no hex codes"},
+    {"id": "thumb-B", "prompt": "Ink graphic novel illustration: an old Sicilian man's wrinkled hand in a worn dark jacket sleeve holding out a single long-stemmed red rose toward the viewer as a warning, large sharp thorns on the stem pointed at the camera in sharp focus, the old man wears a flat coppola cap, his face cut off by the top of the frame and in shadow, behind him Mount Etna smoking and baroque rooftops and a church dome of Catania in clear focus under a pale sky, simple background, the lower right area plain, slate-blue and paper tones, no ring, no blood, no text, no letters, no hex codes"},
+    {"id": "thumb-C", "prompt": "Ink graphic novel illustration: night interior of a Sicilian country house, a single hanging lamp lighting the face and raised index finger of a standing older man in a dark three-piece suit who is speaking sternly, his hands empty, three older men in dark suits seated at a table in front of him facing the camera with faces in shadow, foreground left the blurred back of a young man's head and shoulder seen from behind, a window with Mount Etna's silhouette, enough mid-tones to read on a small screen, simple composition, the lower right corner plain dark wall, no paper, no weapons, no text, no letters, no hex codes"},
+]
 
 _textos = [x for x in B if "t" in x]
 if SB:
