@@ -1,6 +1,6 @@
 # Em Relevo · temporada "Super El Niño no mapa" — proposta (fase 1) · 28/11/2026
 
-Brief: `~/workspace/referencias/BRIEF-em-relevo-temporada-el-nino.md` (com o adendo "manter o formato, otimizar a retenção"). **Status: proposta, aguarda aprovação do Rodrigo.** Nada foi agendado, nada mudou no vídeo publicado, na fila nem nos timers. **Custo pago: US$ 0** (thumbs em código com dado NASA/NOAA; yt-dlp via WARP; Data API só leitura; crivos e pesquisa na cota do Max).
+Brief: `~/workspace/referencias/BRIEF-em-relevo-temporada-el-nino.md` (com o adendo "manter o formato, otimizar a retenção"). **Status: aprovada pelo Rodrigo (28/11); em 28/11 trocou o Iguaçu pelo E8 e abriu o E2 para a Amazônia.** Nada foi agendado, nada mudou no vídeo publicado, na fila nem nos timers. **Custo pago: US$ 0** (thumbs em código com dado NASA/NOAA; yt-dlp via WARP; Data API só leitura; crivos e pesquisa na cota do Max).
 
 Arquivos desta pasta:
 | arquivo | o quê |
@@ -25,9 +25,9 @@ Calendário se aprovado até 30/11: sem. 1 = 30/11–06/12 · sem. 2 = 07–13/1
 |---|---|---|---|
 | 0 | **002 reembalado** (US$ 0, no Studio) | Super El Niño: por que falta chuva em Manaus e sobra em Santa Catarina | **aprovado** (r2) |
 | 1 | **E1** Pacífico recorde | O Pacífico passou 1997 e 2015: o que o Super El Niño já faz com o Brasil | par A aprovado; B e C com correção (r3) |
-| 1 | **E2** Roraima | Super El Niño: por que Roraima seca quando o resto da Amazônia chove | **aprovado 3/3** (r3) |
+| 1 | **E2** Amazônia (era Roraima; **trocado em 28/11 pelo Rodrigo**: Amazônia inteira, Roraima vira exemplo; ter 01/12) | Enquanto o Sul afoga, a Amazônia seca e pega fogo: o Super El Niño (ajustar na etapa 1: a frase já existe no Radar do Planeta, 27/11) | Roraima aprovou 3/3 (r3); Amazônia refaz o crivo na etapa 1 |
 | 2 | **E3** Calor no Sudeste/CO | A frente fria que não chega: o Super El Niño no verão do Sudeste | 2/3 (r3) |
-| 2 | **E6** Rio Iguaçu | O rio Iguaçu que passou dos 10 metros no El Niño de 1983 | 0/3 (fatos corrigidos no r3; a cheia de set–out/2026 já aconteceu, vira o gancho) |
+| 2 | **E8** "NÃO é o que te contaram" (**entra no lugar do E6 Iguaçu, descartado em 28/11 pelo Rodrigo**: demanda fraca em pt, 0/3 no crivo; ter 08/12) | Super El Niño: o que contaram não é bem o que a NOAA mede (candidato; 3 pares em `embalagem/EMBALAGEM.md` §E8) | novo: crivo na etapa 1 |
 | 3 | **E4** Vai faltar luz? | Vai faltar luz no Brasil com o Super El Niño? | 2/3 (r3) |
 | 3 | **E5** Sertão | Por que o Sertão fica sem chuva quando o Pacífico esquenta | 2/3 (r3) |
 | reserva | **E7** La Niña 2027 | (fim de janeiro, só com "La Niña Watch" da NOAA) | — |

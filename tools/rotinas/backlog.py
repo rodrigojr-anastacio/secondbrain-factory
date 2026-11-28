@@ -47,8 +47,8 @@ NOITES = (5, 6, 0, 1)             # weekday() das noites de produção: sáb, do
 NOITES_CANAL = {"em-relevo": (5, 1)}
 # 28/11/2026 (Rodrigo): ordem da PROPOSTA da temporada Super El Niño passa na frente da nota (a nota sozinha trocaria a ordem
 # dos episódios); o que não está na lista segue pela nota, depois deles. Vale só no agendar.
-ORDEM_FIXA = ["el-nino-pacifico-passou-1997-2015", "el-nino-roraima-seca", "el-nino-calor-sudeste",
-              "el-nino-rio-iguacu", "el-nino-vai-faltar-luz", "el-nino-sertao-quadra"]
+ORDEM_FIXA = ["el-nino-pacifico-passou-1997-2015", "el-nino-amazonia-seca-fogo", "el-nino-calor-sudeste",
+              "el-nino-nao-e-o-que-te-contaram", "el-nino-vai-faltar-luz", "el-nino-sertao-quadra"]
 JANELA = {5: "dom ou seg", 6: "seg ou qua", 0: "qua ou sex", 1: "sex ou sáb"}   # = coluna gerada janela_publicacao
 HORIZONTE_DIAS = 14               # quantos dias à frente o agendar distribui temas
 CONGELADOS = ("em_producao", "pronto", "publicado")
