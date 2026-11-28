@@ -43,6 +43,12 @@ DB = os.environ.get("FABRICA_DB", "dbname=vida")
 TZ = ZoneInfo("America/Sao_Paulo")
 REF_SEMANA = date(2026, 11, 16)   # (aposentado em 16/11/2026) referência da alternância sáb/dom do calendário antigo
 NOITES = (5, 6, 0, 1)             # weekday() das noites de produção: sáb, dom, seg, ter (16/11/2026)
+# 28/11/2026 (Rodrigo): o Em Relevo produz só 2 por semana, nas noites de sábado e terça (as outras noites não agendam nem produzem).
+NOITES_CANAL = {"em-relevo": (5, 1)}
+# 28/11/2026 (Rodrigo): ordem da PROPOSTA da temporada Super El Niño passa na frente da nota (a nota sozinha trocaria a ordem
+# dos episódios); o que não está na lista segue pela nota, depois deles. Vale só no agendar.
+ORDEM_FIXA = ["el-nino-pacifico-passou-1997-2015", "el-nino-roraima-seca", "el-nino-calor-sudeste",
+              "el-nino-rio-iguacu", "el-nino-vai-faltar-luz", "el-nino-sertao-quadra"]
 JANELA = {5: "dom ou seg", 6: "seg ou qua", 0: "qua ou sex", 1: "sex ou sáb"}   # = coluna gerada janela_publicacao
 HORIZONTE_DIAS = 14               # quantos dias à frente o agendar distribui temas
 CONGELADOS = ("em_producao", "pronto", "publicado")
@@ -97,9 +103,9 @@ def dia_fds(con, d, registrar=True):
     return v
 
 
-def eh_slot(con, d):
-    """d é noite de produção (sáb/dom/seg/ter)? `con` fica pela compatibilidade."""
-    return d.weekday() in NOITES
+def eh_slot(con, d, canal=None):
+    """d é noite de produção (sáb/dom/seg/ter; por canal, NOITES_CANAL)? `con` fica pela compatibilidade."""
+    return d.weekday() in NOITES_CANAL.get(canal, NOITES)
 
 
 def janela(d):
@@ -107,10 +113,10 @@ def janela(d):
     return JANELA.get(d.weekday(), "-") if d else "-"
 
 
-def slots(con, ini, fim):
+def slots(con, ini, fim, canal=None):
     d, out = ini, []
     while d <= fim:
-        if eh_slot(con, d):
+        if eh_slot(con, d, canal):
             out.append(d)
         d += timedelta(days=1)
     return out
@@ -229,8 +235,9 @@ def agendar(con, canal=None, ref=None):
         # segurado em 24/11): o tema não volta para essa mesma noite, vai para a próxima livre.
         ocupados |= {r[0] for r in con.execute("SELECT noite FROM youtube.producao_noturna WHERE canal_slug=%s AND noite >= %s "
                                                "AND status IN ('enfileirado','pronto','adiado')", (c, ref)).fetchall()}
-        livres = [d for d in slots(con, ref, ref + timedelta(days=HORIZONTE_DIAS)) if d not in ocupados]
+        livres = [d for d in slots(con, ref, ref + timedelta(days=HORIZONTE_DIAS), c) if d not in ocupados]
         resto = itens(con, "canal_slug=%s AND status IN ('proposto','agendado')", (c,))   # já em ordem de nota
+        resto.sort(key=lambda it: ORDEM_FIXA.index(it["slug"]) if it["slug"] in ORDEM_FIXA else len(ORDEM_FIXA))   # estável
         fila = []
         for k, d in enumerate(livres):   # pela nota, mas o tema cuja janela fecha antes do próximo slot fura a fila
             if not resto:
@@ -271,7 +278,7 @@ def gerar_md(con, canal):
     por_data = {}
     for it in itens(con, "canal_slug=%s AND data_prevista IS NOT NULL AND status IN ('agendado','em_producao','pronto')", (canal,)):
         por_data.setdefault(it["data_prevista"], []).append(it)
-    for d in slots(con, ref, ref + timedelta(days=HORIZONTE_DIAS)):
+    for d in slots(con, ref, ref + timedelta(days=HORIZONTE_DIAS), canal):
         its = por_data.get(d, [])
         if its:
             for it in its:
@@ -365,7 +372,7 @@ def main():
                 occ = {}
                 for it in itens(con, "canal_slug=%s AND data_prevista IS NOT NULL AND status IN ('agendado','em_producao','pronto')", (c,)):
                     occ.setdefault(it["data_prevista"], []).append(f"{it['tema']} [{it['status']}]")
-                for d in slots(con, ref, ref + timedelta(days=a.dias)):
+                for d in slots(con, ref, ref + timedelta(days=a.dias), c):
                     print(f"  noite {fmt_d(d)} (ao ar: {janela(d)}): {', '.join(occ.get(d, ['— vaga']))}")
         elif a.c == "importar":
             importar(con, a.arquivo, a.canal, a.fonte)

@@ -51,7 +51,7 @@ REF = Path.home() / "workspace/referencias"
 FILA = REPO / "tools/fila.sh"
 LOGDIR = Path.home() / "workspace/relatorios/noturna"
 PADRAO = {
-    "CANAIS": "historia-ptbr,dossie-es,lugares-guerra-en,em-relevo",  # ordem = prioridade no corte
+    "CANAIS": "dossie-es,em-relevo,historia-ptbr,lugares-guerra-en",  # ordem = prioridade no corte (28/11/2026: Dossier 1º, Em Relevo depois)
     "INICIO": "2026-11-15",         # 1ª noite de produção (Rodrigo: começa dom 15/11 20:00); antes disso o timer não faz nada
     "PRAZO_HORA": "07:00",
     "PRAZO_HORA_2": "10:00",        # 24/11/2026: prazo do 2º vídeo da noite (as imagens dele esperam o 1º)
@@ -93,7 +93,7 @@ REGRAS_CANAL = {
 - **Acervo real** (NARA, DoD/DVIDS, LOC, Wikimedia PD/CC com licença conferida por arquivo); **IA só na base da thumb** (fal conforme `canal.yaml`). Créditos só na descrição. Voz conforme `canal.yaml`.
 - Restos humanos/vítimas: nada de ossadas ou corpos na tela, nada de "dead/death" no título.""",
     "em-relevo": """- Canal **Em Relevo** (pt-BR): clima e geografia do Brasil em mapa 3D/satélite + fotos reais grandes. **Sem IA de cena.** Bíblia: `canais/em-relevo/biblia/` (README, roteiro, titulo, thumb, visual, voz; prevalece) e `canais/em-relevo/canal.yaml`; padrão do mapa em `pesquisa/estilo-mapa-relevo-3d/PADRAO.md`. As regras de lote de `~/workspace/referencias/BRIEF-lote-fds-COMUM.md` valem, **exceto a seção Entrega** (aqui quem entrega é a rotina noturna).
-- **Não leia nem copie os outros canais.** Pipeline/código: copie do último vídeo deste canal (`canais/em-relevo/videos/005-enchente-porto-alegre-2024/`, e `004-el-nino-1983/`), sem `node_modules` (faça symlink para `../../002-el-nino-2026/remotion/node_modules`, como o 005). Escreva só na sua pasta `canais/em-relevo/videos/NNN-slug/`.
+- **Não leia nem copie os outros canais.** Pipeline/código: copie do último vídeo deste canal (`canais/em-relevo/videos/005-enchente-porto-alegre-2024/`, e `004-el-nino-1983/`), sem `node_modules` (faça symlink para `../../002-el-nino-2026/remotion/node_modules`, como o 005). Escreva só na sua pasta `canais/em-relevo/videos/NNN-slug/`. **Temporada Super El Niño (aprovada pelo Rodrigo em 28/11/2026):** este vídeo é um dos 6 da temporada; leia `canais/em-relevo/temporada-el-nino/PROPOSTA.md` (e `embalagem/`, `mercado/`, `retencao/` da mesma pasta) e as seções "Temporada El Niño — aprovada" de `roteiro.md`, `titulo.md` e `thumb.md` da bíblia: 11 melhorias de retenção e o novo padrão de thumb claro valem.
 - Imagens: Landsat/USGS, NOAA, INMET, NASA (GPM/IMERG via Earthdata, `~/.segredos/nasa/earthdata.env`), Wikimedia com licença conferida por arquivo, arquivos públicos com licença clara. **Nenhuma imagem da Globo/TV.** Créditos só na descrição, nunca em tela. Voz ElevenLabs conforme `canal.yaml` (confira o saldo de caracteres).
 - Thumb: 3 padrões visuais diferentes (A/B/C), e no máximo 1 de mapa escuro (`biblia/thumb.md`: as 3 da seca 1877 eram mapa escuro + número e deram CTR 0,8%).
 - Números com fonte primária (sem fonte vira "segundo X" ou sai). Sem alarmismo em previsão: probabilidades com fonte. Sem cadáver, sem "morte" no título, sem anunciar o próximo vídeo.""",
@@ -395,6 +395,9 @@ def planejar(a):
         pf = preflight(con, c)
         cands, sem = [], []
         for canal in canais:
+            if not B.eh_slot(con, noite, canal) and not a.forcar:   # 28/11/2026: noites por canal (Em Relevo só sáb/ter)
+                sem.append({"canal": canal, "motivo": "não é noite de produção deste canal"})
+                continue
             if con.execute("SELECT 1 FROM youtube.producao_noturna WHERE noite=%s AND canal_slug=%s", (noite, canal)).fetchone():
                 sem.append({"canal": canal, "motivo": "já enfileirado nesta noite"})
                 continue

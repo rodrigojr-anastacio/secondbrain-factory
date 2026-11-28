@@ -73,7 +73,7 @@ Sem foto real de morto ou vítima em destaque; acervo de vítimas/retirantes só
 - **`cena-acao` de desastre:** foto aérea de entulho (Rio Bonito, AEN) foi reprovada (tragédia + textura a 320 + pessoas/máquina, igual ao aéreo da TV); aprovado: **um objeto de perto, ao nível do chão, sem pessoas** (madeiramento de telhado, DPU CC0). Atenção à legenda: foto de dias depois pode mostrar reconstrução, então legenda só LUGAR · DATA. Sentinel-2 em cor natural/falsa-cor/ΔNDVI **não** mostra a cicatriz de um tornado no meio de lavouras a 320×180 (testado).
 - Todas **Hipótese** até o CTR.
 
-## Temporada El Niño — proposta, aguarda aprovação (28/11/2026): novo padrão claro
+## Temporada El Niño — aprovada em 28/11/2026 (Rodrigo): novo padrão claro
 Fonte: `../temporada-el-nino/mercado/MERCADO.md` §c (13 dos 20 maiores outliers com globo/satélite "em brasa"; 17/20 saturadas; nenhum bege) e amostras em `../temporada-el-nino/thumbs/` (código US$ 0 em `thumbs/kit/`: `globo.py`, `contorno.py`, `texto.py`, `gera_thumbs.py`, `r3.py`, `mosaico.py`).
 - **Padrão:** satélite fotorrealista claro e saturado (NASA Blue Marble NG via GIBS; oceano azul vivo, nunca navy chapado nem espaço preto dominando) ou fundo claro; **1 herói de dado real em brasa** (anomalia NOAA OISST ≥ 1,5 °C; chuva NASA IMERG recolorida laranja × azul); **Brasil/estado sempre contornado em branco** (assunto em < 1 s); 1–2 palavras Anton amarelas com contorno `#0E1426` e sombra.
 - **Teto por playlist:** no máx. 1 "globo com língua quente" e 1 "Brasil laranja × azul" no ar ao mesmo tempo; número/ano em no máx. 1 das 3 thumbs do vídeo.
