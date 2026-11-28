@@ -93,7 +93,10 @@ def c_foto():
     im = im.crop((0, y0, w, y0 + nh)).resize((W, H), Image.LANCZOS)
     from PIL import ImageEnhance
     im = ImageEnhance.Color(im).enhance(1.15); im = ImageEnhance.Contrast(im).enhance(1.08)
-    salva(im.convert("RGBA"), "previa-c")
+    im = im.convert("RGBA")
+    # r3: rótulo de lugar (identifica o estado em < 1 s; tipo de texto diferente de A e B)
+    texto.palavra(im, "PARANÁ", (70, H - 70), tam=200, cor=G.BRANCO, contorno=G.TINTA, ancora="ls", esp=16)
+    salva(im, "previa-c")
 
 def a_copia():
     src = f"{R}/canais/em-relevo/temporada-el-nino/thumbs/e1-A-costa-encostou.jpg"
