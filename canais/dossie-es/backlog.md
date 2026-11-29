@@ -9,7 +9,7 @@ Ranking de 2026-11-04 para o **mercado em espanhol** (`pesquisa/archive-in-minut
 
 <!-- backlog-vivo:inicio (gerado por tools/rotinas/backlog.py; não edite à mão) -->
 
-## Backlog vivo (28/11/2026 15:42)
+## Backlog vivo (28/11/2026 20:00)
 
 Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); esta seção é espelho, gerada por `tools/rotinas/backlog.py md`. Reordenação seg/qui depois do garimpo (rotina `backlog`); a produção noturna (`tools/rotinas/noturna.py`) produz 1 vídeo por canal nas noites de sáb, dom, seg e ter (20:00), pegando o 1º item agendado; a data abaixo é a **noite de produção**; quem escolhe o dia de ir ao ar é o Rodrigo (a fábrica só sugere a janela). Nota = (demanda × encaixe × urgência)^(1/3). Item em produção ou além é congelado.
 
@@ -17,7 +17,7 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 
 | noite | pode ir ao ar | tema | status |
 |---|---|---|---|
-| sáb 28/11 | dom ou seg | Así era formar parte de la mafia siciliana (Sicilia, 1962) — FORMATO B: Expediente de ingreso | agendado |
+| sáb 28/11 | dom ou seg | Así era formar parte de la mafia siciliana (Sicilia, 1962) — FORMATO B: Expediente de ingreso | em_producao |
 | dom 29/11 | seg ou qua | La 'Ndrangheta (la mafia italiana de Calabria) | agendado |
 | seg 30/11 | qua ou sex | La Mafia rusa (los vory v zakone y la Bratva) | agendado |
 | ter 01/12 | sex ou sáb | ODESSA y las rutas de las ratas (la red que sacó a los nazis hacia Sudamérica) | agendado |
@@ -31,7 +31,7 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 
 | id | tema | nota (D·E·U) | status | noite (ao ar) | janela do tema | evidência principal |
 |---|---|---|---|---|---|---|
-| 65 | Así era formar parte de la mafia siciliana (Sicilia, 1962) — FORMATO B: Expediente de ingreso | 9.3 (9·9·10) | agendado | sáb 28/11 (dom ou seg) | perene | [Te lo Pinto 'Tu vida en cada rango de la Mafia Italiana' (16/05/2026) — proposta canais/dossie-es/analises/2026-11-28-formato-como-era-vivir.md §1a/§3: 1.381.488 views (13,9× a mediana do canal)](https://youtu.be/fc-GrwCeQzY) |
+| 65 | Así era formar parte de la mafia siciliana (Sicilia, 1962) — FORMATO B: Expediente de ingreso | 9.3 (9·9·10) | em_producao | sáb 28/11 (dom ou seg) | perene | [Te lo Pinto 'Tu vida en cada rango de la Mafia Italiana' (16/05/2026) — proposta canais/dossie-es/analises/2026-11-28-formato-como-era-vivir.md §1a/§3: 1.381.488 views (13,9× a mediana do canal)](https://youtu.be/fc-GrwCeQzY) |
 | 51 | La 'Ndrangheta (la mafia italiana de Calabria) | 8.6 (9·10·7) | agendado | dom 29/11 (seg ou qua) | perene | [manada.py buscar (yt-dlp via WARP), pesquisa/backlog-dossie-bolha-2026-11-24/ndrangheta: es: Historias Vivas 1.488.667 (2024), Show Me the World 1.001.441, La Huella 199.434 (08/2025); it: Nova Lectio 1.957.708 em 2 meses (09/2026); en Best Documentary 343.635 (07/2026). Sem clone 'toda la historia… en minutos' em es no topo](https://www.youtube.com/watch?v=KFZrOQ0jH5g) |
 | 52 | La Mafia rusa (los vory v zakone y la Bratva) | 7.8 (8·10·6) | agendado | seg 30/11 (qua ou sex) | perene | [manada.py buscar (yt-dlp via WARP), pesquisa/backlog-dossie-bolha-2026-11-24/bratva: es: Cruzada Hostil 'Mogilevich' 450.668, Mr Sticky 'Mafia rusa' 446.428 (06/2026), Cruzada Hostil 'Solonik' 328.104; nenhum vídeo 'historia completa' no molde em es](https://www.youtube.com/watch?v=st4biMwaOEY) |
 | 53 | ODESSA y las rutas de las ratas (la red que sacó a los nazis hacia Sudamérica) | 7.6 (9·8·6) | agendado | ter 01/12 (sex ou sáb) | perene | [manada.py buscar (yt-dlp via WARP), pesquisa/backlog-dossie-bolha-2026-11-24/ratlines: es: Historia con Jiven 1.524.738, Armapedia 1.372.425 (02/2025), El Mapa de Sebas 276.481, Hispanoria 217.416 (17/10/2026); público do canal MX/AR/CO/ES. Guerra en Tinta (clone de estética?) 378 views em 17/11/2026](https://www.youtube.com/watch?v=aqTaxy1Emxo) |

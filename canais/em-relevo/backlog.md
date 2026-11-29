@@ -4,7 +4,7 @@ Canal no padrão desde 16/11/2026: `canal.yaml`, bíblia em `biblia/`, vídeos e
 
 <!-- backlog-vivo:inicio (gerado por tools/rotinas/backlog.py; não edite à mão) -->
 
-## Backlog vivo (28/11/2026 15:42)
+## Backlog vivo (28/11/2026 20:00)
 
 Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); esta seção é espelho, gerada por `tools/rotinas/backlog.py md`. Reordenação seg/qui depois do garimpo (rotina `backlog`); a produção noturna (`tools/rotinas/noturna.py`) produz 1 vídeo por canal nas noites de sáb, dom, seg e ter (20:00), pegando o 1º item agendado; a data abaixo é a **noite de produção**; quem escolhe o dia de ir ao ar é o Rodrigo (a fábrica só sugere a janela). Nota = (demanda × encaixe × urgência)^(1/3). Item em produção ou além é congelado.
 
@@ -12,7 +12,7 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 
 | noite | pode ir ao ar | tema | status |
 |---|---|---|---|
-| sáb 28/11 | dom ou seg | Super El Niño: o Pacífico passou 1997 e 2015 — o que isso já faz com o Brasil | agendado |
+| sáb 28/11 | dom ou seg | Super El Niño: o Pacífico passou 1997 e 2015 — o que isso já faz com o Brasil | em_producao |
 | ter 01/12 | sex ou sáb | Super El Niño: a Amazônia seca e pega fogo enquanto o Sul alaga | agendado |
 | sáb 05/12 | dom ou seg | O calor do verão do Super El Niño no Sudeste e no Centro-Oeste (frente fria que não chega) | agendado |
 | ter 08/12 | sex ou sáb | Super El Niño: o que te contaram está errado (termômetro novo, 'super' não é termo oficial, ainda não é o maior) | agendado |
@@ -22,7 +22,7 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 
 | id | tema | nota (D·E·U) | status | noite (ao ar) | janela do tema | evidência principal |
 |---|---|---|---|---|---|---|
-| 66 | Super El Niño: o Pacífico passou 1997 e 2015 — o que isso já faz com o Brasil | 9.3 (9·9·10) | agendado | sáb 28/11 (dom ou seg) | 15/01 |  |
+| 66 | Super El Niño: o Pacífico passou 1997 e 2015 — o que isso já faz com o Brasil | 9.3 (9·9·10) | em_producao | sáb 28/11 (dom ou seg) | 15/01 |  |
 | 67 | Super El Niño: a Amazônia seca e pega fogo enquanto o Sul alaga | 7.6 (6·8·9) | agendado | ter 01/12 (sex ou sáb) | 28/02 |  |
 | 68 | O calor do verão do Super El Niño no Sudeste e no Centro-Oeste (frente fria que não chega) | 8.0 (8·7·9) | agendado | sáb 05/12 (dom ou seg) | 28/02 |  |
 | 72 | Super El Niño: o que te contaram está errado (termômetro novo, 'super' não é termo oficial, ainda não é o maior) | 8.3 (8·9·8) | agendado | ter 08/12 (sex ou sáb) | perene | Miranda Verso: O El Niño NÃO é o Que Pensávamos Que Fosse (thumb A CIÊNCIA ESTAVA ERRADA): 1,7 mi views |
