@@ -63,10 +63,16 @@ CANAIS = {
                       md="canais/dossie-es/backlog.md", pasta_fmt="{n:03d}-{slug}"),
     "lugares-guerra-en": dict(curto="clearance", nome="Clearance Required", videos="canais/lugares-guerra-en/videos",
                               md="canais/lugares-guerra-en/backlog.md", pasta_fmt="{n:03d}-{slug}"),
+    # 29/11/2026: Come Again? (@ComeAgainFiles) herdou o canal do YouTube do Clearance (lugares-guerra-en, arquivado; histórico fica).
+    "come-again": dict(curto="comeagain", nome="Come Again?", videos="canais/come-again/videos",
+                       md="canais/come-again/backlog.md", pasta_fmt="{n:03d}-{slug}"),
     # Em Relevo: canal no padrão desde 16/11/2026 (antes vivia em pesquisa/canal-clima-2026-11/longo-NN, hoje symlinks).
     "em-relevo": dict(curto="relevo", nome="Em Relevo", videos="canais/em-relevo/videos",
                       md="canais/em-relevo/backlog.md", pasta_fmt="{n:03d}-{slug}"),
 }
+# 29/11/2026: canais que o agendar NÃO distribui em noites (ficam 'proposto'). come-again: cadência é decisão do Rodrigo
+# (fora do noturna.env); lugares-guerra-en: canal arquivado (o YouTube virou o Come Again?). Tire daqui quando entrar na fábrica noturna.
+SEM_AGENDA = {"come-again", "lugares-guerra-en"}
 INI, FIM = "<!-- backlog-vivo:inicio (gerado por tools/rotinas/backlog.py; não edite à mão) -->", "<!-- backlog-vivo:fim -->"
 
 
@@ -223,7 +229,7 @@ def agendar(con, canal=None, ref=None):
     """Vence janelas, ordena pela nota e distribui proposto/agendado nas noites de produção livres de `ref` (inclusive:
     a noite de hoje ainda não rodou ou já está ocupada pelo em_producao dela) até ref + HORIZONTE_DIAS."""
     ref = ref or hoje()
-    canais = [canal] if canal else list(CANAIS)
+    canais = [c for c in ([canal] if canal else list(CANAIS)) if c not in SEM_AGENDA]
     amanha = ref + timedelta(days=1)
     for c in canais:
         for it in itens(con, "canal_slug=%s AND status IN ('proposto','agendado') AND janela_ate IS NOT NULL AND janela_ate < %s", (c, amanha)):

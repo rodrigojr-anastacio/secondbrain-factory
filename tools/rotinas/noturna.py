@@ -72,10 +72,11 @@ NECESSIDADE = {
     "dossie-es": {"Fish Audio": 0.4, "Runpod": 0.5},   # até 015: fal 9,5 (nano-banana); 23/11: Gemini 2,0 de reserva
     "lugares-guerra-en": {"fal.ai": 1.0, "Fish Audio": 0.5, "Runpod": 0.5},  # IA só na thumb
     "em-relevo": {"Runpod": 0.6},                                           # sem IA de cena; voz ElevenLabs
+    "come-again": {"Fish Audio": 0.5, "Runpod": 0.5},                      # 29/11/2026: Codex (US$ 0) + vídeo real; fora do noturna.env até o Rodrigo decidir
 }
 # Fallback pago opcional dos canais Codex: só aparece no pré-voo; o img_codex.py só usa se saldo − custo ≥ FOLGA_GEMINI.
 RESERVA_OPCIONAL = {"historia-ptbr": {"Google Gemini API": 2.0}, "dossie-es": {"Google Gemini API": 2.0}}
-TETO = {"historia-ptbr": 8, "dossie-es": 12, "lugares-guerra-en": 4, "em-relevo": 3}
+TETO = {"historia-ptbr": 8, "dossie-es": 12, "lugares-guerra-en": 4, "em-relevo": 3, "come-again": 4}
 FOLGA_DE = {"fal.ai": "FOLGA_FAL", "Fish Audio": "FOLGA_FISH", "Runpod": "FOLGA_RUNPOD", "Google Gemini API": "FOLGA_GEMINI"}
 
 REGRAS_CANAL = {
@@ -92,6 +93,10 @@ REGRAS_CANAL = {
 - Não leia nem copie os canais `historia-ptbr`/`dossie-es`. Referência de código/estrutura: SOMENTE `videos/002-bikini` e `003-gettysburg`.
 - **Acervo real** (NARA, DoD/DVIDS, LOC, Wikimedia PD/CC com licença conferida por arquivo); **IA só na base da thumb** (fal conforme `canal.yaml`). Créditos só na descrição. Voz conforme `canal.yaml`.
 - Restos humanos/vítimas: nada de ossadas ou corpos na tela, nada de "dead/death" no título.""",
+    "come-again": """- Canal **Come Again?** (@ComeAgainFiles, inglês), série **Pulled From Shelves**: produtos que foram vendidos, machucaram gente e mudaram uma lei; eixo "o que mudou depois". Bíblia: `canais/come-again/biblia/` (prevalece; gabarito = amostra B2).
+- **Não leia nem copie os outros canais** (nem o antigo `lugares-guerra-en`, que tinha outro tema). Remotion: copie `canais/come-again/remotion/` (README) para o vídeo.
+- **Sem clipe de IA.** Stills pelo Codex (`canal.yaml`) + componentes do canal + vídeo real a cada ~10–15 s com a regra de `biblia/fair-use.md` (terceiros ≤ 5 s cada, sem áudio, em moldura, total ≤ 15–20% medido; crédito "Source: dono, ano" na tela e na descrição).
+- Hook dos modelos ("From X… to Y… these are the most dangerous [X] ever sold. But first…"); nada de criança vítima/família, ferimento, astro, música de terceiros; sem "deadliest/died/killed" no título.""",
     "em-relevo": """- Canal **Em Relevo** (pt-BR): clima e geografia do Brasil em mapa 3D/satélite + fotos reais grandes. **Sem IA de cena.** Bíblia: `canais/em-relevo/biblia/` (README, roteiro, titulo, thumb, visual, voz; prevalece) e `canais/em-relevo/canal.yaml`; padrão do mapa em `pesquisa/estilo-mapa-relevo-3d/PADRAO.md`. As regras de lote de `~/workspace/referencias/BRIEF-lote-fds-COMUM.md` valem, **exceto a seção Entrega** (aqui quem entrega é a rotina noturna).
 - **Não leia nem copie os outros canais.** Pipeline/código: copie do último vídeo deste canal (`canais/em-relevo/videos/005-enchente-porto-alegre-2024/`, e `004-el-nino-1983/`), sem `node_modules` (faça symlink para `../../002-el-nino-2026/remotion/node_modules`, como o 005). Escreva só na sua pasta `canais/em-relevo/videos/NNN-slug/`. **Temporada Super El Niño (aprovada pelo Rodrigo em 28/11/2026):** este vídeo é um dos 6 da temporada; leia `canais/em-relevo/temporada-el-nino/PROPOSTA.md` (e `embalagem/`, `mercado/`, `retencao/` da mesma pasta) e as seções "Temporada El Niño — aprovada" de `roteiro.md`, `titulo.md` e `thumb.md` da bíblia: 11 melhorias de retenção e o novo padrão de thumb claro valem.
 - Imagens: Landsat/USGS, NOAA, INMET, NASA (GPM/IMERG via Earthdata, `~/.segredos/nasa/earthdata.env`), Wikimedia com licença conferida por arquivo, arquivos públicos com licença clara. **Nenhuma imagem da Globo/TV.** Créditos só na descrição, nunca em tela. Voz ElevenLabs conforme `canal.yaml` (confira o saldo de caracteres).

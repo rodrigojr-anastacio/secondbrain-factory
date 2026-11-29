@@ -1,0 +1,6 @@
+# Come Again?: estilo "foto vintage" para os stills que viram StillParallax (o que substitui o clipe de IA; padrão da amostra B2).
+# Uso: tools/img_codex.py come-again <cenas-foto.json> <saida> --visual canais/come-again/biblia/visual-foto.yaml --video <id>
+# Imagem gerada nunca finge ser foto de arquivo: crédito "Illustration" no plano (biblia/visual.md).
+refs: []
+ref_instrucao: ""
+estilo_prompt: "Photorealistic vintage photograph, 1970s-1980s 35mm film look, warm faded Kodak colors, soft natural light, shallow depth of field, everyday objects, no gore, no blood, no injuries, no identifiable faces (hands only or faces out of frame), 16:9, no text, no letters, no logos, no brand names, no watermark"

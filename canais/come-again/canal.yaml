@@ -1,0 +1,58 @@
+slug: come-again
+nome: "Come Again?"
+handle: "@ComeAgainFiles"
+channel_id: UCou1N3ySJ_9mX6NY_pIM0Aw   # MESMO canal do YouTube do antigo Clearance Required (lugares-guerra-en), renomeado pelo Rodrigo no Studio em 29/11/2026
+url: https://www.youtube.com/channel/UCou1N3ySJ_9mX6NY_pIM0Aw
+idioma: en                      # inglês americano
+nicho: "curiosidade/espanto ('come again?'); 1ª série = Pulled From Shelves: produtos que foram vendidos, machucaram gente e mudaram uma lei"
+serie_atual: "Pulled From Shelves"   # nome da série/ângulo (letreiro do vídeo), NÃO o nome do canal; não entra no título
+token: lugares-guerra-en        # mesmo OAuth do canal antigo; ~/.segredos/youtube/tokens/come-again.json é symlink para lugares-guerra-en.json (SETUP.md)
+status: "ativo (setup 29/11/2026; 1º vídeo nos jobs come-again-001-e1/e2)"
+pesquisa:
+  - pesquisa/novo-canal-2026-11-28-produtos-vs-golpes/RELATORIO.md   # §8 blueprint, §12 decisões do Rodrigo (28–29/11)
+  - pesquisa/novo-canal-2026-11-28-produtos-vs-golpes/visual/        # análise visual dos modelos (ToyAutopsy, Steve Talks Food, Crunchy History)
+  - pesquisa/novo-canal-2026-11-28-produtos-vs-golpes/amostra-2min/  # amostra B2 = GABARITO do canal
+formula:
+  modelo: "Steve Talks Food (estrutura, hook, ponte, título) + ToyAutopsy (vídeo real, motion) + Crunchy History (grade de produtos na thumb)"
+  eixo: "o que mudou depois (lei, recall, norma, aviso na embalagem): fecho de todo item"
+  titulo: "The Most Dangerous <categoria> Ever Sold"            # biblia/titulo.md
+  titulo_alternativo: "The Most Dangerous <década> <categoria> Ever Sold"
+  duracao_min: 15-18
+  palavras: ~2.400-2.800 (~158 ppm na Verity)
+  itens: 8-9
+  estrutura: "hook de extremos (~10 s) → 8-9 itens (~1,7 min: nostalgia → caso → mecanismo → o que mudou → ponte 'But while…') → lição transversal + CTA"
+cadencia: "decisão do Rodrigo (NÃO está em ~/.config/fabrica/noturna.env); teste = 4 vídeos, 1/semana (RELATORIO §8)"
+teto_usd_video: 4               # Fish ~US$ 0,30-1 + Runpod ~US$ 0,05-0,30 + Codex US$ 0; fallback de imagem só pontual
+voz:
+  motor: fish
+  voz: 8d21b053e2804e2a890e1cf62f267b6f   # "Verity" (biblioteca Fish): escolhida para o teste em 29/11/2026
+  voz_reserva: 536d3a5e000945adb7038665781a4aca   # "Ethan" (Fish Official, mais grave): a preferida do Rodrigo nas alternativas; entra se a Verity não performar
+  modelo: s2.1-pro
+  modo: por_frase               # 1 chamada por frase + 0,32 s de pausa (igual à amostra)
+  ppm: 158                      # medido na amostra (Hipótese até o 1º vídeo)
+  sintetica: true
+  tom: "casual, curioso, seco-espirituoso; nunca trailer, nunca sensacionalista"
+visual:
+  # Gabarito: amostra B2 (biblia/visual.md). Stills do Codex (US$ 0) + componentes Remotion do canal (remotion/) + vídeo real a cada ~10-15 s.
+  # SEM clipe de IA. Dois estilos: este (cartoon chapado: cenários e objetos genéricos) e visual-foto.yaml (still "foto vintage" p/ StillParallax).
+  gerador: codex
+  gerador_fallback: gemini      # só falha pontual (regra da fábrica); sem refs
+  tamanho: {width: 1536, height: 864}
+  refs: []
+  ref_instrucao: ""
+  estilo_prompt: "Flat vector-style editorial cartoon illustration for a YouTube documentary about vintage toys, bold clean shapes, thick soft outlines, saturated toy colors (magenta, cyan, sunny yellow, purple) with warm retro 1970s-1980s palette, subtle paper grain, gentle soft shadows, no gore, no blood, no injuries, no realistic human faces (faces turned away, far away or out of frame), 16:9, no text, no letters, no numbers, no logos, no brand names, no watermark"
+  estilo_foto: biblia/visual-foto.yaml   # img_codex.py --visual canais/come-again/biblia/visual-foto.yaml
+  cores:
+    carvao: "#15121C"
+    magenta: "#FF3D8B"
+    ciano: "#22D3EE"
+    amarelo: "#FFD23F"
+    roxo: "#7C4DFF"
+    vermelho_selo: "#E63946"
+    papel: "#F4EBDD"
+    verde: "#2BC46B"
+  remotion: canais/come-again/remotion/   # projeto-base (componentes PFS, crédito em tela, selo do item)
+render: runpod                  # tools/render_runpod.sh; VPS só stills
+identidade: canais/come-again/identidade/   # avatares, banners (outro job; não editar daqui)
+piloto:
+  - "The Most Dangerous 80s Toys Ever Sold"   # backlog tema 1 (slug 80s-toys)

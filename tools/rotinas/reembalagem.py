@@ -33,7 +33,7 @@ from _paths import FABRICA, TOKENS  # noqa: E402
 from db import conectar  # noqa: E402
 from report import creds_for  # noqa: E402
 
-CANAIS = ["historia-ptbr", "dossie-es", "em-relevo", "lugares-guerra-en"]
+CANAIS = ["historia-ptbr", "dossie-es", "em-relevo", "come-again"]  # 29/11/2026: come-again herdou o canal do lugares-guerra-en
 SAIDA = os.path.expanduser("~/workspace/relatorios/reembalagem")
 WARP = "socks5h://127.0.0.1:40000"
 

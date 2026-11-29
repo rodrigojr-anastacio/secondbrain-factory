@@ -9,7 +9,7 @@ ORCAMENTO=${ORCAMENTO:-3} "$(dirname "$0")/_rotina_claude.sh" backlog "$@"
 RC=$?
 "$PY" "$FAB/tools/rotinas/backlog.py" tudo || true
 cd "$FAB" || exit $RC
-MDS="canais/historia-ptbr/backlog.md canais/dossie-es/backlog.md canais/em-relevo/backlog.md canais/lugares-guerra-en/backlog.md"
+MDS="canais/historia-ptbr/backlog.md canais/dossie-es/backlog.md canais/em-relevo/backlog.md canais/lugares-guerra-en/backlog.md canais/come-again/backlog.md"
 if [ -n "$(git status --porcelain -- $MDS)" ]; then
   for i in 1 2 3 4 5 6; do
     [ -e .git/index.lock ] && { sleep 10; continue; }
