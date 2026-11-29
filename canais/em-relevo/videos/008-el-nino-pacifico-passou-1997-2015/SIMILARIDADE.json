@@ -2,8 +2,8 @@
  "pasta": "canais/em-relevo/videos/008-el-nino-pacifico-passou-1997-2015",
  "roteiro": "canais/em-relevo/videos/008-el-nino-pacifico-passou-1997-2015/shared/blocos.json",
  "idioma": "pt",
- "blocos": 41,
- "nota": 20.6,
+ "blocos": 40,
+ "nota": 19.6,
  "veredito": "atenção",
  "limites": {
   "ATENCAO": 18,
@@ -17,12 +17,12 @@
  ],
  "referencias": [
   {
-   "cobertura": 0.2682926829268293,
-   "ordem": 0.45454545454545453,
-   "ngramas": 0.03515625,
-   "sim_media": 0.2585794196480331,
-   "gemeos": 11,
-   "blocos": 41,
+   "cobertura": 0.25,
+   "ordem": 0.5,
+   "ngramas": 0.03443708609271523,
+   "sim_media": 0.25651116977391847,
+   "gemeos": 10,
+   "blocos": 40,
    "posicoes": [
     [
      2,
@@ -38,7 +38,7 @@
     ],
     [
      8,
-     27
+     29
     ],
     [
      12,
@@ -58,33 +58,29 @@
     ],
     [
      20,
-     26
-    ],
-    [
-     21,
      27
     ],
     [
-     27,
+     26,
      69
     ]
    ],
    "trechos": [
     {
-     "bloco": 21,
+     "bloco": 20,
      "cos": 0.43,
      "nosso": "Nessa régua, a média de agosto a outubro de dois mil e vinte e seis ficou em um vírgula noventa e sete. O pico de dois mil e quinze foi dois vírgula vinte e cinco. O de mil novecentos e noventa e sete, dois vírgula vinte e oito. O de mil novecentos e oitenta e",
      "ref": "oitenta e três. Noventa e sete e noventa e oito. Dois mil e quinze e dezesseis. E o mais recente, de dois mil e vinte e três e vinte e quatro. Pelo termômetro tradicional, o El Niño de dois mil e vinte"
     },
     {
      "bloco": 3,
-     "cos": 0.43,
+     "cos": 0.42,
      "nosso": "Nem mil novecentos e oitenta e dois. Nem mil novecentos e noventa e sete. Nem dois mil e quinze. Na média do dia, pelo termômetro tradicional da NOA.",
      "ref": "oitenta e três. Noventa e sete e noventa e oito. Dois mil e quinze e dezesseis. E o mais recente, de dois mil e vinte e três e vinte e quatro. Pelo termômetro tradicional, o El Niño de dois mil e vinte"
     },
     {
      "bloco": 2,
-     "cos": 0.38,
+     "cos": 0.39,
      "nosso": "A dez mil quilômetros dali, o Pacífico estava três vírgula cinco graus acima do normal. Os três maiores El Niños desde mil novecentos e oitenta e um, quando o satélite começou a medir, nunca chegaram a isso.",
      "ref": "Maior até que a de mil novecentos e oitenta e dois. Na costa do Peru, o mar passa dos cinco graus acima do normal. Agora, compare com os grandes El Niños da história. Mil novecentos e oitenta e dois e oitenta"
     },
@@ -101,14 +97,8 @@
      "ref": "meio metro de água em um mês. E do outro lado dos Andes, na costa do Peru, o mar está cinco graus e meio acima do normal. Fumaça no Norte. Água demais no Sul. Mar quente no Pacífico."
     },
     {
-     "bloco": 20,
-     "cos": 0.37,
-     "nosso": "O motivo: hoje o mar todo está mais quente do que em mil novecentos e oitenta e dois ou mil novecentos e noventa e sete. Um pedaço quente se destaca menos dos vizinhos, e a régua antiga inflava os El Niños recentes.",
-     "ref": "acima do normal. Agora, compare com os grandes El Niños da história. Mil novecentos e oitenta e dois e oitenta e três. Noventa e sete e noventa e oito. Dois mil e quinze e dezesseis. E o mais recente, de dois"
-    },
-    {
      "bloco": 17,
-     "cos": 0.37,
+     "cos": 0.38,
      "nosso": "E todo ar que sobe precisa descer em outro lugar. Num El Niño, um desses lugares é a Amazônia: com o ar descendo, a nuvem não se forma. Já sobre o Sul, o desenho se inverte. O passo a passo está no vídeo do El Niño aqui do canal, no card.",
      "ref": "região? Lembra do ar que sobe sobre a água quente e desce sobre a água fria? Com o El Niño, esse ar passa a descer em cima da Amazônia e do norte do Nordeste. Ar que desce não forma nuvem. Menos chuva. No Sul acontece o contrário. A corrente"
     },
@@ -120,44 +110,44 @@
     },
     {
      "bloco": 12,
-     "cos": 0.35,
+     "cos": 0.34,
      "nosso": "Agora baixe a régua para dois graus acima do normal e compare dias iguais. Em dois mil e vinte e seis, são quase vinte e três milhões de quilômetros quadrados. No mesmo dia de dois mil e quinze, eram onze. No mesmo dia de mil novecentos e noventa e sete, també",
      "ref": "acima do normal. Agora, compare com os grandes El Niños da história. Mil novecentos e oitenta e dois e oitenta e três. Noventa e sete e noventa e oito. Dois mil e quinze e dezesseis. E o mais recente, de dois"
     },
     {
-     "bloco": 27,
+     "bloco": 8,
+     "cos": 0.34,
+     "nosso": "A linha de dois mil e vinte e seis começa outubro já acima do pico de dois mil e quinze e quase não sai de lá. Em cinquenta e seis dos cinquenta e oito dias, ficou por cima. No dia vinte e três de novembro, chegou a três vírgula sete.",
+     "ref": "vinte e seis já passou o de oitenta e dois e o de noventa e sete. E está a pouco mais de um décimo de grau do recorde de dois mil e quinze. Isso em outubro. Dois ou três meses antes do pico. Mas tem um detalhe que quase ninguém"
+    },
+    {
+     "bloco": 26,
      "cos": 0.33,
      "nosso": "Se você mora no Paraná ou no oeste de Santa Catarina, isso não é previsão. É o que já caiu. E o solo encharcado sobe a chance de enxurrada a cada temporal novo.",
      "ref": "duzentos e sessenta municípios no Rio Grande do Sul e em Santa Catarina. O El Niño não causa cada tempestade. Ele aumenta as chances. É o padrão que ele favorece no Sul: mais chuva, mais dias de temporal, solo encharcado e rios cheios."
-    },
-    {
-     "bloco": 8,
-     "cos": 0.33,
-     "nosso": "A linha de dois mil e vinte e seis começa outubro já acima do pico de dois mil e quinze e não desce mais. Em cinquenta e seis dos cinquenta e oito dias, ficou por cima. No dia vinte e três de novembro, chegou a três vírgula sete.",
-     "ref": "oitenta e três. Noventa e sete e noventa e oito. Dois mil e quinze e dezesseis. E o mais recente, de dois mil e vinte e três e vinte e quatro. Pelo termômetro tradicional, o El Niño de dois mil e vinte"
     }
    ],
    "ref": "canais/em-relevo/videos/008-el-nino-pacifico-passou-1997-2015/ref/nosso-002-FeSLzHvlkbo.txt",
    "idioma_ref": "pt",
    "traduzido": false,
    "palavras_ref": 2104,
-   "nota": 20.6,
+   "nota": 19.6,
    "veredito": "atenção"
   },
   {
-   "cobertura": 0.04878048780487805,
+   "cobertura": 0.05,
    "ordem": 0.0,
-   "ngramas": 0.010416666666666666,
-   "sim_media": 0.16333872767273194,
+   "ngramas": 0.010596026490066225,
+   "sim_media": 0.164210439923218,
    "gemeos": 2,
-   "blocos": 41,
+   "blocos": 40,
    "posicoes": [
     [
      6,
      11
     ],
     [
-     34,
+     33,
      54
     ]
    ],
@@ -169,8 +159,8 @@
      "ref": "Niño não é um termo oficial. Os cientistas classificam o El Niño pelo quanto a água esquenta no centro do Pacífico. Meio grau acima do normal é fraco, 1 grau moderado, 1 grau e meio"
     },
     {
-     "bloco": 34,
-     "cos": 0.32,
+     "bloco": 33,
+     "cos": 0.31,
      "nosso": "A Austrália espera o pico em dezembro ou janeiro. E o INMÉT, no painel de vinte e nove de outubro, pintou o trimestre até janeiro assim: Sul e pedaços do Sudeste e do Centro-Oeste puxando para o azul. A maior parte do Norte e áreas do Nordeste, para o laranja.",
      "ref": "oficial do INMET para novembro, dezembro e janeiro aponta mais chuva do que o normal no Sul e em partes do Sudeste e do Centro-Oeste. Exatamente o padrão dos El Niños anteriores. Se você está assistindo de uma dessas regiões, me conta nos comentários"
     }
@@ -179,16 +169,16 @@
    "idioma_ref": "pt",
    "traduzido": false,
    "palavras_ref": 1689,
-   "nota": 3.5,
+   "nota": 3.6,
    "veredito": "ok"
   },
   {
-   "cobertura": 0.024390243902439025,
+   "cobertura": 0.025,
    "ordem": 0.0,
-   "ngramas": 0.0078125,
-   "sim_media": 0.1648902320524829,
+   "ngramas": 0.007947019867549669,
+   "sim_media": 0.163135742391146,
    "gemeos": 1,
-   "blocos": 41,
+   "blocos": 40,
    "posicoes": [
     [
      16,
@@ -211,12 +201,12 @@
    "veredito": "ok"
   },
   {
-   "cobertura": 0.024390243902439025,
+   "cobertura": 0.025,
    "ordem": 0.0,
-   "ngramas": 0.0078125,
-   "sim_media": 0.14571005565793474,
+   "ngramas": 0.007947019867549669,
+   "sim_media": 0.14687612787120308,
    "gemeos": 1,
-   "blocos": 41,
+   "blocos": 40,
    "posicoes": [
     [
      6,
@@ -226,7 +216,7 @@
    "trechos": [
     {
      "bloco": 6,
-     "cos": 0.31,
+     "cos": 0.3,
      "nosso": "Este é o termômetro do Pacífico. Uma faixa do oceano sobre a linha do Equador, a meio caminho entre a Austrália e a América do Sul, onde a NOA tira a média da água todo dia. O limite do El Niño é baixo: meio grau.",
      "ref": "dessas duas histórias mora bem aqui, no meio do Oceano Pacífico. De tempos em tempos, essa faixa de água perto da linha do Equador esquenta mais que o normal e isso é o bastante para bagunçar o clima do planeta. O nome desse"
     }
@@ -242,9 +232,9 @@
    "cobertura": 0.0,
    "ordem": 0.0,
    "ngramas": 0.0,
-   "sim_media": 0.11937448328740029,
+   "sim_media": 0.11743631055757822,
    "gemeos": 0,
-   "blocos": 41,
+   "blocos": 40,
    "posicoes": [],
    "trechos": [],
    "ref": "canais/em-relevo/videos/008-el-nino-pacifico-passou-1997-2015/ref/manada-aErvUF2PHew.txt",
@@ -258,9 +248,9 @@
    "cobertura": 0.0,
    "ordem": 0.0,
    "ngramas": 0.0,
-   "sim_media": 0.12916601411222392,
+   "sim_media": 0.12794943042476623,
    "gemeos": 0,
-   "blocos": 41,
+   "blocos": 40,
    "posicoes": [],
    "trechos": [],
    "ref": "canais/em-relevo/videos/008-el-nino-pacifico-passou-1997-2015/ref/manada-mgPN8B-B7tg.txt",
@@ -274,9 +264,9 @@
    "cobertura": 0.0,
    "ordem": 0.0,
    "ngramas": 0.0,
-   "sim_media": 0.1168730725051007,
+   "sim_media": 0.11765149420690509,
    "gemeos": 0,
-   "blocos": 41,
+   "blocos": 40,
    "posicoes": [],
    "trechos": [],
    "ref": "canais/em-relevo/videos/008-el-nino-pacifico-passou-1997-2015/ref/manada-pBHlsbInmIQ.txt",

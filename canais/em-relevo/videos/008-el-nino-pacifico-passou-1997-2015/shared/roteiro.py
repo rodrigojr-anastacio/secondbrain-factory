@@ -58,8 +58,8 @@ b("O MAPA",
   "Nem 1982. Nem 1997. Nem 2015.\nNa média do dia, pelo termômetro tradicional da NOAA.",
   "P1, F2")
 b("O MAPA",
-  "[curious] O Pacífico passou 1997 e 2015.\nO que isso já faz com o Brasil, e o que ainda pode fazer até fevereiro?\nA resposta está no mapa.\nE, no fim, eu ponho a mancha de 2015 em cima da de 2026, para você ver a diferença.",
-  "pergunta do T1 + loop adiado (pago no b39)", ideia=True)
+  "[curious] O Pacífico passou 1997 e 2015.\nO que isso já faz com o Brasil, com a chuva da sua cidade, e o que ainda pode fazer até fevereiro?\nA resposta está no mapa.\nE, no fim, eu ponho a mancha de 2015 em cima da de 2026, para você ver a diferença.",
+  "pergunta do T1 + loop adiado (pago no b38)", ideia=True)
 b("O MAPA",
   "A primeira medida é o tamanho.\nNo dia 27, a água pelo menos 3 graus acima do normal cobria 14,3 milhões de km².\nO Brasil inteiro tem 8,5.",
   "P3, F16 (paga T2/Thumb B, logo depois da pergunta)")
@@ -72,7 +72,7 @@ b(C1,
   "Agora ponha as curvas lado a lado, de 1º de outubro ao fim de novembro.\n1982. 1997. E 2015, o mais alto dos três: 3,3 graus.",
   "P1")
 b(C1,
-  "A linha de 2026 começa outubro já acima do pico de 2015 e não desce mais.\nEm 56 dos 58 dias, ficou por cima.\nNo dia 23 de novembro, chegou a 3,7.",
+  "A linha de 2026 começa outubro já acima do pico de 2015 e quase não sai de lá.\nEm 56 dos 58 dias, ficou por cima.\nNo dia 23 de novembro, chegou a 3,7.",
   "P1 (contagem própria: 56 de 58 dias > 3,29)")
 b(C1,
   "E não é só a conta do dia.\nNo boletim semanal oficial da NOAA, a semana de 18 de novembro marcou 3,3.\nO pico semanal de 2015 foi 3; o de 1997, 2,3.",
@@ -111,11 +111,8 @@ b(C3,
 
 # ---------------- 4 · A OUTRA RÉGUA (virada honesta, ~40%) ----------------
 b(C4,
-  "[serious] Desde fevereiro de 2026, a NOAA classifica o El Niño por um índice relativo.\nEle desconta o quanto o oceano tropical inteiro está mais quente que o normal.",
-  "F7", ideia=True)
-b(C4,
-  "O motivo: hoje o mar todo está mais quente do que em 1982 ou 1997.\nUm pedaço quente se destaca menos dos vizinhos, e a régua antiga inflava os El Niños recentes.",
-  "F7 (definição NWS PNS 26-05)")
+  "[serious] Desde fevereiro de 2026, a régua oficial da NOAA é relativa: desconta o oceano tropical inteiro, que hoje está mais quente do que em 1997.",
+  "F7 (definição NWS PNS 26-05)", ideia=True)
 b(C4,
   "Nessa régua, a média de agosto a outubro de 2026 ficou em 1,97.\nO pico de 2015 foi 2,25. O de 1997, 2,28. O de 1982, 2,40.\nPela régua oficial, 2026 ainda está atrás dos três.",
   "F7")
@@ -134,7 +131,7 @@ b(C5,
   "Volte a Pitanga, onde o vídeo começou.\nO Paraná inteiro recebeu, em média, 590 mm. O normal seria 323.\n176% do normal.",
   "P13", ideia=True)
 b(C5,
-  "No centro-sul do estado, um ponto do mapa passou de 868 mm.\nQuase um metro de água em oito semanas, a poucas dezenas de quilômetros do viveiro.",
+  "No centro-sul do estado, um ponto do mapa passou de 868 mm.\nQuase um metro de água em oito semanas, a uns 80 km do viveiro.",
   "P13 (máx. em −24,75/−52,55; Pitanga ~−24,76/−51,76)")
 b(C5,
   "Se você mora no Paraná ou no oeste de Santa Catarina, isso não é previsão.\nÉ o que já caiu.\nE o solo encharcado sobe a chance de enxurrada a cada temporal novo.",
