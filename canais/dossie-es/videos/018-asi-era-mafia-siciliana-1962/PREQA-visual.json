@@ -1,0 +1,1311 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/dossie-es/videos/018-asi-era-mafia-siciliana-1962/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.2868,
+ "contagem": {
+  "bloqueante": 0,
+  "alto": 14,
+  "medio": 22,
+  "baixo": 33
+ },
+ "bloqueante": false,
+ "problemas": [
+  {
+   "quadro": "Q05",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O rosto do personagem está cortado pela borda esquerda, em close extremo. Provavelmente é enquadramento intencional, mas o rosto lembra muito um ator real.",
+   "t": 11.0,
+   "arquivo": "330.png"
+  },
+  {
+   "quadro": "Q07",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A placa pendurada à esquerda aparece em branco, sem texto, o que é aceitável. O nome 'ANTONINO CALDERONE' vem do código, então está correto. Há dúvida apenas sobre o rótulo da legenda estar muito rente à borda inferior esquerda do quadro.",
+   "t": 30.0,
+   "arquivo": "900.png"
+  },
+  {
+   "quadro": "Q08",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "Na placa de capítulo, a linha 'DOSSIER · MAFIA SICILIANA · Nº 018' fica colada no topo do título 'EL RECLUTAMIENTO', quase encostando nele, e a legibilidade é fraca. Pode ser estilo da placa, mas o espaçamento está apertado.",
+   "t": 34.233333333333334,
+   "arquivo": "1027.png"
+  },
+  {
+   "quadro": "Q09",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A placa bege 'EL RECLUTAMIENTO' cobre boa parte da catedral e dos personagens do fundo, e o carimbo 'CLASIFICADO' encosta na borda da placa. A leitura funciona, então talvez seja apenas o estilo de placa de capítulo; registrado por precaução.",
+   "t": 35.53333333333333,
+   "arquivo": "1066.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "texto_cortado",
+   "severidade": "alto",
+   "descricao": "No cartão 'FICHA DE INGRESO · MAFIA SICILIANA', o título quebra em duas linhas e a segunda ('SICILIANA') fica apertada. O nome 'ANTONINO CALDERONE' encosta na borda direita do cartão e o campo 'NOMBRE' está colado nele. Os demais campos (PRUEBA, PADRINO etc.) estão vazios, o que pode ser animação de preenchimento ainda em curso.",
+   "t": 38.86666666666667,
+   "arquivo": "1166.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O cartão de ficha cobre o poste e parte do prédio à direita e o rótulo 'LUGAR Y FECHA' corta a copa da árvore. Sobreposição aceitável, mas apertada.",
+   "t": 38.86666666666667,
+   "arquivo": "1166.png"
+  },
+  {
+   "quadro": "Q14",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Há um quadro/placa vazio na parede ao fundo, sem texto, o que é seguro. As cartas têm marcas minúsculas de naipe, sem problema real. O único ponto é a placa em branco, que parece estranha.",
+   "t": 61.0,
+   "arquivo": "1830.png"
+  },
+  {
+   "quadro": "Q15",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A cena do entrevistado Pino Arlacchi (anos 90) mostra um televisor CRT e um gravador de cassete, coerentes com a época. Prédios altos aparecem pela persiana. Dúvida de estilo: o rótulo 'PINO ARLACCHI' fica rente à borda inferior esquerda e parcialmente sobre pilhas de fitas.",
+   "t": 63.4,
+   "arquivo": "1902.png"
+  },
+  {
+   "quadro": "Q16",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Cena genérica de prédio institucional de arquitetura nórdica/centro-europeia (telhado de zinco, janelas quadriculadas) para um contexto siciliano. Possível lugar errado, mas sem contexto da legenda.",
+   "t": 71.0,
+   "arquivo": "2130.png"
+  },
+  {
+   "quadro": "Q18",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O prédio ao fundo é de arquitetura do norte da Europa, sem relação com a Sicília. Pequena inconsistência de lugar.",
+   "t": 91.0,
+   "arquivo": "2730.png"
+  },
+  {
+   "quadro": "Q20",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'EXPEDIENTE 2 / LA PRUEBA' cobre grande parte da fachada e o carro. O carimbo 'CLASIFICADO' invade a placa do capítulo e passa da borda da moldura, e fica apertado no canto superior direito.",
+   "t": 109.23333333333333,
+   "arquivo": "3277.png"
+  },
+  {
+   "quadro": "Q20",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O carro (modelo anos 60 com grade tipo Alfa Romeo) é plausível. A placa de rua em branco e a placa na parede à direita estão em branco, estilo aceitável.",
+   "t": 109.23333333333333,
+   "arquivo": "3277.png"
+  },
+  {
+   "quadro": "Q21",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O carro parece um sedã soviético tipo Volga/Fiat dos anos 60, pouco típico da Sicília. Dúvida de estilo/época, sem problema grave.",
+   "t": 110.56666666666666,
+   "arquivo": "3317.png"
+  },
+  {
+   "quadro": "Q22",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "A ficha 'FICHA DE INGRESO · MAFIA SICILIANA' cobre parte do rosto/cabeça do motorista e a janela do carro, deixando o personagem parcialmente tapado. Campos Padrino, Reglas, Sueldo, Casa, Faltas e Salida ficam vazios (provavelmente em animação de preenchimento).",
+   "t": 111.0,
+   "arquivo": "3330.png"
+  },
+  {
+   "quadro": "Q23",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "A ficha cobre o canto do rosto/cabelo do motorista. O texto 'CONDUCIR UN COCHE' em PRUEBA fica mais largo que nos outros campos e encosta na borda direita da ficha. Campos abaixo seguem vazios.",
+   "t": 112.56666666666666,
+   "arquivo": "3377.png"
+  },
+  {
+   "quadro": "Q24",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O carro ao fundo parece um Volga soviético, e a rua com prédios e toldos lembra o Leste Europeu em vez da Sicília. Baixa certeza.",
+   "t": 121.0,
+   "arquivo": "3630.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O carro preto ao fundo é de modelo anos 50 e dá para aceitar em 1960. Os postes e os fios são plausíveis. As laranjas estão em pomar que o contexto trata como de limões (Palermo). Detalhe pequeno de coerência, não bloqueia.",
+   "t": 151.0,
+   "arquivo": "4530.png"
+  },
+  {
+   "quadro": "Q30",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "Placa em branco à direita da estrada, em frente ao muro de pedra. Está vazia e não tem letra inventada, mas é um elemento de sinalização que a IA não deveria ter incluído. Se o código não pôr rótulo nela, fica um objeto estranho. Dúvida entre estilo e defeito.",
+   "t": 171.0,
+   "arquivo": "5130.png"
+  },
+  {
+   "quadro": "Q33",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "A ficha 'FICHA DE INGRESO · MAFIA SICILIANA' tapa a porta e parte da fachada da casa. As linhas REGLAS, SUELDO, CASA, FALTAS e SALIDA estão vazias, sem valor preenchido. Pode ser animação de entrada, mas no quadro parece ficha incompleta. O título quebra em duas linhas e a segunda ('SICILIANA') fica colada na borda superior da ficha.",
+   "t": 179.66666666666666,
+   "arquivo": "5390.png"
+  },
+  {
+   "quadro": "Q34",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "A ficha cobre a cabeça do marmorista em primeiro plano (só se veem tronco e mãos) e parte da cena. Atrapalha a leitura da imagem. Também repete a ficha de Q33 sem relação com a cena de pedreira. Linhas REGLAS/SUELDO/CASA/FALTAS/SALIDA ainda vazias.",
+   "t": 181.0,
+   "arquivo": "5430.png"
+  },
+  {
+   "quadro": "Q39",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "As mãos fechadas têm anatomia estranha: dedos e nós dos dedos mal definidos, com sombras em losango no dorso da mão esquerda. É detalhe pequeno, mas pode ser notado.",
+   "t": 221.0,
+   "arquivo": "6630.png"
+  },
+  {
+   "quadro": "Q40",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Close da agulha com dedos muito ampliados. A textura do polegar esquerdo e a anatomia dos dedos têm aspecto estranho, de pintura, diferente do traço chapado do canal. Pode ser estilo intencional, mas há dúvida.",
+   "t": 231.0,
+   "arquivo": "6930.png"
+  },
+  {
+   "quadro": "Q44",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "Na ficha 'FICHA DE INGRESO · MAFIA SICILIANA' (canto superior direito), o carimbo 'ACEPTADO' cobre as linhas 'REGLAS', 'FALTAS' e 'SALIDA', que ficam ilegíveis. 'TIO PEPPINO' também colide com um número ('...62'). A ficha em si é mais um elemento de tela e vai além do cenário.",
+   "t": 267.4,
+   "arquivo": "8022.png"
+  },
+  {
+   "quadro": "Q44",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Há um retângulo cinza escuro vazio logo abaixo da ficha, no canto direito, parecido com uma placa ou um bloco sem função. Dúvida: pode ser parte da cena, mas parece um elemento solto.",
+   "t": 267.4,
+   "arquivo": "8022.png"
+  },
+  {
+   "quadro": "Q45",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "Na parte de baixo, a faixa 'EXPEDIENTES SECRETOS' está em transição, com várias cópias sobrepostas e cortadas ('EXPEDIENTE', 'EXPEDIENTES'), além de pequenos textos 'EDICIÓN DIGITAL' sobre a rua. Pode ser crossfade, então a gravidade é limitada. A ficha 'ACEPTADO' continua com o mesmo problema do Q44.",
+   "t": 269.26666666666665,
+   "arquivo": "8078.png"
+  },
+  {
+   "quadro": "Q46",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "As capas das revistas têm subtítulos e textos pequenos ilegíveis ou com letras aparentemente inventadas ('HISTORIAS REALES DE ESPIONAJE QUE NO ESTÁN EN EL CANAL'), e a capa #3 está com texto cortado pela capa #1. Tela escura e vinheta fazem parte do mockup, mas o texto miúdo está fraco.",
+   "t": 271.1666666666667,
+   "arquivo": "8135.png"
+  },
+  {
+   "quadro": "Q47",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Nas páginas da revista em quadrinhos, o texto dos balões é minúsculo e quase ilegível. Os mapas nas ilustrações têm contornos falsos. Os cabeçalhos e rodapés são muito pequenos para leitura no vídeo.",
+   "t": 275.8333333333333,
+   "arquivo": "8275.png"
+  },
+  {
+   "quadro": "Q48",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O carimbo 'DE REGALO' está por cima do segundo pôster e cobre a imagem, deixando 'DE' parcialmente ilegível por causa da transparência e do contraste. Também há uma faixa marrom lisa na base, de cerca de 13%, que parece fundo chapado (mesa). Dúvida entre estilo e defeito.",
+   "t": 281.0,
+   "arquivo": "8430.png"
+  },
+  {
+   "quadro": "Q49",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'LAS REGLAS' cobre os rostos e o corpo dos personagens à esquerda, e o carimbo CLASIFICADO fica sobre a cabeça e o ombro do homem. Provavelmente é transição de entrada, mas o carimbo encosta na placa.",
+   "t": 287.43333333333334,
+   "arquivo": "8623.png"
+  },
+  {
+   "quadro": "Q52",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A ficha de ingresso cobre o rosto do homem à direita (só os olhos aparecem). Os campos SUELDO, CASA, FALTAS e SALIDA estão vazios. Pode ser animação de preenchimento; se for o estado final, parece incompleto.",
+   "t": 291.0,
+   "arquivo": "8730.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A placa de parede ao lado da porta e o brasão pendurado à direita estão em branco, sem texto. Não há texto inventado; a placa vazia pode parecer estranha, a menos que o código ponha um rótulo por cima.",
+   "t": 311.0,
+   "arquivo": "9330.png"
+  },
+  {
+   "quadro": "Q55",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O rótulo 'NATALE ERCOLANO' fica colado no canto inferior esquerdo, sobre o ombro de um personagem, e quase encosta na borda. Está legível. O quadro de avisos em branco na parede é aceitável.",
+   "t": 317.43333333333334,
+   "arquivo": "9523.png"
+  },
+  {
+   "quadro": "Q59",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Crossfade entre cenas (rostos fantasma sobre a cena do carro e da casa) e a plaquinha de legenda ainda vazia aparecendo. É transição, então provavelmente não é defeito; só confirmar que a placa é preenchida em seguida (Q60 mostra 'PALERMO, 2007').",
+   "t": 361.0,
+   "arquivo": "10830.png"
+  },
+  {
+   "quadro": "Q60",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A legenda diz 'PALERMO, 2007', mas os carros (sedã de linhas anos 50/60 com grade cromada) e a roupa dos homens parecem de época bem anterior. Em dúvida entre estilo e anacronismo.",
+   "t": 361.7,
+   "arquivo": "10851.png"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O documento no saco plástico tem texto borrado, numerado de 1 a 10. O desfoque parece intencional e não dá para ler, então o risco é baixo.",
+   "t": 371.0,
+   "arquivo": "11130.png"
+  },
+  {
+   "quadro": "Q63",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A placa de capítulo mistura 'EXPEDIENTE 5', 'CLASIFICADO' e 'Nº 018' sobre a cena. A moeda tem perfil gravado inventado. É texto do código e provavelmente intencional, mas o carimbo 'CLASIFICADO' encosta na borda da pasta.",
+   "t": 386.06666666666666,
+   "arquivo": "11582.png"
+  },
+  {
+   "quadro": "Q65",
+   "categoria": "texto_inventado",
+   "severidade": "alto",
+   "descricao": "A ficha de ingresso sobreposta no canto superior direito traz texto em espanhol meio ilegível (\"FICHA DE INGRESO - MAFIA SICILIANA\", \"NOMBRE ANTONINO CALDERONE\", \"PRUEBA CONDUCIR UN COCHE\" etc.), com letras falsas ou borradas e sobreposta ao desenho de prédios e fumaça. Pode ser overlay intencional, mas está translúcido, mal legível e se mistura com o fundo. Também há dúvida sobre grafia em espanhol num canal em português.",
+   "t": 391.0,
+   "arquivo": "11730.png"
+  },
+  {
+   "quadro": "Q66",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Placas em branco (letreiro grande no topo da cobertura do posto e placa no poste à esquerda) estão vazias. Não há texto inventado, mas ficam como placeholder vazio. O rótulo \"CATANIA\" é do código e está legível.",
+   "t": 393.8666666666667,
+   "arquivo": "11816.png"
+  },
+  {
+   "quadro": "Q68",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Letreiros vazios no posto (placa grande sobre a cobertura e placas à esquerda cortadas pela borda) parecem placeholders em branco. O rótulo \"GIARRE\" no canto inferior esquerdo está legível, mas fica perto da borda.",
+   "t": 406.1,
+   "arquivo": "12183.png"
+  },
+  {
+   "quadro": "Q69",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O carro lavado tem rabo de peixe e faróis duplos de estilo americano dos anos 60, o que destoa da Sicília. Dúvida entre estilo e defeito.",
+   "t": 411.0,
+   "arquivo": "12330.png"
+  },
+  {
+   "quadro": "Q74",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Botão 'SUSCRITO' com sino e marca 'DOSSIER EN MINUTOS' no canto superior direito, sobre a placa do posto. É um overlay de inscrição; a marca pequena fica sobreposta ao fundo e pouco legível. Confirmar se é intencional neste ponto do vídeo.",
+   "t": 471.0,
+   "arquivo": "14130.png"
+  },
+  {
+   "quadro": "Q75",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O carimbo 'CLASIFICADO' sobrepõe a linha 'DOSSIER · MAFIA SICILIANA · Nº 018' da ficha, cobrindo parte do texto. A leitura continua possível, mas há colisão entre elementos. Pode ser animação de entrada do carimbo.",
+   "t": 474.56666666666666,
+   "arquivo": "14237.png"
+  },
+  {
+   "quadro": "Q77",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A ficha 'FICHA DE INGRESO · MAFIA SICILIANA' cobre o rosto do noivo e parte da cena. Os campos 'FALTAS' e 'SALIDA' ficam vazios, o que sugere texto ainda em animação ou valores faltando. Há dúvida se é intencional.",
+   "t": 479.2,
+   "arquivo": "14376.png"
+  },
+  {
+   "quadro": "Q80",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "A cena do telefone de disco e da arquitetura não indica claramente a época nem o lugar. Os prédios ao fundo parecem mais nórdicos/russos do que sicilianos, o que destoa do tema da Sicília.",
+   "t": 501.0,
+   "arquivo": "15030.png"
+  },
+  {
+   "quadro": "Q85",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A etiqueta \"CLASIFICADO\" fica sobre a borda superior direita da placa do título e sobrepõe a balança. É provavelmente intencional (carimbo), mas encosta na placa e pode atrapalhar a leitura.",
+   "t": 549.3666666666667,
+   "arquivo": "16481.png"
+  },
+  {
+   "quadro": "Q85",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático indica faixa escura uniforme (RGB 25,25,27) em ~6% da borda inferior. Visualmente parece ser a mesa escura da cena, mas confirmar que não é faixa preta de letterbox da imagem de IA.",
+   "t": 549.3666666666667,
+   "arquivo": "16481.png"
+  },
+  {
+   "quadro": "Q87",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "No cartão \"Ficha de ingreso\", o campo \"FALTAS\" mostra \"SEGÚ\", palavra incompleta. Provavelmente é animação de digitação em andamento, então deve ser conferido se o texto completa no Q88.",
+   "t": 551.0,
+   "arquivo": "16530.png"
+  },
+  {
+   "quadro": "Q87",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O cartão de ficha ocupa o lado direito e cobre o braço da balança e o prato direito. Parece ser animação de entrada, mas o cartão é cortado pela borda direita do quadro.",
+   "t": 551.0,
+   "arquivo": "16530.png"
+  },
+  {
+   "quadro": "Q88",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O cartão de ficha ultrapassa a margem direita, e a legenda \"FICHA DE INGRESO · MAFIA SICILIANA\" quebra em duas linhas, com \"SICILIANA\" solta na segunda linha. A quebra é estética, mas pouco elegante.",
+   "t": 552.7,
+   "arquivo": "16581.png"
+  },
+  {
+   "quadro": "Q88",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O cartão traz \"PADRINO TÍO PEPPINO · 1962\" e o contexto anterior é de 1975. Há possível inconsistência de datas, mas pode ser o conteúdo narrativo, então só precisa de verificação.",
+   "t": 552.7,
+   "arquivo": "16581.png"
+  },
+  {
+   "quadro": "Q92",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "HUD duplicado: o cartão 'LUGAR Y FECHA / CATANIA, 1978' aparece no canto superior esquerdo e uma segunda placa 'CATANIA, 1978' aparece embaixo à esquerda, repetindo a mesma informação e poluindo o quadro. Pode ser sobreposição de transição entre elementos, mas no quadro está duplicado.",
+   "t": 588.7333333333333,
+   "arquivo": "17662.png"
+  },
+  {
+   "quadro": "Q95",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Os homens alinhados são cortados pelas bordas esquerda e direita e há uma mancha escura no topo central; plausível como enquadramento. As mãos de alguns personagens estão um pouco deformadas (mão no rosto do primeiro, dedos do último).",
+   "t": 611.0,
+   "arquivo": "18330.png"
+  },
+  {
+   "quadro": "Q96",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Bandeira italiana (verde-branco-vermelho) pendurada na fachada e carabinieri com uniforme; plausível para a Itália de 1978, mas a bandeira foi gerada pela IA e vale conferir se está correta. Dúvida entre estilo e defeito.",
+   "t": 621.5,
+   "arquivo": "18645.png"
+  },
+  {
+   "quadro": "Q96",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O carimbo vermelho 'CLASIFICADO' invade a borda superior direita da placa e a aba 'EXPEDIENTE 8', e a placa cobre o prédio e parte do policial atrás. Provavelmente intencional como placa de capítulo, mas o carimbo fica apertado contra a borda da placa.",
+   "t": 621.5,
+   "arquivo": "18645.png"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'EXPEDIENTE 8 / LA SALIDA' cobre boa parte da cena e esconde o segundo carabinieri, só as pernas aparecem atrás da placa. Pode ser intencional (placa de capítulo); registrado por dúvida de estilo.",
+   "t": 622.8,
+   "arquivo": "18684.png"
+  },
+  {
+   "quadro": "Q99",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A ficha de ingreso cobre a porta do edifício e fica sobreposta ao segundo carabinieri e à bandeira. Texto da ficha legível e dentro do quadro, mas a caixa tapa parte da cena.",
+   "t": 626.1333333333333,
+   "arquivo": "18784.png"
+  },
+  {
+   "quadro": "Q99",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "O título 'FICHA DE INGRESO · MAFIA SICILIANA' quebra em duas linhas e a segunda ('SICILIANA') fica colada no campo 'NOMBRE', apertada.",
+   "t": 626.1333333333333,
+   "arquivo": "18784.png"
+  },
+  {
+   "quadro": "Q100",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O prédio ao fundo tem aspecto de bloco soviético/nórdico, e o carro parece um Lada. Pode ser outro lugar do roteiro, mas não é claro.",
+   "t": 631.0,
+   "arquivo": "18930.png"
+  },
+  {
+   "quadro": "Q101",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A folha na máquina de escrever tem linhas de texto borradas, ilegíveis, e o mapa na parede tem contornos sem rótulos. Discreto, pois o desfoque disfarça o texto.",
+   "t": 641.0,
+   "arquivo": "19230.png"
+  },
+  {
+   "quadro": "Q103",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A igreja gótica tem uma arquitetura que pode destoar da Sicília. Estilo discutível, sem defeito técnico.",
+   "t": 671.0,
+   "arquivo": "20130.png"
+  },
+  {
+   "quadro": "Q106",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Placa cinza vazia na parede da lavanderia, sem texto. Não é defeito claro, só um elemento vazio.",
+   "t": 691.0,
+   "arquivo": "20730.png"
+  },
+  {
+   "quadro": "Q107",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "Dois rótulos de lugar/data ao mesmo tempo: placa 'LUGAR Y FECHA / NIZA, 1986' no topo esquerdo e outra 'NIZA, 1986' embaixo à esquerda. HUD duplicado e redundante.",
+   "t": 698.2333333333333,
+   "arquivo": "20947.png"
+  },
+  {
+   "quadro": "Q109",
+   "categoria": "legenda",
+   "severidade": "alto",
+   "descricao": "Placa 'GIOVANNI FALCONE' embaixo à esquerda quase transparente e apagada, sobreposta à mesa. Está ilegível, parece uma placa de nome em fade ou com erro de opacidade.",
+   "t": 711.0,
+   "arquivo": "21330.png"
+  },
+  {
+   "quadro": "Q110",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Todos os cartões do quadro de cortiça estão em branco, sem nomes. Pode ser intencional (rótulos entram depois pelo código), mas se não entrarem o quadro parece vazio.",
+   "t": 721.0,
+   "arquivo": "21630.png"
+  },
+  {
+   "quadro": "Q111",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "A ficha 'FICHA DE INGRESO · MAFIA SICILIANA' tem o carimbo 'BAJA' por cima do texto e cobre parte do telhado e da chaminé. Os rótulos da esquerda (PADRINO, REGLA, SUELDO, CASA, FALTA) ficam cortados/ilegíveis atrás do carimbo. O cartão sai pela borda direita do quadro, e há uma faixa uniforme no topo (13%, RGB 51,65,76) que parece céu liso.",
+   "t": 728.4666666666667,
+   "arquivo": "21854.png"
+  },
+  {
+   "quadro": "Q112",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "A ficha semitransparente ('FICHA DE INGRESO') aparece em fade sobre o telhado, com a casa visível através dela. Os rótulos laterais ficam ilegíveis sob o carimbo 'BAJA' e a ficha sai pela borda direita. Se não for transição, é defeito. Faixa no topo (14%) parece céu liso.",
+   "t": 730.3,
+   "arquivo": "21909.png"
+  },
+  {
+   "quadro": "Q113",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'LA ROSA' cobre o rosto do homem na cama (nariz, olhos, parte da boca), e a tarja 'EXPEDIENTE CERRADO' cobre a faixa da mordaça. Pode ser intencional como placa de título, mas esconde o personagem principal.",
+   "t": 731.0,
+   "arquivo": "21930.png"
+  },
+  {
+   "quadro": "Q114",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa 'LA ROSA' continua cobrindo o rosto do homem na cama. O carimbo 'CLASIFICADO' invade o rosto do homem de terno e cobre parte da testa e do olho. Possível estilo intencional, mas atrapalha a leitura da cena.",
+   "t": 732.6,
+   "arquivo": "21978.png"
+  },
+  {
+   "quadro": "Q118",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O livro aberto tem linhas de texto borradas, sem letras legíveis. Parece um borrão proposital para evitar texto falso e fica discreto. Dúvida entre estilo e defeito.",
+   "t": 771.0,
+   "arquivo": "23130.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 0.8333333333333334,
+   "nome": "25.png",
+   "sinais": []
+  },
+  {
+   "id": "Q02",
+   "t": 1.0,
+   "nome": "30.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 2.1333333333333333,
+   "nome": "64.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 3.466666666666667,
+   "nome": "104.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 11.0,
+   "nome": "330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 21.0,
+   "nome": "630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 30.0,
+   "nome": "900.png",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 34.233333333333334,
+   "nome": "1027.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 35.53333333333333,
+   "nome": "1066.png",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 36.86666666666667,
+   "nome": "1106.png",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 38.86666666666667,
+   "nome": "1166.png",
+   "sinais": []
+  },
+  {
+   "id": "Q12",
+   "t": 41.0,
+   "nome": "1230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 51.0,
+   "nome": "1530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 61.0,
+   "nome": "1830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 63.4,
+   "nome": "1902.png",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 71.0,
+   "nome": "2130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 81.0,
+   "nome": "2430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q18",
+   "t": 91.0,
+   "nome": "2730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q19",
+   "t": 101.0,
+   "nome": "3030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 109.23333333333333,
+   "nome": "3277.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 110.56666666666666,
+   "nome": "3317.png",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 111.0,
+   "nome": "3330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 112.56666666666666,
+   "nome": "3377.png",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 121.0,
+   "nome": "3630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q25",
+   "t": 131.0,
+   "nome": "3930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 137.53333333333333,
+   "nome": "4126.png",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 141.0,
+   "nome": "4230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q28",
+   "t": 151.0,
+   "nome": "4530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 161.0,
+   "nome": "4830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q30",
+   "t": 171.0,
+   "nome": "5130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 175.03333333333333,
+   "nome": "5251.png",
+   "sinais": []
+  },
+  {
+   "id": "Q32",
+   "t": 176.33333333333334,
+   "nome": "5290.png",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 179.66666666666666,
+   "nome": "5390.png",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 181.0,
+   "nome": "5430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 191.0,
+   "nome": "5730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 195.93333333333334,
+   "nome": "5878.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 201.0,
+   "nome": "6030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 202.83333333333334,
+   "nome": "6085.png",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 221.0,
+   "nome": "6630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 231.0,
+   "nome": "6930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 241.0,
+   "nome": "7230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 251.0,
+   "nome": "7530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q43",
+   "t": 261.0,
+   "nome": "7830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 267.4,
+   "nome": "8022.png",
+   "sinais": []
+  },
+  {
+   "id": "Q45",
+   "t": 269.26666666666665,
+   "nome": "8078.png",
+   "sinais": []
+  },
+  {
+   "id": "Q46",
+   "t": 271.1666666666667,
+   "nome": "8135.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 21% do quadro, cor RGB(19,17,15)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda esquerda: 19% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda direita: 19% do quadro, cor RGB(14,13,12)"
+   ]
+  },
+  {
+   "id": "Q47",
+   "t": 275.8333333333333,
+   "nome": "8275.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(19,17,15)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda esquerda: 20% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda direita: 20% do quadro, cor RGB(14,13,12)"
+   ]
+  },
+  {
+   "id": "Q48",
+   "t": 281.0,
+   "nome": "8430.png",
+   "sinais": [
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(44,32,23)"
+   ]
+  },
+  {
+   "id": "Q49",
+   "t": 287.43333333333334,
+   "nome": "8623.png",
+   "sinais": []
+  },
+  {
+   "id": "Q50",
+   "t": 288.53333333333336,
+   "nome": "8656.png",
+   "sinais": []
+  },
+  {
+   "id": "Q51",
+   "t": 288.76666666666665,
+   "nome": "8663.png",
+   "sinais": []
+  },
+  {
+   "id": "Q52",
+   "t": 291.0,
+   "nome": "8730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q53",
+   "t": 301.0,
+   "nome": "9030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q54",
+   "t": 311.0,
+   "nome": "9330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 317.43333333333334,
+   "nome": "9523.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 321.0,
+   "nome": "9630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 331.0,
+   "nome": "9930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 351.0,
+   "nome": "10530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q59",
+   "t": 361.0,
+   "nome": "10830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q60",
+   "t": 361.7,
+   "nome": "10851.png",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 371.0,
+   "nome": "11130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q62",
+   "t": 381.0,
+   "nome": "11430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 386.06666666666666,
+   "nome": "11582.png",
+   "sinais": []
+  },
+  {
+   "id": "Q64",
+   "t": 387.4,
+   "nome": "11622.png",
+   "sinais": []
+  },
+  {
+   "id": "Q65",
+   "t": 391.0,
+   "nome": "11730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q66",
+   "t": 393.8666666666667,
+   "nome": "11816.png",
+   "sinais": []
+  },
+  {
+   "id": "Q67",
+   "t": 401.0,
+   "nome": "12030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q68",
+   "t": 406.1,
+   "nome": "12183.png",
+   "sinais": []
+  },
+  {
+   "id": "Q69",
+   "t": 411.0,
+   "nome": "12330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q70",
+   "t": 421.0,
+   "nome": "12630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 441.0,
+   "nome": "13230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q72",
+   "t": 451.0,
+   "nome": "13530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q73",
+   "t": 461.0,
+   "nome": "13830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q74",
+   "t": 471.0,
+   "nome": "14130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q75",
+   "t": 474.56666666666666,
+   "nome": "14237.png",
+   "sinais": []
+  },
+  {
+   "id": "Q76",
+   "t": 475.8666666666667,
+   "nome": "14276.png",
+   "sinais": []
+  },
+  {
+   "id": "Q77",
+   "t": 479.2,
+   "nome": "14376.png",
+   "sinais": []
+  },
+  {
+   "id": "Q78",
+   "t": 481.0,
+   "nome": "14430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q79",
+   "t": 491.0,
+   "nome": "14730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q80",
+   "t": 501.0,
+   "nome": "15030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q81",
+   "t": 511.0,
+   "nome": "15330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q82",
+   "t": 521.0,
+   "nome": "15630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 523.9666666666667,
+   "nome": "15719.png",
+   "sinais": []
+  },
+  {
+   "id": "Q84",
+   "t": 541.0,
+   "nome": "16230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q85",
+   "t": 549.3666666666667,
+   "nome": "16481.png",
+   "sinais": [
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(25,25,27)"
+   ]
+  },
+  {
+   "id": "Q86",
+   "t": 550.7,
+   "nome": "16521.png",
+   "sinais": []
+  },
+  {
+   "id": "Q87",
+   "t": 551.0,
+   "nome": "16530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q88",
+   "t": 552.7,
+   "nome": "16581.png",
+   "sinais": []
+  },
+  {
+   "id": "Q89",
+   "t": 559.1,
+   "nome": "16773.png",
+   "sinais": []
+  },
+  {
+   "id": "Q90",
+   "t": 571.0,
+   "nome": "17130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q91",
+   "t": 581.0,
+   "nome": "17430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q92",
+   "t": 588.7333333333333,
+   "nome": "17662.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(42,55,63)"
+   ]
+  },
+  {
+   "id": "Q93",
+   "t": 591.0,
+   "nome": "17730.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(42,55,63)"
+   ]
+  },
+  {
+   "id": "Q94",
+   "t": 601.0,
+   "nome": "18030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q95",
+   "t": 611.0,
+   "nome": "18330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q96",
+   "t": 621.5,
+   "nome": "18645.png",
+   "sinais": []
+  },
+  {
+   "id": "Q97",
+   "t": 622.8,
+   "nome": "18684.png",
+   "sinais": []
+  },
+  {
+   "id": "Q98",
+   "t": 624.1333333333333,
+   "nome": "18724.png",
+   "sinais": []
+  },
+  {
+   "id": "Q99",
+   "t": 626.1333333333333,
+   "nome": "18784.png",
+   "sinais": []
+  },
+  {
+   "id": "Q100",
+   "t": 631.0,
+   "nome": "18930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q101",
+   "t": 641.0,
+   "nome": "19230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q102",
+   "t": 651.0,
+   "nome": "19530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q103",
+   "t": 671.0,
+   "nome": "20130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q104",
+   "t": 681.0,
+   "nome": "20430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q105",
+   "t": 685.3333333333334,
+   "nome": "20560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q106",
+   "t": 691.0,
+   "nome": "20730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q107",
+   "t": 698.2333333333333,
+   "nome": "20947.png",
+   "sinais": []
+  },
+  {
+   "id": "Q108",
+   "t": 701.0,
+   "nome": "21030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q109",
+   "t": 711.0,
+   "nome": "21330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q110",
+   "t": 721.0,
+   "nome": "21630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q111",
+   "t": 728.4666666666667,
+   "nome": "21854.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(51,65,76)"
+   ]
+  },
+  {
+   "id": "Q112",
+   "t": 730.3,
+   "nome": "21909.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 14% do quadro, cor RGB(51,65,76)"
+   ]
+  },
+  {
+   "id": "Q113",
+   "t": 731.0,
+   "nome": "21930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q114",
+   "t": 732.6,
+   "nome": "21978.png",
+   "sinais": []
+  },
+  {
+   "id": "Q115",
+   "t": 741.0,
+   "nome": "22230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q116",
+   "t": 751.0,
+   "nome": "22530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q117",
+   "t": 761.0,
+   "nome": "22830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q118",
+   "t": 771.0,
+   "nome": "23130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q119",
+   "t": 781.0,
+   "nome": "23430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q120",
+   "t": 785.4333333333333,
+   "nome": "23563.png",
+   "sinais": []
+  }
+ ]
+}

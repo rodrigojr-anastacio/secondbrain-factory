@@ -1,0 +1,8 @@
+# ETAPA 2 · dossie-es 018 Así era formar parte de la mafia siciliana (28/11/2026) · RAMO biblia-ingreso
+Voz Fish (51 blocos, ~US$ 0,2; 1 timeout de rede no meio, mp3 truncado removido do cache; « » tirados do texto de voz porque o Fish alucinava sobra no N002), 182 imagens **100% Codex (US$ 0)**, build 13:08 (253 planos, CTA HQ 4:29–4:45 a 34,1%, CTA inscrição 7:45–7:53 a 59,1%), pré-QA (120 quadros, bloqueante 0, US$ 0,29), render Runpod RTX 4090 (US$ 0,32; 13 blocos, 0 refeitos, SSIM mín. 0,994), QA, thumbs A/B/C, pacote e `entrega/` (sem Drive).
+- **Ficha de ingreso** (componente `Ficha` em `src/Video.jsx`, texto no código): 1 campo por expediente, carimbo ACEPTADO (fim do EXP. 3) e BAJA (fim do EXP. 8) + SFX de carimbo; título do cartão "DOSSIER · MAFIA SICILIANA · Nº 018". Rótulo de lugar suprimido quando o cartão "LUGAR Y FECHA" mostra o mesmo texto (HUD duplicado apontado no pré-QA).
+- **Promessa paga:** 0:23,2 (frase-âncora "Este es el expediente de lo que era formar parte de la mafia siciliana, de la entrada a la salida"; rosa e regras antes, 0:03–0:20). EXP. 1–3 em 0:34–4:47; regras EXP. 4 em 4:47; saída EXP. 8 em 10:21.
+- **QA voz:** média 97,4%; < 93% só em nomes italianos (Santapaola, Saitta, Pippo, Arlacchi) e N048 "Calderone la tocó" (Whisper ouviu "Calderón el atocó"; cache determinístico, não regerado).
+- **QA render:** 1080p30 H.264+AAC, -15,3 LUFS, pico -3,7 dBFS, 0 telas pretas; cortes no 1º min por detector de cena: 17 (storyboard tem 23 planos; panos sobre imagens parecidas).
+- Capítulos no `youtube.txt` conferidos na `legendas.srt`. Pares A/B/C registrados em `youtube.embalagem_variantes`.
+- Pendências: ouvir nomes (Santapaola, Saitta, N048); a pré-QA marcou texto/moldura em CTA da HQ (bloco herdado, não nosso).
