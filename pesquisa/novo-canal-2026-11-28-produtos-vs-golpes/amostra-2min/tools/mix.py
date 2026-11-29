@@ -28,7 +28,7 @@ def stamp():
     noise = lp(rng.standard_normal(n + 8), 8)[:n] * env(n, 0.001, 0.025)
     return (thump * 0.95 + noise * 1.3)
 SFX = dict(pop=pop(), whoosh=whoosh(), ding=ding(), stamp=stamp())
-GAIN = dict(pop=0.55, whoosh=0.45, ding=0.5, stamp=0.8)
+GAIN = dict(pop=0.55, whoosh=0.45, ding=0.5, stamp=0.45)
 
 sb = json.load(open(f"{AQ}/storyboard.json"))
 blocos = json.load(open(f"{AQ}/blocos.json"))
