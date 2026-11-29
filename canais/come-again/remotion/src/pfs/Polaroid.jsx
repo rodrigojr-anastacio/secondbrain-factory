@@ -12,7 +12,7 @@ import { T } from './tempos.mjs';
 export const Polaroid = ({ p }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const fotos = p.fotos || [{ img: p.img, legenda: p.legenda, rot: p.rot, cred: p.cred }];
+  const fotos = p.fotos || [{ img: p.img || p.clip, legenda: p.legenda, rot: p.rot, cred: p.cred }];
   const dupla = fotos.length > 1;
   const PW = dupla ? 760 : 980, IMGH = dupla ? 640 : 760, PAD = dupla ? 34 : 40;
   return (

@@ -45,7 +45,7 @@ export const ObjetoAnimado = ({ o, f }) => {
   const esc = o.escala ?? 1;
   const usaImg = o.img && temArquivo(caminho(o.img));
   const svg = o.svg || (/O02|clacker/i.test(o.img || '') ? 'clackers' : 'dardo');
-  const OH = 700 * esc, OW = OH * (usaImg ? 0.36 : svg === 'clackers' ? 0.57 : 0.3);
+  const OH = 700 * esc, OW = OH * (usaImg ? (o.aspecto || 0.36) : svg === 'clackers' ? 0.57 : 0.3);
   const x = (o.x ?? 0.5) * W, y = (o.y ?? 0.8) * H;
   let tx = 0, ty = 0, rot = 0, sc = 1, origem = 'center center', vis = lf >= 0 || o.anim !== 'cair-cravar';
   if (o.anim === 'cair-cravar') {

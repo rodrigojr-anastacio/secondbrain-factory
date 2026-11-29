@@ -17,7 +17,7 @@ export function normalizar(p0) {
         const svg = /O02|clacker/i.test(arq) ? 'clackers' : 'dardo';
         const anim = p.anim || 'pulsar';
         const pos = { 'cair-cravar': [0.5, 0.82], balancar: [0.5, 0.1], girar: [0.5, 0.55], pulsar: [0.5, 0.55] }[anim] || [0.5, 0.55];
-        p.objeto = { img: arq || null, svg, anim, x: p.x ?? pos[0], y: p.y ?? pos[1], escala: p.escala ?? (anim === 'balancar' ? 1.1 : 0.9), t: p.t_obj ?? 0 };
+        p.objeto = { img: arq || null, svg, anim, x: p.x ?? pos[0], y: p.y ?? pos[1], escala: p.escala ?? (anim === 'balancar' ? 1.1 : 0.9), t: p.t_obj ?? 0, aspecto: p.aspecto };
       }
       break;
     }

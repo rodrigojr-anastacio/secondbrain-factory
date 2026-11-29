@@ -119,8 +119,15 @@ def sp(img, peso=1.0, rots=None):
     return P("StillParallax", peso, rots, img=img, rotulo_ia="ILLUSTRATION")
 
 
+_ASP = json.loads((Path(__file__).resolve().parent / "midia" / "aspectos.json").read_text()) if (Path(__file__).resolve().parent / "midia" / "aspectos.json").exists() else {}
+
+
 def obj(objeto, fundo, anim="pulsar", peso=1.0, rots=None):
-    return P("ObjetoAnimado", peso, rots, objeto=objeto, fundo=fundo, anim=anim)
+    extra = {}
+    a = _ASP.get(objeto)
+    if a and anim != "cair-cravar":          # objeto largo: caixa com a proporção real e tamanho que caiba (ObjetoAnimado assumia 0,36)
+        extra = dict(aspecto=a, escala=round(min(0.95, 1250 / (700 * a)), 3))
+    return P("ObjetoAnimado", peso, rots, objeto=objeto, fundo=fundo, anim=anim, **extra)
 
 
 def doc(img, carimbo, peso=1.2, rots=None, cred=None, palavra=None):
@@ -163,12 +170,12 @@ def cartao(n, nome, anos, selo, fundo, img=None):
 # ───────────── planos por bloco ─────────────
 PL = {
  "H1": [obj(ARMA, ESTAC, "girar", 0.8, [R("ENERGY BILL?", 0.66, 0.26)]), tv("rv_atv_c.mp4", 0.9, [R("“NOT A TOY”", 0.34, 0.24, "vermelho")]),
-        obj(ARMA_L, "#15121C", "pulsar", 0.6), P("TituloVideo", 1.2, [], texto="THE MOST DANGEROUS 80s TOYS EVER SOLD", fita=True),
-        P("CheckX", 0.7, [R("8 RULES", 0.62, 0.22, "ciano")], itens=[["ORANGE TIP", True], ["CHOKING LABEL", True], ["LID HINGE", True]]),
+        obj(ARMA_L, "papel", "pulsar", 0.6), P("TituloVideo", 1.2, [], texto="THE MOST DANGEROUS 80s TOYS EVER SOLD", fita=True),
+        P("CheckX", 0.7, [R("8 RULES", 0.5, 0.86, "ciano")], itens=[["ORANGE TIP", True], ["CHOKING LABEL", True], ["LID HINGE", True]]),
         pol(CAIXA_TUDO, "BUT FIRST…", 0.6, rot=-5)],
  # 1 · arma
  "G1": [tv("rv_toystore_80s.mp4", 0.8, legenda="TOY SHOP, 1970s"), cartao(1, "REALISTIC TOY GUNS", "1980s–1989", "LOOKS REAL", CORREDOR, img=ARMA), kb(QUARTO, 0.8, [R("YOU HAD ONE", 0.64, 0.26)]),
-        obj(ARMA, "memphis", "girar", 0.9, [R("REAL-GUN SIZE", 0.64, 0.72, "magenta")]), kb(ESTAC, 0.9, [R("REAL OR TOY?", 0.35, 0.24, "vermelho")]),
+        obj(ARMA, "papel", "girar", 0.9, [R("REAL-GUN SIZE", 0.64, 0.72, "magenta")]), kb(ESTAC, 0.9, [R("REAL OR TOY?", 0.35, 0.24, "vermelho")]),
         sp(F_ARMA, 1.0)],
  "G2": [P("Numero", 1.0, [], de=0, ate=1, rotulo="SECOND", sub="TO DECIDE"), kb(VIATURA, 1.0, [R("REAL?", 0.66, 0.3, "vermelho")]),
         tv("rv_backyard_80s.mp4", 0.9, legenda="1974")],
@@ -201,15 +208,15 @@ PL = {
          num(424000, "LOOSE PIECES", "SAME RECALL", 0.9)],
  "V4": [cx([["POISONING REPORTS", False]], 1.0, [R("NONE", 0.66, 0.3, "verde")]), obj(LEAO, QUARTO, "pulsar", 1.0, [R("DON'T CHEW", 0.64, 0.72, "magenta")]),
         cx([["MADE IN JAPAN", True], ["MADE IN TAIWAN", False]], 1.0), tv("rv_cpsc_leadtest.mp4", 1.0), kb(QUARTO, 0.8, [R("STOP PLAYING", 0.62, 0.26, "vermelho")])],
- "V5": [doc("doc_fr_1977-09-01_lead.png", "BANNED · 1977", 1.2), P("Numero", 1.0, [], de=0.5, ate=0.06, rotulo="% LEAD ALLOWED", sub="0.5% → 0.06% · EARLY 1978", sufixo="%")],
+ "V5": [doc("doc_fr_1977-09-01_lead.png", "BANNED · 1977", 1.2), P("Numero", 1.0, [], de=0.5, ate=0.06, rotulo="LEAD ALLOWED", sub="0.5% → 0.06% · EARLY 1978", sufixo="%", decimais=2)],
  "V5a": [lt([["1978", "LIMIT"], ["JUL 1985", "ON SALE"], ["NOV 1986", "RECALL"]], 1.1), kb(CORREDOR, 1.0, [R("16 MONTHS", 0.64, 0.26, "vermelho")]),
          tv("rv_toystore_80s.mp4", 0.9, legenda="FDA, 1970s")],
- "V5b": [obj(CAVALO, "papel", "girar", 1.0, [R("CONNECTICUT TEST", 0.6, 0.22, "ciano")]), num(6.8, "% LEAD IN PAINT", "WOODEN TOY HORSE · 1986", sufixo="%"),
+ "V5b": [obj(CAVALO, "papel", "girar", 1.0, [R("CONNECTICUT TEST", 0.6, 0.22, "ciano")]), P("Numero", 1.0, [], de=0, ate=6.8, rotulo="LEAD IN PAINT", sub="WOODEN TOY HORSE · 1986", sufixo="%", decimais=1),
          P("Numero", 1.0, [], de=0, ate=113, rotulo="× THE LIMIT", sub="6.8 ÷ 0.06", sufixo="×")],
  "V6": [kb(TELEFONE, 1.0, [R("1-800 SWAP", 0.62, 0.26)]), tv("rv_cpsc_lab_b.mp4", 0.8), obj(LEAO, "memphis-magenta", "girar", 1.0, [R("PAINT TEST: FAIL", 0.62, 0.74, "vermelho")])],
  "P2": [sp(F_LEOES, 0.9), kb(PRONTO, 1.0, [R("TENS OF THOUSANDS", 0.62, 0.26, "vermelho")])],
  # 3 · cama elástica
- "T1": [cartao(3, "BACKYARD TRAMPOLINES", "1970s–1999", "UP IS EASY", QUINTAL_T, img=TRAMP), kb(GINASIO, 0.9, [R("GYM CLASS", 0.62, 0.26)]),
+ "T1": [cartao(3, "BACKYARD TRAMPOLINES", "1970s–1999", "JUMP!", QUINTAL_T, img=TRAMP), kb(GINASIO, 0.9, [R("GYM CLASS", 0.62, 0.26)]),
         kb(CORREDOR, 0.8, [R("CHEAPER MODELS", 0.62, 0.26, "magenta")]), sp(F_TRAMP, 1.0), kb(QUINTAL_T, 0.9)],
  "T2": [tv("filme_criancas-parquinho_1979.mp4", 0.9, legenda="1979"), obj(TRAMP, "memphis", "pulsar", 1.0, [R("STEEL SPRINGS", 0.64, 0.72)]), cx([["NET", False], ["PADDING", False]], 1.0),
         bp("arco", ["MORE THAN ONE KID", "LAUNCH"], 1.0)],
@@ -231,10 +238,10 @@ PL = {
  "K4": [lt([["APR 1982", "RULE STARTED"], ["MAR 1983", "PROPOSED"], ["AUG 1983", "DROPPED"]], 1.2), kb(MESA5, 1.0, [R("3 – 2", 0.64, 0.26, "vermelho")]),
         tv("rv_courthouse_b.mp4", 0.8), cx([["MANDATORY RULE", False], ["VOLUNTARY STANDARD", True]], 1.0)],
  "K4a": [P("Numero", 1.0, [], de=0, ate=3, rotulo="TO 2", sub="AUGUST 1983 VOTE"), kb(MESA5, 0.9, [R("ONE VOTE", 0.62, 0.26, "magenta")])],
- "K4b": [kb(MESA5, 0.8, [R("ASTM + TOY MAKERS", 0.6, 0.26, "ciano")]), num(98, "% ALREADY COMPLIANT", "INDUSTRY CLAIM, 1983", sufixo="%"), tv("rv_cpsc_lab_b.mp4", 0.8)],
+ "K4b": [kb(MESA5, 0.8, [R("ASTM + TOY MAKERS", 0.6, 0.26, "ciano")]), num(98, "ALREADY COMPLIANT", "INDUSTRY CLAIM, 1983", sufixo="%"), tv("rv_cpsc_lab_b.mp4", 0.8)],
  "K5": [obj(DOBRA, "papel", "girar", 1.0, [R("LID SUPPORT", 0.64, 0.26, "verde")]), bp("arco", ["LIFT PARTWAY", "DROP ≤ ½ INCH"], 1.0),
         kb(BAU_VELHO, 0.9, [R("OLD CHEST?", 0.62, 0.26)]), cx([["REMOVE THE LID", True], ["ASK FOR A SUPPORT", True]], 1.0)],
- "K6": [tv("rv_capitol_b.mp4", 0.8, legenda="2009 LAW"), lt([["1983", "VOLUNTARY"], ["2009", "FEDERAL LAW"]], 1.1, [R("26 YEARS", 0.7, 0.22, "vermelho")]), dat(["CPSIA §106.", "16 CFR 1250."], "#15121C", 0.9),
+ "K6": [tv("rv_capitol_b.mp4", 0.8), lt([["1983", "VOLUNTARY"], ["2009", "FEDERAL LAW"]], 1.1, [R("26 YEARS", 0.7, 0.22, "vermelho")]), dat(["CPSIA §106.", "16 CFR 1250."], "#15121C", 0.9),
         kb(BAU_VELHO, 0.9, [R("2014: STILL WARNING", 0.6, 0.26, "vermelho")])],
  "K6b": [num(34, "DEATHS SINCE 1996", "ALL STORAGE CHESTS · CPSC 2014"), cx([["TOY CHESTS", True], ["CEDAR CHESTS", True], ["HOPE CHESTS", True]], 1.0)],
  "K7": [tv("rv_cpsc_ports.mp4", 0.8), obj(DOBRA, "memphis", "pulsar", 1.0, [R("< TOYS INSIDE", 0.62, 0.74)]), P("Numero", 1.0, [], de=0, ate=26, rotulo="YEARS", sub="FAR TOO LATE")],
@@ -265,7 +272,7 @@ PL = {
  "B2b": [bp("teste", ["1¼ IN WIDE", "1–2¼ IN DEEP"], 1.1), kb(JORNAL_MED, 0.9, [R("PEDIATRICIANS", 0.62, 0.26, "ciano")]), tv("rv_cpsc_lab.mp4", 0.8)],
  "B3": [tv("rv_smallparts.mp4", 0.8, moldura="Polaroid", legenda="THE TEST"), cx([["BALLOONS", False]], 1.0, titulo="COVERED BY THE TEST?"), obj(BALAO, "#15121C", "balancar", 1.0, [R("LEFT OUT", 0.64, 0.26, "vermelho")]),
         cx([["UNDER 3", True], ["OVER 3", False]], 1.0)],
- "B4": [tv("b2_cpsc_enfermeira_pronto-socorro_1974.mp4", 0.8), dat(["1980–1989."], "#15121C", 0.8), num(146, "CHILDREN", "CHOKING ON TOYS · CPSC 1990"), grade(10, 7, 1.1, [R("~70%: BALLOONS · BALLS · MARBLES", 0.58, 0.2, "vermelho")]),
+ "B4": [tv("b2_cpsc_enfermeira_pronto-socorro_1974.mp4", 0.8), dat(["1980–1989."], "#15121C", 0.8), num(146, "CHILDREN", "CHOKING ON TOYS · CPSC 1990"), grade(10, 7, 1.1, [R("~70%: BALLOONS · BALLS · MARBLES", 0.5, 0.9, "vermelho")]),
         kb(SACOLA, 0.9)],
  "B5": [tv("rv_cpsc_lab.mp4", 0.7), grade(2, 1, 1.0, [R("UNDER 3 | OVER 3", 0.6, 0.2, "magenta")]), obj(BALAO, FESTA, "balancar", 1.0), dat(["HALF OF THEM:", "TOO OLD FOR THE RULE."], "#15121C", 1.0)],
  "B5b": [num(1, "CHOKING RISK", "BALLOONS · CPSC 1990", prefixo="#"), lt([["1990", "RULES STARTED"], ["1992", "WITHDRAWN"]], 1.1), kb(ESTUDO, 0.8)],
@@ -286,9 +293,9 @@ PL = {
  "A5": [dat(["DECEMBER 1987.", "U.S. v. THE 5 BIGGEST MAKERS"], "#15121C", 1.1), tv("rv_courthouse.mp4", 0.8, [R("“IMMINENT HAZARD”", 0.6, 0.26, "vermelho")])],
  "A6": [kb(TRIBUNAL, 0.9, [R("APRIL 1988", 0.62, 0.26)]), cx([["NEW THREE-WHEELERS", False]], 1.0), cx([["70–90 CC: 12+", True], ["90+ CC: 16+", True]], 1.0),
         dat(["AN ATV IS", "NOT A TOY"], "#FFD23F", 1.1), tv("rv_atv_b.mp4", 0.8)],
- "A6b": [tv("rv_atv_c.mp4", 0.8, legenda="2018"), cx([["FREE TRAINING", True]], 0.9), P("Numero", 0.9, [], de=0, ate=8.5, rotulo="MILLION $", sub="SAFETY CAMPAIGN", prefixo="$"), kb(LOJA_A, 0.9, [R("UNDERCOVER, 1989", 0.62, 0.26)]),
-        num(56, "% WRONG AGE ADVICE", "DEALERS · CPSC 1989", sufixo="%")],
- "A7": [doc("doc_fr_1998-09-09_atv.png", "63 FR 48199", 1.2), P("Numero", 1.0, [], de=80, ate=20, rotulo="% OF ATV DEATHS", sub="THREE-WHEELERS · 1985 → 1996", sufixo="%")],
+ "A6b": [tv("rv_atv_c.mp4", 0.8, legenda="2018"), cx([["FREE TRAINING", True]], 0.9), P("Numero", 0.9, [], de=0, ate=8.5, rotulo="MILLION A YEAR", sub="SAFETY CAMPAIGN", prefixo="$", decimais=1), kb(LOJA_A, 0.9, [R("UNDERCOVER, 1989", 0.62, 0.26)]),
+        num(56, "WRONG AGE ADVICE", "DEALERS · CPSC 1989", sufixo="%")],
+ "A7": [doc("doc_fr_1998-09-09_atv.png", "63 FR 48199", 1.2), P("Numero", 1.0, [], de=80, ate=20, rotulo="OF ATV DEATHS", sub="THREE-WHEELERS · 1985 → 1996", sufixo="%")],
  "A7b": [lt([["1988", "STOP SALE"], ["1998", "PROMISE"], ["2008", "LAW"]], 1.1), doc("doc_cfr_1420.png", "16 CFR 1420.4", 1.1, cred="Source: Code of Federal Regulations (public domain)"),
          tv("rv_capitol.mp4", 0.8), sp(F_TRIC, 0.9, [R("LOST THE ARGUMENT", 0.62, 0.74, "magenta")])],
  "P7": [kb(TRILHA, 0.8, [R("GONE", 0.64, 0.26)]), obj(CLACK, PATIO, "balancar", 1.0, [R("FIXED.", 0.64, 0.26, "verde")])],
@@ -309,7 +316,7 @@ PL = {
  "C6": [doc("doc_fr_1994-02-25_clackers.png", "RULE REWRITTEN · 1994", 1.2), obj(CLACK_S, "memphis", "balancar", 1.0, [R("RIGID ARMS", 0.64, 0.26, "verde")]),
         cx([["RIGID ARMS ON A PIVOT", True], ["BALLS ON A CORD", False]], 1.0), tv("b2_kerbangers_bolas_1977.mp4", 0.6), obj(CLACK_S, "memphis-roxo", "girar", 0.9, [R("NO SHRAPNEL", 0.62, 0.74, "verde")])],
  # fecho
- "F1": [tv("b2_kerbangers_bolas_1977.mp4", 0.5), kb(CAIXA_TUDO, 1.0, [R("8 TOYS · 8 RULES", 0.62, 0.24)]), obj(ARMA_L, "memphis", "pulsar", 0.8, [R("ORANGE TIP", 0.64, 0.72)]),
+ "F1": [tv("b2_kerbangers_bolas_1977.mp4", 0.5), kb(CAIXA_TUDO, 1.0, [R("8 TOYS · 8 RULES", 0.62, 0.24)]), obj(ARMA_L, "papel", "pulsar", 0.8, [R("ORANGE TIP", 0.64, 0.72)]),
         obj(LEAO, "memphis-roxo", "girar", 0.8, [R("LEAD LIMIT", 0.64, 0.72)]), obj(TRAMP_N, "memphis", "pulsar", 0.8, [R("PADDING", 0.64, 0.72, "verde")])],
  "F1a": [obj(DOBRA, "papel", "pulsar", 0.7, [R("HINGE", 0.64, 0.72)]), obj(DARDO, "memphis-magenta", "cair-cravar", 0.7, [R("BAN", 0.64, 0.3, "vermelho")]),
          obj(BALAO, "memphis", "balancar", 0.7, [R("WARNING", 0.64, 0.3)]), dat(["AN ATV IS NOT A TOY"], "#FFD23F", 0.7), bp("teste", ["5 LB"], 0.7)],

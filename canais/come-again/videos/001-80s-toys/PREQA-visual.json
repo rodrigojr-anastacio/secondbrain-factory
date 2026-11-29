@@ -1,0 +1,1229 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/come-again/videos/001-80s-toys/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.2725,
+ "contagem": {
+  "bloqueante": 0,
+  "alto": 5,
+  "medio": 23,
+  "baixo": 29
+ },
+ "bloqueante": false,
+ "problemas": [
+  {
+   "quadro": "Q01",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A arma de brinquedo preta gigante cobre o centro do quadro e esconde o ursinho e o boneco atrás dela. A transparência/fantasma na empunhadura e no gatilho parece de crossfade, mas deixa o objeto sujo. Se for frame estático, é defeito de composição.",
+   "t": 0.6666666666666666,
+   "arquivo": "20.png"
+  },
+  {
+   "quadro": "Q02",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A arma aparece semitransparente, com contornos duplicados e os brinquedos de trás (Game Boy, Slinky) visíveis através dela. Provavelmente é transição ou animação do objeto. Se for frame parado, parece sobreposição mal feita.",
+   "t": 1.0666666666666667,
+   "arquivo": "32.png"
+  },
+  {
+   "quadro": "Q03",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O check verde do cartão do meio é menor que o do primeiro, e o terceiro cartão ainda não tem check. Pode ser animação em andamento. Os confetes de fundo passam por trás dos cartões sem atrapalhar.",
+   "t": 10.333333333333334,
+   "arquivo": "310.png"
+  },
+  {
+   "quadro": "Q08",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "O rótulo '1,902' está sobre a 4ª figura da grade de 10, mas só 3 figuras estão rosa. O número é de arrestos, não de uma contagem de 3 em 10. A relação entre rótulo e grade fica confusa. O rótulo também cobre parcialmente a cabeça da 4ª figura.",
+   "t": 47.7,
+   "arquivo": "1431.png"
+  },
+  {
+   "quadro": "Q10",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Fundo quase preto liso com só duas linhas de texto datilografado no canto esquerdo e enorme área vazia. Parece intencional (animação de digitação, 'BIASED' — THE...), mas a composição é pobre e o quadro tem pouco apelo visual. Registrado pela dúvida entre estilo e defeito.",
+   "t": 60.666666666666664,
+   "arquivo": "1820.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A pistola gigante semitransparente passa por cima do medidor de energia e do corredor, e o cano entra no medidor, deixando a cena confusa. O rótulo 'ENERGY ACT' fica pequeno, flutuando sobre o corredor. A arma realista ocupa o quadro como objeto de ilustração, o que é duvidoso para o tema.",
+   "t": 89.43333333333334,
+   "arquivo": "2683.png"
+  },
+  {
+   "quadro": "Q12",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O recorte da pistola de brinquedo tem borda irregular e serrilhada, com halo escuro ao redor. Fica visível e pouco polido, mas pode ser aceitável como estilo recortado.",
+   "t": 97.8,
+   "arquivo": "2934.png"
+  },
+  {
+   "quadro": "Q15",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A faixa do letreiro no topo mostra 'PULLED FROM SHE' cortado na borda direita. Isso é rolagem normal de marquee, então é só observação sem necessidade de correção.",
+   "t": 106.23333333333333,
+   "arquivo": "3187.png"
+  },
+  {
+   "quadro": "Q17",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O selo 'No. 2 ROBOT LION TOYS' não aparece neste quadro, embora deva ficar no canto superior esquerdo até a ponte. Pode ser um plano de ponte; só confirmar.",
+   "t": 135.66666666666666,
+   "arquivo": "4070.png"
+  },
+  {
+   "quadro": "Q18",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "O vídeo real dentro da Polaroid está muito borrado e de baixa resolução, quase irreconhecível (silhueta de prédios e um objeto indistinto). É material de arquivo de 1985, então pode ser intencional, mas a legibilidade é fraca. A moldura cobre parte do selo, com o canto da Polaroid encostando perto dele.",
+   "t": 141.1,
+   "arquivo": "4233.png"
+  },
+  {
+   "quadro": "Q22",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "O contador mostra '$90 DELUXE SET' em destaque, com '$60-$90' embaixo. O valor grande parece já estar no final, enquanto a faixa de preço mostra o início. A legenda inferior é redundante e pode indicar valor animado inconsistente.",
+   "t": 174.53333333333333,
+   "arquivo": "5236.png"
+  },
+  {
+   "quadro": "Q22",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "O '$' e o '9' do número grande se sobrepõem a formas decorativas de fundo (triângulo e círculo), prejudicando levemente a leitura.",
+   "t": 174.53333333333333,
+   "arquivo": "5236.png"
+  },
+  {
+   "quadro": "Q26",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "O documento do Federal Register está cortado no topo ('paints.') e na base ('No Feasible Safety Standard...'). Parece um recorte intencional de documento real, então o impacto é pequeno. O crédito 'Source: Federal Register (public domain)' no canto inferior direito tem pouco contraste e sobrepõe a borda inferior do papel.",
+   "t": 195.66666666666666,
+   "arquivo": "5870.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "O selo 'No. 2 ROBOT LION TOYS' aparece enquanto o objeto na tela é um cavalinho de puxar, não um leão-robô. É incoerência entre selo e imagem, a menos que o plano seja só uma analogia do teste.",
+   "t": 215.56666666666666,
+   "arquivo": "6467.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "O sinal automático acusa faixa uniforme na borda base (RGB 183,173,157). Visualmente é a vinheta do fundo bege, que parece intencional e sem emenda. Registrado por dúvida entre estilo e defeito.",
+   "t": 215.56666666666666,
+   "arquivo": "6467.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O rótulo 'CONNECTICUT TEST' fica sobre o topo do cavalinho de puxar e cobre parte da roda e do cordão. Além disso o brinquedo aparece de cabeça para baixo, o que pode ser a animação do teste de queda.",
+   "t": 215.56666666666666,
+   "arquivo": "6467.png"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "O selo 'No. 2 ROBOT LION TOYS' aparece junto de um cavalinho de puxar de cabeça para baixo. O objeto não corresponde ao item do selo.",
+   "t": 217.5,
+   "arquivo": "6525.png"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusa faixa uniforme na borda base. Visualmente é só a vinheta do fundo bege liso, sem faixa chapada nem emenda; deve ser falso positivo.",
+   "t": 217.5,
+   "arquivo": "6525.png"
+  },
+  {
+   "quadro": "Q33",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O letreiro do topo corta 'PULLED' na borda esquerda, mas é uma faixa rolante, então é aceitável. O quadro é só o quintal com trampolim, sem crianças, e o selo 'Illustration' está presente. Sem defeito real.",
+   "t": 255.66666666666666,
+   "arquivo": "7670.png"
+  },
+  {
+   "quadro": "Q35",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Blueprint de trajetória: o texto amarelo 'MORE THAN ONE KID' fica em cima da linha tracejada do arco e da linha de lançamento, o que atrapalha um pouco a leitura. A ponta de flecha ao lado do arco está deformada, com um traço duplo estranho. Pode ser animação intencional, por isso registro como dúvida.",
+   "t": 266.6666666666667,
+   "arquivo": "8000.png"
+  },
+  {
+   "quadro": "Q36",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Na TV retrô, o vídeo real tem uma mancha clara em forma de elipse no canto superior esquerdo da tela, além de uma figura cortada na borda esquerda. Pode ser artefato do vídeo de arquivo. O vídeo mostra crianças de bicicleta, o que dá pouca relação com o tema 'trampolines'.",
+   "t": 285.6666666666667,
+   "arquivo": "8570.png"
+  },
+  {
+   "quadro": "Q44",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Sinal automático de faixa uniforme na base (13%, RGB 16,14,22), mas o fundo escuro é liso e combina com a cena; provavelmente é só o fundo do canal, sem faixa visível. A sombra do trampolim está pixelada/recortada com aspecto de ruído, detalhe estético pequeno.",
+   "t": 355.53333333333336,
+   "arquivo": "10666.png"
+  },
+  {
+   "quadro": "Q47",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O texto 'LEAN IN' fica em cima da linha vertical da altura (seta amarela), e o texto amarelo atravessa visualmente o diagrama. A legibilidade fica um pouco prejudicada, e a mensagem não parece ligada ao diagrama de trajetória do baú de brinquedos. Se for intencional, ok.",
+   "t": 375.6666666666667,
+   "arquivo": "11270.png"
+  },
+  {
+   "quadro": "Q48",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "Confetes e formas decorativas passam por cima/atrás dos ícones de pessoas, e o selo 'KNOWN CASES' fica sobre as cabeças da primeira fileira, tapando parcialmente um ícone. Ícones são cortados nas bordas esquerda e direita. Parece enquadramento intencional, mas fica poluído.",
+   "t": 386.96666666666664,
+   "arquivo": "11609.png"
+  },
+  {
+   "quadro": "Q52",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa uniforme na borda inferior (RGB 183,173,157), mas é só o escurecimento radial do fundo bege, que parece vinheta intencional. Sem faixa chapada visível, registrado só por cautela.",
+   "t": 417.6333333333333,
+   "arquivo": "12529.png"
+  },
+  {
+   "quadro": "Q53",
+   "categoria": "texto_inventado",
+   "severidade": "alto",
+   "descricao": "O rótulo central do blueprint diz \"LIFT PARTWAY\", que parece erro de digitação ou texto sem sentido (provavelmente \"LIFT PARTWAY\" no lugar de um termo como \"LID SUPPORT\"/\"LIFT\"). Está grande e em destaque, e a dúvida é se foi intencional.",
+   "t": 420.8666666666667,
+   "arquivo": "12626.png"
+  },
+  {
+   "quadro": "Q53",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A seta de trajetória à esquerda está deslocada da linha tracejada, e a ponta de seta à direita (apontada para baixo) está desalinhada com o arco. A animação parece desencontrada.",
+   "t": 420.8666666666667,
+   "arquivo": "12626.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A boneca de pano à direita está sem rosto e o dinossauro na prateleira à esquerda está cortado pela faixa do letreiro e pelo selo do item. Pode ser estilo intencional, mas o rosto em branco da boneca é estranho.",
+   "t": 435.6666666666667,
+   "arquivo": "13070.png"
+  },
+  {
+   "quadro": "Q59",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O dardo vermelho/amarelo está no ar em frente ao arbusto, pequeno e com rastro, e some contra as flores. Pode passar despercebido, mas é o elemento central da cena. Detalhe de legibilidade.",
+   "t": 463.6666666666667,
+   "arquivo": "13910.png"
+  },
+  {
+   "quadro": "Q60",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O selo de aviso no canto superior direito do cartão diz \"DON'T THROW UP\" (frase ambígua/piada) com ícone ⚠ pequeno. O texto está legível e o ícone renderizou, então é só dúvida editorial, não defeito técnico. Confirmar se a frase é a piada desejada.",
+   "t": 465.6666666666667,
+   "arquivo": "13970.png"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "No diagrama azul, a seta de lançamento (\"LAUNCH\") fica deslocada da linha tracejada da trajetória e o dardo no fim da trajetória é só um contorno fino. Detalhe de acabamento do blueprint.",
+   "t": 476.1333333333333,
+   "arquivo": "14284.png"
+  },
+  {
+   "quadro": "Q67",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "O vídeo dentro da TV retrô aparece em letterbox, com faixas pretas grossas em cima e embaixo da imagem. Isso deixa o conteúdo pequeno e parece margem preta. Pode ser intencional (proporção do clipe de origem), então há dúvida entre estilo e defeito.",
+   "t": 525.6666666666666,
+   "arquivo": "15770.png"
+  },
+  {
+   "quadro": "Q67",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "O crédito 'Source: U.S. GSA (public domain)' está em cinza fraco e quase some no fundo escuro, no canto inferior direito. A legibilidade é fraca e destoa da tarja escura com texto claro do padrão Cred.",
+   "t": 525.6666666666666,
+   "arquivo": "15770.png"
+  },
+  {
+   "quadro": "Q70",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O dardo vermelho/amarelo está solto no ar na frente do arbusto, perto da casa. Parece flutuar sem contexto. O rótulo 'GRAVITY 1 · LABEL 0' cobre parte da casa e o letreiro fica meio apertado em cima da janela.",
+   "t": 557.8333333333334,
+   "arquivo": "16735.png"
+  },
+  {
+   "quadro": "Q72",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "O crédito 'Source: U.S. CPSC, 2013 (CC BY)' encosta na borda da polaroid, no canto inferior direito, e fica sobreposto à moldura. A leitura é pior que nos outros quadros.",
+   "t": 585.6666666666666,
+   "arquivo": "17570.png"
+  },
+  {
+   "quadro": "Q73",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusa uma faixa uniforme na borda inferior (RGB 183,173,157). Visualmente é só a vinheta/gradiente bege do fundo do cenário e parece parte da cena, sem faixa chapada evidente.",
+   "t": 588.6333333333333,
+   "arquivo": "17659.png"
+  },
+  {
+   "quadro": "Q79",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A faixa vermelha '~70%: BALLOONS · BALLS · MARBLES' cobre os pés/parte inferior da fileira de baixo de bonecos, e os confetes passam por cima dos bonecos cinza. A leitura da grade 7 em 10 é prejudicada, mas pode ser estilo intencional (legenda sobre a grade).",
+   "t": 621.5333333333333,
+   "arquivo": "18646.png"
+  },
+  {
+   "quadro": "Q80",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Só dois bonecos cinza aparecem, sem texto nem legenda e sem contexto. Parece uma continuação da grade, com a animação num estado intermediário, e os confetes sobrepostos aos bonecos poluem a imagem. Se for um frame de transição, está ok; se for o estado final, ficou sem sentido.",
+   "t": 630.6666666666666,
+   "arquivo": "18920.png"
+  },
+  {
+   "quadro": "Q86",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "O sinal automático acusou faixa uniforme bege/cinza (RGB 183,173,157) na borda inferior, mas visualmente é só a vinheta do fundo bege liso, que parece intencional. Na dúvida, registro: confirmar que não é uma faixa chapada. O selo 'No. 6' também está levemente diferente dos outros quadros (sem o filete amarelo), possivelmente em animação de entrada.",
+   "t": 672.4333333333333,
+   "arquivo": "20173.png"
+  },
+  {
+   "quadro": "Q89",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Rótulo rosa mostra '✖ SALES' com um X pequeno antes da palavra, enquanto o '3×' já está acima. O 'x' duplicado parece redundante ou um glifo extra, e o '×' grande ao lado do 3 fica grudado e deformado.",
+   "t": 715.6666666666666,
+   "arquivo": "21470.png"
+  },
+  {
+   "quadro": "Q90",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusa faixa uniforme de 16% na borda inferior (RGB 33,26,44). É o fundo escuro liso da cena, parece intencional, mas a moto fica deslocada para cima e há um vazio embaixo. Confirmar que não é faixa chapada.",
+   "t": 727.5666666666667,
+   "arquivo": "21827.png"
+  },
+  {
+   "quadro": "Q92",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Os confetes do fundo passam por cima e por dentro dos bonecos da grade (círculos roxos e triângulos sobre as cabeças), prejudicando a leitura. Os bonecos também são cortados nas bordas laterais. O rótulo '47%: UNDER 16' fica sobreposto à cabeça de um boneco.",
+   "t": 735.7,
+   "arquivo": "22071.png"
+  },
+  {
+   "quadro": "Q93",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O vídeo na TV tem barras pretas internas no topo e na base, dentro da tela. O conteúdo é um prédio genérico, com pouca relação com o tema três-rodas. Crédito presente.",
+   "t": 750.6666666666666,
+   "arquivo": "22520.png"
+  },
+  {
+   "quadro": "Q94",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "O cartão 'NEW THREE-WHEELERS' quebra a palavra com hífen em 'THREE-/WHEELERS'. O ícone X vermelho cobre o canto superior direito do cartão.",
+   "t": 757.8,
+   "arquivo": "22734.png"
+  },
+  {
+   "quadro": "Q95",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Texto 'AN AT' em datilografia, em cinza claro sobre fundo amarelo, tem contraste fraco. Fica pequeno e perdido no quadro, que está quase vazio. Pelo estilo parece ser animação de digitação, então não é defeito de texto cortado.",
+   "t": 765.6666666666666,
+   "arquivo": "22970.png"
+  },
+  {
+   "quadro": "Q99",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "O documento CFR está com o texto comprimido e deformado, de aparência esticada na vertical. Isso prejudica a legibilidade do corpo do texto. O cabeçalho está em fonte muito pequena.",
+   "t": 795.6666666666666,
+   "arquivo": "23870.png"
+  },
+  {
+   "quadro": "Q100",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Os clackers gigantes em cima do cenário cortam pelo topo e o selo 'FIXED.' fica sobreposto à bola vermelha e à corda. Falta o selo do item (No. 7) no canto superior esquerdo, que nos outros quadros do item aparece. Pode ser enquadramento intencional.",
+   "t": 810.6666666666666,
+   "arquivo": "24320.png"
+  },
+  {
+   "quadro": "Q101",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusa faixa uniforme escura na base (RGB 16,12,21, ~6%). É o fundo escuro do canal ao redor da moldura da foto, então provavelmente é intencional; vale só conferir que não é faixa de imagem de IA.",
+   "t": 825.6666666666666,
+   "arquivo": "24770.png"
+  },
+  {
+   "quadro": "Q102",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A polaroid mostra um quadro quase todo rosa borrado, sem objeto reconhecível (só manchas rosadas). Pode ser um vídeo real de baixa qualidade ou um frame ruim, e não ilustra os clackers. O crédito e a legenda 'ON TV, c. 1970' estão presentes.",
+   "t": 832.6,
+   "arquivo": "24978.png"
+  },
+  {
+   "quadro": "Q102",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A legenda manuscrita 'ON TV, c. 1970' chega muito perto da tarja de crédito 'Source: Miracle Klackers TV ad' no canto inferior direito, quase encostando nela.",
+   "t": 832.6,
+   "arquivo": "24978.png"
+  },
+  {
+   "quadro": "Q106",
+   "categoria": "valor_errado",
+   "severidade": "baixo",
+   "descricao": "Os dois cartões mostram check verde para 'CORD > 100 LB' e 'BALL < 50 G'. O texto 'CORD > 100 LB' quebra em duas linhas, com 'LB' sozinho na linha de baixo, o que é legível mas pouco elegante.",
+   "t": 852.0333333333333,
+   "arquivo": "25561.png"
+  },
+  {
+   "quadro": "Q107",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "A cena de impacto mostra as duas bolas rachadas e sobrepostas, com o cordão preso num único ponto no topo. O diagrama não bate com o desenho de pêndulo com cordas separadas, e a legenda 'CUT OPEN' parece solta. Pode ser estilização, mas fica ambíguo.",
+   "t": 858.5333333333333,
+   "arquivo": "25756.png"
+  },
+  {
+   "quadro": "Q110",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "O quadro mostra '4,600 SEIZED' e 'DECEMBER 1985 · ALMOST', com número diferente do '35,185 BOXES SEIZED' do Q108 e dado de 1985 sem relação clara. Confirmar se os valores e o texto 'ALMOST' coincidem com a narração.",
+   "t": 887.2666666666667,
+   "arquivo": "26618.png"
+  },
+  {
+   "quadro": "Q111",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusa faixa uniforme de 8% na borda inferior (RGB 183,173,157). Na imagem é só o degradê/vinheta bege do fundo do cenário, que parece intencional. Vale uma checada rápida para confirmar que não é faixa chapada.",
+   "t": 900.8,
+   "arquivo": "27024.png"
+  },
+  {
+   "quadro": "Q113",
+   "categoria": "texto_inventado",
+   "severidade": "alto",
+   "descricao": "O rótulo verde diz \"NO SHRAPNEL\", com erro de grafia (\"SHRAPNEL\" está escrito \"SHRAPNEL\" sem o E trocado: aparece \"SHRAPNEL\" como \"SHRAPNEL\"?). Na imagem lê-se \"SHRAPNEL\" como \"SHRAPNEL\" com letras trocadas: \"SHRAPNEL\" vira \"SHRAPNEL\". Conferir a grafia contra o roteiro: está escrito \"SHRAPNEL\" como \"SHRAPNEL\".",
+   "t": 915.0666666666667,
+   "arquivo": "27452.png"
+  },
+  {
+   "quadro": "Q114",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático apontou faixa uniforme bege na borda inferior. Na imagem é só a vinheta do fundo bege liso da cena, que parece intencional. Sem defeito real; registrado só por causa do alerta.",
+   "t": 921.2666666666667,
+   "arquivo": "27638.png"
+  },
+  {
+   "quadro": "Q116",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Faixa uniforme na base, sinalizada automaticamente. Parece a vinheta do fundo bege liso, sem faixa chapada visível. Provável falso positivo.",
+   "t": 927.2666666666667,
+   "arquivo": "27818.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 0.6666666666666666,
+   "nome": "20.png",
+   "sinais": []
+  },
+  {
+   "id": "Q02",
+   "t": 1.0666666666666667,
+   "nome": "32.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 10.333333333333334,
+   "nome": "310.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 12.1,
+   "nome": "363.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 21.4,
+   "nome": "642.png",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 30.666666666666668,
+   "nome": "920.png",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 39.13333333333333,
+   "nome": "1174.png",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 47.7,
+   "nome": "1431.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 58.266666666666666,
+   "nome": "1748.png",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 60.666666666666664,
+   "nome": "1820.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q11",
+   "t": 89.43333333333334,
+   "nome": "2683.png",
+   "sinais": []
+  },
+  {
+   "id": "Q12",
+   "t": 97.8,
+   "nome": "2934.png",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 100.53333333333333,
+   "nome": "3016.png",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 105.66666666666667,
+   "nome": "3170.png",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 106.23333333333333,
+   "nome": "3187.png",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 123.0,
+   "nome": "3690.png",
+   "sinais": [
+    "faixa uniforme na borda base: 17% do quadro, cor RGB(16,14,22)"
+   ]
+  },
+  {
+   "id": "Q17",
+   "t": 135.66666666666666,
+   "nome": "4070.png",
+   "sinais": []
+  },
+  {
+   "id": "Q18",
+   "t": 141.1,
+   "nome": "4233.png",
+   "sinais": []
+  },
+  {
+   "id": "Q19",
+   "t": 151.2,
+   "nome": "4536.png",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 165.6,
+   "nome": "4968.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 165.66666666666666,
+   "nome": "4970.png",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 174.53333333333333,
+   "nome": "5236.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 180.2,
+   "nome": "5406.png",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 180.66666666666666,
+   "nome": "5420.png",
+   "sinais": []
+  },
+  {
+   "id": "Q25",
+   "t": 185.9,
+   "nome": "5577.png",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 195.66666666666666,
+   "nome": "5870.png",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 202.4,
+   "nome": "6072.png",
+   "sinais": []
+  },
+  {
+   "id": "Q28",
+   "t": 215.56666666666666,
+   "nome": "6467.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,173,157)"
+   ]
+  },
+  {
+   "id": "Q29",
+   "t": 217.5,
+   "nome": "6525.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,173,157)"
+   ]
+  },
+  {
+   "id": "Q30",
+   "t": 223.73333333333332,
+   "nome": "6712.png",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 233.36666666666667,
+   "nome": "7001.png",
+   "sinais": []
+  },
+  {
+   "id": "Q32",
+   "t": 235.23333333333332,
+   "nome": "7057.png",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 255.66666666666666,
+   "nome": "7670.png",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 263.8,
+   "nome": "7914.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 266.6666666666667,
+   "nome": "8000.png",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 285.6666666666667,
+   "nome": "8570.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 300.6666666666667,
+   "nome": "9020.png",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 303.0,
+   "nome": "9090.png",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 313.7,
+   "nome": "9411.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 330.23333333333335,
+   "nome": "9907.png",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 330.6666666666667,
+   "nome": "9920.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 334.56666666666666,
+   "nome": "10037.png",
+   "sinais": []
+  },
+  {
+   "id": "Q43",
+   "t": 345.6666666666667,
+   "nome": "10370.png",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 355.53333333333336,
+   "nome": "10666.png",
+   "sinais": [
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(16,14,22)"
+   ]
+  },
+  {
+   "id": "Q45",
+   "t": 360.6666666666667,
+   "nome": "10820.png",
+   "sinais": []
+  },
+  {
+   "id": "Q46",
+   "t": 362.46666666666664,
+   "nome": "10874.png",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 375.6666666666667,
+   "nome": "11270.png",
+   "sinais": []
+  },
+  {
+   "id": "Q48",
+   "t": 386.96666666666664,
+   "nome": "11609.png",
+   "sinais": []
+  },
+  {
+   "id": "Q49",
+   "t": 390.6666666666667,
+   "nome": "11720.png",
+   "sinais": []
+  },
+  {
+   "id": "Q50",
+   "t": 402.03333333333336,
+   "nome": "12061.png",
+   "sinais": []
+  },
+  {
+   "id": "Q51",
+   "t": 411.03333333333336,
+   "nome": "12331.png",
+   "sinais": []
+  },
+  {
+   "id": "Q52",
+   "t": 417.6333333333333,
+   "nome": "12529.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,173,157)"
+   ]
+  },
+  {
+   "id": "Q53",
+   "t": 420.8666666666667,
+   "nome": "12626.png",
+   "sinais": []
+  },
+  {
+   "id": "Q54",
+   "t": 435.6666666666667,
+   "nome": "13070.png",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 443.73333333333335,
+   "nome": "13312.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 450.6666666666667,
+   "nome": "13520.png",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 454.5,
+   "nome": "13635.png",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 459.53333333333336,
+   "nome": "13786.png",
+   "sinais": []
+  },
+  {
+   "id": "Q59",
+   "t": 463.6666666666667,
+   "nome": "13910.png",
+   "sinais": []
+  },
+  {
+   "id": "Q60",
+   "t": 465.6666666666667,
+   "nome": "13970.png",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 476.1333333333333,
+   "nome": "14284.png",
+   "sinais": []
+  },
+  {
+   "id": "Q62",
+   "t": 487.96666666666664,
+   "nome": "14639.png",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 495.6666666666667,
+   "nome": "14870.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q64",
+   "t": 504.0,
+   "nome": "15120.png",
+   "sinais": []
+  },
+  {
+   "id": "Q65",
+   "t": 510.6666666666667,
+   "nome": "15320.png",
+   "sinais": []
+  },
+  {
+   "id": "Q66",
+   "t": 512.4,
+   "nome": "15372.png",
+   "sinais": []
+  },
+  {
+   "id": "Q67",
+   "t": 525.6666666666666,
+   "nome": "15770.png",
+   "sinais": []
+  },
+  {
+   "id": "Q68",
+   "t": 530.3,
+   "nome": "15909.png",
+   "sinais": []
+  },
+  {
+   "id": "Q69",
+   "t": 541.6,
+   "nome": "16248.png",
+   "sinais": []
+  },
+  {
+   "id": "Q70",
+   "t": 557.8333333333334,
+   "nome": "16735.png",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 570.6666666666666,
+   "nome": "17120.png",
+   "sinais": []
+  },
+  {
+   "id": "Q72",
+   "t": 585.6666666666666,
+   "nome": "17570.png",
+   "sinais": []
+  },
+  {
+   "id": "Q73",
+   "t": 588.6333333333333,
+   "nome": "17659.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,173,157)"
+   ]
+  },
+  {
+   "id": "Q74",
+   "t": 591.5,
+   "nome": "17745.png",
+   "sinais": []
+  },
+  {
+   "id": "Q75",
+   "t": 600.6666666666666,
+   "nome": "18020.png",
+   "sinais": []
+  },
+  {
+   "id": "Q76",
+   "t": 604.3333333333334,
+   "nome": "18130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q77",
+   "t": 606.7,
+   "nome": "18201.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(16,14,22)"
+   ]
+  },
+  {
+   "id": "Q78",
+   "t": 615.6666666666666,
+   "nome": "18470.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q79",
+   "t": 621.5333333333333,
+   "nome": "18646.png",
+   "sinais": []
+  },
+  {
+   "id": "Q80",
+   "t": 630.6666666666666,
+   "nome": "18920.png",
+   "sinais": []
+  },
+  {
+   "id": "Q81",
+   "t": 635.1333333333333,
+   "nome": "19054.png",
+   "sinais": []
+  },
+  {
+   "id": "Q82",
+   "t": 637.0,
+   "nome": "19110.png",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 645.6666666666666,
+   "nome": "19370.png",
+   "sinais": []
+  },
+  {
+   "id": "Q84",
+   "t": 666.4,
+   "nome": "19992.png",
+   "sinais": []
+  },
+  {
+   "id": "Q85",
+   "t": 668.5333333333333,
+   "nome": "20056.png",
+   "sinais": []
+  },
+  {
+   "id": "Q86",
+   "t": 672.4333333333333,
+   "nome": "20173.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,173,157)"
+   ]
+  },
+  {
+   "id": "Q87",
+   "t": 690.6666666666666,
+   "nome": "20720.png",
+   "sinais": [
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(16,12,21)"
+   ]
+  },
+  {
+   "id": "Q88",
+   "t": 705.6666666666666,
+   "nome": "21170.png",
+   "sinais": [
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(16,12,21)"
+   ]
+  },
+  {
+   "id": "Q89",
+   "t": 715.6666666666666,
+   "nome": "21470.png",
+   "sinais": []
+  },
+  {
+   "id": "Q90",
+   "t": 727.5666666666667,
+   "nome": "21827.png",
+   "sinais": [
+    "faixa uniforme na borda base: 16% do quadro, cor RGB(33,26,44)"
+   ]
+  },
+  {
+   "id": "Q91",
+   "t": 731.8,
+   "nome": "21954.png",
+   "sinais": []
+  },
+  {
+   "id": "Q92",
+   "t": 735.7,
+   "nome": "22071.png",
+   "sinais": []
+  },
+  {
+   "id": "Q93",
+   "t": 750.6666666666666,
+   "nome": "22520.png",
+   "sinais": []
+  },
+  {
+   "id": "Q94",
+   "t": 757.8,
+   "nome": "22734.png",
+   "sinais": []
+  },
+  {
+   "id": "Q95",
+   "t": 765.6666666666666,
+   "nome": "22970.png",
+   "sinais": []
+  },
+  {
+   "id": "Q96",
+   "t": 773.3333333333334,
+   "nome": "23200.png",
+   "sinais": []
+  },
+  {
+   "id": "Q97",
+   "t": 780.6666666666666,
+   "nome": "23420.png",
+   "sinais": []
+  },
+  {
+   "id": "Q98",
+   "t": 788.5333333333333,
+   "nome": "23656.png",
+   "sinais": []
+  },
+  {
+   "id": "Q99",
+   "t": 795.6666666666666,
+   "nome": "23870.png",
+   "sinais": []
+  },
+  {
+   "id": "Q100",
+   "t": 810.6666666666666,
+   "nome": "24320.png",
+   "sinais": []
+  },
+  {
+   "id": "Q101",
+   "t": 825.6666666666666,
+   "nome": "24770.png",
+   "sinais": [
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(16,12,21)"
+   ]
+  },
+  {
+   "id": "Q102",
+   "t": 832.6,
+   "nome": "24978.png",
+   "sinais": []
+  },
+  {
+   "id": "Q103",
+   "t": 838.2,
+   "nome": "25146.png",
+   "sinais": []
+  },
+  {
+   "id": "Q104",
+   "t": 844.8,
+   "nome": "25344.png",
+   "sinais": []
+  },
+  {
+   "id": "Q105",
+   "t": 846.6666666666666,
+   "nome": "25400.png",
+   "sinais": []
+  },
+  {
+   "id": "Q106",
+   "t": 852.0333333333333,
+   "nome": "25561.png",
+   "sinais": []
+  },
+  {
+   "id": "Q107",
+   "t": 858.5333333333333,
+   "nome": "25756.png",
+   "sinais": []
+  },
+  {
+   "id": "Q108",
+   "t": 870.6666666666666,
+   "nome": "26120.png",
+   "sinais": []
+  },
+  {
+   "id": "Q109",
+   "t": 885.6666666666666,
+   "nome": "26570.png",
+   "sinais": []
+  },
+  {
+   "id": "Q110",
+   "t": 887.2666666666667,
+   "nome": "26618.png",
+   "sinais": []
+  },
+  {
+   "id": "Q111",
+   "t": 900.8,
+   "nome": "27024.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,173,157)"
+   ]
+  },
+  {
+   "id": "Q112",
+   "t": 910.2666666666667,
+   "nome": "27308.png",
+   "sinais": []
+  },
+  {
+   "id": "Q113",
+   "t": 915.0666666666667,
+   "nome": "27452.png",
+   "sinais": []
+  },
+  {
+   "id": "Q114",
+   "t": 921.2666666666667,
+   "nome": "27638.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,173,157)"
+   ]
+  },
+  {
+   "id": "Q115",
+   "t": 925.3333333333334,
+   "nome": "27760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q116",
+   "t": 927.2666666666667,
+   "nome": "27818.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,173,157)"
+   ]
+  },
+  {
+   "id": "Q117",
+   "t": 930.6666666666666,
+   "nome": "27920.png",
+   "sinais": []
+  },
+  {
+   "id": "Q118",
+   "t": 934.2333333333333,
+   "nome": "28027.png",
+   "sinais": []
+  },
+  {
+   "id": "Q119",
+   "t": 935.6666666666666,
+   "nome": "28070.png",
+   "sinais": []
+  },
+  {
+   "id": "Q120",
+   "t": 945.6666666666666,
+   "nome": "28370.png",
+   "sinais": []
+  }
+ ]
+}

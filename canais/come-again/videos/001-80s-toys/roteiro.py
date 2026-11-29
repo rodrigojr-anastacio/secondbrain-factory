@@ -224,7 +224,13 @@ def frases(t):
     return max(1, len([f for f in re.split(r"(?<=[.?!…])\s+", t) if f.strip()]))
 
 
+_QA = AQUI / "audio" / "qa_whisper.json"
+DUR_REAL = {k: v["dur"] for k, v in json.loads(_QA.read_text()).items()} if _QA.exists() else {}   # voz real (etapa 2, 29/11/2026)
+
+
 def dur_est(b):
+    if b["id"] in DUR_REAL:
+        return DUR_REAL[b["id"]] + 0.35 + (PAUSA_IDEIA if b["ideia"] else 0)   # voz real + respiro (+ pausa antes de IDEIA)
     return palavras(b["texto"]) / (PPM / 60) + PAUSA_FRASE * frases(b["texto"]) + (PAUSA_IDEIA if b["ideia"] else 0)
 
 
