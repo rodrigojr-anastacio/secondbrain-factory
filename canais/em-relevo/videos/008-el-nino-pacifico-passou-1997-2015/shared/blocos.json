@@ -1,0 +1,422 @@
+[
+ {
+  "id": "b01",
+  "cap": "PACÍFICO EQUATORIAL · 27 NOV 2026",
+  "marcha": 1,
+  "fala": "Pacífico equatorial, vinte e sete de novembro de dois mil e vinte e seis. As boias e os satélites da NOA medem a água: três vírgula cinco graus acima do normal.",
+  "fala_tts": "[serious] Pacífico equatorial, vinte e sete de novembro de dois mil e vinte e seis. As boias e os satélites da NOA medem a água: três vírgula cinco graus acima do normal.",
+  "tela": "Pacífico equatorial, 27 de novembro de 2026. | As boias e os satélites da NOAA medem a água: 3,5 °C acima do normal.",
+  "fonte": "P1, F12",
+  "ideia": true
+ },
+ {
+  "id": "b02",
+  "cap": "PACÍFICO EQUATORIAL · 27 NOV 2026",
+  "marcha": 1,
+  "fala": "Desde mil novecentos e oitenta e um, quando o satélite começou a medir, nem mil novecentos e oitenta e dois, nem mil novecentos e noventa e sete, nem dois mil e quinze chegaram a isso. Na média do dia, pelo termômetro tradicional.",
+  "fala_tts": "Desde mil novecentos e oitenta e um, quando o satélite começou a medir, nem mil novecentos e oitenta e dois, nem mil novecentos e noventa e sete, nem dois mil e quinze chegaram a isso. Na média do dia, pelo termômetro tradicional.",
+  "tela": "Desde 1981, quando o satélite começou a medir, nem 1982, nem 1997, nem 2015 chegaram a isso. | Na média do dia, pelo termômetro tradicional.",
+  "fonte": "P1, F2 (frase-âncora)",
+  "ideia": false
+ },
+ {
+  "id": "b03",
+  "cap": "O MAPA",
+  "marcha": 1,
+  "fala": "E não é um ponto quente: é uma mancha. A parte três graus acima do normal já é maior que o Brasil inteiro. E encostou na América do Sul.",
+  "fala_tts": "E não é um ponto quente: é uma mancha. A parte três graus acima do normal já é maior que o Brasil inteiro. E encostou na América do Sul.",
+  "tela": "E não é um ponto quente: é uma mancha. | A parte 3 graus acima do normal já é maior que o Brasil inteiro. | E encostou na América do Sul.",
+  "fonte": "P3, P4 (paga T2 e Thumb A/B)",
+  "ideia": false
+ },
+ {
+  "id": "b04",
+  "cap": "PITANGA (PR) · 5 NOV 2026",
+  "marcha": 1,
+  "fala": "Do outro lado do continente, isso já chegou à sua chuva. No Paraná, em outubro e novembro, choveu cento e setenta e seis por cento do normal. No Amazonas, sessenta e dois por cento.",
+  "fala_tts": "Do outro lado do continente, isso já chegou à sua chuva. No Paraná, em outubro e novembro, choveu cento e setenta e seis por cento do normal. No Amazonas, sessenta e dois por cento.",
+  "tela": "Do outro lado do continente, isso já chegou à sua chuva. | No Paraná, em outubro e novembro, choveu 176% do normal. No Amazonas, 62%.",
+  "fonte": "P13 (paga T3/Thumb C e 'E NO BRASIL?')",
+  "ideia": false
+ },
+ {
+  "id": "b05",
+  "cap": "O MAPA",
+  "marcha": 1,
+  "fala": "O Pacífico passou mil novecentos e noventa e sete e dois mil e quinze. O que isso já faz com o Brasil, e o que ainda pode fazer até fevereiro? A resposta está no mapa. E, no fim, eu ponho a mancha de dois mil e quinze em cima da de dois mil e vinte e seis, para você ver a diferença.",
+  "fala_tts": "[curious] O Pacífico passou mil novecentos e noventa e sete e dois mil e quinze. O que isso já faz com o Brasil, e o que ainda pode fazer até fevereiro? A resposta está no mapa. E, no fim, eu ponho a mancha de dois mil e quinze em cima da de dois mil e vinte e seis, para você ver a diferença.",
+  "tela": "O Pacífico passou 1997 e 2015. | O que isso já faz com o Brasil, e o que ainda pode fazer até fevereiro? | A resposta está no mapa. | E, no fim, eu ponho a mancha de 2015 em cima da de 2026, para você ver a diferença.",
+  "fonte": "pergunta do T1 + loop adiado (pago no b40)",
+  "ideia": true
+ },
+ {
+  "id": "b06",
+  "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+  "marcha": 2,
+  "fala": "Este é o termômetro do Pacífico. Uma faixa do oceano sobre a linha do Equador, a meio caminho entre a Austrália e a América do Sul, onde a NOA tira a média da água todo dia. O limite do El Niño é baixo: meio grau.",
+  "fala_tts": "Este é o termômetro do Pacífico. Uma faixa do oceano sobre a linha do Equador, a meio caminho entre a Austrália e a América do Sul, onde a NOA tira a média da água todo dia. O limite do El Niño é baixo: meio grau.",
+  "tela": "Este é o termômetro do Pacífico. | Uma faixa do oceano sobre a linha do Equador, a meio caminho entre a Austrália e a América do Sul, onde a NOAA tira a média da água todo dia. | O limite do El Niño é baixo: meio grau.",
+  "fonte": "P1, F7",
+  "ideia": true
+ },
+ {
+  "id": "b07",
+  "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+  "marcha": 2,
+  "fala": "Agora ponha as curvas lado a lado, de umº de outubro ao fim de novembro. mil novecentos e oitenta e dois. mil novecentos e noventa e sete. E dois mil e quinze, que tinha o valor mais alto da série: três vírgula três graus.",
+  "fala_tts": "Agora ponha as curvas lado a lado, de umº de outubro ao fim de novembro. mil novecentos e oitenta e dois. mil novecentos e noventa e sete. E dois mil e quinze, que tinha o valor mais alto da série: três vírgula três graus.",
+  "tela": "Agora ponha as curvas lado a lado, de 1º de outubro ao fim de novembro. | 1982. 1997. E 2015, que tinha o valor mais alto da série: 3,3 graus.",
+  "fonte": "P1",
+  "ideia": false
+ },
+ {
+  "id": "b08",
+  "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+  "marcha": 2,
+  "fala": "A linha de dois mil e vinte e seis começa outubro já acima do pico de dois mil e quinze e não desce mais. Em cinquenta e seis dos cinquenta e oito dias, ficou por cima. No dia vinte e três de novembro, chegou a três vírgula sete.",
+  "fala_tts": "A linha de dois mil e vinte e seis começa outubro já acima do pico de dois mil e quinze e não desce mais. Em cinquenta e seis dos cinquenta e oito dias, ficou por cima. No dia vinte e três de novembro, chegou a três vírgula sete.",
+  "tela": "A linha de 2026 começa outubro já acima do pico de 2015 e não desce mais. | Em 56 dos 58 dias, ficou por cima. | No dia 23 de novembro, chegou a 3,7.",
+  "fonte": "P1 (contagem própria: 56 de 58 dias > 3,29)",
+  "ideia": false
+ },
+ {
+  "id": "b09",
+  "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+  "marcha": 2,
+  "fala": "E não é só a conta do dia. No boletim semanal oficial da NOA, a semana de dezoito de novembro marcou três vírgula três. O pico semanal de dois mil e quinze foi três; o de mil novecentos e noventa e sete, dois vírgula três.",
+  "fala_tts": "E não é só a conta do dia. No boletim semanal oficial da NOA, a semana de dezoito de novembro marcou três vírgula três. O pico semanal de dois mil e quinze foi três; o de mil novecentos e noventa e sete, dois vírgula três.",
+  "tela": "E não é só a conta do dia. | No boletim semanal oficial da NOAA, a semana de 18 de novembro marcou 3,3. | O pico semanal de 2015 foi 3; o de 1997, 2,3.",
+  "fonte": "F2",
+  "ideia": false
+ },
+ {
+  "id": "b10",
+  "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+  "marcha": 2,
+  "fala": "Então é o maior El Niño já medido? Essa é só uma das réguas. E a segunda régua é o tamanho.",
+  "fala_tts": "Então é o maior El Niño já medido? Essa é só uma das réguas. E a segunda régua é o tamanho.",
+  "tela": "Então é o maior El Niño já medido? | Essa é só uma das réguas. | E a segunda régua é o tamanho.",
+  "fonte": "transição (abre o cap. 2 na mesma frase)",
+  "ideia": false
+ },
+ {
+  "id": "b11",
+  "cap": "2 · DO TAMANHO DE QUANTOS BRASIS",
+  "marcha": 2,
+  "fala": "Olhe a mancha de cima, no dia vinte e sete de novembro. Pintamos só a água que estava pelo menos três graus acima do normal. Dá catorze vírgula três milhões de quilômetros quadrados.",
+  "fala_tts": "Olhe a mancha de cima, no dia vinte e sete de novembro. Pintamos só a água que estava pelo menos três graus acima do normal. Dá catorze vírgula três milhões de quilômetros quadrados.",
+  "tela": "Olhe a mancha de cima, no dia 27 de novembro. | Pintamos só a água que estava pelo menos 3 graus acima do normal. | Dá 14,3 milhões de km².",
+  "fonte": "P3",
+  "ideia": true
+ },
+ {
+  "id": "b12",
+  "cap": "2 · DO TAMANHO DE QUANTOS BRASIS",
+  "marcha": 2,
+  "fala": "Agora o Brasil, na mesma escala: oito vírgula cinco milhões. O país inteiro cabe dentro, e ainda sobra mancha dos dois lados.",
+  "fala_tts": "Agora o Brasil, na mesma escala: oito vírgula cinco milhões. O país inteiro cabe dentro, e ainda sobra mancha dos dois lados.",
+  "tela": "Agora o Brasil, na mesma escala: 8,5 milhões. | O país inteiro cabe dentro, e ainda sobra mancha dos dois lados.",
+  "fonte": "P3, F16",
+  "ideia": false
+ },
+ {
+  "id": "b13",
+  "cap": "2 · DO TAMANHO DE QUANTOS BRASIS",
+  "marcha": 2,
+  "fala": "E se a régua baixar para dois graus acima do normal? Em dois mil e vinte e seis, são quase vinte e três milhões de quilômetros quadrados. No mesmo dia de dois mil e quinze, eram onze. No mesmo dia de mil novecentos e noventa e sete, também onze. O dobro.",
+  "fala_tts": "E se a régua baixar para dois graus acima do normal? Em dois mil e vinte e seis, são quase vinte e três milhões de quilômetros quadrados. No mesmo dia de dois mil e quinze, eram onze. No mesmo dia de mil novecentos e noventa e sete, também onze. O dobro.",
+  "tela": "E se a régua baixar para 2 graus acima do normal? | Em 2026, são quase 23 milhões de km². | No mesmo dia de 2015, eram 11. No mesmo dia de 1997, também 11. | O dobro.",
+  "fonte": "P3",
+  "ideia": false
+ },
+ {
+  "id": "b14",
+  "cap": "2 · DO TAMANHO DE QUANTOS BRASIS",
+  "marcha": 2,
+  "fala": "Quanto maior a área de mar quente, mais ar quente e úmido sobe, e mais longe o efeito chega. E, em dois mil e vinte e seis, a mancha chegou a um lugar que pesa muito para quem mora no Brasil.",
+  "fala_tts": "Quanto maior a área de mar quente, mais ar quente e úmido sobe, e mais longe o efeito chega. E, em dois mil e vinte e seis, a mancha chegou a um lugar que pesa muito para quem mora no Brasil.",
+  "tela": "Quanto maior a área de mar quente, mais ar quente e úmido sobe, e mais longe o efeito chega. | E, em 2026, a mancha chegou a um lugar que pesa muito para quem mora no Brasil.",
+  "fonte": "transição; mecanismo geral (F9, CPC)",
+  "ideia": false
+ },
+ {
+  "id": "b15",
+  "cap": "3 · ENCOSTOU",
+  "marcha": 2,
+  "fala": "A ponta leste da mancha está colada na costa do Peru e do Equador, no pé dos Andes. Ali, no dia vinte e sete, a água estava seis vírgula cinco graus acima do normal.",
+  "fala_tts": "A ponta leste da mancha está colada na costa do Peru e do Equador, no pé dos Andes. Ali, no dia vinte e sete, a água estava seis vírgula cinco graus acima do normal.",
+  "tela": "A ponta leste da mancha está colada na costa do Peru e do Equador, no pé dos Andes. | Ali, no dia 27, a água estava 6,5 graus acima do normal.",
+  "fonte": "P4",
+  "ideia": true
+ },
+ {
+  "id": "b16",
+  "cap": "3 · ENCOSTOU",
+  "marcha": 2,
+  "fala": "No boletim da NOA, essa faixa da costa marcou cinco vírgula sete na semana de dezoito de novembro. No El Niño de mil novecentos e noventa e sete, o pico semanal ali foi quatro. No de dois mil e quinze, dois vírgula sete. O Peru está em alerta de El Niño costeiro, com magnitude que o governo chama de extraordinária, até fevereiro.",
+  "fala_tts": "No boletim da NOA, essa faixa da costa marcou cinco vírgula sete na semana de dezoito de novembro. No El Niño de mil novecentos e noventa e sete, o pico semanal ali foi quatro. No de dois mil e quinze, dois vírgula sete. O Peru está em alerta de El Niño costeiro, com magnitude que o governo chama de extraordinária, até fevereiro.",
+  "tela": "No boletim da NOAA, essa faixa da costa marcou 5,7 na semana de 18 de novembro. | No El Niño de 1997, o pico semanal ali foi 4. No de 2015, 2,7. | O Peru está em alerta de El Niño costeiro, com magnitude que o governo chama de extraordinária, até fevereiro.",
+  "fonte": "F5, F6",
+  "ideia": false
+ },
+ {
+  "id": "b17",
+  "cap": "3 · ENCOSTOU",
+  "marcha": 2,
+  "fala": "E por que o lugar importa para você? Onde o mar esquenta, o ar sobe e forma nuvem de chuva. Com a água quente encostada na América do Sul, a chuva que costuma ficar do outro lado do Pacífico se aproxima do continente.",
+  "fala_tts": "E por que o lugar importa para você? Onde o mar esquenta, o ar sobe e forma nuvem de chuva. Com a água quente encostada na América do Sul, a chuva que costuma ficar do outro lado do Pacífico se aproxima do continente.",
+  "tela": "E por que o lugar importa para você? | Onde o mar esquenta, o ar sobe e forma nuvem de chuva. | Com a água quente encostada na América do Sul, a chuva que costuma ficar do outro lado do Pacífico se aproxima do continente.",
+  "fonte": "mecanismo (fato obrigatório do tema, palavras nossas; detalhe no 002)",
+  "ideia": true
+ },
+ {
+  "id": "b18",
+  "cap": "3 · ENCOSTOU",
+  "marcha": 2,
+  "fala": "E todo ar que sobe precisa descer em outro lugar. Num El Niño, um desses lugares é a Amazônia: com o ar descendo, a nuvem não se forma. No Sul, acontece o contrário. O passo a passo está no vídeo do El Niño aqui do canal, no card.",
+  "fala_tts": "E todo ar que sobe precisa descer em outro lugar. Num El Niño, um desses lugares é a Amazônia: com o ar descendo, a nuvem não se forma. No Sul, acontece o contrário. O passo a passo está no vídeo do El Niño aqui do canal, no card.",
+  "tela": "E todo ar que sobe precisa descer em outro lugar. | Num El Niño, um desses lugares é a Amazônia: com o ar descendo, a nuvem não se forma. | No Sul, acontece o contrário. O passo a passo está no vídeo do El Niño aqui do canal, no card.",
+  "fonte": "mecanismo (fato obrigatório do tema; INMET F14 para o padrão Sul/Norte) + callback ao 002 (FeSLzHvlkbo, publicado)",
+  "ideia": false
+ },
+ {
+  "id": "b19",
+  "cap": "3 · ENCOSTOU",
+  "marcha": 2,
+  "fala": "E, se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo. Porque agora vem a parte que quase ninguém mostra: a régua que a própria NOA usa para classificar.",
+  "fala_tts": "E, se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo. Porque agora vem a parte que quase ninguém mostra: a régua que a própria NOA usa para classificar.",
+  "tela": "E, se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo. | Porque agora vem a parte que quase ninguém mostra: a régua que a própria NOAA usa para classificar.",
+  "fonte": "CTA ponte (~4:00) + abre o cap. 4",
+  "ideia": false
+ },
+ {
+  "id": "b20",
+  "cap": "4 · A OUTRA RÉGUA",
+  "marcha": 2,
+  "fala": "Desde fevereiro de dois mil e vinte e seis, a NOA classifica o El Niño por um índice relativo. Ele desconta o quanto o oceano tropical inteiro está mais quente que o normal.",
+  "fala_tts": "[serious] Desde fevereiro de dois mil e vinte e seis, a NOA classifica o El Niño por um índice relativo. Ele desconta o quanto o oceano tropical inteiro está mais quente que o normal.",
+  "tela": "Desde fevereiro de 2026, a NOAA classifica o El Niño por um índice relativo. | Ele desconta o quanto o oceano tropical inteiro está mais quente que o normal.",
+  "fonte": "F7",
+  "ideia": true
+ },
+ {
+  "id": "b21",
+  "cap": "4 · A OUTRA RÉGUA",
+  "marcha": 2,
+  "fala": "O motivo: hoje o mar todo está mais quente do que em mil novecentos e oitenta e dois ou mil novecentos e noventa e sete. Um pedaço quente se destaca menos dos vizinhos, e a régua antiga inflava os El Niños recentes.",
+  "fala_tts": "O motivo: hoje o mar todo está mais quente do que em mil novecentos e oitenta e dois ou mil novecentos e noventa e sete. Um pedaço quente se destaca menos dos vizinhos, e a régua antiga inflava os El Niños recentes.",
+  "tela": "O motivo: hoje o mar todo está mais quente do que em 1982 ou 1997. | Um pedaço quente se destaca menos dos vizinhos, e a régua antiga inflava os El Niños recentes.",
+  "fonte": "F7 (definição NWS PNS 26-05)",
+  "ideia": false
+ },
+ {
+  "id": "b22",
+  "cap": "4 · A OUTRA RÉGUA",
+  "marcha": 2,
+  "fala": "Nessa régua, a média de agosto a outubro de dois mil e vinte e seis ficou em um vírgula noventa e sete. O pico de dois mil e quinze foi dois vírgula vinte e cinco. O de mil novecentos e noventa e sete, dois vírgula vinte e oito. O de mil novecentos e oitenta e dois, dois vírgula quarenta. Pela régua oficial, dois mil e vinte e seis ainda está atrás dos três.",
+  "fala_tts": "Nessa régua, a média de agosto a outubro de dois mil e vinte e seis ficou em um vírgula noventa e sete. O pico de dois mil e quinze foi dois vírgula vinte e cinco. O de mil novecentos e noventa e sete, dois vírgula vinte e oito. O de mil novecentos e oitenta e dois, dois vírgula quarenta. Pela régua oficial, dois mil e vinte e seis ainda está atrás dos três.",
+  "tela": "Nessa régua, a média de agosto a outubro de 2026 ficou em 1,97. | O pico de 2015 foi 2,25. O de 1997, 2,28. O de 1982, 2,40. | Pela régua oficial, 2026 ainda está atrás dos três.",
+  "fonte": "F7",
+  "ideia": false
+ },
+ {
+  "id": "b23",
+  "cap": "4 · A OUTRA RÉGUA",
+  "marcha": 2,
+  "fala": "Só que é uma média de três meses, e o pico ainda está por vir. A NOA calcula cerca de sessenta por cento de chance de esse índice passar de dois vírgula cinco entre outubro e janeiro, o que seria o maior desde mil novecentos e cinquenta. É uma chance, não uma certeza.",
+  "fala_tts": "Só que é uma média de três meses, e o pico ainda está por vir. A NOA calcula cerca de sessenta por cento de chance de esse índice passar de dois vírgula cinco entre outubro e janeiro, o que seria o maior desde mil novecentos e cinquenta. É uma chance, não uma certeza.",
+  "tela": "Só que é uma média de três meses, e o pico ainda está por vir. | A NOAA calcula cerca de 60% de chance de esse índice passar de 2,5 entre outubro e janeiro, o que seria o maior desde 1950. | É uma chance, não uma certeza.",
+  "fonte": "F9",
+  "ideia": false
+ },
+ {
+  "id": "b24",
+  "cap": "4 · A OUTRA RÉGUA",
+  "marcha": 2,
+  "fala": "E a agência de meteorologia da Austrália diz o mesmo de outro jeito: pela medida relativa, o evento ainda não passou o mês mais quente de mil novecentos e oitenta e dois e mil novecentos e oitenta e três. Mas o Brasil não sente a régua. Sente a chuva. E a chuva, a NÁSA mede do espaço.",
+  "fala_tts": "E a agência de meteorologia da Austrália diz o mesmo de outro jeito: pela medida relativa, o evento ainda não passou o mês mais quente de mil novecentos e oitenta e dois e mil novecentos e oitenta e três. Mas o Brasil não sente a régua. Sente a chuva. E a chuva, a NÁSA mede do espaço.",
+  "tela": "E a agência de meteorologia da Austrália diz o mesmo de outro jeito: pela medida relativa, o evento ainda não passou o mês mais quente de 1982 e 1983. | Mas o Brasil não sente a régua. | Sente a chuva. E a chuva, a NASA mede do espaço.",
+  "fonte": "F10; transição para o cap. 5",
+  "ideia": false
+ },
+ {
+  "id": "b25",
+  "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+  "marcha": 2,
+  "fala": "O satélite de chuva da NÁSA mede, a cada meia hora, quanto chove em cada pedaço do Brasil. Somamos de umº de outubro a vinte e cinco de novembro e comparamos com a média de dois mil e um a dois mil e vinte.",
+  "fala_tts": "O satélite de chuva da NÁSA mede, a cada meia hora, quanto chove em cada pedaço do Brasil. Somamos de umº de outubro a vinte e cinco de novembro e comparamos com a média de dois mil e um a dois mil e vinte.",
+  "tela": "O satélite de chuva da NASA mede, a cada meia hora, quanto chove em cada pedaço do Brasil. | Somamos de 1º de outubro a 25 de novembro e comparamos com a média de 2001 a 2020.",
+  "fonte": "P13",
+  "ideia": true
+ },
+ {
+  "id": "b26",
+  "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+  "marcha": 2,
+  "fala": "Comece pelo Paraná. O estado recebeu, em média, quinhentos e noventa milímetros. O normal seria trezentos e vinte e três. cento e setenta e seis por cento do normal.",
+  "fala_tts": "Comece pelo Paraná. O estado recebeu, em média, quinhentos e noventa milímetros. O normal seria trezentos e vinte e três. cento e setenta e seis por cento do normal.",
+  "tela": "Comece pelo Paraná. | O estado recebeu, em média, 590 mm. O normal seria 323. | 176% do normal.",
+  "fonte": "P13",
+  "ideia": false
+ },
+ {
+  "id": "b27",
+  "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+  "marcha": 2,
+  "fala": "No centro-sul do estado, um ponto do mapa passou de oitocentos e sessenta e oito milímetros. Quase um metro de água em oito semanas. Em Pitanga, no dia cinco de novembro, a água cobriu o viveiro florestal do governo, que teve de fechar.",
+  "fala_tts": "No centro-sul do estado, um ponto do mapa passou de oitocentos e sessenta e oito milímetros. Quase um metro de água em oito semanas. Em Pitanga, no dia cinco de novembro, a água cobriu o viveiro florestal do governo, que teve de fechar.",
+  "tela": "No centro-sul do estado, um ponto do mapa passou de 868 mm. | Quase um metro de água em oito semanas. | Em Pitanga, no dia 5 de novembro, a água cobriu o viveiro florestal do governo, que teve de fechar.",
+  "fonte": "P13; AEN/IAT 05/11/2026 (galeria CC0)",
+  "ideia": false
+ },
+ {
+  "id": "b28",
+  "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+  "marcha": 2,
+  "fala": "Se você mora no Paraná ou no oeste de Santa Catarina, isso não é previsão. É o que já caiu. E o solo encharcado sobe a chance de enxurrada a cada temporal novo.",
+  "fala_tts": "Se você mora no Paraná ou no oeste de Santa Catarina, isso não é previsão. É o que já caiu. E o solo encharcado sobe a chance de enxurrada a cada temporal novo.",
+  "tela": "Se você mora no Paraná ou no oeste de Santa Catarina, isso não é previsão. | É o que já caiu. | E o solo encharcado sobe a chance de enxurrada a cada temporal novo.",
+  "fonte": "P13; risco geral (Defesa Civil)",
+  "ideia": false
+ },
+ {
+  "id": "b29",
+  "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+  "marcha": 2,
+  "fala": "Agora suba o mapa até o Amazonas. Lá, o satélite mediu duzentos e onze milímetros, onde o normal seria trezentos e trinta e sete. sessenta e dois por cento: faltaram quase quatro de cada dez litros de chuva.",
+  "fala_tts": "Agora suba o mapa até o Amazonas. Lá, o satélite mediu duzentos e onze milímetros, onde o normal seria trezentos e trinta e sete. sessenta e dois por cento: faltaram quase quatro de cada dez litros de chuva.",
+  "tela": "Agora suba o mapa até o Amazonas. | Lá, o satélite mediu 211 mm, onde o normal seria 337. | 62%: faltaram quase 4 de cada 10 litros de chuva.",
+  "fonte": "P13",
+  "ideia": true
+ },
+ {
+  "id": "b30",
+  "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+  "marcha": 2,
+  "fala": "É o outro lado da mancha encostada: sobre a floresta, o céu fica mais limpo do que deveria. E, para quem vive na beira dos rios, é justamente nesta época que se espera a chuva voltar.",
+  "fala_tts": "É o outro lado da mancha encostada: sobre a floresta, o céu fica mais limpo do que deveria. E, para quem vive na beira dos rios, é justamente nesta época que se espera a chuva voltar.",
+  "tela": "É o outro lado da mancha encostada: sobre a floresta, o céu fica mais limpo do que deveria. | E, para quem vive na beira dos rios, é justamente nesta época que se espera a chuva voltar.",
+  "fonte": "P13; mecanismo do b18",
+  "ideia": false
+ },
+ {
+  "id": "b31",
+  "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+  "marcha": 2,
+  "fala": "E o Rio Grande do Sul? Depois de dois mil e vinte e três e dois mil e vinte e quatro, muita gente esperava o estado debaixo d'água de novo. O satélite mediu o contrário: duzentos e sessenta e oito milímetros, contra trezentos e dezoito do normal. setenta e oito por cento. Abaixo da média.",
+  "fala_tts": "[curious] E o Rio Grande do Sul? Depois de dois mil e vinte e três e dois mil e vinte e quatro, muita gente esperava o estado debaixo d'água de novo. O satélite mediu o contrário: duzentos e sessenta e oito milímetros, contra trezentos e dezoito do normal. setenta e oito por cento. Abaixo da média.",
+  "tela": "E o Rio Grande do Sul? | Depois de 2023 e 2024, muita gente esperava o estado debaixo d'água de novo. | O satélite mediu o contrário: 268 mm, contra 318 do normal. | 78%. Abaixo da média.",
+  "fonte": "P13",
+  "ideia": true
+ },
+ {
+  "id": "b32",
+  "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+  "marcha": 2,
+  "fala": "Isso não desmente o El Niño. Ele muda as chances, não dá ordens. Nestes dois meses, o maior volume de chuva ficou mais ao norte, sobre o Paraná. E a previsão do INMÉT já apontava o Rio Grande do Sul com temperatura abaixo do normal.",
+  "fala_tts": "Isso não desmente o El Niño. Ele muda as chances, não dá ordens. Nestes dois meses, o maior volume de chuva ficou mais ao norte, sobre o Paraná. E a previsão do INMÉT já apontava o Rio Grande do Sul com temperatura abaixo do normal.",
+  "tela": "Isso não desmente o El Niño. Ele muda as chances, não dá ordens. | Nestes dois meses, o maior volume de chuva ficou mais ao norte, sobre o Paraná. | E a previsão do INMET já apontava o Rio Grande do Sul com temperatura abaixo do normal.",
+  "fonte": "P13, F14",
+  "ideia": false
+ },
+ {
+  "id": "b33",
+  "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+  "marcha": 2,
+  "fala": "No mapa do país inteiro, o desenho fica claro: azul do Paraná até Minas, laranja no Norte. A média do Brasil quase empata com o normal; o mapa mostra onde sobrou e onde faltou.",
+  "fala_tts": "No mapa do país inteiro, o desenho fica claro: azul do Paraná até Minas, laranja no Norte. A média do Brasil quase empata com o normal; o mapa mostra onde sobrou e onde faltou.",
+  "tela": "No mapa do país inteiro, o desenho fica claro: azul do Paraná até Minas, laranja no Norte. | A média do Brasil quase empata com o normal; o mapa mostra onde sobrou e onde faltou.",
+  "fonte": "P13 (anomalia IMERG Brasil, temporada-el-nino)",
+  "ideia": false
+ },
+ {
+  "id": "b34",
+  "cap": "6 · ATÉ FEVEREIRO",
+  "marcha": 2,
+  "fala": "E daqui para frente? No boletim de doze de novembro, a NOA diz que o El Niño ainda deve se fortalecer, antes de começar a enfraquecer no início de dois mil e vinte e sete. A chance de continuar forte ou muito forte até março passa de setenta e nove por cento.",
+  "fala_tts": "E daqui para frente? No boletim de doze de novembro, a NOA diz que o El Niño ainda deve se fortalecer, antes de começar a enfraquecer no início de dois mil e vinte e sete. A chance de continuar forte ou muito forte até março passa de setenta e nove por cento.",
+  "tela": "E daqui para frente? | No boletim de 12 de novembro, a NOAA diz que o El Niño ainda deve se fortalecer, antes de começar a enfraquecer no início de 2027. | A chance de continuar forte ou muito forte até março passa de 79%.",
+  "fonte": "F9",
+  "ideia": true
+ },
+ {
+  "id": "b35",
+  "cap": "6 · ATÉ FEVEREIRO",
+  "marcha": 2,
+  "fala": "A Austrália espera o pico em dezembro ou janeiro. E o INMÉT, no painel de vinte e nove de outubro, pintou o trimestre até janeiro assim: Sul e pedaços do Sudeste e do Centro-Oeste puxando para o azul. A maior parte do Norte e áreas do Nordeste, para o laranja.",
+  "fala_tts": "A Austrália espera o pico em dezembro ou janeiro. E o INMÉT, no painel de vinte e nove de outubro, pintou o trimestre até janeiro assim: Sul e pedaços do Sudeste e do Centro-Oeste puxando para o azul. A maior parte do Norte e áreas do Nordeste, para o laranja.",
+  "tela": "A Austrália espera o pico em dezembro ou janeiro. | E o INMET, no painel de 29 de outubro, pintou o trimestre até janeiro assim: Sul e pedaços do Sudeste e do Centro-Oeste puxando para o azul. | A maior parte do Norte e áreas do Nordeste, para o laranja.",
+  "fonte": "F10, F14",
+  "ideia": false
+ },
+ {
+  "id": "b36",
+  "cap": "6 · ATÉ FEVEREIRO",
+  "marcha": 2,
+  "fala": "Com temperatura acima do normal em quase todo o país. É probabilidade: aumenta a chance, não marca dia nem cidade.",
+  "fala_tts": "Com temperatura acima do normal em quase todo o país. É probabilidade: aumenta a chance, não marca dia nem cidade.",
+  "tela": "Com temperatura acima do normal em quase todo o país. | É probabilidade: aumenta a chance, não marca dia nem cidade.",
+  "fonte": "F14",
+  "ideia": false
+ },
+ {
+  "id": "b37",
+  "cap": "6 · ATÉ FEVEREIRO",
+  "marcha": 2,
+  "fala": "E o efeito não acaba no pico. No último gigante, o de dois mil e quinze, a seca na Amazônia bateu recorde e entrou por dois mil e dezesseis, segundo um estudo publicado na revista Scientific Reports. O Pacífico esfria primeiro; o chão do Brasil demora mais.",
+  "fala_tts": "E o efeito não acaba no pico. No último gigante, o de dois mil e quinze, a seca na Amazônia bateu recorde e entrou por dois mil e dezesseis, segundo um estudo publicado na revista Scientific Reports. O Pacífico esfria primeiro; o chão do Brasil demora mais.",
+  "tela": "E o efeito não acaba no pico. | No último gigante, o de 2015, a seca na Amazônia bateu recorde e entrou por 2016, segundo um estudo publicado na revista Scientific Reports. | O Pacífico esfria primeiro; o chão do Brasil demora mais.",
+  "fonte": "H1 (Jiménez-Muñoz et al. 2016, Sci Rep 6:33130)",
+  "ideia": false
+ },
+ {
+  "id": "b38",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "Então, o que o Pacífico de dois mil e vinte e seis já faz com o Brasil? Na leitura de cada dia, ficou acima de mil novecentos e noventa e sete e de dois mil e quinze desde outubro. A mancha de dois graus tem o dobro da área. E a ponta dela está colada no Peru.",
+  "fala_tts": "Então, o que o Pacífico de dois mil e vinte e seis já faz com o Brasil? Na leitura de cada dia, ficou acima de mil novecentos e noventa e sete e de dois mil e quinze desde outubro. A mancha de dois graus tem o dobro da área. E a ponta dela está colada no Peru.",
+  "tela": "Então, o que o Pacífico de 2026 já faz com o Brasil? | Na leitura de cada dia, ficou acima de 1997 e de 2015 desde outubro. | A mancha de 2 graus tem o dobro da área. E a ponta dela está colada no Peru.",
+  "fonte": "P1, P3, P4 (fecha o T1)",
+  "ideia": true
+ },
+ {
+  "id": "b39",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "Na régua relativa, ainda não passou ninguém, e pode passar até janeiro. Mas a chuva já respondeu: Paraná com cento e setenta e seis por cento, Amazonas com sessenta e dois por cento. E o Rio Grande do Sul, por enquanto, fora do roteiro.",
+  "fala_tts": "Na régua relativa, ainda não passou ninguém, e pode passar até janeiro. Mas a chuva já respondeu: Paraná com cento e setenta e seis por cento, Amazonas com sessenta e dois por cento. E o Rio Grande do Sul, por enquanto, fora do roteiro.",
+  "tela": "Na régua relativa, ainda não passou ninguém, e pode passar até janeiro. | Mas a chuva já respondeu: Paraná com 176%, Amazonas com 62%. | E o Rio Grande do Sul, por enquanto, fora do roteiro.",
+  "fonte": "F7, F9, P13",
+  "ideia": false
+ },
+ {
+  "id": "b40",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "E aqui está o que eu prometi. A mancha de dois graus de vinte e sete de novembro de dois mil e vinte e seis. Por cima, o contorno da mesma mancha, no mesmo dia, em dois mil e quinze. Cabe duas vezes.",
+  "fala_tts": "E aqui está o que eu prometi. A mancha de dois graus de vinte e sete de novembro de dois mil e vinte e seis. Por cima, o contorno da mesma mancha, no mesmo dia, em dois mil e quinze. Cabe duas vezes.",
+  "tela": "E aqui está o que eu prometi. | A mancha de 2 graus de 27 de novembro de 2026. | Por cima, o contorno da mesma mancha, no mesmo dia, em 2015. | Cabe duas vezes.",
+  "fonte": "P3 (paga o loop do b05)",
+  "ideia": false
+ },
+ {
+  "id": "b41",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "No Paraná e em Santa Catarina, com o chão encharcado, o alerta da Defesa Civil no celular vale ouro: é só mandar o cép por ésse-ême-ésse para quarenta mil cento e noventa e nove. No Amazonas, vale acompanhar o nível dos rios. E manda este vídeo para quem mora lá.",
+  "fala_tts": "No Paraná e em Santa Catarina, com o chão encharcado, o alerta da Defesa Civil no celular vale ouro: é só mandar o cép por ésse-ême-ésse para quarenta mil cento e noventa e nove. No Amazonas, vale acompanhar o nível dos rios. E manda este vídeo para quem mora lá.",
+  "tela": "No Paraná e em Santa Catarina, com o chão encharcado, o alerta da Defesa Civil no celular vale ouro: é só mandar o CEP por SMS para 40199. | No Amazonas, vale acompanhar o nível dos rios. | E manda este vídeo para quem mora lá.",
+  "fonte": "fecho útil (SMS 40199, Defesa Civil)",
+  "ideia": false
+ },
+ {
+  "id": "b42",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "Se você quer entender o caminho do Pacífico até a sua chuva, o nosso vídeo do El Niño está aqui no canal. E se inscreve no Em Relevo, para entender o clima do Brasil no mapa.",
+  "fala_tts": "Se você quer entender o caminho do Pacífico até a sua chuva, o nosso vídeo do El Niño está aqui no canal. E se inscreve no Em Relevo, para entender o clima do Brasil no mapa.",
+  "tela": "Se você quer entender o caminho do Pacífico até a sua chuva, o nosso vídeo do El Niño está aqui no canal. | E se inscreve no Em Relevo, para entender o clima do Brasil no mapa.",
+  "fonte": "CTA: puxa sessão para FeSLzHvlkbo (002, publicado); sem gancho de próximo vídeo",
+  "ideia": false
+ }
+]

@@ -21,6 +21,11 @@ IDs usados no `roteiro.py` (campo `fonte`) e no `SOURCES.md`. **P** = dado próp
 - **F15 · INMET (13/11/2026)** repassando o CPC: pico em nov–jan; RONI central 2,28 em dez–fev, 1,79 jan–mar. `https://portal.inmet.gov.br/noticias/el-niño-deve-atingir-sua-intensidade-máxima-no-trimestre-novembro-dezembro-janeiro-e-deve-persistir-até-o-outono-de-2027`
 - **F16 · Área do Brasil.** IBGE: 8.510.345 km².
 
+## Histórico
+- **H1 · Seca na Amazônia 2015–16.** Jiménez-Muñoz, J. C. et al. (2016), "Record-breaking warming and extreme drought in the Amazon rainforest during the course of El Niño 2015–2016", *Scientific Reports* 6, 33130, doi:10.1038/srep33130 (acesso aberto): aquecimento e seca recordes na Amazônia ao longo do evento, estendendo-se ao início de 2016. (Conferir o resumo na etapa 2 antes da voz.)
+- **A1 · Foto de Pitanga.** AEN, galeria "IAT fecha temporariamente viveiro florestal de Pitanga após chuvas intensas na região", 05/11/2026, Foto: IAT; galerias da AEN em CC0 (aviso da página de galerias, conferido pelo crivo r3 em 28/11). `embalagem/fotos-LICENCAS.md`.
+- **P1b · Contagem própria.** Dias de 1/10 a 27/11/2026 com Niño 3.4 diário acima do pico de 1/10–30/11/2015 (3,29, em 17/11/2015): 56 de 58 (`dados/oisst-008.json`).
+
 ## A conferir na etapa 2 (antes da voz)
 - Atualizar P1/P3/P4 com o OISST do dia da voz (o script roda em segundos) e o semanal do CPC (sai às segundas). Se o diário cair abaixo de 3,29 (pico 2015), trocar "passou" por "passou em novembro" com a data.
 - F12: frase literal do NCEI.
