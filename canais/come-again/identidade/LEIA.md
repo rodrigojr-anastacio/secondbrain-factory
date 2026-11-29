@@ -8,9 +8,11 @@ Marca genérica de espanto/incredulidade ("wait… that was real?"); a série "P
 | `avatar-1.png` | **Recomendado.** "?" gigante tomate num balão de fala creme, sombra petróleo, raios tomate e brilhos mostarda. O mais legível a 98 px e combina com o banner-1 |
 | `avatar-2.png` | TV de tubo mostarda com "?" na tela, fundo petróleo com retícula. Amarra no visual dos vídeos (TV retrô); a 98 px a TV fica pequena, mas o "?" ainda lê |
 | `avatar-3.png` | Selo serrilhado tomate com monograma "CA?" e "COME AGAIN · FILES" no anel. O "CA?" lê a 98 px; o anel vira textura |
+| `avatar-4.png` | **v2 (29/11):** o selo do avatar-3 **sem "FILES"**: "COME" em cima, "AGAIN" embaixo no anel e "?" grande no centro. Lê melhor a 98 px que o avatar-3 |
+| `avatar-5.png` | **v2 (29/11):** logotipo escrito "Come / Again?" (Shrikhand, igual ao banner-1) em disco tomate com anel mostarda. É o mais "escrito" dos cinco; a 98 px lê, mas as letras ficam menores que o "?" do avatar-1 |
 | `banner-1.jpg` | **Recomendado.** Placa tomate com "Come Again?" + "WAIT… THAT WAS REAL?" sobre raios creme/mostarda e doodles (?, TVs, polaroids, estrelas) fora da área segura |
 | `banner-2.jpg` | Fundo petróleo, TV com "?" à esquerda, "Come Again?" + "The weird true stories behind everyday things." |
-| `previa-avatares.jpg` | Avatares em círculo, 300 px e 98 px reais |
+| `previa-avatares.jpg` | Avatares 1–5 em círculo, 300 px e 98 px reais |
 | `previa-recortes.jpg` | Cada banner com TV (tudo), desktop (amarelo, 2560×423) e celular/área segura (verde, 1546×423), mais os recortes reais |
 
 - Avatares 800×800 PNG; banners 2560×1440 JPG (< 1 MB; o script baixa a qualidade se passar). O script **falha** se algum texto sair da área segura 1546×423.

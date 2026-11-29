@@ -1,4 +1,4 @@
-# Come Again? (@ComeAgainFiles): gera avatar-1..3.png, banner-1..2.jpg, previa-avatares.jpg e previa-recortes.jpg.
+# Come Again? (@ComeAgainFiles): gera avatar-1..5.png, banner-1..2.jpg, previa-avatares.jpg e previa-recortes.jpg.
 # 100% vetor/código (PIL), sem imagem gerada por IA: custo US$ 0. Fontes OFL em ../fontes.
 # Rodar: ~/workspace/fabrica-youtube/tools/.venv/bin/python tools/compor.py   (a partir de canais/come-again/identidade)
 import math, os, random
@@ -147,6 +147,34 @@ def avatar(n):
         text_shadow(d, (scx, scy + 4 * SS), "?", SHRIK(300 * SS), TOMATO, TEAL, 10 * SS)
         # reflexo
         d.arc([sb[0] + 18 * SS, sb[1] + 16 * SS, sb[0] + 140 * SS, sb[1] + 130 * SS], 190, 260, fill=(255, 255, 255), width=8 * SS)
+    elif n == 4:  # selo do avatar-3 sem "FILES": "COME" em cima, "AGAIN" embaixo, "?" grande no centro
+        img = Image.new("RGBA", (S, S), CREAM + (255,))
+        d = ImageDraw.Draw(img)
+        sunburst(d, c, c, S, 32, CREAM, (0xEC, 0xDC, 0xBC))
+        d.polygon(star_poly(c + 16 * SS, c + 16 * SS, 392 * SS, 352 * SS, 30), fill=TEAL)
+        d.polygon(star_poly(c, c, 392 * SS, 352 * SS, 30), fill=TOMATO, outline=INK)
+        d.ellipse([c - 318 * SS, c - 318 * SS, c + 318 * SS, c + 318 * SS], fill=CREAM, outline=INK, width=8 * SS)
+        d.ellipse([c - 290 * SS, c - 290 * SS, c + 290 * SS, c + 290 * SS], outline=TOMATO, width=6 * SS)
+        arc_text(img, "COME", c, c, 222 * SS, -90, BOWL(92 * SS), TEAL, True, 14 * SS)
+        arc_text(img, "AGAIN", c, c, 222 * SS, 90, BOWL(92 * SS), TEAL, False, 14 * SS)
+        d = ImageDraw.Draw(img)
+        for ang in (180, 0):
+            x = c + 232 * SS * math.cos(math.radians(ang))
+            d.polygon(star_poly(x, c, 30 * SS, 12 * SS, 4, rot=-math.pi / 2), fill=MUSTARD, outline=INK)
+        text_shadow(d, (c - 4 * SS, c + 6 * SS), "?", SHRIK(330 * SS), TOMATO, TEAL, 14 * SS)
+    elif n == 5:  # logotipo "Come / Again?" empilhado, Shrikhand, em disco tomate
+        img = Image.new("RGBA", (S, S), CREAM + (255,))
+        d = ImageDraw.Draw(img)
+        sunburst(d, c, c, S, 32, CREAM, (0xF6, 0xD8, 0x8E))
+        R = 372 * SS
+        d.ellipse([c - R + 18 * SS, c - R + 18 * SS, c + R + 18 * SS, c + R + 18 * SS], fill=TEAL)
+        d.ellipse([c - R, c - R, c + R, c + R], fill=TOMATO, outline=INK, width=10 * SS)
+        r2 = R - 26 * SS
+        d.ellipse([c - r2, c - r2, c + r2, c + r2], outline=MUSTARD, width=6 * SS)
+        text_shadow(d, (c, c - 90 * SS), "Come", SHRIK(178 * SS), CREAM, TEAL, 10 * SS)
+        text_shadow(d, (c, c + 80 * SS), "Again?", SHRIK(178 * SS), CREAM, TEAL, 10 * SS)
+        for (sx, sy, r) in ((c - 255 * SS, c - 250 * SS, 34), (c + 265 * SS, c + 235 * SS, 26)):
+            d.polygon(star_poly(sx, sy, r * SS, r * 0.38 * SS, 4, rot=-math.pi / 2), fill=MUSTARD, outline=INK)
     else:  # selo serrilhado com monograma "CA?"
         img = Image.new("RGBA", (S, S), CREAM + (255,))
         d = ImageDraw.Draw(img)
@@ -295,9 +323,9 @@ def previa(banners):
         y += t.height + 20
     out.save(P("previa-recortes.jpg"), quality=86)
 
-    av = Image.new("RGB", (3 * 340 + 40, 340 + 150), (40, 40, 40))
+    av = Image.new("RGB", (5 * 340 + 40, 340 + 150), (40, 40, 40))
     ad = ImageDraw.Draw(av)
-    for i in range(1, 4):
+    for i in range(1, 6):
         a = Image.open(P(f"avatar-{i}.png")).convert("RGB")
         m = Image.new("L", (800, 800), 0)
         ImageDraw.Draw(m).ellipse([0, 0, 799, 799], fill=255)
@@ -309,7 +337,7 @@ def previa(banners):
 
 
 if __name__ == "__main__":
-    for i in (1, 2, 3):
+    for i in (1, 2, 3, 4, 5):
         avatar(i)
     bs = [banner(i) for i in (1, 2)]
     previa(bs)
