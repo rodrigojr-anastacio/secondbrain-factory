@@ -319,3 +319,4 @@ Fora da 1ª leva: remédios (YMYL; o topo do formato tem 29 mil) e bebê (casos 
 ## 12. Decisões do Rodrigo (28/11/2026)
 - Gostou do canal "Pulled From Shelves" (ideia 2, en) e do ângulo "o que mudou depois".
 - **Hook: seguir o padrão dos modelos** (Steve Talks Food / ToyAutopsy): 2–3 extremos concretos numa frase ("From X that … to Y that …") → título falado ("these are the most dangerous [X] ever sold") → "But first…" e entra direto no item 1, em ~10 s. A nostalgia ("you probably had this one…") fica só como abertura de item, se couber. Levar para a bíblia do canal quando ele for criado.
+- **29/11, amostra de 2 min:** escolheu a **variante B** (sem clipe de IA; stills com parallax + motion). Carimbos (SFX stamp) estavam altos → baixar. Voz Fish "Verity": tom e ritmo bons, mas um pouco estridente → validar 3 alternativas mais graves na mesma pegada.
