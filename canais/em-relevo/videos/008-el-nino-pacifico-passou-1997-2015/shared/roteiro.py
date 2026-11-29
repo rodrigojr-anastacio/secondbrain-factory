@@ -20,6 +20,7 @@ B = []
 TAG = re.compile(r"\[[a-z ]+\]\s*")
 
 def extenso(s):
+    s = s.replace("1º", "primeiro")
     s = re.sub(r"(\d{1,3})\.(\d{3})\b", lambda m: m.group(1) + m.group(2), s)
     s = re.sub(r"(\d+),(\d+)\s*°C", lambda m: ext(int(m.group(1))) + " vírgula " + ext(int(m.group(2))) + " graus", s)
     s = re.sub(r"(\d+),(\d+)", lambda m: ext(int(m.group(1))) + " vírgula " + ext(int(m.group(2))), s)
@@ -46,29 +47,29 @@ C5 = "5 · O QUE JÁ CHEGOU AO BRASIL"
 C6 = "6 · ATÉ FEVEREIRO"
 R = "A RESPOSTA"
 
-# ---------------- HOOK (frase-âncora < 0:20; tamanho, "encostou" e Brasil < 0:45; pergunta + loop < 1:00) ----------------
-b("PACÍFICO EQUATORIAL · 27 NOV 2026",
-  "[serious] Pacífico equatorial, 27 de novembro de 2026.\nAs boias e os satélites da NOAA medem a água: 3,5 °C acima do normal.",
-  "P1, F12", ideia=True)
-b("PACÍFICO EQUATORIAL · 27 NOV 2026",
-  "Desde 1981, quando o satélite começou a medir, nem 1982, nem 1997, nem 2015 chegaram a isso.\nNa média do dia, pelo termômetro tradicional.",
-  "P1, F2 (frase-âncora)")
-b("O MAPA",
-  "E não é um ponto quente: é uma mancha.\nA parte 3 graus acima do normal já é maior que o Brasil inteiro.\nE encostou na América do Sul.",
-  "P3, P4 (paga T2 e Thumb A/B)")
+# ---------------- HOOK (r2, crivo de ângulo r1: abre no chão do Brasil, não no "Pacífico recorde + maior que o Brasil" do Cosmos Brutal) ----------------
 b("PITANGA (PR) · 5 NOV 2026",
-  "Do outro lado do continente, isso já chegou à sua chuva.\nNo Paraná, em outubro e novembro, choveu 176% do normal. No Amazonas, 62%.",
-  "P13 (paga T3/Thumb C e 'E NO BRASIL?')")
+  "[serious] Pitanga, Paraná, 5 de novembro. A água cobre o viveiro do governo.\nNo estado, o satélite da NASA mediu 176% da chuva normal.",
+  "A1, P13 (paga T3/Thumb C)", ideia=True)
+b("PACÍFICO EQUATORIAL · 27 NOV 2026",
+  "A 10 mil km dali, o Pacífico estava 3,5 °C acima do normal.\nOs três maiores El Niños desde 1981, quando o satélite começou a medir, nunca chegaram a isso.",
+  "P1, F12 (frase-âncora)")
+b("O MAPA",
+  "Nem 1982. Nem 1997. Nem 2015.\nNa média do dia, pelo termômetro tradicional da NOAA.",
+  "P1, F2")
 b("O MAPA",
   "[curious] O Pacífico passou 1997 e 2015.\nO que isso já faz com o Brasil, e o que ainda pode fazer até fevereiro?\nA resposta está no mapa.\nE, no fim, eu ponho a mancha de 2015 em cima da de 2026, para você ver a diferença.",
-  "pergunta do T1 + loop adiado (pago no b40)", ideia=True)
+  "pergunta do T1 + loop adiado (pago no b39)", ideia=True)
+b("O MAPA",
+  "A primeira medida é o tamanho.\nNo dia 27, a água pelo menos 3 graus acima do normal cobria 14,3 milhões de km².\nO Brasil inteiro tem 8,5.",
+  "P3, F16 (paga T2/Thumb B, logo depois da pergunta)")
 
 # ---------------- 1 · O TERMÔMETRO DO PACÍFICO (assinatura da temporada; curvas < 2:00) ----------------
 b(C1,
   "Este é o termômetro do Pacífico.\nUma faixa do oceano sobre a linha do Equador, a meio caminho entre a Austrália e a América do Sul, onde a NOAA tira a média da água todo dia.\nO limite do El Niño é baixo: meio grau.",
   "P1, F7", ideia=True)
 b(C1,
-  "Agora ponha as curvas lado a lado, de 1º de outubro ao fim de novembro.\n1982. 1997. E 2015, que tinha o valor mais alto da série: 3,3 graus.",
+  "Agora ponha as curvas lado a lado, de 1º de outubro ao fim de novembro.\n1982. 1997. E 2015, o mais alto dos três: 3,3 graus.",
   "P1")
 b(C1,
   "A linha de 2026 começa outubro já acima do pico de 2015 e não desce mais.\nEm 56 dos 58 dias, ficou por cima.\nNo dia 23 de novembro, chegou a 3,7.",
@@ -77,18 +78,15 @@ b(C1,
   "E não é só a conta do dia.\nNo boletim semanal oficial da NOAA, a semana de 18 de novembro marcou 3,3.\nO pico semanal de 2015 foi 3; o de 1997, 2,3.",
   "F2")
 b(C1,
-  "Então é o maior El Niño já medido?\nEssa é só uma das réguas.\nE a segunda régua é o tamanho.",
+  "Então é o maior El Niño já medido?\nEssa é só uma das réguas.\nE a segunda, o tamanho, a gente já viu que é maior que o Brasil. Mas maior quanto que os outros?",
   "transição (abre o cap. 2 na mesma frase)")
 
-# ---------------- 2 · DO TAMANHO DE QUANTOS BRASIS ----------------
+# ---------------- 2 · DO TAMANHO DE QUANTOS BRASIS (sem repetir o 14,3 do hook) ----------------
 b(C2,
-  "Olhe a mancha de cima, no dia 27 de novembro.\nPintamos só a água que estava pelo menos 3 graus acima do normal.\nDá 14,3 milhões de km².",
-  "P3", ideia=True)
+  "Olhe a mancha de cima, no dia 27 de novembro, com o Brasil na mesma escala.\nPintamos só a água 3 graus acima do normal: o país inteiro cabe dentro, e ainda sobra área.",
+  "P3, F16", ideia=True)
 b(C2,
-  "Agora o Brasil, na mesma escala: 8,5 milhões.\nO país inteiro cabe dentro, e ainda sobra mancha dos dois lados.",
-  "P3, F16")
-b(C2,
-  "E se a régua baixar para 2 graus acima do normal?\nEm 2026, são quase 23 milhões de km².\nNo mesmo dia de 2015, eram 11. No mesmo dia de 1997, também 11.\nO dobro.",
+  "Agora baixe a régua para 2 graus acima do normal e compare dias iguais.\nEm 2026, são quase 23 milhões de km².\nNo mesmo dia de 2015, eram 11. No mesmo dia de 1997, também 11.\nO dobro.",
   "P3")
 b(C2,
   "Quanto maior a área de mar quente, mais ar quente e úmido sobe, e mais longe o efeito chega.\nE, em 2026, a mancha chegou a um lugar que pesa muito para quem mora no Brasil.",
@@ -105,11 +103,11 @@ b(C3,
   "E por que o lugar importa para você?\nOnde o mar esquenta, o ar sobe e forma nuvem de chuva.\nCom a água quente encostada na América do Sul, a chuva que costuma ficar do outro lado do Pacífico se aproxima do continente.",
   "mecanismo (fato obrigatório do tema, palavras nossas; detalhe no 002)", ideia=True)
 b(C3,
-  "E todo ar que sobe precisa descer em outro lugar.\nNum El Niño, um desses lugares é a Amazônia: com o ar descendo, a nuvem não se forma.\nNo Sul, acontece o contrário. O passo a passo está no vídeo do El Niño aqui do canal, no card.",
+  "E todo ar que sobe precisa descer em outro lugar.\nNum El Niño, um desses lugares é a Amazônia: com o ar descendo, a nuvem não se forma.\nJá sobre o Sul, o desenho se inverte. O passo a passo está no vídeo do El Niño aqui do canal, no card.",
   "mecanismo (fato obrigatório do tema; INMET F14 para o padrão Sul/Norte) + callback ao 002 (FeSLzHvlkbo, publicado)")
 b(C3,
-  "E, se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo.\nPorque agora vem a parte que quase ninguém mostra: a régua que a própria NOAA usa para classificar.",
-  "CTA ponte (~4:00) + abre o cap. 4")
+  "E, se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo.\nPorque agora a conta muda: no vídeo do El Niño, a gente mostrou que a NOAA trocou de termômetro. Veja o que esse termômetro diz hoje.",
+  "CTA ponte (~4:00) + callback ao 002 + abre o cap. 4")
 
 # ---------------- 4 · A OUTRA RÉGUA (virada honesta, ~40%) ----------------
 b(C4,
@@ -133,11 +131,11 @@ b(C5,
   "O satélite de chuva da NASA mede, a cada meia hora, quanto chove em cada pedaço do Brasil.\nSomamos de 1º de outubro a 25 de novembro e comparamos com a média de 2001 a 2020.",
   "P13", ideia=True)
 b(C5,
-  "Comece pelo Paraná.\nO estado recebeu, em média, 590 mm. O normal seria 323.\n176% do normal.",
-  "P13")
+  "Volte a Pitanga, onde o vídeo começou.\nO Paraná inteiro recebeu, em média, 590 mm. O normal seria 323.\n176% do normal.",
+  "P13", ideia=True)
 b(C5,
-  "No centro-sul do estado, um ponto do mapa passou de 868 mm.\nQuase um metro de água em oito semanas.\nEm Pitanga, no dia 5 de novembro, a água cobriu o viveiro florestal do governo, que teve de fechar.",
-  "P13; AEN/IAT 05/11/2026 (galeria CC0)")
+  "No centro-sul do estado, um ponto do mapa passou de 868 mm.\nQuase um metro de água em oito semanas, a poucas dezenas de quilômetros do viveiro.",
+  "P13 (máx. em −24,75/−52,55; Pitanga ~−24,76/−51,76)")
 b(C5,
   "Se você mora no Paraná ou no oeste de Santa Catarina, isso não é previsão.\nÉ o que já caiu.\nE o solo encharcado sobe a chance de enxurrada a cada temporal novo.",
   "P13; risco geral (Defesa Civil)")
@@ -145,13 +143,13 @@ b(C5,
   "Agora suba o mapa até o Amazonas.\nLá, o satélite mediu 211 mm, onde o normal seria 337.\n62%: faltaram quase 4 de cada 10 litros de chuva.",
   "P13", ideia=True)
 b(C5,
-  "É o outro lado da mancha encostada: sobre a floresta, o céu fica mais limpo do que deveria.\nE, para quem vive na beira dos rios, é justamente nesta época que se espera a chuva voltar.",
-  "P13; mecanismo do b18")
+  "É o outro lado da mancha encostada: sobre a floresta, o céu fica mais limpo do que deveria.\nFaltou chuva justamente onde o ar está descendo.",
+  "P13; mecanismo do b17")
 b(C5,
   "[curious] E o Rio Grande do Sul?\nDepois de 2023 e 2024, muita gente esperava o estado debaixo d'água de novo.\nO satélite mediu o contrário: 268 mm, contra 318 do normal.\n78%. Abaixo da média.",
   "P13", ideia=True)
 b(C5,
-  "Isso não desmente o El Niño. Ele muda as chances, não dá ordens.\nNestes dois meses, o maior volume de chuva ficou mais ao norte, sobre o Paraná.\nE a previsão do INMET já apontava o Rio Grande do Sul com temperatura abaixo do normal.",
+  "Isso não desmente o El Niño. Ele muda as chances, não dá ordens.\nAté aqui, o mapa mostra o volume grande mais ao norte, sobre o Paraná; o porquê de cada temporal ainda vai ser estudado.\nE, para os próximos meses, o INMET coloca o Sul com mais chance de chuva acima do normal.",
   "P13, F14")
 b(C5,
   "No mapa do país inteiro, o desenho fica claro: azul do Paraná até Minas, laranja no Norte.\nA média do Brasil quase empata com o normal; o mapa mostra onde sobrou e onde faltou.",
@@ -180,7 +178,7 @@ b(R,
   "F7, F9, P13")
 b(R,
   "E aqui está o que eu prometi.\nA mancha de 2 graus de 27 de novembro de 2026.\nPor cima, o contorno da mesma mancha, no mesmo dia, em 2015.\nCabe duas vezes.",
-  "P3 (paga o loop do b05)")
+  "P3 (paga o loop do b04)")
 b(R,
   "No Paraná e em Santa Catarina, com o chão encharcado, o alerta da Defesa Civil no celular vale ouro: é só mandar o CEP por SMS para 40199.\nNo Amazonas, vale acompanhar o nível dos rios.\nE manda este vídeo para quem mora lá.",
   "fecho útil (SMS 40199, Defesa Civil)",
