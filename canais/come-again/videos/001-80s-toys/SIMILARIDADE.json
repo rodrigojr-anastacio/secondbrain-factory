@@ -1,0 +1,215 @@
+{
+ "pasta": "canais/come-again/videos/001-80s-toys",
+ "roteiro": "canais/come-again/videos/001-80s-toys/blocos.json",
+ "idioma": "en",
+ "blocos": 87,
+ "nota": 3.5,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [],
+ "referencias": [
+  {
+   "cobertura": 0.04597701149425287,
+   "ordem": 0.75,
+   "ngramas": 0.0015444015444015444,
+   "sim_media": 0.13987611730046765,
+   "gemeos": 4,
+   "blocos": 87,
+   "posicoes": [
+    [
+     12,
+     50
+    ],
+    [
+     13,
+     86
+    ],
+    [
+     14,
+     89
+    ],
+    [
+     74,
+     6
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 14,
+     "cos": 0.37,
+     "nosso": "Here's the catch. On the sets made in Taiwan, the paint on those metal parts carried more lead than federal law allowed.",
+     "ref": "American authorities discovered that certain versions made in Taiwan had paint with lead levels above the permitted limit on some metal parts. The recall affected"
+    },
+    {
+     "bloco": 74,
+     "cos": 0.35,
+     "nosso": "Number eight. Clackers. Two hard plastic balls on a cord. Pump your hand, and they smash together, top and bottom, faster and faster.",
+     "ref": "consisted of 2 hard balls attached to cords, designed to knock against each other faster and faster. And the faster it went, the more fun it seemed. But it also became"
+    },
+    {
+     "bloco": 12,
+     "cos": 0.31,
+     "nosso": "But while toy guns looked dangerous on purpose, this next one looked like a cartoon. The problem was the paint.",
+     "ref": "tazos, a slingshot, or one of those toy guns that looked real? The bate-bate... sorry, the snap bracelet seemed like one of the most innocent toys"
+    },
+    {
+     "bloco": 13,
+     "cos": 0.31,
+     "nosso": "Number two. The robot lions. In 1985, a lot of kids wanted the Voltron lions: five of them, snapping together into one giant robot from a hit cartoon. The big set felt serious in your hands. Heavy, painted, part metal.",
+     "ref": "kind of toy that many children dreamed of owning. The 5 lions could be combined to form the giant robot from the series, and some versions had several metallic parts, which made"
+    }
+   ],
+   "ref": "canais/come-again/videos/001-80s-toys/ref/manada-RhDOzmmfcZA.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 3264,
+   "nota": 3.5,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.034482758620689655,
+   "ordem": 0.6666666666666666,
+   "ngramas": 0.0069498069498069494,
+   "sim_media": 0.16290972711983914,
+   "gemeos": 3,
+   "blocos": 87,
+   "posicoes": [
+    [
+     11,
+     304
+    ],
+    [
+     43,
+     278
+    ],
+    [
+     50,
+     325
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 50,
+     "cos": 0.53,
+     "nosso": "On December nineteenth, 1988, eighteen years after the loophole, any lawn dart became a banned hazardous product.",
+     "ref": "entire industry, and he won. Every lawn dart in America became a banned hazardous product on December 19th, 1988. And on the record, it had killed three children,"
+    },
+    {
+     "bloco": 11,
+     "cos": 0.36,
+     "nosso": "Today the rule is enforced by the Consumer Product Safety Commission. So that little orange tip you've seen your whole life? Technically, it's energy policy.",
+     "ref": "man in charge of enforcing that rule, the chairman of the Consumer Product Safety Commission. >> Technically, it was not in the in the toy department. So, that retailer, in this case, did not violate any standard. >> Does lawn"
+    },
+    {
+     "bloco": 43,
+     "cos": 0.35,
+     "nosso": "Number five. Lawn darts. A foot long, up to half a pound, with a metal tip. Americans bought one to one and a half million of them a year.",
+     "ref": "report from December 1970. Lawn Darts, a foot long with a heavy metal tip and plastic fins so that it always comes down point first. You toss"
+    }
+   ],
+   "ref": "canais/come-again/videos/001-80s-toys/ref/manada-qyFeNexv-Y0.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 5160,
+   "nota": 3.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.011494252873563218,
+   "ordem": 0.0,
+   "ngramas": 0.003088803088803089,
+   "sim_media": 0.14245778962783148,
+   "gemeos": 1,
+   "blocos": 87,
+   "posicoes": [
+    [
+     79,
+     194
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 79,
+     "cos": 0.39,
+     "nosso": "Two years later, a brand-new agency, the Consumer Product Safety Commission, took the rule over.",
+     "ref": "get in or out of the hammock in 1996 the consumer consumer product safety commission issued a recall and safety warning on 10 different mini hammock Brands"
+    }
+   ],
+   "ref": "canais/come-again/videos/001-80s-toys/ref/manada-MAgM3opu7H0.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 4367,
+   "nota": 0.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.003861003861003861,
+   "sim_media": 0.13062983969675013,
+   "gemeos": 0,
+   "blocos": 87,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/come-again/videos/001-80s-toys/ref/manada-bEzHN6CNrIo.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3229,
+   "nota": 0.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0023166023166023165,
+   "sim_media": 0.13869153237891085,
+   "gemeos": 0,
+   "blocos": 87,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/come-again/videos/001-80s-toys/ref/manada-92m06jZlGcE.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3337,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0023166023166023165,
+   "sim_media": 0.13742080457795677,
+   "gemeos": 0,
+   "blocos": 87,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/come-again/videos/001-80s-toys/ref/manada-ot51FtzLbK8.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3154,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12946777992522798,
+   "gemeos": 0,
+   "blocos": 87,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/come-again/videos/001-80s-toys/ref/manada-fm7u26qdJW4.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 4290,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
