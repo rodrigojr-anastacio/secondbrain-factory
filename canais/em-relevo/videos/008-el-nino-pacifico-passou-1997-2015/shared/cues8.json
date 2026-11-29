@@ -1,0 +1,2731 @@
+{
+"fps": 30,
+"duracao": 592.998,
+"fim_fala": 590.499,
+"cenas": [
+{
+"t0": 0.0,
+"kind": "foto",
+"src": "fotos/01-pitanga-aereo-cheia-2.jpg",
+"z": [
+1.05,
+1.18
+],
+"w": 1920,
+"pan": [
+-50,
+0
+],
+"t1": 5.39
+},
+{
+"t0": 5.39,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -51.6,
+"lat": -24.4,
+"z": 2.0
+},
+{
+"t": 6,
+"lon": -51.6,
+"lat": -24.7,
+"z": 2.4
+}
+],
+"imerg": [
+{
+"k": "PR",
+"t0": 5.89,
+"t1": 1000000000.0,
+"fi": 1.0
+}
+],
+"ufs": [
+{
+"uf": "PR",
+"t0": 5.39,
+"cor": "#fff",
+"w": 5
+}
+],
+"t1": 9.637
+},
+{
+"t0": 9.637,
+"kind": "pac",
+"base": "pac_anom",
+"K": [
+{
+"t": 0,
+"lon": -80,
+"lat": -6,
+"z": 1.0
+},
+{
+"t": 4.0,
+"lon": -105,
+"lat": -3,
+"z": 0.95
+},
+{
+"t": 10.5,
+"lon": -140,
+"lat": 0,
+"z": 0.9
+}
+],
+"ov": [
+{
+"k": "rect",
+"lon0": -170,
+"lat0": -5,
+"lon1": -120,
+"lat1": 5,
+"t0": 15.317,
+"t1": 1000000000.0,
+"cor": "#fff",
+"w": 6
+}
+],
+"t1": 20.841
+},
+{
+"t0": 20.841,
+"kind": "cartoes",
+"t2026": 25.951,
+"cards": [
+{
+"ano": "1982",
+"val": "2,47",
+"t": 20.891,
+"risca": 22.991
+},
+{
+"ano": "1997",
+"val": "2,58",
+"t": 22.571,
+"risca": 24.671
+},
+{
+"ano": "2015",
+"val": "3,29",
+"t": 24.231,
+"risca": 26.031
+}
+],
+"t1": 28.658
+},
+{
+"t0": 28.658,
+"kind": "pac",
+"base": "pac_anom",
+"K": [
+{
+"t": 0,
+"lon": -105,
+"lat": -4,
+"z": 0.86
+},
+{
+"t": 17,
+"lon": -98,
+"lat": -4,
+"z": 0.9
+}
+],
+"ov": [
+{
+"k": "brasil",
+"t0": 29.008,
+"t1": 1000000000.0
+},
+{
+"k": "cont",
+"which": "c2015",
+"t0": 41.328,
+"t1": 44.528,
+"w": 5
+}
+],
+"t1": 45.705
+},
+{
+"t0": 45.705,
+"kind": "esc",
+"K": [
+{
+"t": 0,
+"x": 4350,
+"y": 890.0,
+"z": 0.7
+},
+{
+"t": 9.5,
+"x": 3900,
+"y": 890.0,
+"z": 0.72
+}
+],
+"camadas": [
+{
+"k": "esc_m3",
+"t0": 46.055,
+"t1": 1000000000.0,
+"fi": 0.8
+}
+],
+"br": [
+{
+"t": 0,
+"x": 5320.9,
+"y": 1214.0
+},
+{
+"t": 8.889999999999999,
+"x": 5320.9,
+"y": 1214.0
+},
+{
+"t": 10.789999999999997,
+"x": 3750,
+"y": 900.0
+}
+],
+"t1": 56.838
+},
+{
+"t0": 56.838,
+"kind": "pac",
+"base": "pac_anom",
+"K": [
+{
+"t": 0,
+"lon": -110,
+"lat": -2,
+"z": 0.9
+},
+{
+"t": 7,
+"lon": -145,
+"lat": 0,
+"z": 1.5
+},
+{
+"t": 14,
+"lon": -145,
+"lat": 0,
+"z": 1.6
+}
+],
+"ov": [
+{
+"k": "rect",
+"lon0": -170,
+"lat0": -5,
+"lon1": -120,
+"lat1": 5,
+"t0": 58.188,
+"t1": 1000000000.0,
+"w": 7
+}
+],
+"t1": 70.829
+},
+{
+"t0": 70.829,
+"kind": "curvas",
+"refT": 82.619,
+"curvas": {
+"1982": 72.539,
+"1997": 73.739,
+"2015": 80.019
+},
+"t1": 85.601
+},
+{
+"t0": 85.601,
+"kind": "curvas",
+"refT": 71.179,
+"curvas": {
+"1982": 0,
+"1997": 0,
+"2015": 0,
+"2026": 85.951
+},
+"contaDias": 92.531,
+"ponto": 97.051,
+"t1": 99.792
+},
+{
+"t0": 99.792,
+"kind": "barras",
+"orient": "h",
+"titulo": "BOLETIM SEMANAL NOAA/CPC · SEMANA MAIS ALTA DE CADA EVENTO (°C)",
+"max": 3.6,
+"box": [
+330,
+250,
+1250,
+560
+],
+"items": [
+{
+"lab": "1997",
+"val": 2.3,
+"cor": "#7C899E",
+"t": 111.422
+},
+{
+"lab": "2015",
+"val": 3.0,
+"cor": "#3C5A86",
+"t": 109.142
+},
+{
+"lab": "2026",
+"val": 3.3,
+"cor": "#E4220F",
+"t": 105.922
+}
+],
+"nota": "2026: SEMANA DE 18 NOV · FONTE: NOAA/CPC",
+"t1": 115.031
+},
+{
+"t0": 115.031,
+"kind": "reguas",
+"titulo": "AS TRÊS RÉGUAS DO PACÍFICO",
+"cards": [
+{
+"nome": "VALOR",
+"sub": "QUANTOS °C ACIMA DO NORMAL",
+"t": 115.081,
+"res": "+3,5 °C"
+},
+{
+"nome": "TAMANHO",
+"sub": "QUANTOS BRASIS DE ÁGUA QUENTE",
+"t": 119.861,
+"res": "> BRASIL"
+},
+{
+"nome": "LUGAR",
+"sub": "ONDE A MANCHA ENCOSTA",
+"t": 1000000000.0,
+"res": ""
+}
+],
+"t1": 126.726
+},
+{
+"t0": 126.726,
+"kind": "esc",
+"K": [
+{
+"t": 0,
+"x": 4350,
+"y": 890.0,
+"z": 0.7
+},
+{
+"t": 12,
+"x": 3900,
+"y": 880.0,
+"z": 0.7
+}
+],
+"camadas": [
+{
+"k": "esc_m3",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"br": [
+{
+"t": 0,
+"x": 5320.9,
+"y": 1214.0
+},
+{
+"t": 2.0,
+"x": 5320.9,
+"y": 1214.0
+},
+{
+"t": 7.0,
+"x": 3750,
+"y": 900.0
+}
+],
+"t1": 139.202
+},
+{
+"t0": 139.202,
+"kind": "esc",
+"K": [
+{
+"t": 0,
+"x": 3500,
+"y": 850.0,
+"z": 0.66
+},
+{
+"t": 18.5,
+"x": 3500,
+"y": 850.0,
+"z": 0.7
+}
+],
+"camadas": [
+{
+"k": "esc_m2",
+"t0": 139.552,
+"t1": 1000000000.0,
+"fi": 1.0
+},
+{
+"k": "esc_m3",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"conts": [
+{
+"src": "2015",
+"t0": 150.252,
+"t1": 1000000000.0,
+"cor": "#fff"
+},
+{
+"src": "1997",
+"t0": 153.672,
+"t1": 1000000000.0,
+"cor": "#FFD23F"
+}
+],
+"br": [
+{
+"t": 0,
+"x": 3750,
+"y": 900.0
+},
+{
+"t": 1,
+"x": 3750,
+"y": 900.0
+}
+],
+"rot": [],
+"t1": 157.992
+},
+{
+"t0": 157.992,
+"kind": "foto",
+"src": "m8/goes.jpg",
+"z": [
+1.05,
+1.45
+],
+"w": 1920,
+"h": 1920,
+"pan": [
+-260,
+-120
+],
+"t1": 170.46
+},
+{
+"t0": 170.46,
+"kind": "costa",
+"z": [
+1.0,
+1.12
+],
+"pan": [
+-80,
+30
+],
+"t1": 183.051
+},
+{
+"t0": 183.051,
+"kind": "foto",
+"src": "m8/peru_tc.jpg",
+"z": [
+1.0,
+1.25
+],
+"w": 1920,
+"h": 1920,
+"pan": [
+0,
+-90
+],
+"t1": 190.561
+},
+{
+"t0": 190.561,
+"kind": "costa",
+"z": [
+1.12,
+1.0
+],
+"pan": [
+60,
+0
+],
+"setasT": 206.463,
+"setas": [
+{
+"x": 700,
+"y": 760,
+"dx": 0,
+"dy": -200
+},
+{
+"x": 900,
+"y": 820,
+"dx": 0,
+"dy": -230
+},
+{
+"x": 1100,
+"y": 780,
+"dx": 0,
+"dy": -200
+},
+{
+"x": 500,
+"y": 700,
+"dx": 0,
+"dy": -170
+}
+],
+"painel": [
+{
+"t0": 190.761,
+"t1": 206.263,
+"titulo": "COSTA (NIÑO 1+2) · BOLETIM SEMANAL (°C)",
+"max": 6.0,
+"items": [
+{
+"lab": "1997",
+"val": 4.0,
+"cor": "#7C899E",
+"t": 190.961
+},
+{
+"lab": "2015",
+"val": 2.7,
+"cor": "#3C5A86",
+"t": 195.821
+},
+{
+"lab": "2026",
+"val": 5.7,
+"cor": "#E4220F",
+"t": 184.401
+}
+]
+}
+],
+"t1": 221.425
+},
+{
+"t0": 221.425,
+"kind": "br",
+"base": "br_ed",
+"K": [
+{
+"t": 0,
+"lon": -56,
+"lat": -12,
+"z": 0.34
+},
+{
+"t": 18,
+"lon": -56,
+"lat": -12,
+"z": 0.37
+}
+],
+"ufs": [
+{
+"uf": "AM",
+"t0": 228.015,
+"fill": "#FF8A1E",
+"fo": 0.5,
+"cor": "#FF8A1E",
+"w": 3
+},
+{
+"uf": "PA",
+"t0": 228.015,
+"fill": "#FF8A1E",
+"fo": 0.5,
+"cor": "#FF8A1E",
+"w": 3
+},
+{
+"uf": "RO",
+"t0": 228.015,
+"fill": "#FF8A1E",
+"fo": 0.5,
+"cor": "#FF8A1E",
+"w": 3
+},
+{
+"uf": "AC",
+"t0": 228.015,
+"fill": "#FF8A1E",
+"fo": 0.5,
+"cor": "#FF8A1E",
+"w": 3
+},
+{
+"uf": "RR",
+"t0": 228.015,
+"fill": "#FF8A1E",
+"fo": 0.5,
+"cor": "#FF8A1E",
+"w": 3
+},
+{
+"uf": "PR",
+"t0": 233.075,
+"fill": "#2F7FD8",
+"fo": 0.55,
+"cor": "#7fb6ff",
+"w": 3
+},
+{
+"uf": "SC",
+"t0": 233.075,
+"fill": "#2F7FD8",
+"fo": 0.55,
+"cor": "#7fb6ff",
+"w": 3
+},
+{
+"uf": "RS",
+"t0": 233.075,
+"fill": "#2F7FD8",
+"fo": 0.55,
+"cor": "#7fb6ff",
+"w": 3
+}
+],
+"brasil": true,
+"setas": [
+{
+"lon": -64,
+"lat": -1,
+"ang": 90,
+"len": 150,
+"t0": 223.735,
+"cor": "#FFD23F"
+},
+{
+"lon": -58,
+"lat": -2,
+"ang": 90,
+"len": 150,
+"t0": 224.035,
+"cor": "#FFD23F"
+},
+{
+"lon": -68,
+"lat": -3,
+"ang": 90,
+"len": 150,
+"t0": 224.335,
+"cor": "#FFD23F"
+}
+],
+"t1": 239.681
+},
+{
+"t0": 239.681,
+"kind": "pac",
+"base": "pac_anom",
+"K": [
+{
+"t": 0,
+"lon": -145,
+"lat": 0,
+"z": 1.2
+},
+{
+"t": 13,
+"lon": -145,
+"lat": 0,
+"z": 1.35
+}
+],
+"ov": [
+{
+"k": "rect",
+"lon0": -170,
+"lat0": -5,
+"lon1": -120,
+"lat1": 5,
+"t0": 0,
+"t1": 1000000000.0,
+"w": 7
+}
+],
+"t1": 254.06
+},
+{
+"t0": 254.06,
+"kind": "pac",
+"base": "pac_anom",
+"K": [
+{
+"t": 0,
+"lon": -150,
+"lat": 0,
+"z": 0.9
+},
+{
+"t": 11,
+"lon": -150,
+"lat": 0,
+"z": 0.95
+}
+],
+"ov": [
+{
+"k": "rect",
+"lon0": -170,
+"lat0": -5,
+"lon1": -120,
+"lat1": 5,
+"t0": 0,
+"t1": 1000000000.0,
+"w": 7
+}
+],
+"t1": 259.33
+},
+{
+"t0": 259.33,
+"kind": "pac",
+"base": "pac_relativo",
+"K": [
+{
+"t": 0,
+"lon": -150,
+"lat": 0,
+"z": 0.95
+},
+{
+"t": 6,
+"lon": -150,
+"lat": 0,
+"z": 0.99
+}
+],
+"ov": [
+{
+"k": "rect",
+"lon0": -170,
+"lat0": -5,
+"lon1": -120,
+"lat1": 5,
+"t0": 0,
+"t1": 1000000000.0,
+"w": 7
+}
+],
+"t1": 265.645
+},
+{
+"t0": 265.645,
+"kind": "barras",
+"orient": "v",
+"titulo": "RONI · ÍNDICE RELATIVO · PICO TRIMESTRAL (°C) · NOAA/CPC",
+"max": 2.8,
+"box": [
+300,
+270,
+1320,
+560
+],
+"items": [
+{
+"lab": "1982–83",
+"val": 2.4,
+"cor": "#A9AFBC",
+"t": 279.855
+},
+{
+"lab": "1997–98",
+"val": 2.28,
+"cor": "#7C899E",
+"t": 275.695
+},
+{
+"lab": "2015–16",
+"val": 2.25,
+"cor": "#3C5A86",
+"t": 272.535
+},
+{
+"lab": "2026 (AGO–OUT)",
+"val": 1.97,
+"cor": "#E4220F",
+"t": 267.835
+}
+],
+"nota": "2026: TRIMESTRE AGO–OUT",
+"t1": 288.377
+},
+{
+"t0": 288.377,
+"kind": "barras",
+"orient": "v",
+"titulo": "RONI · ÍNDICE RELATIVO · PICO TRIMESTRAL (°C) · NOAA/CPC",
+"max": 2.8,
+"box": [
+200,
+270,
+980,
+560
+],
+"items": [
+{
+"lab": "1982–83",
+"val": 2.4,
+"cor": "#A9AFBC",
+"t": 0
+},
+{
+"lab": "1997–98",
+"val": 2.28,
+"cor": "#7C899E",
+"t": 0
+},
+{
+"lab": "2015–16",
+"val": 2.25,
+"cor": "#3C5A86",
+"t": 0
+},
+{
+"lab": "2026",
+"val": 1.97,
+"cor": "#E4220F",
+"t": 0
+}
+],
+"ref": {
+"val": 2.5,
+"label": "2,5 · MAIOR DESDE 1950",
+"t": 297.527
+},
+"med": {
+"val": 60,
+"t": 294.447,
+"x": 1500,
+"y": 640,
+"label": "~60%",
+"sub": "CHANCE DE PASSAR DE 2,5 · OUT–JAN"
+},
+"nota": "CHANCE, NÃO CERTEZA · CPC, 12 NOV 2026",
+"t1": 306.868
+},
+{
+"t0": 306.868,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -54,
+"lat": -14,
+"z": 0.27
+},
+{
+"t": 21,
+"lon": -54,
+"lat": -14,
+"z": 0.31
+}
+],
+"brasil": true,
+"imerg": [
+{
+"k": "BR",
+"t0": 323.738,
+"t1": 1000000000.0,
+"fi": 1.5
+}
+],
+"t1": 327.8
+},
+{
+"t0": 327.8,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -54,
+"lat": -14,
+"z": 0.3
+},
+{
+"t": 14,
+"lon": -53,
+"lat": -16,
+"z": 0.34
+}
+],
+"brasil": true,
+"imerg": [
+{
+"k": "BR",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"t1": 341.239
+},
+{
+"t0": 341.239,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -52.0,
+"lat": -24.6,
+"z": 2.3
+},
+{
+"t": 13,
+"lon": -51.8,
+"lat": -24.7,
+"z": 2.7
+}
+],
+"imerg": [
+{
+"k": "PR",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"ufs": [
+{
+"uf": "PR",
+"t0": 0,
+"cor": "#fff",
+"w": 5
+}
+],
+"t1": 354.206
+},
+{
+"t0": 354.206,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -52.2,
+"lat": -24.75,
+"z": 2.8
+},
+{
+"t": 11,
+"lon": -52.1,
+"lat": -24.75,
+"z": 3.4
+}
+],
+"imerg": [
+{
+"k": "PR",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"pinos": [
+{
+"lon": -52.55,
+"lat": -24.75,
+"t0": 357.196,
+"t1": 1000000000.0,
+"lon2": -51.76,
+"lat2": -24.76
+}
+],
+"t1": 365.781
+},
+{
+"t0": 365.781,
+"kind": "foto",
+"src": "fotos/03-rio-marrom-sobre-rodovia-der.jpg",
+"z": [
+1.08,
+1.2
+],
+"w": 1920,
+"pan": [
+-60,
+0
+],
+"t1": 377.208
+},
+{
+"t0": 377.208,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -60,
+"lat": -8,
+"z": 0.7
+},
+{
+"t": 4,
+"lon": -64.5,
+"lat": -3.5,
+"z": 0.95
+},
+{
+"t": 14,
+"lon": -64,
+"lat": -3.5,
+"z": 1.1
+}
+],
+"imerg": [
+{
+"k": "AM",
+"t0": 1.2,
+"t1": 1000000000.0,
+"fi": 1.2
+}
+],
+"ufs": [
+{
+"uf": "AM",
+"t0": 0,
+"cor": "#fff",
+"w": 5
+}
+],
+"t1": 391.666
+},
+{
+"t0": 391.666,
+"kind": "foto",
+"src": "m8/manaus.jpg",
+"z": [
+1.0,
+1.2
+],
+"w": 1920,
+"h": 1440,
+"pan": [
+0,
+0
+],
+"t1": 397.736
+},
+{
+"t0": 397.736,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -64,
+"lat": -3.5,
+"z": 1.1
+},
+{
+"t": 6,
+"lon": -63,
+"lat": -3.5,
+"z": 1.25
+}
+],
+"imerg": [
+{
+"k": "AM",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"ufs": [
+{
+"uf": "AM",
+"t0": 0,
+"cor": "#fff",
+"w": 5
+}
+],
+"t1": 401.15
+},
+{
+"t0": 401.15,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -53.4,
+"lat": -29.6,
+"z": 1.9
+},
+{
+"t": 19,
+"lon": -53.4,
+"lat": -29.8,
+"z": 2.2
+}
+],
+"imerg": [
+{
+"k": "RS",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"ufs": [
+{
+"uf": "RS",
+"t0": 0,
+"cor": "#fff",
+"w": 5
+}
+],
+"t1": 420.714
+},
+{
+"t0": 420.714,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -52.5,
+"lat": -26.5,
+"z": 1.0
+},
+{
+"t": 17,
+"lon": -52.5,
+"lat": -26.5,
+"z": 1.1
+}
+],
+"imerg": [
+{
+"k": "PR",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+},
+{
+"k": "RS",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"brasil": true,
+"t1": 439.133
+},
+{
+"t0": 439.133,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -54,
+"lat": -17.0,
+"z": 0.26
+},
+{
+"t": 13,
+"lon": -54,
+"lat": -17.0,
+"z": 0.26
+}
+],
+"imerg": [
+{
+"k": "BR",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"brasil": true,
+"t1": 452.754
+},
+{
+"t0": 452.754,
+"kind": "timeline",
+"medT": 468.104,
+"t1": 470.634
+},
+{
+"t0": 470.634,
+"kind": "br",
+"base": "br_ed",
+"K": [
+{
+"t": 0,
+"lon": -54,
+"lat": -14,
+"z": 0.33
+},
+{
+"t": 17,
+"lon": -54,
+"lat": -14,
+"z": 0.36
+}
+],
+"brasil": true,
+"ufs": [
+{
+"uf": "PR",
+"t0": 479.684,
+"fill": "#2F7FD8",
+"fo": 0.6,
+"cor": "#7fb6ff",
+"w": 3
+},
+{
+"uf": "SC",
+"t0": 479.684,
+"fill": "#2F7FD8",
+"fo": 0.6,
+"cor": "#7fb6ff",
+"w": 3
+},
+{
+"uf": "RS",
+"t0": 479.684,
+"fill": "#2F7FD8",
+"fo": 0.6,
+"cor": "#7fb6ff",
+"w": 3
+},
+{
+"uf": "SP",
+"t0": 479.684,
+"fill": "#2F7FD8",
+"fo": 0.6,
+"cor": "#7fb6ff",
+"w": 3
+},
+{
+"uf": "MS",
+"t0": 479.684,
+"fill": "#2F7FD8",
+"fo": 0.6,
+"cor": "#7fb6ff",
+"w": 3
+},
+{
+"uf": "AM",
+"t0": 484.984,
+"fill": "#FF8A1E",
+"fo": 0.6,
+"cor": "#ffb866",
+"w": 3
+},
+{
+"uf": "PA",
+"t0": 484.984,
+"fill": "#FF8A1E",
+"fo": 0.6,
+"cor": "#ffb866",
+"w": 3
+},
+{
+"uf": "RR",
+"t0": 484.984,
+"fill": "#FF8A1E",
+"fo": 0.6,
+"cor": "#ffb866",
+"w": 3
+},
+{
+"uf": "AP",
+"t0": 484.984,
+"fill": "#FF8A1E",
+"fo": 0.6,
+"cor": "#ffb866",
+"w": 3
+},
+{
+"uf": "AC",
+"t0": 484.984,
+"fill": "#FF8A1E",
+"fo": 0.6,
+"cor": "#ffb866",
+"w": 3
+},
+{
+"uf": "RO",
+"t0": 484.984,
+"fill": "#FF8A1E",
+"fo": 0.6,
+"cor": "#ffb866",
+"w": 3
+},
+{
+"uf": "MA",
+"t0": 484.984,
+"fill": "#FF8A1E",
+"fo": 0.6,
+"cor": "#ffb866",
+"w": 3
+},
+{
+"uf": "PI",
+"t0": 484.984,
+"fill": "#FF8A1E",
+"fo": 0.6,
+"cor": "#ffb866",
+"w": 3
+}
+],
+"t1": 488.042
+},
+{
+"t0": 488.042,
+"kind": "br",
+"base": "br_ed",
+"K": [
+{
+"t": 0,
+"lon": -54,
+"lat": -14,
+"z": 0.36
+},
+{
+"t": 9,
+"lon": -54,
+"lat": -14,
+"z": 0.38
+}
+],
+"brasil": true,
+"ufs": [
+{
+"uf": "AM",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "PA",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "RR",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "AP",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "AC",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "RO",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "MA",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "PI",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "CE",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "RN",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "PB",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "PE",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "AL",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "SE",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "BA",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "MT",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "TO",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "GO",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "DF",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "MG",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "ES",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "RJ",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "SP",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "MS",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "PR",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+},
+{
+"uf": "SC",
+"t0": 0,
+"fill": "#E8505B",
+"fo": 0.5,
+"cor": "#ff9aa2",
+"w": 3
+}
+],
+"t1": 496.97
+},
+{
+"t0": 496.97,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -62,
+"lat": -9,
+"z": 0.42
+},
+{
+"t": 17,
+"lon": -62,
+"lat": -9,
+"z": 0.5
+}
+],
+"ufs": [
+{
+"uf": "AM",
+"t0": 0,
+"cor": "#FFD23F",
+"w": 3
+},
+{
+"uf": "PA",
+"t0": 0,
+"cor": "#FFD23F",
+"w": 3
+},
+{
+"uf": "RO",
+"t0": 0,
+"cor": "#FFD23F",
+"w": 3
+},
+{
+"uf": "AC",
+"t0": 0,
+"cor": "#FFD23F",
+"w": 3
+},
+{
+"uf": "RR",
+"t0": 0,
+"cor": "#FFD23F",
+"w": 3
+},
+{
+"uf": "MT",
+"t0": 0,
+"cor": "#FFD23F",
+"w": 3
+}
+],
+"t1": 514.884
+},
+{
+"t0": 514.884,
+"kind": "pac",
+"base": "pac_anom",
+"K": [
+{
+"t": 0,
+"lon": -110,
+"lat": -5,
+"z": 0.86
+},
+{
+"t": 17,
+"lon": -100,
+"lat": -5,
+"z": 0.9
+}
+],
+"ov": [
+{
+"k": "brasil",
+"t0": 0,
+"t1": 1000000000.0
+},
+{
+"k": "rect",
+"lon0": -170,
+"lat0": -5,
+"lon1": -120,
+"lat1": 5,
+"t0": 0,
+"t1": 1000000000.0,
+"w": 6
+}
+],
+"t1": 532.446
+},
+{
+"t0": 532.446,
+"kind": "br",
+"base": "br",
+"K": [
+{
+"t": 0,
+"lon": -54,
+"lat": -17.0,
+"z": 0.26
+},
+{
+"t": 15,
+"lon": -54,
+"lat": -17.0,
+"z": 0.27
+}
+],
+"imerg": [
+{
+"k": "BR",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"brasil": true,
+"t1": 547.983
+},
+{
+"t0": 547.983,
+"kind": "esc",
+"K": [
+{
+"t": 0,
+"x": 3500,
+"y": 850.0,
+"z": 0.66
+},
+{
+"t": 15,
+"x": 3500,
+"y": 850.0,
+"z": 0.7
+}
+],
+"camadas": [
+{
+"k": "esc_m2",
+"t0": 0,
+"t1": 1000000000.0,
+"fi": 0.01
+}
+],
+"conts": [
+{
+"src": "2015",
+"t0": 555.173,
+"t1": 1000000000.0,
+"cor": "#fff",
+"dy": -115
+},
+{
+"src": "2015",
+"t0": 560.093,
+"t1": 1000000000.0,
+"cor": "#FFD23F",
+"dy": 300
+}
+],
+"t1": 562.489
+},
+{
+"t0": 562.489,
+"kind": "cartao",
+"tipo": "celular",
+"t1": 579.892
+},
+{
+"t0": 579.892,
+"kind": "cartao",
+"tipo": "final",
+"t1": 592.998
+}
+],
+"hud": [
+{
+"k": "rotulo",
+"t0": 0.3,
+"t1": 8.987,
+"text": "PITANGA (PR) · 5 NOV 2026"
+},
+{
+"k": "ficha",
+"t0": 6.65,
+"t1": 9.287,
+"x": 960,
+"y": 330,
+"big": "176%",
+"sub": "DA CHUVA NORMAL · PARANÁ · 1 OUT–25 NOV",
+"cor": "#3FD8FF",
+"corTexto": "#fff",
+"size": 150
+},
+{
+"k": "rotulo",
+"t0": 10.337,
+"t1": 19.841,
+"text": "PACÍFICO EQUATORIAL · 27 NOV 2026"
+},
+{
+"k": "texto",
+"t0": 10.937,
+"t1": 14.517,
+"x": 960,
+"y": 120,
+"text": "A 10 MIL KM DE PITANGA",
+"size": 54,
+"font": "anton",
+"cor": "#fff"
+},
+{
+"k": "ficha",
+"t0": 14.917,
+"t1": 14.797,
+"x": 960,
+"y": 350,
+"big": "+3,5 °C",
+"sub": "ACIMA DO NORMAL · MÉDIA DO DIA · 27 NOV 2026",
+"cor": "#FF6A2A",
+"corTexto": "#FFD23F",
+"size": 150
+},
+{
+"k": "selo",
+"t0": 11.337,
+"t1": 19.841,
+"text": "NOAA OISST · SATÉLITE"
+},
+{
+"k": "selo",
+"t0": 21.191,
+"t1": 28.588,
+"text": "MÉDIA DO DIA · TERMÔMETRO TRADICIONAL NOAA"
+},
+{
+"k": "pergunta",
+"t0": 29.408,
+"t1": 38.268,
+"text": "O PACÍFICO PASSOU 1997 E 2015.\nO QUE ISSO JÁ FAZ COM O BRASIL?",
+"size": 70,
+"sub": "E ATÉ FEVEREIRO?",
+"y": 70
+},
+{
+"k": "texto",
+"t0": 41.328,
+"t1": 44.728,
+"x": 620,
+"y": 250,
+"text": "CONTORNO TRACEJADO: A MANCHA DE 2015",
+"size": 34,
+"cor": "#fff"
+},
+{
+"k": "contador",
+"t0": 51.055,
+"t1": 56.438,
+"x": 470,
+"y": 190,
+"de": 0,
+"para": 14.3,
+"dec": 1,
+"un": "MI KM²",
+"label": "MANCHA ≥ 3 °C · 27 NOV 2026",
+"cor": "#FF6A2A",
+"size": 96
+},
+{
+"k": "contador",
+"t0": 54.215,
+"t1": 56.438,
+"x": 1450,
+"y": 190,
+"de": 0,
+"para": 8.5,
+"dec": 1,
+"un": "MI KM²",
+"label": "BRASIL INTEIRO",
+"cor": "#FFFFFF",
+"size": 96
+},
+{
+"k": "aba",
+"t0": 57.188,
+"t1": 61.688,
+"text": "1 · O TERMÔMETRO DO PACÍFICO"
+},
+{
+"k": "texto",
+"t0": 59.708,
+"t1": 62.288,
+"x": 960,
+"y": 210,
+"text": "FAIXA NIÑO 3.4 · 5°S–5°N · 170°O–120°O",
+"size": 42,
+"cor": "#fff"
+},
+{
+"k": "ficha",
+"t0": 67.768,
+"t1": 70.979,
+"x": 1500,
+"y": 860,
+"big": "+0,5 °C",
+"sub": "LIMITE DO EL NIÑO",
+"cor": "#fff",
+"corTexto": "#fff",
+"size": 90
+},
+{
+"k": "rotulo",
+"t0": 71.179,
+"t1": 99.442,
+"text": "NIÑO 3.4 · 1 OUT–27 NOV · NOAA OISST"
+},
+{
+"k": "aba",
+"t0": 127.076,
+"t1": 131.576,
+"text": "2 · DO TAMANHO DE QUANTOS BRASIS"
+},
+{
+"k": "rotulo",
+"t0": 127.076,
+"t1": 138.852,
+"text": "MANCHA ≥ 3 °C · 27 NOV 2026 · MESMA ESCALA"
+},
+{
+"k": "rotulo",
+"t0": 139.552,
+"t1": 157.642,
+"text": "MANCHA ≥ 2 °C · 27 NOV · 2026 × 2015 × 1997"
+},
+{
+"k": "contador",
+"t0": 146.052,
+"t1": 158.242,
+"x": 420,
+"y": 900,
+"de": 0,
+"para": 22.7,
+"dec": 0,
+"un": "MI KM²",
+"label": "2026 · ≥ 2 °C",
+"cor": "#FF6A2A",
+"size": 84
+},
+{
+"k": "contador",
+"t0": 150.452,
+"t1": 158.242,
+"x": 960,
+"y": 900,
+"de": 0,
+"para": 11.3,
+"dec": 0,
+"un": "MI KM²",
+"label": "2015 · MESMO DIA",
+"cor": "#FFFFFF",
+"size": 84
+},
+{
+"k": "contador",
+"t0": 153.872,
+"t1": 158.242,
+"x": 1500,
+"y": 900,
+"de": 0,
+"para": 10.9,
+"dec": 0,
+"un": "MI KM²",
+"label": "1997 · MESMO DIA",
+"cor": "#FFD23F",
+"size": 84
+},
+{
+"k": "carimbo",
+"t0": 157.032,
+"t1": 158.442,
+"x": 960,
+"y": 330,
+"text": "O DOBRO",
+"size": 130
+},
+{
+"k": "rotulo",
+"t0": 158.342,
+"t1": 169.46,
+"text": "PACÍFICO · SATÉLITE GOES-18 · NOAA"
+},
+{
+"k": "texto",
+"t0": 159.142,
+"t1": 169.46,
+"x": 960,
+"y": 140,
+"text": "ONDE O MAR ESQUENTA, O AR QUENTE E ÚMIDO SOBE",
+"size": 42,
+"cor": "#fff"
+},
+{
+"k": "aba",
+"t0": 170.81,
+"t1": 175.31,
+"text": "3 · ENCOSTOU"
+},
+{
+"k": "ficha",
+"t0": 179.57,
+"t1": 183.201,
+"x": 960,
+"y": 330,
+"big": "+6,5 °C",
+"sub": "COSTA · NIÑO 1+2 · DIA 27 NOV 2026",
+"cor": "#FF6A2A",
+"corTexto": "#FFD23F",
+"size": 160
+},
+{
+"k": "rotulo",
+"t0": 170.81,
+"t1": 182.701,
+"text": "COSTA DO PERU E EQUADOR · 27 NOV 2026"
+},
+{
+"k": "rotulo",
+"t0": 183.401,
+"t1": 190.561,
+"text": "COSTA NORTE DO PERU · MODIS · NASA · 20 NOV 2026"
+},
+{
+"k": "selo",
+"t0": 199.381,
+"t1": 206.063,
+"text": "ALERTA DE EL NIÑO COSTEIRO · ENFEN (PERU)"
+},
+{
+"k": "rotulo",
+"t0": 190.761,
+"t1": 221.075,
+"text": "PERU E EQUADOR · NOAA/CPC · 18 NOV"
+},
+{
+"k": "texto",
+"t0": 209.103,
+"t1": 221.075,
+"x": 960,
+"y": 140,
+"text": "ONDE O MAR ESQUENTA, O AR SOBE",
+"size": 56,
+"font": "anton",
+"cor": "#fff"
+},
+{
+"k": "rotulo",
+"t0": 221.775,
+"t1": 239.331,
+"text": "AR DESCE · MENOS NUVEM (AMAZÔNIA)"
+},
+{
+"k": "cardvid",
+"t0": 238.195,
+"t1": 239.731
+},
+{
+"k": "botao",
+"t0": 243.011,
+"t1": 246.211
+},
+{
+"k": "texto",
+"t0": 245.191,
+"t1": 253.06,
+"x": 960,
+"y": 860,
+"text": "DUAS RÉGUAS: A DO TERMÔMETRO E A RELATIVA",
+"size": 44,
+"font": "anton",
+"cor": "#fff"
+},
+{
+"k": "aba",
+"t0": 254.41,
+"t1": 258.91,
+"text": "4 · A OUTRA RÉGUA"
+},
+{
+"k": "texto",
+"t0": 255.21,
+"t1": 259.23,
+"x": 960,
+"y": 210,
+"text": "ÍNDICE RELATIVO (RONI) · OFICIAL NA NOAA DESDE FEV/2026",
+"size": 40,
+"cor": "#fff"
+},
+{
+"k": "ficha",
+"t0": 259.73,
+"t1": 265.695,
+"x": 960,
+"y": 900,
+"big": "FAIXA − TRÓPICOS",
+"sub": "O OCEANO TROPICAL INTEIRO É DESCONTADO",
+"cor": "#fff",
+"corTexto": "#fff",
+"size": 80
+},
+{
+"k": "selo",
+"t0": 265.995,
+"t1": 288.027,
+"text": "NOAA/CPC · RONI"
+},
+{
+"k": "selo",
+"t0": 307.218,
+"t1": 320.158,
+"text": "BOM (AUSTRÁLIA) · RELATIVO AINDA < 1982–83"
+},
+{
+"k": "aba",
+"t0": 328.15,
+"t1": 332.65,
+"text": "5 · O QUE JÁ CHEGOU AO BRASIL"
+},
+{
+"k": "rotulo",
+"t0": 328.15,
+"t1": 340.889,
+"text": "NASA · CHUVA MEDIDA POR SATÉLITE · 1 OUT–25 NOV 2026"
+},
+{
+"k": "selo",
+"t0": 330.15,
+"t1": 340.889,
+"text": "GPM IMERG · NASA GES DISC"
+},
+{
+"k": "rotulo",
+"t0": 341.589,
+"t1": 353.856,
+"text": "PARANÁ · 1 OUT–25 NOV 2026"
+},
+{
+"k": "contador",
+"t0": 346.149,
+"t1": 354.356,
+"x": 480,
+"y": 210,
+"de": 0,
+"para": 590,
+"dec": 0,
+"un": "MM",
+"label": "MÉDIA DO ESTADO · NORMAL: 323 MM",
+"cor": "#3FD8FF",
+"size": 100
+},
+{
+"k": "ficha",
+"t0": 351.256,
+"t1": 354.356,
+"x": 1450,
+"y": 210,
+"big": "176%",
+"sub": "DO NORMAL",
+"cor": "#3FD8FF",
+"corTexto": "#fff",
+"size": 110
+},
+{
+"k": "ficha",
+"t0": 357.396,
+"t1": 365.831,
+"x": 960,
+"y": 240,
+"big": "868 MM",
+"sub": "EM 8 SEMANAS · CENTRO-SUL DO PARANÁ",
+"cor": "#3FD8FF",
+"corTexto": "#fff",
+"size": 130
+},
+{
+"k": "texto",
+"t0": 363.556,
+"t1": 365.831,
+"x": 960,
+"y": 900,
+"text": "~80 KM ATÉ O VIVEIRO DE PITANGA ○",
+"size": 40,
+"cor": "#fff"
+},
+{
+"k": "rotulo",
+"t0": 354.556,
+"t1": 365.431,
+"text": "PARANÁ · CENTRO-SUL · 1 OUT–25 NOV 2026"
+},
+{
+"k": "rotulo",
+"t0": 366.131,
+"t1": 376.858,
+"text": "PARANÁ · 15 OUT 2026"
+},
+{
+"k": "texto",
+"t0": 372.871,
+"t1": 377.158,
+"x": 960,
+"y": 900,
+"text": "SOLO ENCHARCADO = MAIS ENXURRADA",
+"size": 48,
+"font": "anton",
+"cor": "#fff"
+},
+{
+"k": "rotulo",
+"t0": 377.558,
+"t1": 391.316,
+"text": "AMAZONAS · 1 OUT–25 NOV 2026"
+},
+{
+"k": "contador",
+"t0": 381.218,
+"t1": 391.716,
+"x": 480,
+"y": 210,
+"de": 0,
+"para": 211,
+"dec": 0,
+"un": "MM",
+"label": "NORMAL: 337 MM",
+"cor": "#FF8A1E",
+"size": 100
+},
+{
+"k": "ficha",
+"t0": 386.258,
+"t1": 391.716,
+"x": 1450,
+"y": 210,
+"big": "62%",
+"sub": "FALTARAM ~4 DE CADA 10 LITROS",
+"cor": "#FF8A1E",
+"corTexto": "#fff",
+"size": 110
+},
+{
+"k": "rotulo",
+"t0": 392.016,
+"t1": 398.036,
+"text": "AMAZONAS · RIO NEGRO · SATÉLITE MODIS · NASA · 15 NOV 2026"
+},
+{
+"k": "rotulo",
+"t0": 397.736,
+"t1": 400.8,
+"text": "AMAZONAS · 1 OUT–25 NOV 2026"
+},
+{
+"k": "rotulo",
+"t0": 401.5,
+"t1": 420.364,
+"text": "RIO GRANDE DO SUL · 1 OUT–25 NOV 2026"
+},
+{
+"k": "texto",
+"t0": 403.98,
+"t1": 409.92,
+"x": 960,
+"y": 900,
+"text": "2023 · 2024 · MUITA GENTE ESPERAVA O ESTADO DEBAIXO D'ÁGUA DE NOVO",
+"size": 34,
+"cor": "#fff"
+},
+{
+"k": "contador",
+"t0": 412.18,
+"t1": 420.764,
+"x": 480,
+"y": 210,
+"de": 0,
+"para": 268,
+"dec": 0,
+"un": "MM",
+"label": "NORMAL: 318 MM",
+"cor": "#FF8A1E",
+"size": 100
+},
+{
+"k": "ficha",
+"t0": 417.2,
+"t1": 420.764,
+"x": 1450,
+"y": 210,
+"big": "78%",
+"sub": "ABAIXO DA MÉDIA",
+"cor": "#FF8A1E",
+"corTexto": "#fff",
+"size": 110
+},
+{
+"k": "rotulo",
+"t0": 421.064,
+"t1": 438.783,
+"text": "SUL DO BRASIL · 1 OUT–25 NOV 2026"
+},
+{
+"k": "texto",
+"t0": 421.564,
+"t1": 425.244,
+"x": 960,
+"y": 140,
+"text": "EL NIÑO MUDA AS CHANCES · NÃO DÁ ORDENS",
+"size": 52,
+"font": "anton",
+"cor": "#fff"
+},
+{
+"k": "selo",
+"t0": 434.744,
+"t1": 438.783,
+"text": "INMET · NOV–JAN: SUL COM MAIS CHANCE DE CHUVA ACIMA"
+},
+{
+"k": "ficha",
+"t0": 442.583,
+"t1": 452.154,
+"x": 1022,
+"y": 777,
+"big": "176%",
+"cor": "#3FD8FF",
+"corTexto": "#fff",
+"size": 84
+},
+{
+"k": "ficha",
+"t0": 444.443,
+"t1": 452.154,
+"x": 632,
+"y": 134,
+"big": "62%",
+"cor": "#FF8A1E",
+"corTexto": "#fff",
+"size": 84
+},
+{
+"k": "ficha",
+"t0": 446.583,
+"t1": 452.154,
+"x": 979,
+"y": 893,
+"big": "78%",
+"cor": "#FF8A1E",
+"corTexto": "#fff",
+"size": 84
+},
+{
+"k": "rotulo",
+"t0": 439.483,
+"t1": 451.754,
+"text": "BRASIL · CHUVA 1 OUT–25 NOV 2026 × MÉDIA 2001–2020"
+},
+{
+"k": "aba",
+"t0": 453.104,
+"t1": 457.604,
+"text": "6 · ATÉ FEVEREIRO"
+},
+{
+"k": "selo",
+"t0": 453.104,
+"t1": 470.284,
+"text": "NOAA/CPC · BOLETIM DE 12 NOV 2026"
+},
+{
+"k": "selo",
+"t0": 470.984,
+"t1": 487.692,
+"text": "INMET · PAINEL EL NIÑO · 29 OUT 2026 · SIMPLIFICADO: ESTADOS CITADOS"
+},
+{
+"k": "texto",
+"t0": 471.484,
+"t1": 474.264,
+"x": 960,
+"y": 140,
+"text": "AUSTRÁLIA: PICO EM DEZEMBRO OU JANEIRO",
+"size": 52,
+"font": "anton",
+"cor": "#fff"
+},
+{
+"k": "texto",
+"t0": 488.392,
+"t1": 496.62,
+"x": 960,
+"y": 130,
+"text": "TEMPERATURA ACIMA DO NORMAL EM QUASE TODO O PAÍS",
+"size": 48,
+"font": "anton",
+"cor": "#fff"
+},
+{
+"k": "ficha",
+"t0": 491.952,
+"t1": 497.02,
+"x": 960,
+"y": 900,
+"big": "PROBABILIDADE",
+"sub": "AUMENTA A CHANCE · NÃO MARCA DIA NEM CIDADE",
+"cor": "#fff",
+"corTexto": "#fff",
+"size": 80
+},
+{
+"k": "rotulo",
+"t0": 497.32,
+"t1": 513.884,
+"text": "AMAZÔNIA · SECA RECORDE 2015–2016 · SCIENTIFIC REPORTS"
+},
+{
+"k": "texto",
+"t0": 510.4,
+"t1": 514.184,
+"x": 960,
+"y": 900,
+"text": "O PACÍFICO ESFRIA PRIMEIRO; O CHÃO DO BRASIL DEMORA MAIS",
+"size": 44,
+"font": "anton",
+"cor": "#fff"
+},
+{
+"k": "aba",
+"t0": 515.234,
+"t1": 519.734,
+"text": "A RESPOSTA"
+},
+{
+"k": "ficha",
+"t0": 520.054,
+"t1": 532.596,
+"x": 330,
+"y": 870,
+"big": "VALOR ✓",
+"sub": "ACIMA DE 1997 E 2015 DESDE OUTUBRO",
+"cor": "#FFD23F",
+"corTexto": "#fff",
+"size": 64,
+"maxw": 560
+},
+{
+"k": "ficha",
+"t0": 526.934,
+"t1": 532.596,
+"x": 960,
+"y": 870,
+"big": "TAMANHO ✓",
+"sub": "O DOBRO DA ÁREA (≥ 2 °C)",
+"cor": "#FFD23F",
+"corTexto": "#fff",
+"size": 64,
+"maxw": 560
+},
+{
+"k": "ficha",
+"t0": 530.014,
+"t1": 532.596,
+"x": 1590,
+"y": 870,
+"big": "LUGAR ✓",
+"sub": "COLADA NO PERU",
+"cor": "#FFD23F",
+"corTexto": "#fff",
+"size": 64,
+"maxw": 560
+},
+{
+"k": "ficha",
+"t0": 532.996,
+"t1": 537.076,
+"x": 960,
+"y": 900,
+"big": "RÉGUA RELATIVA: AINDA NÃO",
+"sub": "PODE PASSAR ATÉ JANEIRO",
+"cor": "#c7ccd6",
+"corTexto": "#fff",
+"size": 64,
+"maxw": 1100
+},
+{
+"k": "ficha",
+"t0": 539.576,
+"t1": 548.033,
+"x": 1022,
+"y": 777,
+"big": "176%",
+"cor": "#3FD8FF",
+"corTexto": "#fff",
+"size": 72
+},
+{
+"k": "ficha",
+"t0": 541.236,
+"t1": 548.033,
+"x": 632,
+"y": 134,
+"big": "62%",
+"cor": "#FF8A1E",
+"corTexto": "#fff",
+"size": 72
+},
+{
+"k": "ficha",
+"t0": 544.836,
+"t1": 548.033,
+"x": 979,
+"y": 893,
+"big": "RS: FORA",
+"cor": "#FF8A1E",
+"corTexto": "#fff",
+"size": 48
+},
+{
+"k": "rotulo",
+"t0": 548.333,
+"t1": 562.139,
+"text": "MANCHA ≥ 2 °C · 27 NOV · 2026 × 2015 (MESMO DIA)"
+},
+{
+"k": "carimbo",
+"t0": 560.493,
+"t1": 562.939,
+"x": 960,
+"y": 300,
+"text": "CABE DUAS VEZES",
+"size": 110
+},
+{
+"k": "texto",
+"t0": 555.173,
+"t1": 560.093,
+"x": 960,
+"y": 190,
+"text": "CONTORNO DE 2015 (TRACEJADO)",
+"size": 40,
+"cor": "#fff"
+}
+],
+"capitulos": [
+{
+"nome": "PITANGA (PR) · 5 NOV 2026",
+"t": 0.15,
+"bloco": "b01"
+},
+{
+"nome": "PACÍFICO EQUATORIAL · 27 NOV 2026",
+"t": 10.337,
+"bloco": "b02"
+},
+{
+"nome": "O MAPA",
+"t": 21.191,
+"bloco": "b03"
+},
+{
+"nome": "1 · O TERMÔMETRO DO PACÍFICO",
+"t": 57.188,
+"bloco": "b06"
+},
+{
+"nome": "2 · DO TAMANHO DE QUANTOS BRASIS",
+"t": 127.076,
+"bloco": "b11"
+},
+{
+"nome": "3 · ENCOSTOU",
+"t": 170.81,
+"bloco": "b14"
+},
+{
+"nome": "4 · A OUTRA RÉGUA",
+"t": 254.41,
+"bloco": "b19"
+},
+{
+"nome": "5 · O QUE JÁ CHEGOU AO BRASIL",
+"t": 328.15,
+"bloco": "b23"
+},
+{
+"nome": "6 · ATÉ FEVEREIRO",
+"t": 453.104,
+"bloco": "b32"
+},
+{
+"nome": "A RESPOSTA",
+"t": 515.234,
+"bloco": "b36"
+}
+],
+"anc": [
+{
+"t": 0.0,
+"kind": "foto"
+},
+{
+"t": 5.39,
+"kind": "br"
+},
+{
+"t": 9.637,
+"kind": "pac"
+},
+{
+"t": 20.841,
+"kind": "cartoes"
+},
+{
+"t": 28.658,
+"kind": "pac"
+},
+{
+"t": 45.705,
+"kind": "esc"
+},
+{
+"t": 56.838,
+"kind": "pac"
+},
+{
+"t": 70.829,
+"kind": "curvas"
+},
+{
+"t": 85.601,
+"kind": "curvas"
+},
+{
+"t": 99.792,
+"kind": "barras"
+},
+{
+"t": 115.031,
+"kind": "reguas"
+},
+{
+"t": 126.726,
+"kind": "esc"
+},
+{
+"t": 139.202,
+"kind": "esc"
+},
+{
+"t": 157.992,
+"kind": "foto"
+},
+{
+"t": 170.46,
+"kind": "costa"
+},
+{
+"t": 183.051,
+"kind": "foto"
+},
+{
+"t": 190.561,
+"kind": "costa"
+},
+{
+"t": 221.425,
+"kind": "br"
+},
+{
+"t": 239.681,
+"kind": "pac"
+},
+{
+"t": 254.06,
+"kind": "pac"
+},
+{
+"t": 259.33,
+"kind": "pac"
+},
+{
+"t": 265.645,
+"kind": "barras"
+},
+{
+"t": 288.377,
+"kind": "barras"
+},
+{
+"t": 306.868,
+"kind": "br"
+},
+{
+"t": 327.8,
+"kind": "br"
+},
+{
+"t": 341.239,
+"kind": "br"
+},
+{
+"t": 354.206,
+"kind": "br"
+},
+{
+"t": 365.781,
+"kind": "foto"
+},
+{
+"t": 377.208,
+"kind": "br"
+},
+{
+"t": 391.666,
+"kind": "foto"
+},
+{
+"t": 397.736,
+"kind": "br"
+},
+{
+"t": 401.15,
+"kind": "br"
+},
+{
+"t": 420.714,
+"kind": "br"
+},
+{
+"t": 439.133,
+"kind": "br"
+},
+{
+"t": 452.754,
+"kind": "timeline"
+},
+{
+"t": 470.634,
+"kind": "br"
+},
+{
+"t": 488.042,
+"kind": "br"
+},
+{
+"t": 496.97,
+"kind": "br"
+},
+{
+"t": 514.884,
+"kind": "pac"
+},
+{
+"t": 532.446,
+"kind": "br"
+},
+{
+"t": 547.983,
+"kind": "esc"
+},
+{
+"t": 562.489,
+"kind": "cartao"
+},
+{
+"t": 579.892,
+"kind": "cartao"
+}
+]
+}
