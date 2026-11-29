@@ -1,0 +1,19 @@
+{
+  "name": "pfs-componentes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pulled From Shelves (PFS): biblioteca de componentes Remotion (amostra de canal novo, 28/11/2026)",
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "sfx": "node tools/sfx_hooks.mjs"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.539",
+    "@remotion/cli": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "@remotion/media": "4.0.539",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.539"
+  }
+}

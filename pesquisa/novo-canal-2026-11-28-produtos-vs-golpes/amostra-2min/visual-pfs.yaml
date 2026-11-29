@@ -1,0 +1,8 @@
+# Sobreposição de estilo para tools/img_codex.py (--visual) na amostra PFS. O canal ainda não existe (decisão do Rodrigo):
+# a etapa 2 roda o img_codex com um canal existente só como "casca" e este yaml por cima, sem refs e sem fallback pago:
+#   tools/.venv/bin/python tools/img_codex.py lugares-guerra-en <amostra>/cenas.json <amostra>/remotion/public/img \
+#       --visual <amostra>/visual-pfs.yaml --sem-refs --sem-fallback --ignorar-portao --tamanho 1536x864
+# (sem --video: não há linha em youtube.videos; custo US$ 0 pelo Codex). Ver ETAPA1-PRONTA.md.
+refs: []
+ref_instrucao: ""
+estilo_prompt: "Flat vector-style editorial cartoon illustration for a YouTube documentary about vintage toys, bold clean shapes, thick soft outlines, saturated toy colors (magenta, cyan, sunny yellow, purple) with warm retro 1970s-1980s palette, subtle paper grain, gentle soft shadows, no gore, no blood, no injuries, no realistic human faces (faces turned away, far away or out of frame), 16:9, no text, no letters, no numbers, no logos, no brand names, no watermark"

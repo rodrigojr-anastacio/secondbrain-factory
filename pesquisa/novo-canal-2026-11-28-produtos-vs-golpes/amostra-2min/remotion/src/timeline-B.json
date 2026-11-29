@@ -1,0 +1,788 @@
+{
+ "fps": 30,
+ "durationInFrames": 3759,
+ "variante": "B",
+ "estimado": true,
+ "planos": [
+  {
+   "id": "H1-1",
+   "rotulos": [
+    {
+     "txt": "METAL TIPS",
+     "x": 0.64,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 21,
+     "rot": -4
+    }
+   ],
+   "fundo": "C01.png",
+   "objeto": "O01.png",
+   "anim": "cair-cravar",
+   "tipo": "ObjetoAnimado",
+   "from_": 0,
+   "dur": 84
+  },
+  {
+   "id": "H1-2",
+   "rotulos": [
+    {
+     "txt": "AT EYE LEVEL",
+     "x": 0.3,
+     "y": 0.24,
+     "cor": "magenta",
+     "t": 16,
+     "rot": -4
+    }
+   ],
+   "fundo": "C02.png",
+   "objeto": "O02.png",
+   "anim": "balancar",
+   "tipo": "ObjetoAnimado",
+   "from_": 84,
+   "dur": 62
+  },
+  {
+   "id": "H1-3",
+   "rotulos": [],
+   "modo": "estilhaco",
+   "fase": "estilhaco",
+   "cotas": [
+    "SHATTERS"
+   ],
+   "tipo": "Blueprint",
+   "from_": 146,
+   "dur": 42
+  },
+  {
+   "id": "H1-4",
+   "rotulos": [],
+   "texto": "THE MOST DANGEROUS 80s TOYS EVER SOLD",
+   "fita": true,
+   "tipo": "TituloVideo",
+   "from_": 188,
+   "dur": 98
+  },
+  {
+   "id": "H1-5",
+   "rotulos": [],
+   "img": "C08.png",
+   "legenda": "BUT FIRST…",
+   "rot": -5,
+   "tipo": "Polaroid",
+   "from_": 286,
+   "dur": 42
+  },
+  {
+   "id": "L1-1",
+   "rotulos": [],
+   "num": 1,
+   "nome": "LAWN DARTS",
+   "anos": "1950s–1988",
+   "selo": "DON'T THROW UP",
+   "fundo": "C01.png",
+   "tipo": "CartaoItem",
+   "from_": 328,
+   "dur": 60
+  },
+  {
+   "id": "L1-2",
+   "rotulos": [],
+   "img": "C09.png",
+   "de": [
+    0.4,
+    0.5,
+    1.15
+   ],
+   "para": [
+    0.6,
+    0.5,
+    1.15
+   ],
+   "tipo": "KenBurns",
+   "from_": 388,
+   "dur": 43
+  },
+  {
+   "id": "L1-3",
+   "rotulos": [],
+   "de": 0,
+   "ate": 1000000,
+   "rotulo": "SOLD EVERY YEAR",
+   "sub": "CPSC ESTIMATE · 1–1.5 MILLION",
+   "tipo": "Numero",
+   "from_": 431,
+   "dur": 54
+  },
+  {
+   "id": "L1-4",
+   "rotulos": [
+    {
+     "txt": "1 FT · ½ LB",
+     "x": 0.66,
+     "y": 0.7,
+     "cor": "vermelho",
+     "t": 20,
+     "rot": -4
+    }
+   ],
+   "img": "V01.png",
+   "tipo": "StillParallax",
+   "rotulo_ia": "ILLUSTRATION",
+   "from_": 485,
+   "dur": 79
+  },
+  {
+   "id": "L2-1",
+   "rotulos": [],
+   "modo": "arco",
+   "cotas": [
+    "LOBBED HIGH",
+    "FALLS TIP-FIRST"
+   ],
+   "tipo": "Blueprint",
+   "from_": 564,
+   "dur": 90
+  },
+  {
+   "id": "L2-2",
+   "rotulos": [
+    {
+     "txt": "NOT A FLAW",
+     "x": 0.34,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 17,
+     "rot": -4
+    }
+   ],
+   "img": "V02.png",
+   "tipo": "StillParallax",
+   "rotulo_ia": "ILLUSTRATION",
+   "from_": 654,
+   "dur": 69
+  },
+  {
+   "id": "L2-3",
+   "rotulos": [],
+   "img": "C03.png",
+   "legenda": "THE GAME",
+   "rot": 4,
+   "tipo": "Polaroid",
+   "from_": 723,
+   "dur": 56
+  },
+  {
+   "id": "L3-1",
+   "rotulos": [],
+   "img": "doc_fr_1970-12-19_p19267.png",
+   "grifo": "adult",
+   "carimbo": "FDA · DEC 1970",
+   "tipo": "DocGrifo",
+   "from_": 779,
+   "dur": 78
+  },
+  {
+   "id": "L3-2",
+   "rotulos": [],
+   "itens": [
+    [
+     "ADULTS ONLY",
+     true
+    ],
+    [
+     "NO TOY STORES",
+     true
+    ],
+    [
+     "WARNING ON BOX",
+     true
+    ]
+   ],
+   "tipo": "CheckX",
+   "from_": 857,
+   "dur": 72
+  },
+  {
+   "id": "L3-3",
+   "rotulos": [],
+   "fundo": "#15121C",
+   "linhas": [
+    "WARNING:",
+    "NOT A TOY FOR USE BY CHILDREN."
+   ],
+   "tipo": "Datilo",
+   "from_": 929,
+   "dur": 66
+  },
+  {
+   "id": "L3-4",
+   "rotulos": [
+    {
+     "txt": "KIDS READ IT?",
+     "x": 0.66,
+     "y": 0.28,
+     "cor": "magenta",
+     "t": 14,
+     "rot": -4
+    }
+   ],
+   "img": "C04.png",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "para": [
+    0.5,
+    0.45,
+    1.18
+   ],
+   "tipo": "KenBurns",
+   "from_": 995,
+   "dur": 54
+  },
+  {
+   "id": "L4-1",
+   "rotulos": [],
+   "de": 0,
+   "ate": 6100,
+   "rotulo": "ER VISITS",
+   "sub": "1978–1986 · CPSC ESTIMATE",
+   "tipo": "Numero",
+   "from_": 1049,
+   "dur": 116
+  },
+  {
+   "id": "L4-2",
+   "rotulos": [
+    {
+     "txt": "HEAD · FACE · EYES",
+     "x": 0.62,
+     "y": 0.72,
+     "cor": "vermelho",
+     "t": 18,
+     "rot": -4
+    }
+   ],
+   "fundo": "C08.png",
+   "objeto": "O01.png",
+   "anim": "pulsar",
+   "tipo": "ObjetoAnimado",
+   "from_": 1165,
+   "dur": 71
+  },
+  {
+   "id": "L4-3",
+   "rotulos": [
+    {
+     "txt": "8 IN 10: UNDER 15",
+     "x": 0.62,
+     "y": 0.2,
+     "cor": "magenta",
+     "t": 27,
+     "rot": -4
+    }
+   ],
+   "total": 5,
+   "marcados": 4,
+   "icone": "crianca",
+   "tipo": "Grade",
+   "from_": 1236,
+   "dur": 107
+  },
+  {
+   "id": "L5-1",
+   "rotulos": [],
+   "estado": "CA",
+   "pino": "RIVERSIDE · 1987",
+   "tipo": "Mapa2D",
+   "from_": 1343,
+   "dur": 88
+  },
+  {
+   "id": "L5-2",
+   "rotulos": [],
+   "fundo": "C05.png",
+   "linhas": [
+    "APRIL 1987.",
+    "SHE WAS SEVEN."
+   ],
+   "tipo": "Datilo",
+   "from_": 1431,
+   "dur": 103
+  },
+  {
+   "id": "L5-3",
+   "rotulos": [
+    {
+     "txt": "ONE FATHER",
+     "x": 0.3,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 20,
+     "rot": -4
+    }
+   ],
+   "img": "C06.png",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "para": [
+    0.56,
+    0.48,
+    1.16
+   ],
+   "tipo": "KenBurns",
+   "from_": 1534,
+   "dur": 80
+  },
+  {
+   "id": "L5-4",
+   "rotulos": [],
+   "img": "doc_congrec_1988-05-18.png",
+   "grifo": "ban",
+   "carimbo": "CONGRESSIONAL RECORD · 1988",
+   "tipo": "DocGrifo",
+   "from_": 1614,
+   "dur": 79
+  },
+  {
+   "id": "L6-1",
+   "rotulos": [],
+   "img": "doc_fr_1988-11-18_1306.png",
+   "grifo": "banned hazardous product",
+   "carimbo": "BANNED · DEC 19, 1988",
+   "tipo": "DocGrifo",
+   "from_": 1693,
+   "dur": 97
+  },
+  {
+   "id": "L6-2",
+   "rotulos": [],
+   "marcos": [
+    [
+     "1970",
+     "ADULTS ONLY"
+    ],
+    [
+     "1987",
+     "RIVERSIDE"
+    ],
+    [
+     "1988",
+     "CONGRESS"
+    ],
+    [
+     "DEC 19",
+     "BANNED"
+    ]
+   ],
+   "tipo": "LinhaTempo",
+   "from_": 1790,
+   "dur": 89
+  },
+  {
+   "id": "L6-3",
+   "rotulos": [],
+   "itens": [
+    [
+     "O01.png",
+     false
+    ],
+    [
+     "O01.png",
+     false
+    ],
+    [
+     "O01.png",
+     false
+    ]
+   ],
+   "tipo": "CheckX",
+   "from_": 1879,
+   "dur": 67
+  },
+  {
+   "id": "L6-4",
+   "rotulos": [
+    {
+     "txt": "GRAVITY 1 · LABEL 0",
+     "x": 0.5,
+     "y": 0.2,
+     "cor": "amarelo",
+     "t": 18,
+     "rot": -4
+    }
+   ],
+   "fundo": "C01.png",
+   "objeto": "O01.png",
+   "anim": "cair-cravar",
+   "tipo": "ObjetoAnimado",
+   "from_": 1946,
+   "dur": 75
+  },
+  {
+   "id": "P1-1",
+   "rotulos": [],
+   "fundo": "C02.png",
+   "objeto": "O02.png",
+   "anim": "girar",
+   "trans": "whip",
+   "tipo": "ObjetoAnimado",
+   "from_": 2021,
+   "dur": 107
+  },
+  {
+   "id": "P1-2",
+   "rotulos": [
+    {
+     "txt": "SHATTERPROOF!",
+     "x": 0.62,
+     "y": 0.3,
+     "cor": "magenta",
+     "t": 27,
+     "rot": -4
+    }
+   ],
+   "img": "C07.png",
+   "de": [
+    0.5,
+    0.52,
+    1.05
+   ],
+   "para": [
+    0.5,
+    0.48,
+    1.2
+   ],
+   "tipo": "KenBurns",
+   "from_": 2128,
+   "dur": 107
+  },
+  {
+   "id": "C1-1",
+   "rotulos": [],
+   "num": 2,
+   "nome": "CLACKERS",
+   "anos": "1970s–1985",
+   "selo": "KEEP AWAY FROM FACE",
+   "fundo": "C02.png",
+   "tipo": "CartaoItem",
+   "from_": 2235,
+   "dur": 74
+  },
+  {
+   "id": "C1-2",
+   "rotulos": [
+    {
+     "txt": "CLACK CLACK CLACK",
+     "x": 0.64,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 24,
+     "rot": -4
+    }
+   ],
+   "img": "V03.png",
+   "tipo": "StillParallax",
+   "rotulo_ia": "ILLUSTRATION",
+   "from_": 2309,
+   "dur": 96
+  },
+  {
+   "id": "C1-3",
+   "rotulos": [],
+   "modo": "estilhaco",
+   "fase": "batida",
+   "cotas": [
+    "TOP",
+    "BOTTOM"
+   ],
+   "tipo": "Blueprint",
+   "from_": 2405,
+   "dur": 81
+  },
+  {
+   "id": "C1-4",
+   "rotulos": [],
+   "img": "C02.png",
+   "legenda": "RECESS",
+   "rot": -4,
+   "tipo": "Polaroid",
+   "from_": 2486,
+   "dur": 52
+  },
+  {
+   "id": "C1-5",
+   "rotulos": [
+    {
+     "txt": "EARLY 70s",
+     "x": 0.7,
+     "y": 0.22,
+     "cor": "ciano",
+     "t": 20,
+     "rot": -4
+    }
+   ],
+   "clip": "filme_criancas-parquinho_1979.mp4",
+   "cred": "Source: U.S. Consumer Product Safety Commission, 1979",
+   "tipo": "TVRetro",
+   "from_": 2538,
+   "dur": 81
+  },
+  {
+   "id": "C2-1",
+   "rotulos": [
+    {
+     "txt": "SHATTERED",
+     "x": 0.3,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 22,
+     "rot": -4
+    }
+   ],
+   "img": "V04.png",
+   "tipo": "StillParallax",
+   "rotulo_ia": "ILLUSTRATION",
+   "from_": 2619,
+   "dur": 89
+  },
+  {
+   "id": "C2-2",
+   "rotulos": [
+    {
+     "txt": "SHARP PIECES",
+     "x": 0.66,
+     "y": 0.7,
+     "cor": "vermelho",
+     "t": 20,
+     "rot": -4
+    }
+   ],
+   "modo": "estilhaco",
+   "fase": "estilhaco",
+   "cotas": [
+    "CRACK"
+   ],
+   "tipo": "Blueprint",
+   "from_": 2708,
+   "dur": 81
+  },
+  {
+   "id": "C2-3",
+   "rotulos": [
+    {
+     "txt": "LIKE MISSILES",
+     "x": 0.62,
+     "y": 0.28,
+     "cor": "magenta",
+     "t": 17,
+     "rot": -4
+    }
+   ],
+   "fundo": "C02.png",
+   "objeto": "O02.png",
+   "anim": "girar",
+   "tipo": "ObjetoAnimado",
+   "from_": 2789,
+   "dur": 67
+  },
+  {
+   "id": "C3-1",
+   "rotulos": [],
+   "fundo": "#15121C",
+   "linhas": [
+    "1971.",
+    "NOT A BAN. A TEST."
+   ],
+   "tipo": "Datilo",
+   "from_": 2856,
+   "dur": 70
+  },
+  {
+   "id": "C3-2",
+   "rotulos": [],
+   "img": "doc_fr_1971-11-19_clackers.png",
+   "grifo": "10 drops",
+   "carimbo": "FDA · NOV 1971",
+   "tipo": "DocGrifo",
+   "from_": 2926,
+   "dur": 86
+  },
+  {
+   "id": "C3-3",
+   "rotulos": [],
+   "modo": "teste",
+   "cotas": [
+    "5 LB · 48 IN · 10 DROPS"
+   ],
+   "tipo": "Blueprint",
+   "from_": 3012,
+   "dur": 102
+  },
+  {
+   "id": "C3-4",
+   "rotulos": [
+    {
+     "txt": "ONE CHIP = FAIL",
+     "x": 0.68,
+     "y": 0.22,
+     "cor": "vermelho",
+     "t": 20,
+     "rot": -4
+    }
+   ],
+   "clip": "filme_teste-laboratorio-impacto_1974.mp4",
+   "cred": "Source: U.S. Consumer Product Safety Commission",
+   "tipo": "TVRetro",
+   "from_": 3114,
+   "dur": 78
+  },
+  {
+   "id": "C3-5",
+   "rotulos": [],
+   "itens": [
+    [
+     "O02.png",
+     true
+    ],
+    [
+     "O02.png",
+     false
+    ],
+    [
+     "O02.png",
+     false
+    ]
+   ],
+   "tipo": "CheckX",
+   "from_": 3192,
+   "dur": 71
+  },
+  {
+   "id": "C4-1",
+   "rotulos": [],
+   "fundo": "C02.png",
+   "linhas": [
+    "DECEMBER 1985.",
+    "PHOENIX, ARIZONA."
+   ],
+   "tipo": "Datilo",
+   "from_": 3263,
+   "dur": 68
+  },
+  {
+   "id": "C4-2",
+   "rotulos": [],
+   "de": 0,
+   "ate": 4600,
+   "rotulo": "SEIZED",
+   "sub": "U.S. MARSHALS · CPSC RELEASE 85-065",
+   "tipo": "Numero",
+   "from_": 3331,
+   "dur": 76
+  },
+  {
+   "id": "C4-3",
+   "rotulos": [],
+   "marcos": [
+    [
+     "1971",
+     "TEST OR BANNED"
+    ],
+    [
+     "1973",
+     "CPSC TAKES OVER"
+    ],
+    [
+     "1985",
+     "STILL ON SALE"
+    ]
+   ],
+   "tipo": "LinhaTempo",
+   "from_": 3407,
+   "dur": 76
+  },
+  {
+   "id": "C4-4",
+   "rotulos": [
+    {
+     "txt": "SHATTERPROOF",
+     "x": 0.6,
+     "y": 0.3,
+     "cor": "amarelo",
+     "t": 19,
+     "rot": -4
+    }
+   ],
+   "img": "C07.png",
+   "de": [
+    0.45,
+    0.45,
+    1.2
+   ],
+   "para": [
+    0.55,
+    0.5,
+    1.06
+   ],
+   "tipo": "KenBurns",
+   "from_": 3483,
+   "dur": 77
+  },
+  {
+   "id": "C4-5",
+   "rotulos": [
+    {
+     "txt": "SHATTERED.",
+     "x": 0.62,
+     "y": 0.72,
+     "cor": "vermelho",
+     "t": 19,
+     "rot": -4
+    }
+   ],
+   "modo": "estilhaco",
+   "fase": "estilhaco",
+   "cotas": [
+    "CPSC TEST"
+   ],
+   "tipo": "Blueprint",
+   "from_": 3560,
+   "dur": 75
+  },
+  {
+   "id": "N1-1",
+   "rotulos": [],
+   "texto": "NEXT UP",
+   "tipo": "NextUp",
+   "from_": 3635,
+   "dur": 124
+  }
+ ],
+ "overlays": {
+  "letreiro": {
+   "texto": "80s TOYS · PULLED FROM SHELVES · ",
+   "de": 188,
+   "ate": 3759
+  },
+  "selo": [
+   {
+    "de": 388,
+    "ate": 2021,
+    "num": 1,
+    "nome": "LAWN DARTS"
+   },
+   {
+    "de": 2309,
+    "ate": 3636,
+    "num": 2,
+    "nome": "CLACKERS"
+   }
+  ]
+ }
+}
