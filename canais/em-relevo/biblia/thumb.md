@@ -80,3 +80,10 @@ Fonte: `../temporada-el-nino/mercado/MERCADO.md` §c (13 dos 20 maiores outliers
 - **Desvio desta bíblia (proposto):** "não pintar o Pacífico inteiro de vermelho" vira "pintar só a anomalia real ≥ 1,5 °C" (o herói dos outliers do tema).
 - Aprovados no crivo: 002 `r002-mesma-causa.jpg` (r2) e E1-A `e1-A-costa-encostou.jpg` (r3: bloco oblíquo da costa do Peru/Andes, sem globo). Reprovados e por quê (para não repetir): curva de linhas finas em fundo claro (some a 320); tela dividida "2015 × 2026" (família "ano × 2026" do 003/004); globo de longe (gêmeo do "DEZEMBRO CRÍTICO" do Cosmos); texto que repete palavra do título ("MAIOR", "MAR QUENTE"); mesmo herói em 2 thumbs do vídeo.
 - **Hipótese** até medir CTR.
+
+## Lições do 008 (E1 da temporada, crivo 28/11/2026; `../videos/008-el-nino-pacifico-passou-1997-2015/embalagem/`)
+- **Texto que repete a ideia do título é reprovado mesmo trocando a palavra:** "E SOBRA?" sobre o Brasil dentro da mancha, com o T2 "…já é maior que o Brasil" (r1: título, imagem e texto dizem a mesma coisa; e ecoa o "E AINDA SOBRA?!" de @omapaexplica). Aprovado: **"E NO BRASIL?"** — o título afirma o tamanho, a imagem prova, o texto pergunta a consequência.
+- **Curva de linhas não é `documento-evidencia`:** as referências do tema são mapas oficiais em quadro; gráfico estilizado sem eixos, sem fonte e que só ilustra o título reprovou (r1).
+- **`cena-acao` com foto da AEN (galeria CC0)** de cheia vista de drone (Pitanga, 05/11/2026: água cor de ferrugem, galpões verdes ilhados, sem pessoas) + rótulo de lugar "PARANÁ" aprovada (r3); desvio do "estado contornado em branco" declarado (foto não leva contorno; o rótulo identifica). A galeria da AEN tem fotos recentes de chuva no PR (busca por "chuva", "cheia", "Defesa Civil").
+- Comparação de escala (Brasil recortado sobre a mancha ≥ 3 °C, projeção de áreas iguais, fundo claro) aprovada como `conflito-xvy` de exploração (evidência de nicho amplo: Geoverso 5,0×, Eixo Político 2,0×).
+- **Hipótese** até o CTR.

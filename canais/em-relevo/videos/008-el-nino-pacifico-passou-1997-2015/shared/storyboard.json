@@ -1,0 +1,727 @@
+{
+ "_doc": "Etapa 1: plano por bloco (tempos estimados). A etapa 2 converte em cues.json amarrado ao Whisper.",
+ "duracao_est_s": 616.5,
+ "blocos": [
+  {
+   "id": "b01",
+   "cap": "PITANGA (PR) · 5 NOV 2026",
+   "t_est": 0.4,
+   "dur_est": 9.4,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Abre na FOTO real de Pitanga em tela cheia (drone, água cor de ferrugem, galpões verdes ilhados), com leve push-in; na palavra 'satélite', a foto encolhe para um canto e a câmera sobe para o Paraná de satélite com a camada IMERG em azul.",
+   "camadas": [
+    "cartão PITANGA (PR) · 5 NOV 2026",
+    "na palavra 'cento e setenta e seis': ficha 176% DA CHUVA NORMAL (1 OUT–25 NOV)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/01-pitanga-aereo-cheia-2.jpg",
+     "gatilho": "água",
+     "formato": "tela cheia 4 s, push-in"
+    },
+    {
+     "arquivo": "dados/nasa/imerg-PR-anomalia-camada.png",
+     "gatilho": "satélite",
+     "formato": "camada sobre o PR"
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "cap": "PACÍFICO EQUATORIAL · 27 NOV 2026",
+   "t_est": 9.8,
+   "dur_est": 11.8,
+   "estilo": "A",
+   "transicao": "voo longo para oeste por cima dos Andes (whoosh)",
+   "plano": "A câmera sobe do Paraná, atravessa o continente e os Andes e desce sobre o Pacífico equatorial (globo Blue Marble); a anomalia OISST de 27/11 acende em brasa. No meio do voo, por 2 s, a FOTO NOAA de técnicos numa boia TAO (gente no oceano: quem mede).",
+   "camadas": [
+    "régua 10 MIL KM entre Pitanga e o meio do Pacífico",
+    "na palavra 'três vírgula cinco': termômetro grande +3,5 °C · 27 NOV 2026",
+    "selo pequeno OISST (NOAA)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/noaa-tao-boia.jpg",
+     "gatilho": "boias",
+     "formato": "inserto 2 s, canto inferior"
+    },
+    {
+     "arquivo": "dados/oisst-008.json",
+     "gatilho": "três vírgula cinco",
+     "formato": "valor do dia"
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "cap": "O MAPA",
+   "t_est": 21.6,
+   "dur_est": 9.1,
+   "estilo": "doc",
+   "transicao": "corte seco",
+   "plano": "Três cartões de ano entram e são riscados em sequência, no ritmo da fala: 1982 · 1997 · 2015 (cada um com o seu valor máximo de out–nov ao lado: 2,47 · 2,58 · 3,29), e o 2026 em brasa por cima.",
+   "camadas": [
+    "ficha 3,5 · 2026 (MÉDIA DO DIA · TERMÔMETRO TRADICIONAL NOAA)",
+    "ficha semanal oficial 3,3 · 18 NOV (CPC)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b04",
+   "cap": "O MAPA",
+   "t_est": 30.7,
+   "dur_est": 21.2,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Volta ao globo; a câmera gira devagar para pôr o Brasil e o Pacífico no mesmo quadro (a mancha à esquerda, o Brasil à direita).",
+   "camadas": [
+    "pergunta: O PACÍFICO PASSOU 1997 E 2015. O QUE ISSO JÁ FAZ COM O BRASIL?",
+    "subtítulo: E ATÉ FEVEREIRO?",
+    "na palavra 'mancha de 2015': contorno tracejado aparece 1 s e some (o loop)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b05",
+   "cap": "O MAPA",
+   "t_est": 51.9,
+   "dur_est": 11.2,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "ASSINATURA 2: a mancha ≥ 3 °C de 27/11 recortada e posta na projeção de áreas iguais; o Brasil de satélite desliza por cima, na mesma escala (a cena da Thumb B, em movimento).",
+   "camadas": [
+    "contador 14,3 MI KM² (≥ 3 °C · 27 NOV 2026)",
+    "contador BRASIL 8,5 MI KM²"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/oisst-008.json",
+     "gatilho": "catorze",
+     "formato": "área"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+   "t_est": 63.1,
+   "dur_est": 16.1,
+   "estilo": "A",
+   "transicao": "voo de volta ao Pacífico (sem corte)",
+   "plano": "ASSINATURA 1: sobre o globo, o retângulo da faixa Niño 3.4 (5°S–5°N, 170°W–120°W) se desenha em linha branca; a câmera desce até ele; a água dentro dele pulsa.",
+   "camadas": [
+    "aba 1 · O TERMÔMETRO DO PACÍFICO",
+    "rótulo FAIXA NIÑO 3.4 · NOAA",
+    "régua LIMITE DO EL NIÑO: +0,5 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/noaa-tao-boia.jpg",
+     "gatilho": "todo dia",
+     "formato": "reuso do b02 com outro recorte (a boia de perto), inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+   "t_est": 79.2,
+   "dur_est": 14.7,
+   "estilo": "doc",
+   "transicao": "transição: o retângulo vira o eixo do gráfico",
+   "plano": "As curvas diárias do Niño 3.4 (OISST, média móvel 7 dias, 1/10–27/11) se desenham da esquerda para a direita: 1982 (cinza claro), 1997 (cinza), 2015 (azul-ardósia, chega a 3,3).",
+   "camadas": [
+    "eixo só com 1 OUT · 1 NOV · 27 NOV",
+    "rótulos de ano na ponta de cada linha",
+    "linha de referência 3,29 (PICO 2015)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/oisst-008.json",
+     "gatilho": "curvas",
+     "formato": "séries diárias 1982/1997/2015"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+   "t_est": 94.0,
+   "dur_est": 17.8,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "A linha de 2026 entra em brasa, grossa, já acima da linha de 3,29; um contador de dias soma 56/58; no dia 23/11, um ponto acende no 3,7.",
+   "camadas": [
+    "contador 56 DE 58 DIAS ACIMA DO PICO DE 2015",
+    "ponto 3,7 · 23 NOV"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/oisst-008.json",
+     "gatilho": "dois mil e vinte e seis",
+     "formato": "série diária 2026"
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+   "t_est": 111.8,
+   "dur_est": 16.1,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Ficha do boletim semanal do CPC: quatro barras horizontais grossas (semana mais alta de cada evento): 1997 2,3 · 2015 3,0 · 2026 3,3 (18/11).",
+   "camadas": [
+    "selo BOLETIM SEMANAL NOAA/CPC · 18 NOV 2026"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b10",
+   "cap": "1 · O TERMÔMETRO DO PACÍFICO",
+   "t_est": 127.9,
+   "dur_est": 12.7,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "O gráfico recua e fica pequeno; ao lado aparecem dois ícones-régua vazios: TAMANHO e LUGAR (o fio das três réguas).",
+   "camadas": [
+    "três réguas: VALOR ✓ · TAMANHO · LUGAR (ícones em SVG)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/goes/goes18-geocolor-pacifico.jpg",
+     "gatilho": "réguas",
+     "formato": "satélite real do Pacífico hoje, 3 s, fundo do gráfico"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "cap": "2 · DO TAMANHO DE QUANTOS BRASIS",
+   "t_est": 140.6,
+   "dur_est": 13.0,
+   "estilo": "G",
+   "transicao": "corte para a vista de cima",
+   "plano": "Mancha ≥ 3 °C vista de cima no Pacífico (posição real, até a costa da América do Sul) e o Brasil de satélite deslizando para dentro dela (mesma escala).",
+   "camadas": [
+    "aba 2 · DO TAMANHO DE QUANTOS BRASIS",
+    "rótulo ≥ 3 °C · 27 NOV 2026"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b12",
+   "cap": "2 · DO TAMANHO DE QUANTOS BRASIS",
+   "t_est": 153.6,
+   "dur_est": 19.2,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "A régua baixa: a mancha cresce até ≥ 2 °C (22,7 mi km²); por cima, o contorno tracejado branco da mancha ≥ 2 °C de 27/11/2015 (11,3) e depois o de 27/11/1997 (10,9).",
+   "camadas": [
+    "contadores 2026 ≈ 23 · 2015 11 · 1997 11 (MI KM², MESMO DIA)",
+    "carimbo de texto O DOBRO (sem som)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/oisst-008.json",
+     "gatilho": "dois graus",
+     "formato": "áreas por limiar"
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "cap": "2 · DO TAMANHO DE QUANTOS BRASIS",
+   "t_est": 172.8,
+   "dur_est": 14.7,
+   "estilo": "A",
+   "transicao": "a câmera desliza para leste por cima da mancha",
+   "plano": "Voo rasante para leste sobre a mancha; nuvens reais (Blue Marble) sobem levemente sobre a água mais quente; a costa da América do Sul aparece no horizonte.",
+   "camadas": [
+    "seta fina AR QUENTE E ÚMIDO SOBE"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/goes/goes18-geocolor-pacifico.jpg",
+     "gatilho": "nuvens",
+     "formato": "nuvens reais sobre a mancha, 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "cap": "3 · ENCOSTOU",
+   "t_est": 187.6,
+   "dur_est": 12.3,
+   "estilo": "A",
+   "transicao": "pouso oblíquo na costa",
+   "plano": "ASSINATURA 3: bloco oblíquo da costa do Peru e do Equador com os Andes em relevo (ETOPO + Blue Marble), a água em brasa colada no pé da cordilheira (OISST 27/11) — a cena da Thumb A.",
+   "camadas": [
+    "aba 3 · ENCOSTOU",
+    "ficha COSTA (NIÑO 1+2) +6,5 °C · 27 NOV 2026"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b15",
+   "cap": "3 · ENCOSTOU",
+   "t_est": 199.9,
+   "dur_est": 22.0,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "FOTO real da costa norte do Peru (praia/porto) por 3 s; volta ao bloco com três barras: 1997 4,0 · 2015 2,7 · 2026 5,7 (semana de 18/11).",
+   "camadas": [
+    "legenda COSTA NORTE DO PERU",
+    "selo ALERTA DE EL NIÑO COSTEIRO · ENFEN (PERU) · MAGNITUDE EXTRAORDINÁRIA ATÉ FEV/2027"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/commons-costa-norte-peru.jpg",
+     "gatilho": "Peru",
+     "formato": "tela cheia 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "cap": "3 · ENCOSTOU",
+   "t_est": 221.9,
+   "dur_est": 15.4,
+   "estilo": "A",
+   "transicao": "câmera sobe para ver o continente inteiro",
+   "plano": "Setas brancas de ar subindo sobre a água quente, colada ao continente; a faixa de nuvens (camada simplificada, desenhada em código) se aproxima da costa.",
+   "camadas": [
+    "rótulo ONDE O MAR ESQUENTA, O AR SOBE"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b17",
+   "cap": "3 · ENCOSTOU",
+   "t_est": 237.3,
+   "dur_est": 18.2,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Mapa editorial da América do Sul: seta de ar descendo sobre a Amazônia (área em laranja leve); sobre o Sul, setas em azul. Na palavra 'card', miniatura do vídeo 002 entra no canto superior direito.",
+   "camadas": [
+    "rótulo AR DESCE · MENOS NUVEM (AMAZÔNIA)",
+    "card do vídeo 002 (El Niño 2026)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b18",
+   "cap": "3 · ENCOSTOU",
+   "t_est": 255.5,
+   "dur_est": 15.1,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Ponte: botão INSCREVA-SE animado 2 s sobre o mapa; depois, o termômetro da faixa Niño 3.4 reaparece com uma segunda escala ao lado (vazia).",
+   "camadas": [
+    "botão INSCREVA-SE (2 s)",
+    "rótulo DUAS RÉGUAS"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b19",
+   "cap": "4 · A OUTRA RÉGUA",
+   "t_est": 270.6,
+   "dur_est": 12.7,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "O Pacífico tropical inteiro (20°N–20°S) acende numa cor quente fraca; a faixa Niño 3.4 continua em brasa; a cor de fundo é 'subtraída' (some) e a brasa da faixa diminui — a régua relativa em imagem.",
+   "camadas": [
+    "aba 4 · A OUTRA RÉGUA",
+    "rótulo ÍNDICE RELATIVO (RONI) · OFICIAL NA NOAA DESDE FEV/2026",
+    "equação simples FAIXA − TRÓPICOS"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/noaa-navio-boia.jpg",
+     "gatilho": "NOAA",
+     "formato": "inserto 2 s: quem mede"
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "cap": "4 · A OUTRA RÉGUA",
+   "t_est": 283.2,
+   "dur_est": 25.8,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Barras verticais grossas do RONI: 1982-83 2,40 · 1997-98 2,28 · 2015-16 2,25 · 2026 (ago–out) 1,97; a de 2026 fica mais baixa, em brasa.",
+   "camadas": [
+    "selo NOAA/CPC · RONI · TRIMESTRE AGO–OUT 2026"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b21",
+   "cap": "4 · A OUTRA RÉGUA",
+   "t_est": 309.0,
+   "dur_est": 18.9,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Linha horizontal em 2,5 (MAIOR DESDE 1950) sobre as barras; um medidor de probabilidade (meia-lua) enche até 60%.",
+   "camadas": [
+    "ficha ~60% DE CHANCE · OUT–DEZ/NOV–JAN (CPC, 12 NOV 2026)",
+    "rótulo CHANCE, NÃO CERTEZA"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b22",
+   "cap": "4 · A OUTRA RÉGUA",
+   "t_est": 327.9,
+   "dur_est": 20.3,
+   "estilo": "A",
+   "transicao": "a câmera vira do Pacífico para o Brasil",
+   "plano": "Globo gira de oeste para leste até o Brasil de satélite; na palavra 'chuva', a camada IMERG do Brasil (anomalia laranja × azul) começa a aparecer.",
+   "camadas": [
+    "selo BOM (AUSTRÁLIA) · 24 NOV: RELATIVO AINDA ABAIXO DE 1982-83"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/goes/goes18-geocolor-pacifico.jpg",
+     "gatilho": "espaço",
+     "formato": "disco inteiro real com o Brasil, 3 s"
+    },
+    {
+     "arquivo": "dados/nasa/",
+     "gatilho": "chuva",
+     "formato": "camada IMERG Brasil"
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+   "t_est": 348.1,
+   "dur_est": 15.8,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Brasil de satélite com a camada IMERG de anomalia (1/10–25/11 × 2001–2020) se pintando estado por estado; relógio de meia em meia hora no canto.",
+   "camadas": [
+    "aba 5 · O QUE JÁ CHEGOU AO BRASIL",
+    "rótulo NASA · CHUVA MEDIDA POR SATÉLITE · 1 OUT–25 NOV 2026"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/",
+     "gatilho": "satélite",
+     "formato": "camada IMERG Brasil"
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+   "t_est": 363.9,
+   "dur_est": 12.3,
+   "estilo": "G",
+   "transicao": "zoom até o Paraná",
+   "plano": "Zoom no Paraná em relevo; a camada azul pulsa; FOTO de Pitanga (outro quadro: a rodovia molhada) por 2 s.",
+   "camadas": [
+    "contador 590 MM × 323 NORMAL",
+    "ficha 176%",
+    "legenda PITANGA (PR) · 5 NOV 2026"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-PR-anomalia-camada.png",
+     "gatilho": "Paraná",
+     "formato": "camada PR"
+    },
+    {
+     "arquivo": "dl/fotos-candidatas/02-pitanga-agua-marrom-rodovia.jpg",
+     "gatilho": "Pitanga",
+     "formato": "inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+   "t_est": 376.2,
+   "dur_est": 10.9,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "A câmera desce até o ponto de 868 mm (−24,75/−52,55) no centro-sul; um pino coral; régua 80 KM até Pitanga.",
+   "camadas": [
+    "pino 868 MM EM 8 SEMANAS",
+    "régua ~80 KM ATÉ PITANGA"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b26",
+   "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+   "t_est": 387.2,
+   "dur_est": 12.0,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "FOTO real (DER/AEN, 15/10) de água marrom sobre uma rodovia do Paraná, tela cheia, leve pan.",
+   "camadas": [
+    "legenda PARANÁ · 15 OUT 2026",
+    "rótulo SOLO ENCHARCADO = MAIS ENXURRADA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/03-rio-marrom-sobre-rodovia-der.jpg",
+     "gatilho": "previsão",
+     "formato": "tela cheia 4 s"
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+   "t_est": 399.1,
+   "dur_est": 13.7,
+   "estilo": "G",
+   "transicao": "câmera sobe para o norte por cima do Brasil",
+   "plano": "Voo do Paraná ao Amazonas; a camada IMERG em laranja aparece no Amazonas; contorno do estado em branco.",
+   "camadas": [
+    "contador 211 MM × 337 NORMAL",
+    "ficha 62%",
+    "ícone 4 DE 10 LITROS FALTARAM"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-AM-anomalia-camada.png",
+     "gatilho": "Amazonas",
+     "formato": "camada AM"
+    }
+   ]
+  },
+  {
+   "id": "b28",
+   "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+   "t_est": 412.8,
+   "dur_est": 9.6,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "FOTO real do rio Negro/Manaus (Commons/Agência Brasil, data na legenda) por 3 s; volta ao satélite com céu limpo sobre a floresta.",
+   "camadas": [
+    "legenda AMAZONAS · <data da foto>"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/commons-rio-negro.jpg",
+     "gatilho": "floresta",
+     "formato": "tela cheia 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+   "t_est": 422.4,
+   "dur_est": 19.6,
+   "estilo": "G",
+   "transicao": "voo para o sul até o RS",
+   "plano": "Rio Grande do Sul em relevo; a camada IMERG mostra laranja (abaixo da média) na maior parte do estado; ao lado, mini-linha do tempo 2023 · 2024 com ícone de cheia (sem foto de tragédia).",
+   "camadas": [
+    "contador 268 MM × 318 NORMAL",
+    "ficha 78% · ABAIXO DA MÉDIA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-RS-anomalia-camada.png",
+     "gatilho": "Rio Grande do Sul",
+     "formato": "camada RS"
+    },
+    {
+     "arquivo": "dl/fotos/commons-rs-nov-2026.jpg",
+     "gatilho": "contrário",
+     "formato": "tela cheia 3 s; legenda RIO GRANDE DO SUL · NOV 2026"
+    }
+   ]
+  },
+  {
+   "id": "b30",
+   "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+   "t_est": 442.0,
+   "dur_est": 19.2,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Recuo para o Sul inteiro: o azul concentrado no Paraná, o laranja no RS; rótulo do INMET para os próximos meses.",
+   "camadas": [
+    "rótulo EL NIÑO MUDA AS CHANCES · NÃO DÁ ORDENS",
+    "selo INMET · NOV–JAN: SUL COM MAIS CHANCE DE CHUVA ACIMA"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b31",
+   "cap": "5 · O QUE JÁ CHEGOU AO BRASIL",
+   "t_est": 461.2,
+   "dur_est": 12.3,
+   "estilo": "G",
+   "transicao": "recuo para o Brasil inteiro",
+   "plano": "O Brasil inteiro com a anomalia IMERG: azul do PR a MG, laranja no Norte; os três números (176% · 62% · 78%) fixados sobre os estados.",
+   "camadas": [
+    "legenda de cor ABAIXO / ACIMA DA MÉDIA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/",
+     "gatilho": "país inteiro",
+     "formato": "camada IMERG Brasil"
+    }
+   ]
+  },
+  {
+   "id": "b32",
+   "cap": "6 · ATÉ FEVEREIRO",
+   "t_est": 473.5,
+   "dur_est": 18.5,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Linha do tempo horizontal dez · jan · fev · mar · abr 2027 com uma faixa em brasa que cresce até dez/jan e afina depois; medidor > 79%.",
+   "camadas": [
+    "aba 6 · ATÉ FEVEREIRO",
+    "ficha > 79%: FORTE OU MUITO FORTE ATÉ JAN–MAR (CPC, 12 NOV)",
+    "rótulo ENFRAQUECE NO INÍCIO DE 2027"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/04-pitanga-aereo-cheia-1.jpg",
+     "gatilho": "daqui para frente",
+     "formato": "fundo esmaecido 3 s atrás da linha do tempo; legenda PITANGA (PR) · 5 NOV 2026"
+    }
+   ]
+  },
+  {
+   "id": "b33",
+   "cap": "6 · ATÉ FEVEREIRO",
+   "t_est": 492.1,
+   "dur_est": 17.8,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Mapa editorial do Brasil pintado com o prognóstico do INMET (nov–jan): Sul e partes do SE/CO para o azul; Norte e áreas do NE para o laranja (só as áreas citadas, sem inventar contorno fino).",
+   "camadas": [
+    "selo INMET · PAINEL EL NIÑO · 29 OUT 2026",
+    "selo BOM: PICO EM DEZ OU JAN"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b34",
+   "cap": "6 · ATÉ FEVEREIRO",
+   "t_est": 509.9,
+   "dur_est": 7.5,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "O mesmo mapa ganha uma camada de temperatura (acima do normal quase todo o país); rótulo de probabilidade.",
+   "camadas": [
+    "rótulo PROBABILIDADE: AUMENTA A CHANCE, NÃO MARCA DIA NEM CIDADE"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b35",
+   "cap": "6 · ATÉ FEVEREIRO",
+   "t_est": 517.4,
+   "dur_est": 16.8,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Satélite da Amazônia (Blue Marble) com etiqueta 2015–2016; mini-gráfico simples (sem números inventados) de uma faixa de seca que passa do pico do Pacífico para o ano seguinte.",
+   "camadas": [
+    "etiqueta SECA RECORDE NA AMAZÔNIA · 2015–2016 (SCIENTIFIC REPORTS)",
+    "rótulo O PACÍFICO ESFRIA PRIMEIRO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/nasa-eo-amazonia-2015.jpg",
+     "gatilho": "Amazônia",
+     "formato": "tela cheia 3 s; legenda AMAZÔNIA · 2015"
+    }
+   ]
+  },
+  {
+   "id": "b36",
+   "cap": "A RESPOSTA",
+   "t_est": 534.2,
+   "dur_est": 20.3,
+   "estilo": "A",
+   "transicao": "recuo para o globo com Pacífico e Brasil (sem corte)",
+   "plano": "Globo com o Pacífico e o Brasil; as três réguas acendem uma a uma: VALOR (curva 2026 em miniatura), TAMANHO (mancha × Brasil), LUGAR (costa em brasa).",
+   "camadas": [
+    "aba A RESPOSTA",
+    "fichas VALOR ✓ · TAMANHO ✓ · LUGAR ✓"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b37",
+   "cap": "A RESPOSTA",
+   "t_est": 554.5,
+   "dur_est": 15.8,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "A quarta régua (relativa) aparece em cinza 'ainda não'; o globo gira para o Brasil e os três números da chuva acendem (176% · 62% · 78%).",
+   "camadas": [
+    "ficha RÉGUA RELATIVA: AINDA NÃO (PODE ATÉ JAN)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b38",
+   "cap": "A RESPOSTA",
+   "t_est": 570.2,
+   "dur_est": 15.4,
+   "estilo": "G",
+   "transicao": "0,8 s sem trilha antes da revelação",
+   "plano": "PAGAMENTO DO LOOP: vista de cima, a mancha ≥ 2 °C de 27/11/2026 em brasa; por cima, o contorno tracejado da mesma mancha em 27/11/2015, que cabe duas vezes dentro (o contorno é duplicado lado a lado para mostrar).",
+   "camadas": [
+    "rótulos 2026 · 2015 (MESMO DIA)",
+    "carimbo CABE DUAS VEZES"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/oisst-008.json",
+     "gatilho": "contorno",
+     "formato": "áreas 2026/2015"
+    }
+   ]
+  },
+  {
+   "id": "b39",
+   "cap": "A RESPOSTA",
+   "t_est": 585.7,
+   "dur_est": 17.8,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Card de serviço: celular simples com alerta; mapa do PR/SC em azul e do AM em laranja ao fundo.",
+   "camadas": [
+    "card ALERTAS DA DEFESA CIVIL: SMS COM O SEU CEP PARA 40199",
+    "rótulo AMAZONAS: ACOMPANHE O NÍVEL DOS RIOS"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/aen-defesa-civil.jpg",
+     "gatilho": "Defesa Civil",
+     "formato": "fundo esmaecido 3 s; legenda PARANÁ · NOV 2026"
+    }
+   ]
+  },
+  {
+   "id": "b40",
+   "cap": "A RESPOSTA",
+   "t_est": 603.5,
+   "dur_est": 13.0,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Encerramento: miniatura do vídeo 002 (El Niño 2026), logo do canal, mapa do Brasil com PR, SC e AM destacados ('manda para quem mora lá').",
+   "camadas": [
+    "card do vídeo 002",
+    "logo EM RELEVO"
+   ],
+   "midias": []
+  }
+ ]
+}
