@@ -41,3 +41,29 @@ Os tempos dos planos vêm da **duração real de cada bloco**, repartida pelos p
 2. SFX e trilha são **sintetizados por mim em numpy** (sem licença externa). Não consegui ouvir o mix: conferi só nível e picos. 29 "stamps" nos ganchos (batidas dos blueprints) podem estar pesados; ajuste de ganho em `tools/mix.py` (`GAIN`).
 3. Decisão aberta herdada da etapa 1: clacker numa lista "anos 80".
 4. A B é indistinguível da A nos planos sem clipe; a diferença está só em L1-4, L2-2, C1-2 e C2-1 (clipe × still com parallax).
+
+---
+
+# QA — amostra **B2** (B + trechos de vídeo real), 29/11/2026
+
+`entrega/amostra-B2.mp4`, contact sheet `entrega/contact-sheet-B2.jpg` (1 quadro a cada 3 s; o rótulo de tempo da grade está ~1,5 s adiantado em relação ao quadro, efeito do `fps=1/3`). Mesma voz (Verity), mesmo roteiro e mesmos tempos da B; só 9 planos trocados (`tools/b2.py`) + crédito em tela novo (`Cred` em `remotion/src/pfs/base.jsx`: tarja escura, fonte 25 px, filete amarelo).
+
+| Checagem | B2 | Meta |
+|---|---|---|
+| Duração / formato | 2:06,33 (3.790 quadros = esperado), 1920×1080, 30 fps, H.264 + AAC 48 kHz estéreo | |
+| SSIM Pod × VPS | provas 0,999–1,000; 14 amostras 480p mín. 0,9816 | ≥ 0,95 |
+| Loudness / pico | **−15,3 LUFS** / −4,1 dBFS | −15 |
+| Quadros pretos (`blackdetect` 0,5 s) | 0 | 0 |
+| Congelado ≥ 3 s / ≥ 4 s (`freezedetect`) | 0 / 0 | nenhum plano parado > 4 s |
+| Maior plano | 3,97 s (L4-1); nenhum > 4 s; 48 planos | ≤ 4 s |
+| Trechos reais | 11 (7 liberados CPSC CC BY + 4 terceiros) | um a cada ~10–15 s (média 11,5 s; buraco de 23,5 s no trecho da vítima, de propósito) |
+| % terceiros | **7,2%** (9,1 s; maior 3,5 s) | ≤ 15–20%, ≤ 5 s cada |
+| Crédito em tela | presente no 1º e no último quadro de **todos os 11 trechos** (recorte do canto inferior direito do mp4) | 100% |
+| Áudio original vazando | nenhum: os 11 recortes não têm faixa de áudio; áudio do mp4 × `audio-mix/mix-B2.wav`: correlação 0,9998 | 0 |
+| SFX | 80 ganchos (`remotion/sfx-B2.json`), ganho do mix.py atual (stamp 0,45) via `tools/mix_b2.py` (não altera o mix.py) | |
+
+Observações:
+- Revisei as 11 telas (stills de teste + contact sheet): nenhum rosto de criança vítima, nenhum ferimento, nenhum astro. Adultos: repórter da WFAA ao longe não entrou no recorte; enfermeira de 1974 (CPSC); investigador de costas.
+- **Marca real**: a cartela da CPSC mostra a caixa original do lawn dart (L1-2, L6-2): vídeo oficial liberado, uso informativo. Ver riscos em `licencas.md`.
+- Imagens modernas de CPSC (2018, 2022) ilustram fatos de 1971/1985; o ano no crédito evita sugerir que são da época.
+- Reproduzir: `python3 tools/b2.py` → `node remotion/tools/sfx_hooks.mjs src/timeline-B2.json sfx-B2.json` (em `remotion/`) → `tools/.venv python tools/mix_b2.py` → `cd remotion && ENTRY=src/index.jsx AUDIO=../audio-mix/mix-B2.wav PROJETO=pfs-amostra tools/render_runpod.sh . VideoB2 ../entrega/amostra-B2.mp4`.

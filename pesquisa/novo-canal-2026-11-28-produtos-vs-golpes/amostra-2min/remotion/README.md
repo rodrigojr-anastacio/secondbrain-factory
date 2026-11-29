@@ -22,6 +22,7 @@ tools/.venv/bin/python tools/gerar_placeholders.py .      # mídia de teste (pub
 |---|---|---|
 | `Video` | `src/timeline.json` | o contrato do storyboard (hoje é uma cópia do timeline-A; o roteiro.py pode sobrescrever) |
 | `VideoA` / `VideoB` | `src/timeline-A.json` / `timeline-B.json` (gerados pelo `../roteiro.py`; não editar à mão) | amostra A (clipe IA) × B (still com parallax) |
+| `VideoB2` | `src/timeline-B2.json` (gerado por `../tools/b2.py` a partir do timeline-B) | B + 11 trechos de vídeo real em TV/polaroid com crédito "Source: dono, ano" (29/11/2026) |
 | `Demo` | `src/demo.json` (gerado por `tools/gerar_demo.py`) | 1 plano de cada componente, para os stills de teste |
 
 ## Contrato do `timeline.json`

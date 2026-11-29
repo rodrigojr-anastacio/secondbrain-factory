@@ -12,3 +12,10 @@ Teto do brief: US$ 4,00. **Total real: US$ 1,44** (registrado em `financas.consu
 | **Total** | | **1,468** |
 
 Observação: a conta que o brief previa (US$ 1,70–2,30) caiu porque o Runpod saiu a US$ 0,02 por render e não houve refação de clipe nem amostras de voz extras.
+
+## Amostra B2 (29/11/2026, teto US$ 1)
+| Item | Detalhe | US$ |
+|---|---|---|
+| Runpod | RTX 3090 Community, 338 s de Pod (`financas.consumo` id 1041) | 0,021 |
+| Trechos de vídeo | CPSC CC BY + 4 terceiros (fair use), baixados via WARP | 0 |
+| **Total B2** | | **0,021** |

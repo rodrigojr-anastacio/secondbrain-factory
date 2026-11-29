@@ -109,13 +109,15 @@ export const Fundo = ({ fundo = 'memphis', escurecer = 0, desfoque = 0, zoom = [
 
 export const Vinheta = ({ forca = 0.4 }) => <AbsoluteFill style={{ background: `radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,${forca}) 100%)`, pointerEvents: 'none' }} />;
 
-// Crédito da fonte, pequeno, canto inferior direito ("Source: …"); aceita string ou lista.
-export const Cred = ({ cred, baixo = 26, direita = 30 }) => {
+// Crédito da fonte ("Source: dono, ano"): tarja escura no canto inferior direito, durante todo o plano, com filete amarelo à esquerda
+// (padrão dos modelos, arte nossa; 29/11/2026: maior e mais legível que a 1ª versão). Aceita string ou lista.
+export const Cred = ({ cred, baixo = 28, direita = 32 }) => {
   const f = useCurrentFrame();
   if (!cred) return null;
   const l = Array.isArray(cred) ? cred : [cred];
-  return <div style={{ position: 'absolute', right: direita, bottom: baixo, textAlign: 'right', opacity: lin(f, 3, 10) }}>
-    {l.map((x) => <div key={x} style={{ fontFamily: MONO, fontSize: 20, color: PAPEL, background: 'rgba(21,18,28,.82)', padding: '3px 10px', marginTop: 4, display: 'inline-block', marginLeft: 8 }}>{/^source|^photo|^footage/i.test(x) ? x : 'Source: ' + x}</div>)}
+  return <div style={{ position: 'absolute', right: direita, bottom: baixo, textAlign: 'right', opacity: lin(f, 2, 8), zIndex: 60 }}>
+    {l.map((x) => <div key={x} style={{ fontFamily: MONO, fontWeight: 700, fontSize: 25, letterSpacing: 0.5, color: PAPEL, background: 'rgba(14,12,20,.88)',
+      padding: '6px 14px 5px', marginTop: 6, display: 'inline-block', marginLeft: 8, borderLeft: `6px solid ${AMARELO}` }}>{/^source|^photo|^footage|^illustration/i.test(x) ? x : 'Source: ' + x}</div>)}
   </div>;
 };
 

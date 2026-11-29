@@ -1,0 +1,562 @@
+[
+ {
+  "frame": 0,
+  "tipo": "whoosh",
+  "plano": "H1-1",
+  "origem": "ObjetoAnimado:queda",
+  "t": 0
+ },
+ {
+  "frame": 16,
+  "tipo": "pop",
+  "plano": "H1-1",
+  "origem": "ObjetoAnimado:rotulo \"METAL TIPS\"",
+  "t": 0.533
+ },
+ {
+  "frame": 20,
+  "tipo": "stamp",
+  "plano": "H1-1",
+  "origem": "ObjetoAnimado:crava",
+  "t": 0.667
+ },
+ {
+  "frame": 77,
+  "tipo": "pop",
+  "plano": "H1-2",
+  "origem": "TVRetro:rotulo \"AT EYE LEVEL\"",
+  "t": 2.567
+ },
+ {
+  "frame": 139,
+  "tipo": "stamp",
+  "plano": "H1-3",
+  "origem": "Blueprint:impacto",
+  "t": 4.633
+ },
+ {
+  "frame": 141,
+  "tipo": "pop",
+  "plano": "H1-3",
+  "origem": "Blueprint:racha",
+  "t": 4.7
+ },
+ {
+  "frame": 153,
+  "tipo": "stamp",
+  "plano": "H1-4",
+  "origem": "TituloVideo:impacto",
+  "t": 5.1
+ },
+ {
+  "frame": 161,
+  "tipo": "whoosh",
+  "plano": "H1-4",
+  "origem": "TituloVideo:fita",
+  "t": 5.367
+ },
+ {
+  "frame": 224,
+  "tipo": "whoosh",
+  "plano": "H1-5",
+  "origem": "Polaroid:foto 1",
+  "t": 7.467
+ },
+ {
+  "frame": 256,
+  "tipo": "whoosh",
+  "plano": "L1-1",
+  "origem": "CartaoItem:entra",
+  "t": 8.533
+ },
+ {
+  "frame": 272,
+  "tipo": "stamp",
+  "plano": "L1-1",
+  "origem": "CartaoItem:selo",
+  "t": 9.067
+ },
+ {
+  "frame": 321,
+  "tipo": "whoosh",
+  "plano": null,
+  "origem": "SeloItem No. 1",
+  "t": 10.7
+ },
+ {
+  "frame": 400,
+  "tipo": "ding",
+  "plano": "L1-3",
+  "origem": "Numero:contador",
+  "t": 13.333
+ },
+ {
+  "frame": 445,
+  "tipo": "pop",
+  "plano": "L1-4",
+  "origem": "StillParallax:rotulo \"1 FT · ½ LB\"",
+  "t": 14.833
+ },
+ {
+  "frame": 516,
+  "tipo": "whoosh",
+  "plano": "L2-1",
+  "origem": "Blueprint:lancamento",
+  "t": 17.2
+ },
+ {
+  "frame": 560,
+  "tipo": "stamp",
+  "plano": "L2-1",
+  "origem": "Blueprint:pouso",
+  "t": 18.667
+ },
+ {
+  "frame": 566,
+  "tipo": "pop",
+  "plano": "L2-1",
+  "origem": "Blueprint:etiqueta",
+  "t": 18.867
+ },
+ {
+  "frame": 607,
+  "tipo": "pop",
+  "plano": "L2-2",
+  "origem": "TVRetro:rotulo \"NOT A FLAW\"",
+  "t": 20.233
+ },
+ {
+  "frame": 655,
+  "tipo": "whoosh",
+  "plano": "L2-3",
+  "origem": "Polaroid:foto 1",
+  "t": 21.833
+ },
+ {
+  "frame": 768,
+  "tipo": "stamp",
+  "plano": "L3-1",
+  "origem": "DocGrifo:carimbo",
+  "t": 25.6
+ },
+ {
+  "frame": 800,
+  "tipo": "ding",
+  "plano": "L3-2",
+  "origem": "CheckX:item 1",
+  "t": 26.667
+ },
+ {
+  "frame": 812,
+  "tipo": "ding",
+  "plano": "L3-2",
+  "origem": "CheckX:item 2",
+  "t": 27.067
+ },
+ {
+  "frame": 824,
+  "tipo": "ding",
+  "plano": "L3-2",
+  "origem": "CheckX:item 3",
+  "t": 27.467
+ },
+ {
+  "frame": 940,
+  "tipo": "pop",
+  "plano": "L3-4",
+  "origem": "KenBurns:rotulo \"KIDS READ IT?\"",
+  "t": 31.333
+ },
+ {
+  "frame": 1015,
+  "tipo": "ding",
+  "plano": "L4-1",
+  "origem": "Numero:contador",
+  "t": 33.833
+ },
+ {
+  "frame": 1127,
+  "tipo": "pop",
+  "plano": "L4-2",
+  "origem": "TVRetro:rotulo \"HEAD · FACE · EYES\"",
+  "t": 37.567
+ },
+ {
+  "frame": 1220,
+  "tipo": "pop",
+  "plano": "L4-3",
+  "origem": "Grade:icone 1",
+  "t": 40.667
+ },
+ {
+  "frame": 1230,
+  "tipo": "pop",
+  "plano": "L4-3",
+  "origem": "Grade:icone 2",
+  "t": 41
+ },
+ {
+  "frame": 1235,
+  "tipo": "pop",
+  "plano": "L4-3",
+  "origem": "Grade:rotulo \"8 IN 10: UNDER 15\"",
+  "t": 41.167
+ },
+ {
+  "frame": 1240,
+  "tipo": "pop",
+  "plano": "L4-3",
+  "origem": "Grade:icone 3",
+  "t": 41.333
+ },
+ {
+  "frame": 1250,
+  "tipo": "pop",
+  "plano": "L4-3",
+  "origem": "Grade:icone 4",
+  "t": 41.667
+ },
+ {
+  "frame": 1346,
+  "tipo": "pop",
+  "plano": "L5-1",
+  "origem": "Mapa2D:pino",
+  "t": 44.867
+ },
+ {
+  "frame": 1549,
+  "tipo": "pop",
+  "plano": "L5-3",
+  "origem": "KenBurns:rotulo \"ONE FATHER\"",
+  "t": 51.633
+ },
+ {
+  "frame": 1677,
+  "tipo": "stamp",
+  "plano": "L5-4",
+  "origem": "DocGrifo:carimbo",
+  "t": 55.9
+ },
+ {
+  "frame": 1765,
+  "tipo": "stamp",
+  "plano": "L6-1",
+  "origem": "DocGrifo:carimbo",
+  "t": 58.833
+ },
+ {
+  "frame": 1820,
+  "tipo": "pop",
+  "plano": "L6-2",
+  "origem": "TVRetro:rotulo \"BANNED · DEC 19, 1988\"",
+  "t": 60.667
+ },
+ {
+  "frame": 1912,
+  "tipo": "stamp",
+  "plano": "L6-3",
+  "origem": "CheckX:item 1",
+  "t": 63.733
+ },
+ {
+  "frame": 1924,
+  "tipo": "stamp",
+  "plano": "L6-3",
+  "origem": "CheckX:item 2",
+  "t": 64.133
+ },
+ {
+  "frame": 1936,
+  "tipo": "stamp",
+  "plano": "L6-3",
+  "origem": "CheckX:item 3",
+  "t": 64.533
+ },
+ {
+  "frame": 1969,
+  "tipo": "whoosh",
+  "plano": "L6-4",
+  "origem": "ObjetoAnimado:queda",
+  "t": 65.633
+ },
+ {
+  "frame": 1989,
+  "tipo": "pop",
+  "plano": "L6-4",
+  "origem": "ObjetoAnimado:rotulo \"GRAVITY 1 · LABEL 0\"",
+  "t": 66.3
+ },
+ {
+  "frame": 1989,
+  "tipo": "stamp",
+  "plano": "L6-4",
+  "origem": "ObjetoAnimado:crava",
+  "t": 66.3
+ },
+ {
+  "frame": 2047,
+  "tipo": "whoosh",
+  "plano": "P1-1",
+  "origem": "ObjetoAnimado:whip",
+  "t": 68.233
+ },
+ {
+  "frame": 2166,
+  "tipo": "pop",
+  "plano": "P1-2",
+  "origem": "KenBurns:rotulo \"SHATTERPROOF!\"",
+  "t": 72.2
+ },
+ {
+  "frame": 2236,
+  "tipo": "whoosh",
+  "plano": "C1-1",
+  "origem": "CartaoItem:entra",
+  "t": 74.533
+ },
+ {
+  "frame": 2252,
+  "tipo": "stamp",
+  "plano": "C1-1",
+  "origem": "CartaoItem:selo",
+  "t": 75.067
+ },
+ {
+  "frame": 2317,
+  "tipo": "whoosh",
+  "plano": null,
+  "origem": "SeloItem No. 2",
+  "t": 77.233
+ },
+ {
+  "frame": 2343,
+  "tipo": "pop",
+  "plano": "C1-2",
+  "origem": "TVRetro:rotulo \"CLACK CLACK CLACK\"",
+  "t": 78.1
+ },
+ {
+  "frame": 2429,
+  "tipo": "stamp",
+  "plano": "C1-3",
+  "origem": "Blueprint:batida",
+  "t": 80.967
+ },
+ {
+  "frame": 2444,
+  "tipo": "stamp",
+  "plano": "C1-3",
+  "origem": "Blueprint:batida",
+  "t": 81.467
+ },
+ {
+  "frame": 2459,
+  "tipo": "stamp",
+  "plano": "C1-3",
+  "origem": "Blueprint:batida",
+  "t": 81.967
+ },
+ {
+  "frame": 2474,
+  "tipo": "stamp",
+  "plano": "C1-3",
+  "origem": "Blueprint:batida",
+  "t": 82.467
+ },
+ {
+  "frame": 2489,
+  "tipo": "stamp",
+  "plano": "C1-3",
+  "origem": "Blueprint:batida",
+  "t": 82.967
+ },
+ {
+  "frame": 2504,
+  "tipo": "stamp",
+  "plano": "C1-3",
+  "origem": "Blueprint:batida",
+  "t": 83.467
+ },
+ {
+  "frame": 2510,
+  "tipo": "whoosh",
+  "plano": "C1-4",
+  "origem": "Polaroid:foto 1",
+  "t": 83.667
+ },
+ {
+  "frame": 2588,
+  "tipo": "pop",
+  "plano": "C1-5",
+  "origem": "TVRetro:rotulo \"EARLY 70s\"",
+  "t": 86.267
+ },
+ {
+  "frame": 2674,
+  "tipo": "pop",
+  "plano": "C2-1",
+  "origem": "StillParallax:rotulo \"SHATTERED\"",
+  "t": 89.133
+ },
+ {
+  "frame": 2750,
+  "tipo": "pop",
+  "plano": "C2-2",
+  "origem": "Blueprint:rotulo \"SHARP PIECES\"",
+  "t": 91.667
+ },
+ {
+  "frame": 2756,
+  "tipo": "stamp",
+  "plano": "C2-2",
+  "origem": "Blueprint:impacto",
+  "t": 91.867
+ },
+ {
+  "frame": 2758,
+  "tipo": "pop",
+  "plano": "C2-2",
+  "origem": "Blueprint:racha",
+  "t": 91.933
+ },
+ {
+  "frame": 2772,
+  "tipo": "stamp",
+  "plano": "C2-2",
+  "origem": "Blueprint:estilhaca",
+  "t": 92.4
+ },
+ {
+  "frame": 2817,
+  "tipo": "pop",
+  "plano": "C2-3",
+  "origem": "ObjetoAnimado:rotulo \"LIKE MISSILES\"",
+  "t": 93.9
+ },
+ {
+  "frame": 2992,
+  "tipo": "stamp",
+  "plano": "C3-2",
+  "origem": "DocGrifo:carimbo",
+  "t": 99.733
+ },
+ {
+  "frame": 3028,
+  "tipo": "pop",
+  "plano": "C3-3",
+  "origem": "TVRetro:rotulo \"5 LB · 48 IN · 10 DROPS\"",
+  "t": 100.933
+ },
+ {
+  "frame": 3113,
+  "tipo": "whoosh",
+  "plano": "C3-4",
+  "origem": "Polaroid:foto 1",
+  "t": 103.767
+ },
+ {
+  "frame": 3132,
+  "tipo": "pop",
+  "plano": "C3-4",
+  "origem": "Polaroid:rotulo \"ONE CHIP = FAIL\"",
+  "t": 104.4
+ },
+ {
+  "frame": 3204,
+  "tipo": "ding",
+  "plano": "C3-5",
+  "origem": "CheckX:item 1",
+  "t": 106.8
+ },
+ {
+  "frame": 3216,
+  "tipo": "stamp",
+  "plano": "C3-5",
+  "origem": "CheckX:item 2",
+  "t": 107.2
+ },
+ {
+  "frame": 3228,
+  "tipo": "stamp",
+  "plano": "C3-5",
+  "origem": "CheckX:item 3",
+  "t": 107.6
+ },
+ {
+  "frame": 3349,
+  "tipo": "pop",
+  "plano": "C4-2",
+  "origem": "TVRetro:rotulo \"≈ 4,600 SEIZED\"",
+  "t": 111.633
+ },
+ {
+  "frame": 3431,
+  "tipo": "pop",
+  "plano": "C4-3",
+  "origem": "LinhaTempo:marco 1",
+  "t": 114.367
+ },
+ {
+  "frame": 3447,
+  "tipo": "pop",
+  "plano": "C4-3",
+  "origem": "LinhaTempo:marco 2",
+  "t": 114.9
+ },
+ {
+  "frame": 3463,
+  "tipo": "pop",
+  "plano": "C4-3",
+  "origem": "LinhaTempo:marco 3",
+  "t": 115.433
+ },
+ {
+  "frame": 3527,
+  "tipo": "pop",
+  "plano": "C4-4",
+  "origem": "KenBurns:rotulo \"SHATTERPROOF\"",
+  "t": 117.567
+ },
+ {
+  "frame": 3612,
+  "tipo": "pop",
+  "plano": "C4-5",
+  "origem": "Blueprint:rotulo \"SHATTERED.\"",
+  "t": 120.4
+ },
+ {
+  "frame": 3615,
+  "tipo": "stamp",
+  "plano": "C4-5",
+  "origem": "Blueprint:impacto",
+  "t": 120.5
+ },
+ {
+  "frame": 3617,
+  "tipo": "pop",
+  "plano": "C4-5",
+  "origem": "Blueprint:racha",
+  "t": 120.567
+ },
+ {
+  "frame": 3631,
+  "tipo": "stamp",
+  "plano": "C4-5",
+  "origem": "Blueprint:estilhaca",
+  "t": 121.033
+ },
+ {
+  "frame": 3680,
+  "tipo": "whoosh",
+  "plano": "N1-1",
+  "origem": "NextUp:fita",
+  "t": 122.667
+ },
+ {
+  "frame": 3690,
+  "tipo": "pop",
+  "plano": "N1-1",
+  "origem": "NextUp:?",
+  "t": 123
+ }
+]
