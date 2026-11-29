@@ -14,6 +14,8 @@ import re
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
+_qa = AQUI / "audio" / "qa_whisper.json"
+DUR_REAL = {k: v["dur"] for k, v in json.loads(_qa.read_text()).items()} if _qa.exists() else {}   # voz real (etapa 2, 29/11/2026)
 WPS = 2.65            # Hipótese: voz Fish en masculina americana casual ~159 ppm (calibrar com a amostra de voz na etapa 2)
 FPS = 30
 META_MIN, META_MAX = 22, 25   # trocas de plano por minuto (brief; ToyAutopsy 24,4/min medido)
@@ -127,10 +129,10 @@ Adults only, no toy stores, and a warning on the box.""", [
 
 bloco("L4", """From 1978 to 1986, emergency rooms treated an estimated six thousand, one hundred lawn dart injuries.
 At least eight in ten were kids under fifteen.""", [
-    P("Numero", F_REMO, 1.3, [], de=0, ate=6100, rotulo="ER VISITS", sub="1978–1986 · CPSC ESTIMATE"),
-    P("ObjetoAnimado", F_CODEX + "+" + F_REMO, 0.8, [R("HEAD · FACE · EYES", 0.62, 0.72, "vermelho")], fundo=GRAMA, objeto=DARDO,
+    P("Numero", F_REMO, 1.1, [], de=0, ate=6100, rotulo="ER VISITS", sub="1978–1986 · CPSC ESTIMATE"),
+    P("ObjetoAnimado", F_CODEX + "+" + F_REMO, 1.0, [R("HEAD · FACE · EYES", 0.62, 0.72, "vermelho")], fundo=GRAMA, objeto=DARDO,
       anim="pulsar"),
-    P("Grade", F_REMO, 1.2, [R("8 IN 10: UNDER 15", 0.62, 0.20, "magenta")], total=5, marcados=4, icone="crianca"),
+    P("Grade", F_REMO, 1.0, [R("8 IN 10: UNDER 15", 0.62, 0.20, "magenta")], total=5, marcados=4, icone="crianca"),
 ])
 
 bloco("L5", """Then, in April 1987, a seven-year-old girl in Riverside, California, was struck by a lawn dart.
@@ -232,6 +234,8 @@ def main():
     blocos, sb_A, sb_B = [], [], []
     for b in B:
         dur = palavras(b["texto"]) / WPS + 0.35          # + respiro entre blocos
+        if b["id"] in DUR_REAL:                          # etapa 2: duração real da voz (audio/qa_whisper.json) + respiro
+            dur = DUR_REAL[b["id"]] + 0.35
         blocos.append(dict(id=b["id"], texto=b["texto"], ideia=b["ideia"], inicio_est=round(t, 2), dur_est=round(dur, 2)))
         tot = sum(p["peso"] for p in b["planos"])
         tp = t
@@ -294,7 +298,7 @@ def main():
                 de = round((ps[0]["ini"] + ps[0]["dur"]) * FPS)        # selo entra depois do cartão do item
                 ate = round((ps[-1]["ini"] + ps[-1]["dur"]) * FPS)
                 selo.append(dict(de=de, ate=ate, num=it, nome=nome))
-        tl = dict(fps=FPS, durationInFrames=N, variante=var, estimado=True, planos=planos,
+        tl = dict(fps=FPS, durationInFrames=N, variante=var, estimado=not DUR_REAL, planos=planos,
                   overlays=dict(letreiro=dict(texto="80s TOYS · PULLED FROM SHELVES · ", de=round(sb[3]["ini"] * FPS), ate=N), selo=selo))
         d = AQUI / "remotion" / "src"
         d.mkdir(parents=True, exist_ok=True)
