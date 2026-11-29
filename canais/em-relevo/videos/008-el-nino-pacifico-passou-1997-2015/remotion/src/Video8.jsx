@@ -301,7 +301,7 @@ export const Video8 = () => {
   useRecursos();
   const frame = useCurrentFrame(); const { fps } = useVideoConfig(); const t = frame / fps;
   const cena = cues.cenas.find((c) => t >= c.t0 && t < c.t1) || cues.cenas[cues.cenas.length - 1];
-  const Comp = CENAS[cena.kind]; const dentro = cl((t - cena.t0) / 0.18);
+  const Comp = CENAS[cena.kind]; const dentro = 1;   // corte seco: o fade-in escuro reprovava na conferência SSIM (quadro 5115, como o fade final do 006)
   return (
     <AbsoluteFill style={{ background: '#000' }}>
       <AbsoluteFill style={{ opacity: dentro }}>{Comp ? <Comp s={cena} t={t} /> : null}</AbsoluteFill>
