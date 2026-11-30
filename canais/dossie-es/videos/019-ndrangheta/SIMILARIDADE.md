@@ -1,19 +1,19 @@
 # Similaridade do roteiro × referências · canais/dossie-es/videos/019-ndrangheta
 Roteiro: `canais/dossie-es/videos/019-ndrangheta/blocos.json` (66 blocos, es) · gerado por `tools/similaridade_roteiro.py` · tradução US$ 0.000
 
-## Nota máxima: **6/100 → ok** (atenção ≥ 18, cópia ≥ 30)
+## Nota máxima: **7/100 → ok** (atenção ≥ 18, cópia ≥ 30)
 
 | Referência | idioma | nota | veredito | cobertura (gêmeos) | ordem | trigramas |
 |---|---|---|---|---|---|---|
-| `manada-x8-guA2kG4g.txt` | en → es | 6 | ok | 8% (5/66) | 80% | 1.1% |
+| `manada-x8-guA2kG4g.txt` | en → es | 7 | ok | 8% (5/66) | 80% | 1.1% |
 | `manada-vidiSFJS8Wc.txt` | es | 6 | ok | 8% (5/66) | 80% | 0.8% |
 | `manada-BLT2IrKvoEw.txt` | es | 4 | ok | 5% (3/66) | 67% | 1.0% |
 | `manada-roBH47L9NaE.txt` | en → es | 4 | ok | 5% (3/66) | 67% | 0.8% |
 | `manada-968Z79exQTE.txt` | en → es | 2 | ok | 3% (2/66) | 0% | 0.9% |
-| `manada-VHroxao7Ay8.txt` | es | 2 | ok | 3% (2/66) | 0% | 0.9% |
-| `manada-cRFfqsot0r8.txt` | es | 2 | ok | 3% (2/66) | 0% | 0.6% |
+| `manada-VHroxao7Ay8.txt` | es | 2 | ok | 3% (2/66) | 0% | 0.8% |
 | `manada-KFZrOQ0jH5g.txt` | pt → es | 2 | ok | 3% (2/66) | 0% | 0.5% |
-| `manada-1KtuPpinF9M.txt` | en → es | 1 | ok | 2% (1/66) | 0% | 0.4% |
+| `manada-cRFfqsot0r8.txt` | es | 2 | ok | 3% (2/66) | 0% | 0.5% |
+| `manada-1KtuPpinF9M.txt` | en → es | 1 | ok | 2% (1/66) | 0% | 0.3% |
 | `manada-oG0K5l6unj4.txt` | en → es | 1 | ok | 2% (1/66) | 0% | 0.0% |
 | `manada-zkKR1xGfNo0.txt` | es | 0 | ok | 0% (0/66) | 0% | 0.3% |
 | `manada-ZXqmmY3U36A.txt` | es | 0 | ok | 0% (0/66) | 0% | 0.0% |
@@ -30,7 +30,7 @@ Blocos do nosso roteiro com gêmeo em 2+ referências (consenso da manada): 3, 6
   - ref: Brasil en mayo de 2021, tras otros 2 años prófugo. Fue extraditado a Italia en julio de 2022 para empezar a cumplir su condena de 30 años.
 - **bloco 25** (cos 0.32): Según la investigación, la cocaína viajaba en bloques de mármol. Una empresa de Bogotá los enviaba a una marmolería de Nicotera, en Calabria. Entraban por el puerto de Gioia Tauro.
   - ref: enviaban por el puerto de Gioia Tauro, en Calabria, el mayor puerto de contenedores del Mediterráneo. Por ahí pasan unos 3 millones de contenedores al año. Los investigadores
-- **bloco 42** (cos 0.31): Para entonces, uno de los prófugos más buscados de Italia llevaba más de una década en Uruguay. Con documentos brasileños.
+- **bloco 42** (cos 0.3): Para entonces, uno de los prófugos más buscados de Italia llevaba más de una década en Uruguay. Con documentos brasileños.
   - ref: 23 años uno de los prófugos más buscados de Italia. Dirigió enormes operaciones de cocaína para la 'Ndrangheta antes de desaparecer en 1994. Los investigadores italianos lo localizaron
 
 ## Trechos mais parecidos com `manada-vidiSFJS8Wc.txt`

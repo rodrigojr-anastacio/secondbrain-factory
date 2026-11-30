@@ -16,20 +16,20 @@ Fontes próprias (nenhuma transcrição de concorrente). Detalhe, trechos e conf
 | 4. El Pacto | 2ª guerra de Reggio 1985–1991, 621 vítimas (Comissão antimafia); paz de set/1991 e a Provincia; Capaci 23/05/1992 | Wikipedia "Second 'Ndrangheta war" (Comissão; sentença Olimpia 1999); fato histórico de Capaci |
 | 4 (fim) / 7 | Pannunzi: Roma, mãe calabresa; preso em Medellín em 1994; desde os anos 90 os clãs calabreses instalam homens na Colômbia (InSight, "La mafia italiana se traslada a la fuente"); Capaci 23/05/1992 e endurecimento da prisão (41-bis, verão de 1992) | InSight Crime; Semana; Wikipedia (El Tiempo 1994) |
 | 5. El Mármol | Decollo (ROS, jan/2004): cocaína em blocos de mármore de empresa de Bogotá para a Lavormarmo de Nicotera via Gioia Tauro | Repubblica 29/01/2004 (PDF messinaantiusura), Blitz Quotidiano |
-| 6 | Investigação Tiburón-Galloway (Calábria, 2001→): compradores pagavam a Mancuso ~US$ 3.000/kg | InSight Crime, "La mafia italiana se traslada a la fuente" |
-| 6 | Mancuso extraditado aos EUA em 13/05/2008; OFAC inclui a 'Ndrangheta no Kingpin Act em 30/05/2008 | InSight Crime; OFAC recent actions 20080530 |
+| 5 | Investigação Tiburón-Galloway (Calábria, 2001→): compradores pagavam a Mancuso ~US$ 3.000/kg | InSight Crime, "La mafia italiana se traslada a la fuente" |
+| 5 | Mancuso extraditado aos EUA em 13/05/2008; OFAC inclui a 'Ndrangheta no Kingpin Act em 30/05/2008 | InSight Crime; OFAC recent actions 20080530 |
 | 6. El Brindis | Paderno Dugnano, 31/10/2009: ~30 homens (Irish Times: 23), mesa em ferradura, Centro Falcone-Borsellino inaugurado em 2008 por Salvatore Borsellino; elegem o regente da Lombardia; brinde a Carmelo Novella (morto em 14/07/2008); filmado pelos carabinieri de Monza (op. Infinito) | Panorama 14/07/2010; Irish Times 17/07/2010; Il Giorno; L'Espresso 13/07/2010 |
-| 7 | "'ndrangheta" no art. 416-bis pelo DL 4/2010 (04/02/2010), convertido na Lei 50/2010; 13/07/2010 Crimine (Reggio) + Infinito (Milão), ~300 presos | Brocardi (nota 7); AP/Fox 13/07/2010 |
+| 6 | "'ndrangheta" no art. 416-bis pelo DL 4/2010 (04/02/2010), convertido na Lei 50/2010; 13/07/2010 Crimine (Reggio) + Infinito (Milão), ~300 presos | Brocardi (nota 7); AP/Fox 13/07/2010 |
 | 7. Los Emisarios | 2013: em 6 meses, emissários presos na Colômbia (Iacomino, Bogotá, ligado à Cosa Nostra; Domenico Trimboli, Laureles; Santo Scipione, Santa Fe de Antioquia) | Semana 13/07/2013 |
-| 8 | Pannunzi preso num shopping de Bogotá (jul/2013) com documento venezuelano "Silvano Martino"; fugira em 2010 de clínica na Itália | Semana; InSight Crime; AP/Fox 07/2013; Affaritaliani |
+| 7 | Pannunzi preso num shopping de Bogotá (jul/2013) com documento venezuelano "Silvano Martino"; fugira em 2010 de clínica na Itália | Semana; InSight Crime; AP/Fox 07/2013; Affaritaliani |
 | 8. Las Mesas | Monte Pollino (PF, 20/03/2014): cocaína do Peru/Bolívia, Campinas, Santos, 2 terceirizados subornados, pagamentos em praças de alimentação de shoppings de SP, >1,3 t apreendidas (Brasil + Europa) | Congresso em Foco 24/05/2014 |
-| 9 | Nov/2014, caso Dido: PF liga pela 1ª vez PCC e 'Ndrangheta, >3 t da Bolívia por Santos | InSight Crime 04/11/2014 (via Estadão) |
+| 8 | Nov/2014, caso Dido: PF liga pela 1ª vez PCC e 'Ndrangheta, >3 t da Bolívia por Santos | InSight Crime 04/11/2014 (via Estadão) |
 | 10. La Balanza | Assisi pai e filho presos em Praia Grande (08/07/2019): casa com câmeras, passaportes falsos, ~20 kg de cédulas pesadas | Open 08/07/2019; Gazeta do Povo; OCCRP; aboutthemafia |
-| 11 | Assisi broker que liga fornecedores sul-americanos a grupos como o PCC; Eureka (2023): armas do Paquistão por cocaína do PCC | InSight Crime; Eurojust (comunicado Eureka, 03/05/2023) |
+| 10 | Assisi broker que liga fornecedores sul-americanos a grupos como o PCC; Eureka (2023): armas do Paquistão por cocaína do PCC | InSight Crime; Eurojust (comunicado Eureka, 03/05/2023) |
 | 11. Los Hijos | Di Bella, Tribunal de menores de Reggio, desde 2012; a partir dos 11 anos; ~70 menores em 7 anos (até 2019); ~80% sem crimes depois; lei "Liberi di scegliere" aprovada pelo Senado em jul/2026 | Il Sole 24 Ore (2019); Il Post 16/07/2026 |
-| 12 | Lea Garofalo morta em Milão em 24/11/2009; Carlo Cosco condenado à prisão perpétua (Cassação 18/12/2014) | Sky TG24 18/12/2014; Wikipedia (Corriere/Repubblica) |
+| 11 | Lea Garofalo morta em Milão em 24/11/2009; Carlo Cosco condenado à prisão perpétua (Cassação 18/12/2014) | Sky TG24 18/12/2014; Wikipedia (Corriere/Repubblica) |
 | 12. La Lista | Giuseppe "Peppe" Palermo preso em Bogotá em 11/07/2025; vivia em Bogotá desde 2023, restaurante de queijos | Al Jazeera 12/07/2025; El Tiempo via Infobae 15/07/2025 |
-| 13 | Tesouro dos EUA, 19/11/2026: redesignação sob E.O. 14059; >80 países; ligada a Sinaloa, CJNG e Clan del Golfo | home.treasury.gov/news/press-releases/sb0696; OFAC recent actions 20261119 |
+| 12 | Tesouro dos EUA, 19/11/2026: redesignação sob E.O. 14059; >80 países; ligada a Sinaloa, CJNG e Clan del Golfo | home.treasury.gov/news/press-releases/sb0696; OFAC recent actions 20261119 |
 
 ## Expedientes fora da manada (cota da bíblia ≥ 50%) — conferido contra `pesquisa/MANADA-RESUMO.md` (12 transcrições)
 | expediente | cena/objeto de abertura | na manada? |

@@ -1,10 +1,10 @@
 # 'NDRANGHETA: la mafia italiana que superó a la Cosa Nostra: roteiro
 
-Promessa: Cómo una mafia de pueblos de Calabria, sin hacer ruido, superó a la Cosa Nostra: porque sus hombres se fueron a vivir donde está la cocaína, en América Latina. Contada en 13 expedientes, empezando por el 'empresario brasileño' que se fugó por la azotea de una cárcel de Montevideo.
+Promessa: Cómo una mafia de pueblos de Calabria, sin hacer ruido, superó a la Cosa Nostra: porque sus hombres se fueron a vivir donde está la cocaína, en América Latina. Contada en 12 expedientes, empezando por el 'empresario brasileño' que se fugó por la azotea de una cárcel de Montevideo.
 
 Títulos: T1 'NDRANGHETA: la mafia italiana que superó a la Cosa Nostra / T2 Cómo la mafia italiana de Calabria echó raíces en América Latina / T3 El Mafioso Italiano que Vivía como Brasileño en Uruguay | Expedientes de la 'Ndrangheta
 
-Gerado por `roteiro.py` (fonte única; edite lá). 1875 palavras, ~13:14.8 estimados a 143 ppm (com as pausas entre frases).
+Gerado por `roteiro.py` (fonte única; edite lá). 1849 palavras, ~13:03.9 estimados a 143 ppm (com as pausas entre frases).
 Os blocos [Nxxx] são os mesmos de `blocos.json` (lá com as tags do Fish).
 
 ## Hook
@@ -28,7 +28,7 @@ Os blocos [Nxxx] são os mesmos de `blocos.json` (lá com as tags do Fish).
 
 **[N008]** Cien arrepentidos contra doscientos cuarenta y tres sicilianos: menos de la mitad. Según la Dirección Investigativa Antimafia, hoy es la organización criminal más poderosa de Italia. Y de esas familias salieron hombres que enviaron cocaína desde Bogotá escondida en bloques de mármol.
 
-**[N009]** Pero antes de la cocaína, el dinero llegó por otro delito. Y una de sus víctimas estuvo encadenada en la montaña.
+**[N009]** Pero antes de la cocaína, el dinero llegó por otro delito. Y una madre decidió encadenarse ella misma.
 
 
 ## 2. Las Cadenas
@@ -100,7 +100,7 @@ Os blocos [Nxxx] são os mesmos de `blocos.json` (lá com as tags do Fish).
 
 **[N035]** Uno, en Bogotá, trabajaba para la Cosa Nostra. Otros dos, según Semana, para la 'Ndrangheta: el italoargentino Domenico Trimboli, en el barrio Laureles de Medellín, y Santo Scipione, en una finca de Santa Fe de Antioquia.
 
-**[N036]** En julio, en un centro comercial de Bogotá, detienen a un hombre con documentos venezolanos a nombre de Silvano Martino. Es Roberto Pannunzi, romano de madre calabresa. Ya lo habían detenido en Medellín en mil novecientos noventa y cuatro, y en dos mil diez se había escapado de una clínica en Italia.
+**[N036]** En julio, en un centro comercial de Bogotá, detienen a un hombre con documentos venezolanos a nombre de Silvano Martino. Es Roberto Pannunzi, romano de madre calabresa, buscado por la justicia italiana.
 
 **[N037]** Pero la red no dependía de un solo hombre. En Brasil, los pagos se hacían en las mesas de un centro comercial.
 
@@ -176,6 +176,6 @@ Os blocos [Nxxx] são os mesmos de `blocos.json` (lá com as tags do Fish).
 
 **[N064]** Dos años después lo encuentran en João Pessoa, en Brasil, en el mismo edificio que otro prófugo de la 'Ndrangheta. Hoy cumple condena en Italia.
 
-**[N065]** Francisco Capeletto, brasileño. Silvano Martino, venezolano. Un italiano con un restaurante de quesos en Bogotá. Mientras la Cosa Nostra peleaba con el Estado en Sicilia, la 'Ndrangheta mandó a sus hombres a vivir donde nace la cocaína. Con otro nombre en la puerta.
+**[N065]** Francisco Capeletto, brasileño. Silvano Martino, venezolano. Un italiano con un restaurante de quesos en Bogotá. Dos nombres falsos y una fachada, en tres países. La 'Ndrangheta no conquistó América Latina: se mudó a ella. Con otro nombre en la puerta.
 
 **[N066]** Y tú, ¿habías oído hablar de la 'Ndrangheta en tu país? Déjalo en los comentarios.

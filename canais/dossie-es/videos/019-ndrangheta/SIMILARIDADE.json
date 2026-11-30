@@ -3,7 +3,7 @@
  "roteiro": "canais/dossie-es/videos/019-ndrangheta/blocos.json",
  "idioma": "es",
  "blocos": 66,
- "nota": 6.5,
+ "nota": 6.6,
  "veredito": "ok",
  "limites": {
   "ATENCAO": 18,
@@ -24,8 +24,8 @@
   {
    "cobertura": 0.07575757575757576,
    "ordem": 0.8,
-   "ngramas": 0.010822510822510822,
-   "sim_media": 0.17558493455222673,
+   "ngramas": 0.01095290251916758,
+   "sim_media": 0.1746733223317282,
    "gemeos": 5,
    "blocos": 66,
    "posicoes": [
@@ -77,7 +77,7 @@
     },
     {
      "bloco": 42,
-     "cos": 0.31,
+     "cos": 0.3,
      "nosso": "Para entonces, uno de los prófugos más buscados de Italia llevaba más de una década en Uruguay. Con documentos brasileños.",
      "ref": "23 años uno de los prófugos más buscados de Italia. Dirigió enormes operaciones de cocaína para la 'Ndrangheta antes de desaparecer en 1994. Los investigadores italianos lo localizaron"
     }
@@ -86,14 +86,14 @@
    "idioma_ref": "en",
    "traduzido": true,
    "palavras_ref": 3736,
-   "nota": 6.5,
+   "nota": 6.6,
    "veredito": "ok"
   },
   {
    "cobertura": 0.07575757575757576,
    "ordem": 0.8,
-   "ngramas": 0.007575757575757576,
-   "sim_media": 0.16184104375730002,
+   "ngramas": 0.007667031763417305,
+   "sim_media": 0.16016616793303873,
    "gemeos": 5,
    "blocos": 66,
    "posicoes": [
@@ -160,8 +160,8 @@
   {
    "cobertura": 0.045454545454545456,
    "ordem": 0.6666666666666666,
-   "ngramas": 0.00974025974025974,
-   "sim_media": 0.13986240567032557,
+   "ngramas": 0.009857612267250822,
+   "sim_media": 0.1393589990506973,
    "gemeos": 3,
    "blocos": 66,
    "posicoes": [
@@ -187,7 +187,7 @@
     },
     {
      "bloco": 6,
-     "cos": 0.34,
+     "cos": 0.35,
      "nosso": "Son setecientos noventa y cuatro. De la Camorra napolitana, doscientos cincuenta y uno. De la Cosa Nostra siciliana, doscientos cuarenta y tres. De la 'Ndrangheta, solo cien.",
      "ref": "precursores míticos de las tres principales mafias italianas la cosa nostra siciliana la camorra napolitana y la andrang gueta calabresa estos caballeros oso"
     },
@@ -208,8 +208,8 @@
   {
    "cobertura": 0.045454545454545456,
    "ordem": 0.6666666666666666,
-   "ngramas": 0.007575757575757576,
-   "sim_media": 0.14974502677410287,
+   "ngramas": 0.007667031763417305,
+   "sim_media": 0.14921793780746676,
    "gemeos": 3,
    "blocos": 66,
    "posicoes": [
@@ -256,8 +256,8 @@
   {
    "cobertura": 0.030303030303030304,
    "ordem": 0.0,
-   "ngramas": 0.008658008658008658,
-   "sim_media": 0.1366646897189159,
+   "ngramas": 0.008762322015334063,
+   "sim_media": 0.13618685690248958,
    "gemeos": 2,
    "blocos": 66,
    "posicoes": [
@@ -294,8 +294,8 @@
   {
    "cobertura": 0.030303030303030304,
    "ordem": 0.0,
-   "ngramas": 0.008658008658008658,
-   "sim_media": 0.1623586820294309,
+   "ngramas": 0.007667031763417305,
+   "sim_media": 0.1624150275282524,
    "gemeos": 2,
    "blocos": 66,
    "posicoes": [
@@ -326,14 +326,52 @@
    "idioma_ref": "es",
    "traduzido": false,
    "palavras_ref": 4885,
-   "nota": 2.4,
+   "nota": 2.3,
    "veredito": "ok"
   },
   {
    "cobertura": 0.030303030303030304,
    "ordem": 0.0,
-   "ngramas": 0.006493506493506494,
-   "sim_media": 0.14099902491175256,
+   "ngramas": 0.00547645125958379,
+   "sim_media": 0.16935645866987764,
+   "gemeos": 2,
+   "blocos": 66,
+   "posicoes": [
+    [
+     3,
+     240
+    ],
+    [
+     13,
+     218
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 13,
+     "cos": 0.45,
+     "nosso": "Desde los años setenta, los secuestros dejaban mucho dinero a los clanes calabreses. El caso más famoso fue el de John Paul Getty, nieto del magnate petrolero, en mil novecientos setenta y tres: lo retuvieron en Calabria.",
+     "ref": "época. El caso más conocido en el extranjero fue el de John Paul Getty III, nieto del magnate del petróleo estadounidense, secuestrado en Roma en 1973 y retenido"
+    },
+    {
+     "bloco": 3,
+     "cos": 0.36,
+     "nosso": "Uno vivía en Uruguay como el brasileño Francisco Capeletto. Era Rocco Morabito, uno de los prófugos más buscados de Italia.",
+     "ref": "Pablo Escobar italiano. Después de él, y en paralelo, llega Rocco Morabito, de la Andrina Morabito de Africo. Prófugo durante 23 años en Sudamérica, entre Uruguay"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-KFZrOQ0jH5g.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 5605,
+   "nota": 2.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.030303030303030304,
+   "ordem": 0.0,
+   "ngramas": 0.00547645125958379,
+   "sim_media": 0.1386616456949671,
    "gemeos": 2,
    "blocos": 66,
    "posicoes": [
@@ -364,52 +402,14 @@
    "idioma_ref": "es",
    "traduzido": false,
    "palavras_ref": 3566,
-   "nota": 2.2,
-   "veredito": "ok"
-  },
-  {
-   "cobertura": 0.030303030303030304,
-   "ordem": 0.0,
-   "ngramas": 0.005411255411255411,
-   "sim_media": 0.16987538236733055,
-   "gemeos": 2,
-   "blocos": 66,
-   "posicoes": [
-    [
-     3,
-     240
-    ],
-    [
-     13,
-     218
-    ]
-   ],
-   "trechos": [
-    {
-     "bloco": 13,
-     "cos": 0.46,
-     "nosso": "Desde los años setenta, los secuestros dejaban mucho dinero a los clanes calabreses. El caso más famoso fue el de John Paul Getty, nieto del magnate petrolero, en mil novecientos setenta y tres: lo retuvieron en Calabria.",
-     "ref": "época. El caso más conocido en el extranjero fue el de John Paul Getty III, nieto del magnate del petróleo estadounidense, secuestrado en Roma en 1973 y retenido"
-    },
-    {
-     "bloco": 3,
-     "cos": 0.36,
-     "nosso": "Uno vivía en Uruguay como el brasileño Francisco Capeletto. Era Rocco Morabito, uno de los prófugos más buscados de Italia.",
-     "ref": "Pablo Escobar italiano. Después de él, y en paralelo, llega Rocco Morabito, de la Andrina Morabito de Africo. Prófugo durante 23 años en Sudamérica, entre Uruguay"
-    }
-   ],
-   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-KFZrOQ0jH5g.txt",
-   "idioma_ref": "pt",
-   "traduzido": true,
-   "palavras_ref": 5605,
    "nota": 2.1,
    "veredito": "ok"
   },
   {
    "cobertura": 0.015151515151515152,
    "ordem": 0.0,
-   "ngramas": 0.004329004329004329,
-   "sim_media": 0.1311817029889421,
+   "ngramas": 0.0032858707557502738,
+   "sim_media": 0.12950742611325852,
    "gemeos": 1,
    "blocos": 66,
    "posicoes": [
@@ -430,14 +430,14 @@
    "idioma_ref": "en",
    "traduzido": true,
    "palavras_ref": 2476,
-   "nota": 1.2,
+   "nota": 1.1,
    "veredito": "ok"
   },
   {
    "cobertura": 0.015151515151515152,
    "ordem": 0.0,
    "ngramas": 0.0,
-   "sim_media": 0.13042976144554194,
+   "sim_media": 0.13021530395191738,
    "gemeos": 1,
    "blocos": 66,
    "posicoes": [
@@ -464,8 +464,8 @@
   {
    "cobertura": 0.0,
    "ordem": 0.0,
-   "ngramas": 0.003246753246753247,
-   "sim_media": 0.14403666854952873,
+   "ngramas": 0.0032858707557502738,
+   "sim_media": 0.14482961861496366,
    "gemeos": 0,
    "blocos": 66,
    "posicoes": [],
@@ -481,7 +481,7 @@
    "cobertura": 0.0,
    "ordem": 0.0,
    "ngramas": 0.0,
-   "sim_media": 0.13716918488591792,
+   "sim_media": 0.13778085712602958,
    "gemeos": 0,
    "blocos": 66,
    "posicoes": [],
