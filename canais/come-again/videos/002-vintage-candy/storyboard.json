@@ -1,0 +1,8014 @@
+{
+ "stats": {
+  "duracao_est_s": 996.0,
+  "planos": 384,
+  "rotulos": 95,
+  "trocas_por_min": 23.1,
+  "algo_novo_a_cada_s": 2.08,
+  "planos_acima_4s": [],
+  "stills_codex_novos": 45,
+  "stills_foto": 10,
+  "stills_b2_reuso": [
+   "S06",
+   "S07",
+   "S08",
+   "S10",
+   "S17",
+   "S20",
+   "S26",
+   "S28"
+  ],
+  "segundos_por_fonte": {
+   "terceiro": 54.6,
+   "Codex+Remotion": 504.3,
+   "liberado": 73.8,
+   "Remotion": 264.4,
+   "documento": 99.0
+  },
+  "terceiros_s": 54.6,
+  "terceiros_pct": 5.5,
+  "maior_terceiro_s": 2.59,
+  "liberado_pct": 7.4,
+  "documento_pct": 9.9,
+  "trechos_video_real": 62,
+  "intervalo_medio_video_real_s": 16.1,
+  "maiores_buracos_s": [
+   75.2,
+   48.3,
+   45.9,
+   34.4,
+   29.5
+  ],
+  "clipes_unicos_usados": 30,
+  "clipes_faltando": []
+ },
+ "planos": [
+  {
+   "id": "H1-1",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "TVRetro",
+   "ini": 0.0,
+   "dur": 1.07,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candyfactory_c.mp4",
+    "legenda": null,
+    "cred": "Source: Candyland, America (Beatrice Foods), c. 1970s"
+   }
+  },
+  {
+   "id": "H1-2",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 1.07,
+   "dur": 1.33,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "lead.",
+     "x": 0.3,
+     "y": 0.3,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O41.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "H1-3",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 2.4,
+   "dur": 1.6,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "SWALLOW?",
+     "x": 0.66,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O47.png",
+    "fundo": "memphis",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "H1-4",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 4.0,
+   "dur": 1.07,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O48.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "H1-5",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "StillParallax",
+   "ini": 5.07,
+   "dur": 1.33,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F21.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "H1-6",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "TVRetro",
+   "ini": 6.4,
+   "dur": 1.33,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_popcorn_b.mp4",
+    "legenda": null,
+    "cred": "Source: NASA, 2001 (public domain)"
+   }
+  },
+  {
+   "id": "H1-7",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 7.73,
+   "dur": 1.33,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "196 SICK",
+     "x": 0.64,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O53.png",
+    "fundo": "memphis-magenta",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "H1-8",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "TituloVideo",
+   "ini": 9.07,
+   "dur": 2.4,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "THE MOST DANGEROUS VINTAGE CANDY EVER SOLD",
+    "fita": true
+   }
+  },
+  {
+   "id": "H1-9",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "CheckX",
+   "ini": 11.47,
+   "dur": 1.33,
+   "fonte": "Remotion",
+   "rotulos": [
+    {
+     "txt": "EACH ONE → A RULE",
+     "x": 0.5,
+     "y": 0.86,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "itens": [
+     [
+      "LEAD",
+      false
+     ],
+     [
+      "WHISKEY",
+      false
+     ],
+     [
+      "DYE",
+      false
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "Y1-1",
+   "bloco": "Y1",
+   "item": 1,
+   "tipo": "CartaoItem",
+   "ini": 12.8,
+   "dur": 3.13,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "LEAD-YELLOW PENNY CANDY",
+    "anos": "1870s–1906",
+    "selo": "1¢ A HANDFUL",
+    "fundo": "S40.png",
+    "img": "O40.png"
+   }
+  },
+  {
+   "id": "Y1-2",
+   "bloco": "Y1",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 15.93,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S40.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Y1-3",
+   "bloco": "Y1",
+   "item": 1,
+   "tipo": "StillParallax",
+   "ini": 17.23,
+   "dur": 2.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "1¢",
+     "x": 0.66,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "F20.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "Y1-4",
+   "bloco": "Y1",
+   "item": 1,
+   "tipo": "TVRetro",
+   "ini": 20.05,
+   "dur": 2.82,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candystore.mp4",
+    "legenda": null,
+    "cred": "Source: USDA, 2014 (public domain)"
+   }
+  },
+  {
+   "id": "Y1-5",
+   "bloco": "Y1",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 22.86,
+   "dur": 2.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "WHY SO YELLOW?",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O41.png",
+    "fundo": "papel",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "Y1-6",
+   "bloco": "Y1",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 25.68,
+   "dur": 3.22,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "PAINT.",
+     "x": 0.64,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O60.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "Y2-1",
+   "bloco": "Y2",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 28.9,
+   "dur": 1.42,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O40.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "Y2-2",
+   "bloco": "Y2",
+   "item": 1,
+   "tipo": "Datilo",
+   "ini": 30.32,
+   "dur": 2.55,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "BOSTON.",
+     "1877."
+    ],
+    "fundo": "S41.png"
+   }
+  },
+  {
+   "id": "Y2-3",
+   "bloco": "Y2",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 32.87,
+   "dur": 2.55,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "BOARD OF HEALTH",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S41.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Y2-4",
+   "bloco": "Y2",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 35.42,
+   "dur": 2.27,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "BAG AFTER BAG",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S40.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Y2-5",
+   "bloco": "Y2",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 37.68,
+   "dur": 2.83,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "EDWARD S. WOOD · HARVARD CHEMIST",
+     "x": 0.55,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S42.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Y2-6",
+   "bloco": "Y2",
+   "item": 1,
+   "tipo": "TVRetro",
+   "ini": 40.52,
+   "dur": 1.98,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_lab_b.mp4",
+    "legenda": "FOOD LAB, 1946",
+    "cred": "Source: U.S. Department of Agriculture, 1946 (public domain)"
+   }
+  },
+  {
+   "id": "Y3-1",
+   "bloco": "Y3",
+   "item": 1,
+   "tipo": "TVRetro",
+   "ini": 42.5,
+   "dur": 2.0,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_lab.mp4",
+    "legenda": "CHEMIST AT WORK",
+    "cred": "Source: U.S. Department of Agriculture, 1964 (public domain)"
+   }
+  },
+  {
+   "id": "Y3-2",
+   "bloco": "Y3",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 44.5,
+   "dur": 2.67,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CHROMATE OF LEAD",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O60.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "Y3-3",
+   "bloco": "Y3",
+   "item": 1,
+   "tipo": "Grade",
+   "ini": 47.18,
+   "dur": 3.01,
+   "fonte": "Remotion",
+   "rotulos": [
+    {
+     "txt": "1 IN 3 MAKERS",
+     "x": 0.62,
+     "y": 0.2,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "total": 3,
+    "marcados": 1,
+    "icone": "pessoa"
+   }
+  },
+  {
+   "id": "Y3-4",
+   "bloco": "Y3",
+   "item": 1,
+   "tipo": "DocGrifo",
+   "ini": 50.18,
+   "dur": 3.04,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_boston_1877.png",
+    "carimbo": "BOSTON · MAY 1877",
+    "grifo": null,
+    "cred": "Source: Boston Board of Health, 1877 (public domain)",
+    "docs_pos": [
+     [
+      0.0269,
+      0.242,
+      0.9613,
+      0.445
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Y3-5",
+   "bloco": "Y3",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 53.23,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S40.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Y3-6",
+   "bloco": "Y3",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 54.53,
+   "dur": 2.67,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "POISON",
+     "x": 0.64,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O40.png",
+    "fundo": "memphis-roxo",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "Y4-1",
+   "bloco": "Y4",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 57.2,
+   "dur": 2.49,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NOT JUST BOSTON",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S43.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Y4-2",
+   "bloco": "Y4",
+   "item": 1,
+   "tipo": "Grade",
+   "ini": 59.69,
+   "dur": 3.11,
+   "fonte": "Remotion",
+   "rotulos": [
+    {
+     "txt": "36 OF 40",
+     "x": 0.62,
+     "y": 0.16,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "total": 40,
+    "marcados": 36,
+    "icone": "pessoa"
+   }
+  },
+  {
+   "id": "Y4-3",
+   "bloco": "Y4",
+   "item": 1,
+   "tipo": "DocGrifo",
+   "ini": 62.81,
+   "dur": 3.43,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_battershall_1887.png",
+    "carimbo": "U.S. SURVEY · 1887",
+    "grifo": null,
+    "cred": "Source: J. P. Battershall, 1887 (public domain)",
+    "docs_pos": [
+     [
+      0.0099,
+      0.6016,
+      0.6454,
+      0.9793
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Y4-4",
+   "bloco": "Y4",
+   "item": 1,
+   "tipo": "TVRetro",
+   "ini": 66.23,
+   "dur": 1.87,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candystore_b.mp4",
+    "legenda": null,
+    "cred": "Source: USDA, 2014 (public domain)"
+   }
+  },
+  {
+   "id": "Y5-1",
+   "bloco": "Y5",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 68.1,
+   "dur": 2.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "PEPPERMINTS",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O40.png",
+    "fundo": "papel",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "Y5-2",
+   "bloco": "Y5",
+   "item": 1,
+   "tipo": "Numero",
+   "ini": 70.4,
+   "dur": 2.88,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 10,
+    "rotulo": "PLASTER",
+    "sub": "BY WEIGHT · BOSTON 1877",
+    "prefixo": "",
+    "sufixo": "%"
+   }
+  },
+  {
+   "id": "Y5-3",
+   "bloco": "Y5",
+   "item": 1,
+   "tipo": "StillParallax",
+   "ini": 73.28,
+   "dur": 2.02,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CRUNCH.",
+     "x": 0.66,
+     "y": 0.74,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "F20.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "Y6-1",
+   "bloco": "Y6",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 75.3,
+   "dur": 2.91,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NO FEDERAL LAW",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S43.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Y6-2",
+   "bloco": "Y6",
+   "item": 1,
+   "tipo": "CheckX",
+   "ini": 78.21,
+   "dur": 3.23,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "CITY RULES",
+      true
+     ],
+     [
+      "FEDERAL RULE",
+      false
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "Y6-3",
+   "bloco": "Y6",
+   "item": 1,
+   "tipo": "TVRetro",
+   "ini": 81.44,
+   "dur": 2.26,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_newspaper_b.mp4",
+    "legenda": null,
+    "cred": "Source: Vocational Guidance Films, 1947 (public domain)"
+   }
+  },
+  {
+   "id": "Y7-1",
+   "bloco": "Y7",
+   "item": 1,
+   "tipo": "TVRetro",
+   "ini": 83.7,
+   "dur": 2.44,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_capitol.mp4",
+    "legenda": null,
+    "cred": "Source: Architect of the Capitol, 2013 (public domain)"
+   }
+  },
+  {
+   "id": "Y7-2",
+   "bloco": "Y7",
+   "item": 1,
+   "tipo": "DocGrifo",
+   "ini": 86.14,
+   "dur": 2.97,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_stat_1906_sec7.png",
+    "carimbo": "LAW · JUNE 30, 1906",
+    "grifo": null,
+    "cred": "Source: U.S. Statutes at Large, 1906 (public domain)",
+    "docs_pos": [
+     [
+      0.2175,
+      0.2771,
+      0.6332,
+      0.4947
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Y7-3",
+   "bloco": "Y7",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 89.11,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S40.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Y7-4",
+   "bloco": "Y7",
+   "item": 1,
+   "tipo": "LinhaTempo",
+   "ini": 90.41,
+   "dur": 3.05,
+   "fonte": "Remotion",
+   "rotulos": [
+    {
+     "txt": "TOO LATE",
+     "x": 0.7,
+     "y": 0.22,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "marcos": [
+     [
+      "1877",
+      "BOSTON"
+     ],
+     [
+      "1906",
+      "THE LAW"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "Y7-5",
+   "bloco": "Y7",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 93.46,
+   "dur": 2.14,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NAMED IN THE LAW",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O60.png",
+    "fundo": "memphis",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "Y8-1",
+   "bloco": "Y8",
+   "item": 1,
+   "tipo": "DocGrifo",
+   "ini": 95.6,
+   "dur": 3.18,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fid76_1907.png",
+    "carimbo": "FID 76 · JULY 1907",
+    "grifo": null,
+    "cred": "Source: USDA Food Inspection Decisions, 1907 (public domain)",
+    "docs_pos": [
+     [
+      0.031,
+      0.1564,
+      0.5118,
+      0.844
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Y8-2",
+   "bloco": "Y8",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 98.78,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S40.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Y8-3",
+   "bloco": "Y8",
+   "item": 1,
+   "tipo": "TVRetro",
+   "ini": 100.08,
+   "dur": 2.41,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_typewriter.mp4",
+    "legenda": null,
+    "cred": "Source: Encyclopaedia Britannica Films, 1950 (public domain)"
+   }
+  },
+  {
+   "id": "Y8-4",
+   "bloco": "Y8",
+   "item": 1,
+   "tipo": "Grade",
+   "ini": 102.49,
+   "dur": 3.45,
+   "fonte": "Remotion",
+   "rotulos": [
+    {
+     "txt": "7 'SAFE' COLORS",
+     "x": 0.6,
+     "y": 0.2,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "total": 7,
+    "marcados": 3,
+    "icone": "pessoa"
+   }
+  },
+  {
+   "id": "Y8-5",
+   "bloco": "Y8",
+   "item": 1,
+   "tipo": "Datilo",
+   "ini": 105.94,
+   "dur": 2.76,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "REMEMBER THIS LIST."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "P1-1",
+   "bloco": "P1",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 108.7,
+   "dur": 1.94,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O40.png",
+    "fundo": "memphis-roxo",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P1-2",
+   "bloco": "P1",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 110.64,
+   "dur": 1.94,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O40.png",
+    "fundo": "memphis-roxo",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P1-3",
+   "bloco": "P1",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 112.58,
+   "dur": 3.32,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O45.png",
+    "palavra": "LEAD.",
+    "fita": true
+   }
+  },
+  {
+   "id": "K1-1",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "CartaoItem",
+   "ini": 115.9,
+   "dur": 3.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "PENNY PRIZE BOXES",
+    "anos": "1931–1934",
+    "selo": "SURPRISE INSIDE",
+    "fundo": "S44.png",
+    "img": "O45.png"
+   }
+  },
+  {
+   "id": "K1-2",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "TVRetro",
+   "ini": 119.78,
+   "dur": 2.47,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candyfactory_c.mp4",
+    "legenda": null,
+    "cred": "Source: Candyland, America (Beatrice Foods), c. 1970s"
+   }
+  },
+  {
+   "id": "K1-3",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 122.24,
+   "dur": 2.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "1¢ + A PRIZE",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O45.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "K1-4",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 125.06,
+   "dur": 2.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "GREAT DEAL?",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S44.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K1-5",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 127.88,
+   "dur": 2.11,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O48.png",
+    "fundo": "memphis",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "K2-1",
+   "bloco": "K2",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 130.0,
+   "dur": 2.89,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "CHARLESTON, S.C.",
+     "1931."
+    ],
+    "fundo": "S44.png"
+   }
+  },
+  {
+   "id": "K2-2",
+   "bloco": "K2",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 132.89,
+   "dur": 2.56,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "SHIPPED TO FLORIDA",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S44.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K2-3",
+   "bloco": "K2",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 135.45,
+   "dur": 3.21,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "TRINKETS OF LEAD",
+     "x": 0.6,
+     "y": 0.74,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O45.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "K2-4",
+   "bloco": "K2",
+   "item": 2,
+   "tipo": "TVRetro",
+   "ini": 138.66,
+   "dur": 2.24,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_inspector.mp4",
+    "legenda": "FEDERAL INSPECTORS",
+    "cred": "Source: U.S. Department of Agriculture, 1946 (public domain)"
+   }
+  },
+  {
+   "id": "K3-1",
+   "bloco": "K3",
+   "item": 2,
+   "tipo": "DocGrifo",
+   "ini": 140.9,
+   "dur": 3.25,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_nj19528_lead.png",
+    "carimbo": "GUILTY · JAN 1932",
+    "grifo": null,
+    "cred": "Source: FDA Notices of Judgment, 1932 (public domain)",
+    "docs_pos": [
+     [
+      0.0224,
+      0.1049,
+      0.9721,
+      0.2476
+     ]
+    ]
+   }
+  },
+  {
+   "id": "K3-2",
+   "bloco": "K3",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 144.15,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S44.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K3-3",
+   "bloco": "K3",
+   "item": 2,
+   "tipo": "Numero",
+   "ini": 145.45,
+   "dur": 3.5,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 10,
+    "rotulo": "FINE",
+    "sub": "PUCKHABER BROS. · 1932",
+    "prefixo": "$",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "K3-4",
+   "bloco": "K3",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 148.95,
+   "dur": 2.45,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CHEAP.",
+     "x": 0.64,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O45.png",
+    "fundo": "memphis-magenta",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "K3-5",
+   "bloco": "K3",
+   "item": 2,
+   "tipo": "TVRetro",
+   "ini": 151.4,
+   "dur": 2.1,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_courthouse.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. GSA (public domain)"
+   }
+  },
+  {
+   "id": "K4-1",
+   "bloco": "K4",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 153.5,
+   "dur": 3.58,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "LANCASTER, PA.",
+     "R. F. KEPPEL & BRO."
+    ],
+    "fundo": "S44.png"
+   }
+  },
+  {
+   "id": "K4-2",
+   "bloco": "K4",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 157.08,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "PENNY CHOCOLATE PIGS",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O42.png",
+    "fundo": "papel",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "K4-3",
+   "bloco": "K4",
+   "item": 2,
+   "tipo": "StillParallax",
+   "ini": 159.95,
+   "dur": 3.58,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F21.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "K4-4",
+   "bloco": "K4",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 163.53,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "A REAL CENT",
+     "x": 0.64,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O44.png",
+    "fundo": "carvao",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "K5-1",
+   "bloco": "K5",
+   "item": 2,
+   "tipo": "DocGrifo",
+   "ini": 166.4,
+   "dur": 2.93,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_nj19339_cent.png",
+    "carimbo": "SEIZED · DEC 1931",
+    "grifo": null,
+    "cred": "Source: FDA Notices of Judgment, 1932 (public domain)",
+    "docs_pos": [
+     [
+      0.3676,
+      0.7472,
+      0.6234,
+      0.8225
+     ]
+    ]
+   }
+  },
+  {
+   "id": "K5-2",
+   "bloco": "K5",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 169.33,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S44.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K5-3",
+   "bloco": "K5",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 170.63,
+   "dur": 2.6,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "DELETERIOUS",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O43.png",
+    "fundo": "memphis",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "K5-4",
+   "bloco": "K5",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 173.23,
+   "dur": 2.27,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "DESTROYED",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S28.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K6-1",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "TVRetro",
+   "ini": 175.5,
+   "dur": 1.63,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_inspector_b.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. Department of Agriculture, 1946 (public domain)"
+   }
+  },
+  {
+   "id": "K6-2",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 177.13,
+   "dur": 2.93,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NEAR SCHOOLS",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S45.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K6-3",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 180.06,
+   "dur": 2.28,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "BREAK & TAKE",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O45.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "K6-4",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "Numero",
+   "ini": 182.34,
+   "dur": 3.26,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 234000,
+    "rotulo": "A YEAR",
+    "sub": "KEPPEL BREAK & TAKE SALES",
+    "prefixo": "$",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "K6-5",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "TVRetro",
+   "ini": 185.59,
+   "dur": 2.28,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candyfactory.mp4",
+    "legenda": null,
+    "cred": "Source: Making the Finest Chocolate in America, c. 1930s"
+   }
+  },
+  {
+   "id": "K6-6",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "CheckX",
+   "ini": 187.87,
+   "dur": 2.93,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "PRIZE",
+      true
+     ],
+     [
+      "FREE CENT",
+      true
+     ],
+     [
+      "NOTHING",
+      true
+     ]
+    ],
+    "titulo": "LUCK OF THE DRAW"
+   }
+  },
+  {
+   "id": "K7-1",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "TVRetro",
+   "ini": 190.8,
+   "dur": 2.59,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_supremecourt.mp4",
+    "legenda": "SUPREME COURT",
+    "cred": "Source: Medicus home movie, 1935"
+   }
+  },
+  {
+   "id": "K7-2",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "DocGrifo",
+   "ini": 193.39,
+   "dur": 3.23,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_scotus_1934_keppel.png",
+    "carimbo": "SUPREME COURT · FEB 5, 1934",
+    "grifo": null,
+    "cred": "Source: U.S. Reports, 1934 (public domain)",
+    "docs_pos": [
+     [
+      0.0095,
+      0.3705,
+      0.9868,
+      0.5494
+     ]
+    ]
+   }
+  },
+  {
+   "id": "K7-3",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 196.62,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S44.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K7-4",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 197.92,
+   "dur": 3.24,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "JUSTICE HARLAN STONE:",
+     "“UNABLE TO PROTECT THEMSELVES.”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "K7-5",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "TVRetro",
+   "ini": 201.16,
+   "dur": 1.94,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_capitol_b.mp4",
+    "legenda": null,
+    "cred": "Source: Architect of the Capitol, 2013 (public domain)"
+   }
+  },
+  {
+   "id": "K8-1",
+   "bloco": "K8",
+   "item": 2,
+   "tipo": "CheckX",
+   "ini": 203.1,
+   "dur": 3.55,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "COIN IN THE PIG",
+      false
+     ],
+     [
+      "THE GAMBLE",
+      false
+     ],
+     [
+      "THE CHOCOLATE",
+      true
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "K8-2",
+   "bloco": "K8",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 206.65,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S44.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K8-3",
+   "bloco": "K8",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 207.95,
+   "dur": 3.23,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "ONLY LEGAL PART",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "verde",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O42.png",
+    "fundo": "memphis-roxo",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "K8-4",
+   "bloco": "K8",
+   "item": 2,
+   "tipo": "TVRetro",
+   "ini": 211.18,
+   "dur": 2.42,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chocolate_b.mp4",
+    "legenda": null,
+    "cred": "Source: Hershey film via AV Geeks, c. 1970s"
+   }
+  },
+  {
+   "id": "P2-1",
+   "bloco": "P2",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 213.6,
+   "dur": 1.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O44.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P2-2",
+   "bloco": "P2",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 215.43,
+   "dur": 1.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O44.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P2-3",
+   "bloco": "P2",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 217.25,
+   "dur": 3.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O46.png",
+    "palavra": "SICK.",
+    "fita": true
+   }
+  },
+  {
+   "id": "O1-1",
+   "bloco": "O1",
+   "item": 3,
+   "tipo": "CartaoItem",
+   "ini": 220.9,
+   "dur": 3.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "HALLOWEEN ORANGE CANDY",
+    "anos": "1950–1955",
+    "selo": "TOO ORANGE",
+    "fundo": "S46.png",
+    "img": "O46.png"
+   }
+  },
+  {
+   "id": "O1-2",
+   "bloco": "O1",
+   "item": 3,
+   "tipo": "TVRetro",
+   "ini": 224.78,
+   "dur": 2.47,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_halloween.mp4",
+    "legenda": null,
+    "cred": "Source: Encyclopaedia Britannica Films, 1953"
+   }
+  },
+  {
+   "id": "O1-3",
+   "bloco": "O1",
+   "item": 3,
+   "tipo": "StillParallax",
+   "ini": 227.24,
+   "dur": 2.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F22.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "O1-4",
+   "bloco": "O1",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 230.06,
+   "dur": 2.82,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "CERTIFIED.",
+     "BATCH BY BATCH."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "O1-5",
+   "bloco": "O1",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 232.88,
+   "dur": 2.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NO LIMIT",
+     "x": 0.64,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O58.png",
+    "fundo": "memphis",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "O2-1",
+   "bloco": "O2",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 235.7,
+   "dur": 2.54,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "FALL, 1950."
+    ],
+    "fundo": "S46.png"
+   }
+  },
+  {
+   "id": "O2-2",
+   "bloco": "O2",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 238.24,
+   "dur": 2.85,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "KIDS GOT SICK",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S46.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "O2-3",
+   "bloco": "O2",
+   "item": 3,
+   "tipo": "Numero",
+   "ini": 241.09,
+   "dur": 3.17,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 2,
+    "rotulo": "OF THE CANDY WAS DYE",
+    "sub": "UP TO · FDA",
+    "prefixo": "",
+    "sufixo": "%"
+   }
+  },
+  {
+   "id": "O2-4",
+   "bloco": "O2",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 244.26,
+   "dur": 2.54,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O46.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "O2-5",
+   "bloco": "O2",
+   "item": 3,
+   "tipo": "TVRetro",
+   "ini": 246.8,
+   "dur": 1.9,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_halloween_b.mp4",
+    "legenda": null,
+    "cred": "Source: Encyclopaedia Britannica Films, 1953"
+   }
+  },
+  {
+   "id": "O3-1",
+   "bloco": "O3",
+   "item": 3,
+   "tipo": "DocGrifo",
+   "ini": 248.7,
+   "dur": 3.91,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fid76_1907.png",
+    "carimbo": "ORANGE I · 1907",
+    "grifo": null,
+    "cred": "Source: USDA Food Inspection Decisions, 1907 (public domain)",
+    "docs_pos": [
+     [
+      0.031,
+      0.1564,
+      0.5118,
+      0.844
+     ]
+    ]
+   }
+  },
+  {
+   "id": "O3-2",
+   "bloco": "O3",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 252.61,
+   "dur": 2.61,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "ORANGE No. 1",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O58.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "O3-3",
+   "bloco": "O3",
+   "item": 3,
+   "tipo": "CheckX",
+   "ini": 255.22,
+   "dur": 2.28,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "ON THE 'SAFE' LIST",
+      true
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "O4-1",
+   "bloco": "O4",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 257.5,
+   "dur": 3.16,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CHICAGO · 1954",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S47.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "O4-2",
+   "bloco": "O4",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 260.66,
+   "dur": 3.51,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "WALTON WHEELER JR.",
+     "ELI LILLY"
+    ],
+    "fundo": "S47.png"
+   }
+  },
+  {
+   "id": "O4-3",
+   "bloco": "O4",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 264.17,
+   "dur": 1.93,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“A MERE HALLOWEEN",
+     "STOMACH ACHE”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "O4-4",
+   "bloco": "O4",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 266.1,
+   "dur": 1.93,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“A MERE HALLOWEEN",
+     "STOMACH ACHE”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "O4-5",
+   "bloco": "O4",
+   "item": 3,
+   "tipo": "TVRetro",
+   "ini": 268.03,
+   "dur": 2.11,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_typewriter_b.mp4",
+    "legenda": null,
+    "cred": "Source: Harmon Foundation, \"Know Your Typewriter\", c. 1940s"
+   }
+  },
+  {
+   "id": "O4-6",
+   "bloco": "O4",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 270.14,
+   "dur": 2.46,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O46.png",
+    "fundo": "memphis-magenta",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "O5-1",
+   "bloco": "O5",
+   "item": 3,
+   "tipo": "TVRetro",
+   "ini": 272.6,
+   "dur": 2.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_lab.mp4",
+    "legenda": "GOVERNMENT LAB",
+    "cred": "Source: U.S. Department of Agriculture, 1964 (public domain)"
+   }
+  },
+  {
+   "id": "O5-2",
+   "bloco": "O5",
+   "item": 3,
+   "tipo": "TVRetro",
+   "ini": 275.55,
+   "dur": 3.11,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_ratlab.mp4",
+    "legenda": null,
+    "cred": "Source: Yale University, 1948 (public domain)"
+   }
+  },
+  {
+   "id": "O5-3",
+   "bloco": "O5",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 278.66,
+   "dur": 3.11,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "ALL DIED EARLY",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O59.png",
+    "fundo": "papel",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "O5-4",
+   "bloco": "O5",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 281.78,
+   "dur": 2.72,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“POLITE VERSION.”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "O5b-1",
+   "bloco": "O5b",
+   "item": 3,
+   "tipo": "DocGrifo",
+   "ini": 284.5,
+   "dur": 3.6,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_1955_orange_illness.png",
+    "carimbo": "FINDING 9 · 1955",
+    "grifo": null,
+    "cred": "Source: Federal Register, 1955 (public domain)",
+    "docs_pos": [
+     [
+      0.1515,
+      0.6689,
+      0.9362,
+      0.8389
+     ]
+    ]
+   }
+  },
+  {
+   "id": "O5b-2",
+   "bloco": "O5b",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 288.1,
+   "dur": 2.14,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S46.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "O5b-3",
+   "bloco": "O5b",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 290.24,
+   "dur": 1.84,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "THE ONLY KNOWN CASE",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S55.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "O5b-4",
+   "bloco": "O5b",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 292.09,
+   "dur": 1.84,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S55.png",
+    "de": [
+     0.5,
+     0.5,
+     1.12
+    ],
+    "para": [
+     0.5,
+     0.45,
+     1.22
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "O5b-5",
+   "bloco": "O5b",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 293.93,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "EVIDENCE",
+     "x": 0.64,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O46.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "O6-1",
+   "bloco": "O6",
+   "item": 3,
+   "tipo": "DocGrifo",
+   "ini": 296.8,
+   "dur": 3.6,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_1955_colors.png",
+    "carimbo": "REMOVED · NOV 1955",
+    "grifo": null,
+    "cred": "Source: Federal Register, 1955 (public domain)",
+    "docs_pos": [
+     [
+      0.0508,
+      0.4011,
+      0.9509,
+      0.5595
+     ]
+    ]
+   }
+  },
+  {
+   "id": "O6-2",
+   "bloco": "O6",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 300.4,
+   "dur": 1.72,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S46.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "O6-3",
+   "bloco": "O6",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 302.12,
+   "dur": 3.04,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "MARION FOLSOM",
+     "HEALTH SECRETARY"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "O6-4",
+   "bloco": "O6",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 305.16,
+   "dur": 3.04,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "TOXIC ≠ HARMLESS"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "O7-1",
+   "bloco": "O7",
+   "item": 3,
+   "tipo": "TVRetro",
+   "ini": 308.2,
+   "dur": 1.68,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_halloween_b.mp4",
+    "legenda": null,
+    "cred": "Source: Encyclopaedia Britannica Films, 1953"
+   }
+  },
+  {
+   "id": "O7-2",
+   "bloco": "O7",
+   "item": 3,
+   "tipo": "CheckX",
+   "ini": 309.88,
+   "dur": 3.7,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "ORANGE No. 1",
+      false
+     ],
+     [
+      "ORANGE No. 2",
+      false
+     ],
+     [
+      "RED No. 32",
+      false
+     ]
+    ],
+    "titulo": "OUT OF FOOD"
+   }
+  },
+  {
+   "id": "O7-3",
+   "bloco": "O7",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 313.59,
+   "dur": 2.69,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "HOLD THAT NAME",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O53.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "O7-4",
+   "bloco": "O7",
+   "item": 3,
+   "tipo": "TVRetro",
+   "ini": 316.28,
+   "dur": 2.02,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_popcorn.mp4",
+    "legenda": null,
+    "cred": "Source: NASA, 2001 (public domain)"
+   }
+  },
+  {
+   "id": "P3-1",
+   "bloco": "P3",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 318.3,
+   "dur": 3.23,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O46.png",
+    "fundo": "memphis-roxo",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P3-2",
+   "bloco": "P3",
+   "item": null,
+   "tipo": "TVRetro",
+   "ini": 321.53,
+   "dur": 2.31,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candyfactory_b.mp4",
+    "legenda": null,
+    "cred": "Source: Hershey film via AV Geeks, c. 1970s"
+   }
+  },
+  {
+   "id": "P3-3",
+   "bloco": "P3",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 323.83,
+   "dur": 2.77,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O47.png",
+    "palavra": "SWALLOWED.",
+    "fita": true
+   }
+  },
+  {
+   "id": "T1-1",
+   "bloco": "T1",
+   "item": 4,
+   "tipo": "CartaoItem",
+   "ini": 326.6,
+   "dur": 3.94,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "GUMBALL MACHINE TRINKETS",
+    "anos": "1950–1966",
+    "selo": "PRIZE INSIDE?",
+    "fundo": "S48.png",
+    "img": "O47.png"
+   }
+  },
+  {
+   "id": "T1-2",
+   "bloco": "T1",
+   "item": 4,
+   "tipo": "StillParallax",
+   "ini": 330.54,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F23.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "T1-3",
+   "bloco": "T1",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 333.4,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "TURN THE CRANK",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O47.png",
+    "fundo": "papel",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "T1-4",
+   "bloco": "T1",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 336.27,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "FREE BONUS?",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O48.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "T1-5",
+   "bloco": "T1",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 339.13,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "SAME CHUTE",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S48.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "T2-1",
+   "bloco": "T2",
+   "item": 4,
+   "tipo": "Datilo",
+   "ini": 342.0,
+   "dur": 2.85,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "NORFOLK, VIRGINIA.",
+     "1950."
+    ],
+    "fundo": "S48.png"
+   }
+  },
+  {
+   "id": "T2-2",
+   "bloco": "T2",
+   "item": 4,
+   "tipo": "TVRetro",
+   "ini": 344.85,
+   "dur": 1.9,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_inspector_b.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. Department of Agriculture, 1946 (public domain)"
+   }
+  },
+  {
+   "id": "T2-3",
+   "bloco": "T2",
+   "item": 4,
+   "tipo": "Numero",
+   "ini": 346.75,
+   "dur": 3.17,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 225,
+    "rotulo": "PIECES OF GUM",
+    "sub": "ONE MACHINE · 1950",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "T2-4",
+   "bloco": "T2",
+   "item": 4,
+   "tipo": "Numero",
+   "ini": 349.92,
+   "dur": 3.17,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 65,
+    "rotulo": "TRINKETS",
+    "sub": "MIXED IN",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "T2-5",
+   "bloco": "T2",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 353.08,
+   "dur": 2.22,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O47.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "T2b-1",
+   "bloco": "T2b",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 355.3,
+   "dur": 2.98,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "RINGS · WATCHES · BOOTS",
+     "x": 0.58,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O48.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "T2b-2",
+   "bloco": "T2b",
+   "item": 4,
+   "tipo": "Blueprint",
+   "ini": 358.28,
+   "dur": 3.31,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "modo": "teste",
+    "cotas": [
+     "SAME CHUTE AS THE GUM"
+    ],
+    "fase": null
+   }
+  },
+  {
+   "id": "T2b-3",
+   "bloco": "T2b",
+   "item": 4,
+   "tipo": "StillParallax",
+   "ini": 361.58,
+   "dur": 2.32,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F23.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "T3-1",
+   "bloco": "T3",
+   "item": 4,
+   "tipo": "TVRetro",
+   "ini": 363.9,
+   "dur": 2.46,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_courthouse_b.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. GSA (public domain)"
+   }
+  },
+  {
+   "id": "T3-2",
+   "bloco": "T3",
+   "item": 4,
+   "tipo": "DocGrifo",
+   "ini": 366.36,
+   "dur": 3.6,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_nj17804_trinkets.png",
+    "carimbo": "JUDGE BRYAN · FEB 1951",
+    "grifo": null,
+    "cred": "Source: FDA Notices of Judgment, 1951 (public domain)",
+    "docs_pos": [
+     [
+      0.02,
+      0.46,
+      0.97,
+      0.7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T3-3",
+   "bloco": "T3",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 369.96,
+   "dur": 1.32,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S48.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "T3-4",
+   "bloco": "T3",
+   "item": 4,
+   "tipo": "Datilo",
+   "ini": 371.28,
+   "dur": 3.52,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“EASILY ASPIRATED AND",
+     "READILY SWALLOWED.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "T4-1",
+   "bloco": "T4",
+   "item": 4,
+   "tipo": "TVRetro",
+   "ini": 374.8,
+   "dur": 1.56,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_typewriter_b.mp4",
+    "legenda": null,
+    "cred": "Source: Harmon Foundation, \"Know Your Typewriter\", c. 1940s"
+   }
+  },
+  {
+   "id": "T4-2",
+   "bloco": "T4",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 376.36,
+   "dur": 2.81,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "APPEALS COURT",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S26.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "T4-3",
+   "bloco": "T4",
+   "item": 4,
+   "tipo": "CheckX",
+   "ini": 379.17,
+   "dur": 3.43,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "TOY INSIDE THE GUM",
+      false
+     ],
+     [
+      "TOY NEXT TO THE GUM",
+      true
+     ]
+    ],
+    "titulo": "ADULTERATED?"
+   }
+  },
+  {
+   "id": "T4-4",
+   "bloco": "T4",
+   "item": 4,
+   "tipo": "Datilo",
+   "ini": 382.6,
+   "dur": 2.5,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“A LOCAL MATTER.”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "T5-1",
+   "bloco": "T5",
+   "item": 4,
+   "tipo": "TVRetro",
+   "ini": 385.1,
+   "dur": 1.82,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candystore.mp4",
+    "legenda": null,
+    "cred": "Source: USDA, 2014 (public domain)"
+   }
+  },
+  {
+   "id": "T5-2",
+   "bloco": "T5",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 386.93,
+   "dur": 2.92,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "FEDERAL CASE",
+     "x": 0.3,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O47.png",
+    "fundo": "memphis-magenta",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "T5-3",
+   "bloco": "T5",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 389.85,
+   "dur": 2.55,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "TOWN'S PROBLEM",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O48.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "T6-1",
+   "bloco": "T6",
+   "item": 4,
+   "tipo": "DocGrifo",
+   "ini": 392.4,
+   "dur": 2.88,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_hearing_1964.png",
+    "carimbo": "FDA TO CONGRESS · 1964",
+    "grifo": null,
+    "cred": "Source: U.S. House hearing, 1964 (public domain)",
+    "docs_pos": [
+     [
+      0.0228,
+      0.4029,
+      0.9732,
+      0.5976
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T6-2",
+   "bloco": "T6",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 395.28,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S48.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "T6-3",
+   "bloco": "T6",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 396.58,
+   "dur": 2.57,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S07.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "T6-4",
+   "bloco": "T6",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 399.15,
+   "dur": 2.25,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "SWALLOWED",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O48.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "T7-1",
+   "bloco": "T7",
+   "item": 4,
+   "tipo": "TVRetro",
+   "ini": 401.4,
+   "dur": 1.09,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_courthouse.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. GSA (public domain)"
+   }
+  },
+  {
+   "id": "T7-2",
+   "bloco": "T7",
+   "item": 4,
+   "tipo": "TVRetro",
+   "ini": 402.49,
+   "dur": 1.64,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_capitol_b.mp4",
+    "legenda": null,
+    "cred": "Source: Architect of the Capitol, 2013 (public domain)"
+   }
+  },
+  {
+   "id": "T7-3",
+   "bloco": "T7",
+   "item": 4,
+   "tipo": "DocGrifo",
+   "ini": 404.12,
+   "dur": 3.81,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_stat_1966_embedded.png",
+    "carimbo": "LAW · JUNE 29, 1966",
+    "grifo": null,
+    "cred": "Source: U.S. Statutes at Large, 1966 (public domain)",
+    "docs_pos": [
+     [
+      0.2641,
+      0.3829,
+      0.7267,
+      0.6171
+     ]
+    ]
+   }
+  },
+  {
+   "id": "T7-4",
+   "bloco": "T7",
+   "item": 4,
+   "tipo": "CheckX",
+   "ini": 407.94,
+   "dur": 2.73,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "OBJECT EMBEDDED",
+      false
+     ],
+     [
+      "LOLLIPOP STICK",
+      true
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "T7-5",
+   "bloco": "T7",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 410.67,
+   "dur": 1.64,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O57.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "T8-1",
+   "bloco": "T8",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 412.3,
+   "dur": 3.07,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "1931 → 1966",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O43.png",
+    "fundo": "papel",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "T8-2",
+   "bloco": "T8",
+   "item": 4,
+   "tipo": "LinhaTempo",
+   "ini": 415.37,
+   "dur": 3.84,
+   "fonte": "Remotion",
+   "rotulos": [
+    {
+     "txt": "35 YEARS TOO LATE",
+     "x": 0.66,
+     "y": 0.2,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "marcos": [
+     [
+      "1931",
+      "COIN SEIZED"
+     ],
+     [
+      "1966",
+      "THE RULE"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "T8-3",
+   "bloco": "T8",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 419.21,
+   "dur": 2.69,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "STICK: OK",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "verde",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O57.png",
+    "fundo": "memphis-roxo",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "P4-1",
+   "bloco": "P4",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 421.9,
+   "dur": 2.08,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O47.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P4-2",
+   "bloco": "P4",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 423.97,
+   "dur": 2.08,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O47.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P4-3",
+   "bloco": "P4",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 426.05,
+   "dur": 2.85,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O49.png",
+    "palavra": "WHISKEY.",
+    "fita": true
+   }
+  },
+  {
+   "id": "P4-4",
+   "bloco": "P4",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 428.9,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S40.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W1-1",
+   "bloco": "W1",
+   "item": 5,
+   "tipo": "CartaoItem",
+   "ini": 430.2,
+   "dur": 3.19,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "WHISKEY CHOCOLATES",
+    "anos": "1935–1938",
+    "selo": "5¢ A SHOT",
+    "fundo": "S51.png",
+    "img": "O49.png"
+   }
+  },
+  {
+   "id": "W1-2",
+   "bloco": "W1",
+   "item": 5,
+   "tipo": "TVRetro",
+   "ini": 433.39,
+   "dur": 1.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candyfactory_b.mp4",
+    "legenda": null,
+    "cred": "Source: Hershey film via AV Geeks, c. 1970s"
+   }
+  },
+  {
+   "id": "W1-3",
+   "bloco": "W1",
+   "item": 5,
+   "tipo": "ObjetoAnimado",
+   "ini": 434.84,
+   "dur": 2.03,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "BY THE SHOT",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O49.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "W1-4",
+   "bloco": "W1",
+   "item": 5,
+   "tipo": "StillParallax",
+   "ini": 436.87,
+   "dur": 2.03,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F24.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "W2-1",
+   "bloco": "W2",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 438.9,
+   "dur": 2.5,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "CHICAGO.",
+     "1935."
+    ],
+    "fundo": "S50.png"
+   }
+  },
+  {
+   "id": "W2-2",
+   "bloco": "W2",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 441.4,
+   "dur": 2.19,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "WILLARD CASTERLINE"
+    ],
+    "fundo": "S50.png"
+   }
+  },
+  {
+   "id": "W2-3",
+   "bloco": "W2",
+   "item": 5,
+   "tipo": "DocGrifo",
+   "ini": 443.59,
+   "dur": 3.08,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_nj25271_whiskey.png",
+    "carimbo": "LABEL · 1935",
+    "grifo": null,
+    "cred": "Source: FDA Notices of Judgment, 1936 (public domain; text reset)",
+    "docs_pos": [
+     [
+      0.067,
+      0.5865,
+      0.9173,
+      0.6644
+     ]
+    ]
+   }
+  },
+  {
+   "id": "W2-4",
+   "bloco": "W2",
+   "item": 5,
+   "tipo": "KenBurns",
+   "ini": 446.66,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S51.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W2-5",
+   "bloco": "W2",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 447.96,
+   "dur": 3.44,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "5¢ A SHOT",
+     "NOT A CONFECTION",
+     "NOT TO BE SOLD TO MINORS"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "W3-1",
+   "bloco": "W3",
+   "item": 5,
+   "tipo": "DocGrifo",
+   "ini": 451.4,
+   "dur": 3.11,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_stat_1906_sec7.png",
+    "carimbo": "SPIRITUOUS LIQUOR · 1906",
+    "grifo": null,
+    "cred": "Source: U.S. Statutes at Large, 1906 (public domain)",
+    "docs_pos": [
+     [
+      0.2175,
+      0.2771,
+      0.6332,
+      0.4947
+     ]
+    ]
+   }
+  },
+  {
+   "id": "W3-2",
+   "bloco": "W3",
+   "item": 5,
+   "tipo": "KenBurns",
+   "ini": 454.51,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S51.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W3-3",
+   "bloco": "W3",
+   "item": 5,
+   "tipo": "ObjetoAnimado",
+   "ini": 455.81,
+   "dur": 2.94,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "“A DRINK”",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O49.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "W3-4",
+   "bloco": "W3",
+   "item": 5,
+   "tipo": "CheckX",
+   "ini": 458.76,
+   "dur": 2.94,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "CANDY",
+      false
+     ],
+     [
+      "DRINK?",
+      true
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "W4-1",
+   "bloco": "W4",
+   "item": 5,
+   "tipo": "TVRetro",
+   "ini": 461.7,
+   "dur": 1.86,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_supermarket.mp4",
+    "legenda": null,
+    "cred": "Source: Vista Stock Shots, c. 1970s"
+   }
+  },
+  {
+   "id": "W4-2",
+   "bloco": "W4",
+   "item": 5,
+   "tipo": "KenBurns",
+   "ini": 463.56,
+   "dur": 3.34,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "A FINGER FOR A NICKEL",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S51.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W4-3",
+   "bloco": "W4",
+   "item": 5,
+   "tipo": "ObjetoAnimado",
+   "ini": 466.9,
+   "dur": 2.97,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CLASSY LOOPHOLE",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O49.png",
+    "fundo": "memphis-roxo",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "W4-4",
+   "bloco": "W4",
+   "item": 5,
+   "tipo": "TVRetro",
+   "ini": 469.87,
+   "dur": 2.23,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chocolate.mp4",
+    "legenda": null,
+    "cred": "Source: Hershey film via AV Geeks, c. 1970s"
+   }
+  },
+  {
+   "id": "W5-1",
+   "bloco": "W5",
+   "item": 5,
+   "tipo": "TVRetro",
+   "ini": 472.1,
+   "dur": 2.05,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_courthouse.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. GSA (public domain)"
+   }
+  },
+  {
+   "id": "W5-2",
+   "bloco": "W5",
+   "item": 5,
+   "tipo": "Numero",
+   "ini": 474.15,
+   "dur": 3.41,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 15,
+    "rotulo": "FINE",
+    "sub": "PLUS COSTS · OCT 1935",
+    "prefixo": "$",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "W5-3",
+   "bloco": "W5",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 477.55,
+   "dur": 2.05,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "GUILTY."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "W5b-1",
+   "bloco": "W5b",
+   "item": 5,
+   "tipo": "KenBurns",
+   "ini": 479.6,
+   "dur": 2.77,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "FOREST PARK, ILL.",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S50.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W5b-2",
+   "bloco": "W5b",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 482.37,
+   "dur": 3.46,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“BOURBON CORDIALS”",
+     "(NOT A CONFECTION)"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "W5b-3",
+   "bloco": "W5b",
+   "item": 5,
+   "tipo": "Numero",
+   "ini": 485.83,
+   "dur": 3.46,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 25,
+    "rotulo": "FINE",
+    "sub": "NEW DEAL WHOLESALE LIQUOR CO.",
+    "prefixo": "$",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "W5b-4",
+   "bloco": "W5b",
+   "item": 5,
+   "tipo": "StillParallax",
+   "ini": 489.3,
+   "dur": 2.42,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F24.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "W5b-5",
+   "bloco": "W5b",
+   "item": 5,
+   "tipo": "ObjetoAnimado",
+   "ini": 491.72,
+   "dur": 2.08,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "GOING RATE",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O49.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "W6-1",
+   "bloco": "W6",
+   "item": 5,
+   "tipo": "DocGrifo",
+   "ini": 493.8,
+   "dur": 3.6,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_stat_1938_402d.png",
+    "carimbo": "FOOD LAW · JUNE 25, 1938",
+    "grifo": null,
+    "cred": "Source: U.S. Statutes at Large, 1938 (public domain)",
+    "docs_pos": [
+     [
+      0.0233,
+      0.3664,
+      0.9773,
+      0.589
+     ]
+    ]
+   }
+  },
+  {
+   "id": "W6-2",
+   "bloco": "W6",
+   "item": 5,
+   "tipo": "KenBurns",
+   "ini": 497.4,
+   "dur": 1.49,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S51.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W6-3",
+   "bloco": "W6",
+   "item": 5,
+   "tipo": "Numero",
+   "ini": 498.89,
+   "dur": 3.63,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 0.5,
+    "rotulo": "ALCOHOL MAX",
+    "sub": "FLAVORING EXTRACTS ONLY",
+    "sufixo": "%",
+    "decimais": 1
+   }
+  },
+  {
+   "id": "W6-4",
+   "bloco": "W6",
+   "item": 5,
+   "tipo": "ObjetoAnimado",
+   "ini": 502.52,
+   "dur": 2.18,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O49.png",
+    "fundo": "memphis",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "P5-1",
+   "bloco": "P5",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 504.7,
+   "dur": 1.93,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O49.png",
+    "fundo": "memphis-magenta",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P5-2",
+   "bloco": "P5",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 506.62,
+   "dur": 1.93,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O49.png",
+    "fundo": "memphis-magenta",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P5-3",
+   "bloco": "P5",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 508.55,
+   "dur": 3.85,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O50.png",
+    "palavra": "SMOKE.",
+    "fita": true
+   }
+  },
+  {
+   "id": "C1-1",
+   "bloco": "C1",
+   "item": 6,
+   "tipo": "CartaoItem",
+   "ini": 512.4,
+   "dur": 3.13,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "CANDY CIGARETTES",
+    "anos": "1953–1967",
+    "selo": "PRACTICE PACK",
+    "fundo": "S53.png",
+    "img": "O50.png"
+   }
+  },
+  {
+   "id": "C1-2",
+   "bloco": "C1",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 515.53,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S53.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "C1-3",
+   "bloco": "C1",
+   "item": 6,
+   "tipo": "StillParallax",
+   "ini": 516.83,
+   "dur": 3.22,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F25.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "C1-4",
+   "bloco": "C1",
+   "item": 6,
+   "tipo": "TVRetro",
+   "ini": 520.06,
+   "dur": 2.42,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cigarette_b.mp4",
+    "legenda": null,
+    "cred": "Source: Lucky Strike TV ad, 1948"
+   }
+  },
+  {
+   "id": "C1-5",
+   "bloco": "C1",
+   "item": 6,
+   "tipo": "ObjetoAnimado",
+   "ini": 522.48,
+   "dur": 3.22,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "HARMLESS?",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O50.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "C2-1",
+   "bloco": "C2",
+   "item": 6,
+   "tipo": "TVRetro",
+   "ini": 525.7,
+   "dur": 1.34,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_newspaper_b.mp4",
+    "legenda": null,
+    "cred": "Source: Vocational Guidance Films, 1947 (public domain)"
+   }
+  },
+  {
+   "id": "C2-2",
+   "bloco": "C2",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 527.04,
+   "dur": 2.42,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NORTH DAKOTA · 1953",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S52.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "C2-3",
+   "bloco": "C2",
+   "item": 6,
+   "tipo": "DocGrifo",
+   "ini": 529.46,
+   "dur": 3.49,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_nd_1953_candycig.png",
+    "carimbo": "BANNED · MARCH 14, 1953",
+    "grifo": null,
+    "cred": "Source: Laws of North Dakota, 1953 (public domain)",
+    "docs_pos": [
+     [
+      0.2557,
+      0.277,
+      0.7443,
+      0.495
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C2-4",
+   "bloco": "C2",
+   "item": 6,
+   "tipo": "Datilo",
+   "ini": 532.95,
+   "dur": 2.15,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "SEN. E. C. STUCKE",
+     "RETIRED DOCTOR"
+    ],
+    "fundo": "S52.png"
+   }
+  },
+  {
+   "id": "C3-1",
+   "bloco": "C3",
+   "item": 6,
+   "tipo": "Datilo",
+   "ini": 535.1,
+   "dur": 3.24,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“…A DESIRE TO PURCHASE",
+     "GENUINE CIGARETTES.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "C3-2",
+   "bloco": "C3",
+   "item": 6,
+   "tipo": "DocGrifo",
+   "ini": 538.34,
+   "dur": 3.88,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_nd_1953_penalty.png",
+    "carimbo": "$1,000 OR 90 DAYS",
+    "grifo": null,
+    "cred": "Source: Laws of North Dakota, 1953 (public domain)",
+    "docs_pos": [
+     [
+      0.0602,
+      0.3495,
+      0.7399,
+      0.6424
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C3-3",
+   "bloco": "C3",
+   "item": 6,
+   "tipo": "Numero",
+   "ini": 542.22,
+   "dur": 3.24,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 90,
+    "rotulo": "DAYS IN JAIL",
+    "sub": "MAXIMUM · ND 1953",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "C3-4",
+   "bloco": "C3",
+   "item": 6,
+   "tipo": "TVRetro",
+   "ini": 545.46,
+   "dur": 1.94,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cigarette.mp4",
+    "legenda": null,
+    "cred": "Source: Lucky Strike TV ad, 1948"
+   }
+  },
+  {
+   "id": "C4-1",
+   "bloco": "C4",
+   "item": 6,
+   "tipo": "ObjetoAnimado",
+   "ini": 547.4,
+   "dur": 2.51,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NOT KIDDING",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O50.png",
+    "fundo": "memphis-magenta",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "C4-2",
+   "bloco": "C4",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 549.91,
+   "dur": 2.19,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S52.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "C5-1",
+   "bloco": "C5",
+   "item": 6,
+   "tipo": "TVRetro",
+   "ini": 552.1,
+   "dur": 2.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_newspaper.mp4",
+    "legenda": "WIRE STORY",
+    "cred": "Source: Encyclopaedia Britannica Films, 1950 (public domain)"
+   }
+  },
+  {
+   "id": "C5-2",
+   "bloco": "C5",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 555.05,
+   "dur": 2.12,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "LAUGHED AT",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S06.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "C5-3",
+   "bloco": "C5",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 557.18,
+   "dur": 2.12,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S06.png",
+    "de": [
+     0.5,
+     0.5,
+     1.12
+    ],
+    "para": [
+     0.5,
+     0.45,
+     1.22
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "C5a-1",
+   "bloco": "C5a",
+   "item": 6,
+   "tipo": "DocGrifo",
+   "ini": 559.3,
+   "dur": 3.41,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_nj17606_slackfill.png",
+    "carimbo": "FDA · 1951",
+    "grifo": null,
+    "cred": "Source: FDA Notices of Judgment, 1951 (public domain)",
+    "docs_pos": [
+     [
+      0.0213,
+      0.484,
+      0.9833,
+      0.7525
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C5a-2",
+   "bloco": "C5a",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 562.71,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S53.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "C5a-3",
+   "bloco": "C5a",
+   "item": 6,
+   "tipo": "Numero",
+   "ini": 564.01,
+   "dur": 3.62,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 8,
+    "rotulo": "IN A BOX FOR 12",
+    "sub": "THE ONLY FEDERAL CASE",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "C5a-4",
+   "bloco": "C5a",
+   "item": 6,
+   "tipo": "ObjetoAnimado",
+   "ini": 567.63,
+   "dur": 2.17,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NOT ENOUGH",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O50.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "C5b-1",
+   "bloco": "C5b",
+   "item": 6,
+   "tipo": "TVRetro",
+   "ini": 569.8,
+   "dur": 1.8,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_lab_b.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. Department of Agriculture, 1946 (public domain)"
+   }
+  },
+  {
+   "id": "C5b-2",
+   "bloco": "C5b",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 571.6,
+   "dur": 2.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "26,000 ADULTS",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S10.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "C5b-3",
+   "bloco": "C5b",
+   "item": 6,
+   "tipo": "Numero",
+   "ini": 574.47,
+   "dur": 3.59,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 2,
+    "rotulo": "AS LIKELY TO HAVE SMOKED",
+    "sub": "PREV MED 2007 · ODDS RATIO 1.98",
+    "prefixo": "",
+    "sufixo": "×"
+   }
+  },
+  {
+   "id": "C5b-4",
+   "bloco": "C5b",
+   "item": 6,
+   "tipo": "Datilo",
+   "ini": 578.07,
+   "dur": 2.88,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "A LINK.",
+     "NOT PROOF."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "C5b-5",
+   "bloco": "C5b",
+   "item": 6,
+   "tipo": "TVRetro",
+   "ini": 580.94,
+   "dur": 2.16,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_supermarket.mp4",
+    "legenda": null,
+    "cred": "Source: Vista Stock Shots, c. 1970s"
+   }
+  },
+  {
+   "id": "C6-1",
+   "bloco": "C6",
+   "item": 6,
+   "tipo": "LinhaTempo",
+   "ini": 583.1,
+   "dur": 2.76,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "1953",
+      "BANNED"
+     ],
+     [
+      "1967",
+      "VANISHED"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "C6-2",
+   "bloco": "C6",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 585.86,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S53.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "C6-3",
+   "bloco": "C6",
+   "item": 6,
+   "tipo": "CheckX",
+   "ini": 587.16,
+   "dur": 2.95,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "FEDERAL RULE",
+      false
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "C6-4",
+   "bloco": "C6",
+   "item": 6,
+   "tipo": "StillParallax",
+   "ini": 590.12,
+   "dur": 2.58,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "STILL SOLD",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "F25.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "P6-1",
+   "bloco": "P6",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 592.7,
+   "dur": 3.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O50.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P6-2",
+   "bloco": "P6",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 596.0,
+   "dur": 3.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O51.png",
+    "palavra": "LIVER.",
+    "fita": true
+   }
+  },
+  {
+   "id": "V1-1",
+   "bloco": "V1",
+   "item": 7,
+   "tipo": "CartaoItem",
+   "ini": 599.3,
+   "dur": 3.73,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "TONKA-FLAVORED CHOCOLATE",
+    "anos": "1940–1954",
+    "selo": "FAKE VANILLA",
+    "fundo": "S62.png",
+    "img": "O52.png"
+   }
+  },
+  {
+   "id": "V1-2",
+   "bloco": "V1",
+   "item": 7,
+   "tipo": "TVRetro",
+   "ini": 603.03,
+   "dur": 1.7,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candyfactory.mp4",
+    "legenda": null,
+    "cred": "Source: Making the Finest Chocolate in America, c. 1930s"
+   }
+  },
+  {
+   "id": "V1-3",
+   "bloco": "V1",
+   "item": 7,
+   "tipo": "StillParallax",
+   "ini": 604.73,
+   "dur": 2.72,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F26.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "V1-4",
+   "bloco": "V1",
+   "item": 7,
+   "tipo": "ObjetoAnimado",
+   "ini": 607.45,
+   "dur": 2.72,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "SMELLS LIKE VANILLA",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O51.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "V1-5",
+   "bloco": "V1",
+   "item": 7,
+   "tipo": "TVRetro",
+   "ini": 610.16,
+   "dur": 2.04,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chocolate_b.mp4",
+    "legenda": null,
+    "cred": "Source: Hershey film via AV Geeks, c. 1970s"
+   }
+  },
+  {
+   "id": "V2-1",
+   "bloco": "V2",
+   "item": 7,
+   "tipo": "ObjetoAnimado",
+   "ini": 612.2,
+   "dur": 2.89,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "COUMARIN",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O51.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "V2-2",
+   "bloco": "V2",
+   "item": 7,
+   "tipo": "KenBurns",
+   "ini": 615.09,
+   "dur": 2.89,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "HEARING · 1940",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S07.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "V2-3",
+   "bloco": "V2",
+   "item": 7,
+   "tipo": "CheckX",
+   "ini": 617.98,
+   "dur": 3.25,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "OPTIONAL INGREDIENT",
+      true
+     ]
+    ],
+    "titulo": "CHOCOLATE STANDARD"
+   }
+  },
+  {
+   "id": "V2-4",
+   "bloco": "V2",
+   "item": 7,
+   "tipo": "TVRetro",
+   "ini": 621.23,
+   "dur": 2.17,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candyfactory.mp4",
+    "legenda": null,
+    "cred": "Source: Making the Finest Chocolate in America, c. 1930s"
+   }
+  },
+  {
+   "id": "V3-1",
+   "bloco": "V3",
+   "item": 7,
+   "tipo": "ObjetoAnimado",
+   "ini": 623.4,
+   "dur": 3.08,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "MILK CHOCOLATE",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O52.png",
+    "fundo": "papel",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "V3-2",
+   "bloco": "V3",
+   "item": 7,
+   "tipo": "CheckX",
+   "ini": 626.47,
+   "dur": 3.84,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "MILK CHOCOLATE",
+      true
+     ],
+     [
+      "SWEET CHOCOLATE",
+      true
+     ],
+     [
+      "COCOA",
+      true
+     ]
+    ],
+    "titulo": "COUMARIN ALLOWED"
+   }
+  },
+  {
+   "id": "V3-3",
+   "bloco": "V3",
+   "item": 7,
+   "tipo": "KenBurns",
+   "ini": 630.32,
+   "dur": 3.08,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "ON THE LIST",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S54.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "V3-4",
+   "bloco": "V3",
+   "item": 7,
+   "tipo": "TVRetro",
+   "ini": 633.39,
+   "dur": 2.31,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chocolate.mp4",
+    "legenda": null,
+    "cred": "Source: Hershey film via AV Geeks, c. 1970s"
+   }
+  },
+  {
+   "id": "V4-1",
+   "bloco": "V4",
+   "item": 7,
+   "tipo": "TVRetro",
+   "ini": 635.7,
+   "dur": 2.91,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_lab.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. Department of Agriculture, 1964 (public domain)"
+   }
+  },
+  {
+   "id": "V4-2",
+   "bloco": "V4",
+   "item": 7,
+   "tipo": "KenBurns",
+   "ini": 638.61,
+   "dur": 3.33,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "MAKERS' OWN TESTS",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S55.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "V4-3",
+   "bloco": "V4",
+   "item": 7,
+   "tipo": "ObjetoAnimado",
+   "ini": 641.93,
+   "dur": 3.33,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "LIVERS",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O59.png",
+    "fundo": "papel",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "V4-4",
+   "bloco": "V4",
+   "item": 7,
+   "tipo": "Blueprint",
+   "ini": 645.26,
+   "dur": 1.87,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "modo": "teste",
+    "cotas": [
+     "TOXIC PROPERTIES"
+    ],
+    "fase": null
+   }
+  },
+  {
+   "id": "V4-5",
+   "bloco": "V4",
+   "item": 7,
+   "tipo": "Blueprint",
+   "ini": 647.13,
+   "dur": 1.87,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "modo": "teste",
+    "cotas": [
+     "TOXIC PROPERTIES"
+    ],
+    "fase": null
+   }
+  },
+  {
+   "id": "V5-1",
+   "bloco": "V5",
+   "item": 7,
+   "tipo": "Datilo",
+   "ini": 649.0,
+   "dur": 2.62,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“IT WILL NO LONGER BE",
+     "SOLD FOR FOOD USE.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "V5-2",
+   "bloco": "V5",
+   "item": 7,
+   "tipo": "Datilo",
+   "ini": 651.62,
+   "dur": 2.62,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“IT WILL NO LONGER BE",
+     "SOLD FOR FOOD USE.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "V5-3",
+   "bloco": "V5",
+   "item": 7,
+   "tipo": "ObjetoAnimado",
+   "ini": 654.24,
+   "dur": 3.33,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "SELLERS QUIT",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O51.png",
+    "fundo": "memphis-magenta",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "V5-4",
+   "bloco": "V5",
+   "item": 7,
+   "tipo": "KenBurns",
+   "ini": 657.57,
+   "dur": 3.33,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NO 2ND OPINION",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S20.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "V6-1",
+   "bloco": "V6",
+   "item": 7,
+   "tipo": "DocGrifo",
+   "ini": 660.9,
+   "dur": 3.6,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_1954_coumarin.png",
+    "carimbo": "MARCH 5, 1954",
+    "grifo": null,
+    "cred": "Source: Federal Register, 1954 (public domain)",
+    "docs_pos": [
+     [
+      0.0493,
+      0.3851,
+      0.9515,
+      0.4884
+     ]
+    ]
+   }
+  },
+  {
+   "id": "V6-2",
+   "bloco": "V6",
+   "item": 7,
+   "tipo": "KenBurns",
+   "ini": 664.5,
+   "dur": 1.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S62.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "V6-3",
+   "bloco": "V6",
+   "item": 7,
+   "tipo": "Datilo",
+   "ini": 666.15,
+   "dur": 3.0,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "OVETA CULP HOBBY",
+     "HEALTH SECRETARY"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "V6-4",
+   "bloco": "V6",
+   "item": 7,
+   "tipo": "ObjetoAnimado",
+   "ini": 669.15,
+   "dur": 2.25,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "REMOVED",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "verde",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O52.png",
+    "fundo": "memphis",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "V8-1",
+   "bloco": "V8",
+   "item": 7,
+   "tipo": "LinhaTempo",
+   "ini": 671.4,
+   "dur": 3.38,
+   "fonte": "Remotion",
+   "rotulos": [
+    {
+     "txt": "14 YEARS",
+     "x": 0.68,
+     "y": 0.22,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "marcos": [
+     [
+      "1940",
+      "ALLOWED"
+     ],
+     [
+      "1954",
+      "OUT"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "V8-2",
+   "bloco": "V8",
+   "item": 7,
+   "tipo": "ObjetoAnimado",
+   "ini": 674.77,
+   "dur": 2.02,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O51.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P7-1",
+   "bloco": "P7",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 676.8,
+   "dur": 3.4,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O59.png",
+    "fundo": "memphis-roxo",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "P7-2",
+   "bloco": "P7",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 680.2,
+   "dur": 3.4,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O53.png",
+    "palavra": "196 SICK.",
+    "fita": true
+   }
+  },
+  {
+   "id": "Q1-1",
+   "bloco": "Q1",
+   "item": 8,
+   "tipo": "CartaoItem",
+   "ini": 683.6,
+   "dur": 3.27,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "RED-DYED POPCORN",
+    "anos": "DEC 1955",
+    "selo": "HOLIDAY RED",
+    "fundo": "S56.png",
+    "img": "O53.png"
+   }
+  },
+  {
+   "id": "Q1-2",
+   "bloco": "Q1",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 686.87,
+   "dur": 1.49,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_popcorn.mp4",
+    "legenda": null,
+    "cred": "Source: NASA, 2001 (public domain)"
+   }
+  },
+  {
+   "id": "Q1-3",
+   "bloco": "Q1",
+   "item": 8,
+   "tipo": "StillParallax",
+   "ini": 688.36,
+   "dur": 2.38,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F27.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "Q1-4",
+   "bloco": "Q1",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 690.74,
+   "dur": 1.78,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_popcorn_b.mp4",
+    "legenda": null,
+    "cred": "Source: NASA, 2001 (public domain)"
+   }
+  },
+  {
+   "id": "Q1-5",
+   "bloco": "Q1",
+   "item": 8,
+   "tipo": "CheckX",
+   "ini": 692.52,
+   "dur": 2.68,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "RED No. 32 BANNED",
+      true
+     ],
+     [
+      "BAN IN EFFECT",
+      false
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "Q2-1",
+   "bloco": "Q2",
+   "item": 8,
+   "tipo": "DocGrifo",
+   "ini": 695.2,
+   "dur": 3.35,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_1955_colors.png",
+    "carimbo": "SIGNED · NOV 1955",
+    "grifo": null,
+    "cred": "Source: Federal Register, 1955 (public domain)",
+    "docs_pos": [
+     [
+      0.0508,
+      0.4011,
+      0.9509,
+      0.5595
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Q2-2",
+   "bloco": "Q2",
+   "item": 8,
+   "tipo": "Numero",
+   "ini": 698.55,
+   "dur": 3.04,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 90,
+    "rotulo": "DAYS TO STOP",
+    "sub": "THE CLOCK",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "Q2-3",
+   "bloco": "Q2",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 701.59,
+   "dur": 2.43,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "DECEMBER",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S56.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Q2-4",
+   "bloco": "Q2",
+   "item": 8,
+   "tipo": "Numero",
+   "ini": 704.03,
+   "dur": 3.04,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 196,
+    "rotulo": "ACUTELY ILL",
+    "sub": "ADULTS AND CHILDREN · DEC 1955",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "Q2-5",
+   "bloco": "Q2",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 707.07,
+   "dur": 2.13,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O53.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "Q3-1",
+   "bloco": "Q3",
+   "item": 8,
+   "tipo": "DocGrifo",
+   "ini": 709.2,
+   "dur": 3.6,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_court_1956_popcorn.png",
+    "carimbo": "2nd CIRCUIT · 1956",
+    "grifo": null,
+    "cred": "Source: U.S. Court of Appeals, 1956 (public domain; text reset)",
+    "docs_pos": [
+     [
+      0.067,
+      0.6406,
+      0.8993,
+      0.7791
+     ]
+    ]
+   }
+  },
+  {
+   "id": "Q3-2",
+   "bloco": "Q3",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 712.8,
+   "dur": 1.69,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S56.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Q3-3",
+   "bloco": "Q3",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 714.49,
+   "dur": 2.44,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_courthouse_b.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. GSA (public domain)"
+   }
+  },
+  {
+   "id": "Q3-4",
+   "bloco": "Q3",
+   "item": 8,
+   "tipo": "Datilo",
+   "ini": 716.94,
+   "dur": 1.83,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "REOPEN THE HEARING?",
+     "NO."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "Q3-5",
+   "bloco": "Q3",
+   "item": 8,
+   "tipo": "Datilo",
+   "ini": 718.77,
+   "dur": 1.83,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "REOPEN THE HEARING?",
+     "NO."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "Q3b-1",
+   "bloco": "Q3b",
+   "item": 8,
+   "tipo": "LinhaTempo",
+   "ini": 720.6,
+   "dur": 3.6,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "NOV 10",
+      "ORDER SIGNED"
+     ],
+     [
+      "DEC",
+      "POPCORN"
+     ],
+     [
+      "FEB 1956",
+      "IN EFFECT"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "Q3b-2",
+   "bloco": "Q3b",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 724.2,
+   "dur": 1.48,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S56.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Q3b-3",
+   "bloco": "Q3b",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 725.68,
+   "dur": 2.96,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "PROVED THE POINT",
+     "x": 0.6,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O53.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "Q3b-4",
+   "bloco": "Q3b",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 728.64,
+   "dur": 2.96,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S56.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Q3c-1",
+   "bloco": "Q3c",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 731.6,
+   "dur": 1.52,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_inspector.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. Department of Agriculture, 1946 (public domain)"
+   }
+  },
+  {
+   "id": "Q3c-2",
+   "bloco": "Q3c",
+   "item": 8,
+   "tipo": "Datilo",
+   "ini": 733.12,
+   "dur": 2.44,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "GEORGE LARRICK",
+     "FDA COMMISSIONER"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "Q3c-3",
+   "bloco": "Q3c",
+   "item": 8,
+   "tipo": "Datilo",
+   "ini": 735.56,
+   "dur": 3.35,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“HARMLESS IN THE AMOUNTS",
+     "ORDINARILY CONSUMED”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "Q3c-4",
+   "bloco": "Q3c",
+   "item": 8,
+   "tipo": "CheckX",
+   "ini": 738.91,
+   "dur": 2.74,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "NORMAL AMOUNTS",
+      true
+     ],
+     [
+      "LARGE AMOUNTS",
+      false
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "Q3c-5",
+   "bloco": "Q3c",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 741.65,
+   "dur": 1.83,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candyfactory_c.mp4",
+    "legenda": null,
+    "cred": "Source: Candyland, America (Beatrice Foods), c. 1970s"
+   }
+  },
+  {
+   "id": "Q3c-6",
+   "bloco": "Q3c",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 743.47,
+   "dur": 1.83,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O58.png",
+    "fundo": "memphis",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "Q4-1",
+   "bloco": "Q4",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 745.3,
+   "dur": 2.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "STILL SICK",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O53.png",
+    "fundo": "memphis-magenta",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "Q4-2",
+   "bloco": "Q4",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 748.18,
+   "dur": 2.52,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S17.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Q5-1",
+   "bloco": "Q5",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 750.7,
+   "dur": 2.64,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_ratlab.mp4",
+    "legenda": null,
+    "cred": "Source: Yale University, 1948 (public domain)"
+   }
+  },
+  {
+   "id": "Q5-2",
+   "bloco": "Q5",
+   "item": 8,
+   "tipo": "Numero",
+   "ini": 753.34,
+   "dur": 3.77,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 2,
+    "rotulo": "OF THE DIET",
+    "sub": "RED No. 32 · RATS",
+    "prefixo": "",
+    "sufixo": "%"
+   }
+  },
+  {
+   "id": "Q5-3",
+   "bloco": "Q5",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 757.12,
+   "dur": 3.02,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "ABOUT A WEEK",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O59.png",
+    "fundo": "papel",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "Q5-4",
+   "bloco": "Q5",
+   "item": 8,
+   "tipo": "StillParallax",
+   "ini": 760.14,
+   "dur": 2.26,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F27.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "Q6-1",
+   "bloco": "Q6",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 762.4,
+   "dur": 2.07,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_courthouse.mp4",
+    "legenda": null,
+    "cred": "Source: U.S. GSA (public domain)"
+   }
+  },
+  {
+   "id": "Q6-2",
+   "bloco": "Q6",
+   "item": 8,
+   "tipo": "Datilo",
+   "ini": 764.47,
+   "dur": 3.11,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "AUGUST 1956.",
+     "BAN UPHELD."
+    ],
+    "fundo": "S26.png"
+   }
+  },
+  {
+   "id": "Q6-3",
+   "bloco": "Q6",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 767.58,
+   "dur": 2.76,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "ORANGE SKINS ONLY",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S57.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Q6-4",
+   "bloco": "Q6",
+   "item": 8,
+   "tipo": "LinhaTempo",
+   "ini": 770.35,
+   "dur": 3.45,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "1956",
+      "UPHELD"
+     ],
+     [
+      "1959",
+      "GONE"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "Q7-1",
+   "bloco": "Q7",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 773.8,
+   "dur": 3.35,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "STILL ON YOUR ORANGE",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O61.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "Q7-2",
+   "bloco": "Q7",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 777.15,
+   "dur": 2.52,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_supermarket_b.mp4",
+    "legenda": null,
+    "cred": "Source: Vista Stock Shots, c. 1970s"
+   }
+  },
+  {
+   "id": "Q7-3",
+   "bloco": "Q7",
+   "item": 8,
+   "tipo": "Numero",
+   "ini": 779.67,
+   "dur": 2.89,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 196,
+    "rotulo": "PEOPLE",
+    "sub": "90 DAYS TOO LATE",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "Q7-4",
+   "bloco": "Q7",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 782.56,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S56.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "Q7-5",
+   "bloco": "Q7",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 783.86,
+   "dur": 2.94,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "TOO LATE",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O53.png",
+    "fundo": "carvao",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "P8-1",
+   "bloco": "P8",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 786.8,
+   "dur": 2.8,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O61.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P8-2",
+   "bloco": "P8",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 789.6,
+   "dur": 2.8,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S55.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "P8-3",
+   "bloco": "P8",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 792.4,
+   "dur": 2.8,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O54.png",
+    "palavra": "VANISHED.",
+    "fita": true
+   }
+  },
+  {
+   "id": "M1-1",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "CartaoItem",
+   "ini": 795.2,
+   "dur": 2.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "RED DYE No. 2",
+    "anos": "1907–1976",
+    "selo": "AMARANTH",
+    "fundo": "S58.png",
+    "img": "O54.png"
+   }
+  },
+  {
+   "id": "M1-2",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 798.08,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S58.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M1-3",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "DocGrifo",
+   "ini": 799.38,
+   "dur": 3.8,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fid76_1907.png",
+    "carimbo": "AMARANTH · 1907",
+    "grifo": null,
+    "cred": "Source: USDA Food Inspection Decisions, 1907 (public domain)",
+    "docs_pos": [
+     [
+      0.031,
+      0.1564,
+      0.5118,
+      0.844
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M1-4",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "TVRetro",
+   "ini": 803.18,
+   "dur": 2.28,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_mm_red.mp4",
+    "legenda": null,
+    "cred": "Source: Candyland, America (Beatrice Foods), c. 1970s"
+   }
+  },
+  {
+   "id": "M1-5",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "ObjetoAnimado",
+   "ini": 805.46,
+   "dur": 2.66,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "SOVIET STUDY",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O59.png",
+    "fundo": "papel",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "M1-6",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 808.12,
+   "dur": 2.28,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "BELIEVE IT?"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "M2-1",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 810.4,
+   "dur": 1.81,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "JANUARY 1976.",
+     "ALEXANDER SCHMIDT, FDA"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "M2-2",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 812.21,
+   "dur": 1.81,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "JANUARY 1976.",
+     "ALEXANDER SCHMIDT, FDA"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "M2-3",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "DocGrifo",
+   "ini": 814.01,
+   "dur": 3.39,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_1976_red2.png",
+    "carimbo": "RED No. 2 · FEB 1976",
+    "grifo": null,
+    "cred": "Source: Federal Register, 1976 (public domain)",
+    "docs_pos": [
+     [
+      0.0469,
+      0.4042,
+      0.6998,
+      0.5059
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M2-4",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 817.41,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S58.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M2-5",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "TVRetro",
+   "ini": 818.71,
+   "dur": 2.17,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_ratlab.mp4",
+    "legenda": null,
+    "cred": "Source: Yale University, 1948 (public domain)"
+   }
+  },
+  {
+   "id": "M2-6",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "ObjetoAnimado",
+   "ini": 820.87,
+   "dur": 2.53,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O54.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "M2b-1",
+   "bloco": "M2b",
+   "item": 9,
+   "tipo": "Numero",
+   "ini": 823.4,
+   "dur": 3.8,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 16,
+    "rotulo": "YEARS",
+    "sub": "TEMPORARY APPROVAL · 1960–1976",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "M2b-2",
+   "bloco": "M2b",
+   "item": 9,
+   "tipo": "Numero",
+   "ini": 827.2,
+   "dur": 3.8,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 15,
+    "rotulo": "RENEWALS",
+    "sub": "PER THE COURT",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "M2b-3",
+   "bloco": "M2b",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 831.0,
+   "dur": 3.04,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“WE CAN'T SAY IT IS.”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "M2b-4",
+   "bloco": "M2b",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 834.04,
+   "dur": 2.66,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S10.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M3-1",
+   "bloco": "M3",
+   "item": 9,
+   "tipo": "DocGrifo",
+   "ini": 836.7,
+   "dur": 3.6,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_1976_norecall.png",
+    "carimbo": "NO RECALL",
+    "grifo": null,
+    "cred": "Source: Federal Register, 1976 (public domain)",
+    "docs_pos": [
+     [
+      0.0479,
+      0.4029,
+      0.9524,
+      0.5041
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M3-2",
+   "bloco": "M3",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 840.3,
+   "dur": 1.91,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S58.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M3-3",
+   "bloco": "M3",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 842.21,
+   "dur": 3.39,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "STILL ON SHELVES",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S58.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M3b-1",
+   "bloco": "M3b",
+   "item": 9,
+   "tipo": "DocGrifo",
+   "ini": 845.6,
+   "dur": 3.6,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_1976_red2.png",
+    "carimbo": "41 FR 5823",
+    "grifo": null,
+    "cred": "Source: Federal Register, 1976 (public domain)",
+    "docs_pos": [
+     [
+      0.0469,
+      0.4042,
+      0.6998,
+      0.5059
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M3b-2",
+   "bloco": "M3b",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 849.2,
+   "dur": 1.69,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S58.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M3b-3",
+   "bloco": "M3b",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 850.89,
+   "dur": 2.2,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "DATA DO NOT PERMIT",
+     "A DETERMINATION OF SAFETY"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "M3b-4",
+   "bloco": "M3b",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 853.1,
+   "dur": 2.2,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "DATA DO NOT PERMIT",
+     "A DETERMINATION OF SAFETY"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "M4-1",
+   "bloco": "M4",
+   "item": 9,
+   "tipo": "TVRetro",
+   "ini": 855.3,
+   "dur": 1.81,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_typewriter.mp4",
+    "legenda": null,
+    "cred": "Source: Encyclopaedia Britannica Films, 1950 (public domain)"
+   }
+  },
+  {
+   "id": "M4-2",
+   "bloco": "M4",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 857.11,
+   "dur": 2.53,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "ANITA JOHNSON",
+     "PUBLIC CITIZEN"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "M4-3",
+   "bloco": "M4",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 859.64,
+   "dur": 3.26,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“IT IS A CHARADE.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "M5-1",
+   "bloco": "M5",
+   "item": 9,
+   "tipo": "TVRetro",
+   "ini": 862.9,
+   "dur": 1.57,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_mm_red.mp4",
+    "legenda": null,
+    "cred": "Source: Candyland, America (Beatrice Foods), c. 1970s"
+   }
+  },
+  {
+   "id": "M5-2",
+   "bloco": "M5",
+   "item": 9,
+   "tipo": "ObjetoAnimado",
+   "ini": 864.47,
+   "dur": 2.83,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NO RED",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O55.png",
+    "fundo": "papel",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "M5-3",
+   "bloco": "M5",
+   "item": 9,
+   "tipo": "StillParallax",
+   "ini": 867.3,
+   "dur": 2.51,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F28.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "M5-4",
+   "bloco": "M5",
+   "item": 9,
+   "tipo": "CheckX",
+   "ini": 869.81,
+   "dur": 2.51,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "RED No. 2 INSIDE",
+      false
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "M5-5",
+   "bloco": "M5",
+   "item": 9,
+   "tipo": "TVRetro",
+   "ini": 872.33,
+   "dur": 1.57,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_supermarket.mp4",
+    "legenda": null,
+    "cred": "Source: Vista Stock Shots, c. 1970s"
+   }
+  },
+  {
+   "id": "M6-1",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 873.9,
+   "dur": 3.19,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "PAUL HETHMON · 1982",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S59.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M6-2",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 877.09,
+   "dur": 3.19,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "SOCIETY FOR THE RESTORATION",
+     "OF RED"
+    ],
+    "fundo": "S59.png"
+   }
+  },
+  {
+   "id": "M6-3",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "LinhaTempo",
+   "ini": 880.28,
+   "dur": 3.54,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "1976",
+      "GONE"
+     ],
+     [
+      "1987",
+      "BACK"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "M6-4",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "ObjetoAnimado",
+   "ini": 883.82,
+   "dur": 2.48,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "BANNED BY NOBODY",
+     "x": 0.6,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O54.png",
+    "fundo": "memphis-magenta",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "P9-1",
+   "bloco": "P9",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 886.3,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O54.png",
+    "fundo": "memphis",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "P9-2",
+   "bloco": "P9",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 889.17,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "P9-3",
+   "bloco": "P9",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 892.03,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O56.png",
+    "palavra": "STILL IN.",
+    "fita": true
+   }
+  },
+  {
+   "id": "E1-1",
+   "bloco": "E1",
+   "item": 10,
+   "tipo": "CartaoItem",
+   "ini": 894.9,
+   "dur": 3.63,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "num": null,
+    "nome": "RED DYE No. 3",
+    "anos": "1907–2027",
+    "selo": "STILL HERE",
+    "fundo": "S60.png",
+    "img": "O56.png"
+   }
+  },
+  {
+   "id": "E1-2",
+   "bloco": "E1",
+   "item": 10,
+   "tipo": "TVRetro",
+   "ini": 898.53,
+   "dur": 1.65,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_candyfactory_c.mp4",
+    "legenda": null,
+    "cred": "Source: Candyland, America (Beatrice Foods), c. 1970s"
+   }
+  },
+  {
+   "id": "E1-3",
+   "bloco": "E1",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 900.18,
+   "dur": 3.3,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fid76_1907.png",
+    "carimbo": "ERYTHROSIN · 1907",
+    "grifo": null,
+    "cred": "Source: USDA Food Inspection Decisions, 1907 (public domain)",
+    "docs_pos": [
+     [
+      0.031,
+      0.1564,
+      0.5118,
+      0.844
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E1-4",
+   "bloco": "E1",
+   "item": 10,
+   "tipo": "StillParallax",
+   "ini": 903.48,
+   "dur": 2.31,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F29.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "E1-5",
+   "bloco": "E1",
+   "item": 10,
+   "tipo": "ObjetoAnimado",
+   "ini": 905.79,
+   "dur": 2.31,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CHERRY PINK",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O56.png",
+    "fundo": "papel",
+    "anim": "girar"
+   }
+  },
+  {
+   "id": "E2-1",
+   "bloco": "E2",
+   "item": 10,
+   "tipo": "CheckX",
+   "ini": 908.1,
+   "dur": 3.6,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "LIPSTICK",
+      false
+     ],
+     [
+      "CANDY",
+      true
+     ]
+    ],
+    "titulo": "RED No. 3 ALLOWED IN…"
+   }
+  },
+  {
+   "id": "E2-2",
+   "bloco": "E2",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 911.7,
+   "dur": 1.35,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E2-3",
+   "bloco": "E2",
+   "item": 10,
+   "tipo": "TVRetro",
+   "ini": 913.05,
+   "dur": 2.97,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_ratlab.mp4",
+    "legenda": null,
+    "cred": "Source: Yale University, 1948 (public domain)"
+   }
+  },
+  {
+   "id": "E2-4",
+   "bloco": "E2",
+   "item": 10,
+   "tipo": "ObjetoAnimado",
+   "ini": 916.03,
+   "dur": 2.97,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O56.png",
+    "fundo": "memphis",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "E2b-1",
+   "bloco": "E2b",
+   "item": 10,
+   "tipo": "TVRetro",
+   "ini": 919.0,
+   "dur": 1.8,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_capitol.mp4",
+    "legenda": null,
+    "cred": "Source: Architect of the Capitol, 2013 (public domain)"
+   }
+  },
+  {
+   "id": "E2b-2",
+   "bloco": "E2b",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 920.8,
+   "dur": 2.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "1990s: “WE'LL BAN IT”",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S61.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E2b-3",
+   "bloco": "E2b",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 923.68,
+   "dur": 2.52,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "NEVER",
+     "FOLLOWED THROUGH."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "E2c-1",
+   "bloco": "E2c",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 926.2,
+   "dur": 3.48,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CONSUMER PETITION",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S10.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E2c-2",
+   "bloco": "E2c",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 929.68,
+   "dur": 1.96,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "CENTER FOR SCIENCE",
+     "IN THE PUBLIC INTEREST"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "E2c-3",
+   "bloco": "E2c",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 931.64,
+   "dur": 1.96,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "CENTER FOR SCIENCE",
+     "IN THE PUBLIC INTEREST"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "E2c-4",
+   "bloco": "E2c",
+   "item": 10,
+   "tipo": "CheckX",
+   "ini": 933.6,
+   "dur": 3.48,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "DELANEY CLAUSE",
+      true
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "E2c-5",
+   "bloco": "E2c",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 937.09,
+   "dur": 2.61,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S61.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E3-1",
+   "bloco": "E3",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 939.7,
+   "dur": 3.22,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_2025_red3.png",
+    "carimbo": "REVOKED · JAN 15, 2025",
+    "grifo": null,
+    "cred": "Source: Federal Register, 2025 (public domain)",
+    "docs_pos": [
+     [
+      0.0778,
+      0.5712,
+      0.617,
+      0.7763
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E3-2",
+   "bloco": "E3",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 942.92,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E3-3",
+   "bloco": "E3",
+   "item": 10,
+   "tipo": "LinhaTempo",
+   "ini": 944.22,
+   "dur": 3.48,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "2025",
+      "REVOKED"
+     ],
+     [
+      "2027",
+      "DEADLINE"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "E3b-1",
+   "bloco": "E3b",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 947.7,
+   "dur": 3.5,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fda_red3_list.png",
+    "carimbo": "FDA · JAN 2025",
+    "grifo": null,
+    "cred": "Source: U.S. FDA, 2025 (public domain; text reset)",
+    "docs_pos": [
+     [
+      0.067,
+      0.4579,
+      0.8299,
+      0.5873
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E3b-2",
+   "bloco": "E3b",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 951.2,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E3b-3",
+   "bloco": "E3b",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 952.5,
+   "dur": 3.2,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CHECK THE LABEL",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E3b-4",
+   "bloco": "E3b",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 955.7,
+   "dur": 3.2,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "RED 3 = ERYTHROSINE"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "E4-1",
+   "bloco": "E4",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 958.9,
+   "dur": 2.23,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "FDA: MALE RATS ONLY.",
+     "NOT HUMANS."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "E4-2",
+   "bloco": "E4",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 961.13,
+   "dur": 2.23,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "FDA: MALE RATS ONLY.",
+     "NOT HUMANS."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "E4-3",
+   "bloco": "E4",
+   "item": 10,
+   "tipo": "CheckX",
+   "ini": 963.36,
+   "dur": 3.16,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "CANCER IN RATS",
+      true
+     ],
+     [
+      "LAW: ZERO TOLERANCE",
+      true
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "E4-4",
+   "bloco": "E4",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 966.52,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E4-5",
+   "bloco": "E4",
+   "item": 10,
+   "tipo": "ObjetoAnimado",
+   "ini": 967.82,
+   "dur": 2.68,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O59.png",
+    "fundo": "papel",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "E5-1",
+   "bloco": "E5",
+   "item": 10,
+   "tipo": "LinhaTempo",
+   "ini": 970.5,
+   "dur": 3.6,
+   "fonte": "Remotion",
+   "rotulos": [
+    {
+     "txt": "120 YEARS",
+     "x": 0.68,
+     "y": 0.22,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "marcos": [
+     [
+      "1907",
+      "IN"
+     ],
+     [
+      "2027",
+      "OUT"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "E5-2",
+   "bloco": "E5",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 974.1,
+   "dur": 1.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E5-3",
+   "bloco": "E5",
+   "item": 10,
+   "tipo": "ObjetoAnimado",
+   "ini": 975.75,
+   "dur": 3.15,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "FINALLY.",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "verde",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O56.png",
+    "fundo": "memphis-magenta",
+    "anim": "balancar"
+   }
+  },
+  {
+   "id": "F1-1",
+   "bloco": "F1",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 978.9,
+   "dur": 3.38,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "10 CANDIES · 10 FIXES",
+     "x": 0.6,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "S63.png",
+    "de": [
+     0.5,
+     0.5,
+     1.05
+    ],
+    "para": [
+     0.55,
+     0.48,
+     1.18
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "F1-2",
+   "bloco": "F1",
+   "item": null,
+   "tipo": "LinhaTempo",
+   "ini": 982.27,
+   "dur": 2.83,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "1906",
+      "LEAD"
+     ],
+     [
+      "1934",
+      "GAMBLE"
+     ],
+     [
+      "1955",
+      "DYES"
+     ],
+     [
+      "1966",
+      "TOYS"
+     ],
+     [
+      "2027",
+      "RED 3"
+     ]
+    ],
+    "titulo": null
+   }
+  },
+  {
+   "id": "F1-3",
+   "bloco": "F1",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 985.1,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S40.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "F2-1",
+   "bloco": "F2",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 986.4,
+   "dur": 2.29,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O40.png",
+    "fundo": "memphis",
+    "anim": "pulsar"
+   }
+  },
+  {
+   "id": "F2-2",
+   "bloco": "F2",
+   "item": null,
+   "tipo": "CartaoVideo",
+   "ini": 988.69,
+   "dur": 3.6,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "titulo": "THE MOST DANGEROUS 80s TOYS EVER SOLD",
+    "img": "../001-80s-toys/thumbs/thumb-A.jpg",
+    "texto": "WATCH NEXT",
+    "fita": true
+   }
+  },
+  {
+   "id": "F2-3",
+   "bloco": "F2",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 992.29,
+   "dur": 1.86,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S40.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "F2-4",
+   "bloco": "F2",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 994.14,
+   "dur": 1.86,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S40.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  }
+ ]
+}

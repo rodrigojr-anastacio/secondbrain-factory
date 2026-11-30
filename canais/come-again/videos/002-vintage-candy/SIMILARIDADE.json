@@ -1,0 +1,255 @@
+{
+ "pasta": "../canais/come-again/videos/002-vintage-candy",
+ "roteiro": "../canais/come-again/videos/002-vintage-candy/blocos.json",
+ "idioma": "en",
+ "blocos": 92,
+ "nota": 1.4,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [],
+ "referencias": [
+  {
+   "cobertura": 0.021739130434782608,
+   "ordem": 0.0,
+   "ngramas": 0.0021849963583394027,
+   "sim_media": 0.1426544508336077,
+   "gemeos": 2,
+   "blocos": 92,
+   "posicoes": [
+    [
+     47,
+     7
+    ],
+    [
+     80,
+     36
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 47,
+     "cos": 0.37,
+     "nosso": "Candy cigarettes. A white sugar stick with a red tip, in a box that looked an awful lot like the real pack. Totally harmless, right? One state looked at it and saw a training kit.",
+     "ref": "brand designs that looked deliberately close to real cigarette packs. White sugar sticks with a red painted tip, packed in boxes styled"
+    },
+    {
+     "bloco": 80,
+     "cos": 0.37,
+     "nosso": "And the most famous casualty didn't even contain the dye. Red M&M's had never used Red Two. Mars dropped the color anyway, so no one would have to ask.",
+     "ref": "because of a dye panic even though it never contained the dye at all. When the FDA banned red dye number two in 1976 over health concerns,"
+    }
+   ],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-STlfs00FkxQ.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3775,
+   "nota": 1.4,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.010869565217391304,
+   "ordem": 0.0,
+   "ngramas": 0.0029133284777858705,
+   "sim_media": 0.1357279248244887,
+   "gemeos": 1,
+   "blocos": 92,
+   "posicoes": [
+    [
+     36,
+     91
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 36,
+     "cos": 0.37,
+     "nosso": "The fix came in June 1966. Congress wrote it into food law: no object embedded in candy, unless it actually does a job, like the stick in a lollipop.",
+     "ref": "except the United States. Because in 1938, Congress passed a law that bans any candy with a non-food object embedded inside it. And that law came"
+    }
+   ],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-30jxZ2CMUHc.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3235,
+   "nota": 0.8,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.010869565217391304,
+   "ordem": 0.0,
+   "ngramas": 0.0029133284777858705,
+   "sim_media": 0.12760741606449003,
+   "gemeos": 1,
+   "blocos": 92,
+   "posicoes": [
+    [
+     21,
+     186
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 21,
+     "cos": 0.38,
+     "nosso": "One autumn, in 1950, kids started getting sick after eating an orange Halloween candy. The trouble was the color itself, used so heavily that the dye made up as much as two percent of the candy.",
+     "ref": "candy that no one had tampered with. It was made with a food dye the federal government had approved. In the fall of 1950, many children became sick after eating orange Halloween"
+    }
+   ],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-3y3u3aIWy_4.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3224,
+   "nota": 0.8,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0021849963583394027,
+   "sim_media": 0.12023337898758961,
+   "gemeos": 0,
+   "blocos": 92,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-S2iWgkDI_gM.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 2959,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0014566642388929353,
+   "sim_media": 0.1145254685929355,
+   "gemeos": 0,
+   "blocos": 92,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-3Ika6QR1TPE.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 2539,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0014566642388929353,
+   "sim_media": 0.11847265956281372,
+   "gemeos": 0,
+   "blocos": 92,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-RoGHkzmOcF0.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3078,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.10891620959249178,
+   "gemeos": 0,
+   "blocos": 92,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-7PvRMnvc8uU.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 2178,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.10907171944473602,
+   "gemeos": 0,
+   "blocos": 92,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-9nDSmqqkq8E.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 4800,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.1283192986797653,
+   "gemeos": 0,
+   "blocos": 92,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-Q5lp2HzPb0s.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3393,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.09623599239495419,
+   "gemeos": 0,
+   "blocos": 92,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-a_ck6y42X-I.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 2352,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12179220274826537,
+   "gemeos": 0,
+   "blocos": 92,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-lGw8Hg0z8s0.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 6535,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.11496532181601739,
+   "gemeos": 0,
+   "blocos": 92,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/come-again/videos/002-vintage-candy/ref/manada-vToFAj7hErM.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 2094,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}

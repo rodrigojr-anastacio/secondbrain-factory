@@ -1,0 +1,5 @@
+[
+ {"id": "TA", "padrao": "still-life-palavra", "prompt": "an old glass candy-store jar with a metal lid full of bright chrome-yellow round hard candies glowing from inside, a few loose candies in front, one broken showing the opaque yellow inside, dark charcoal background, no labels, no lettering, no logos", "texto": "lead.", "etiqueta": "1906"},
+ {"id": "TB", "padrao": "grade-produtos", "objetos": ["O40", "O43", "O46", "O47", "O49", "O53"], "legendas": ["LEAD", "COIN", "DYE", "TRINKETS", "WHISKEY", "SICK"], "circulado": "O40", "fundo": "papel #F4EBDD"},
+ {"id": "TC", "padrao": "cena-acao", "base": "F21", "visual": "canais/come-again/biblia/visual-foto.yaml", "texto": "1¢", "obs": "moeda com brilho e contraste (ou círculo vermelho sem texto); nenhuma fenda de cofrinho no porquinho (condição do crivo r3)"}
+]
