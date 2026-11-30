@@ -56,3 +56,14 @@
 - Vídeos de games (GTA) de 26 a 40 min: 1 canal, 3 vídeos, 296 mil a 503 mil views
 - Thumb sem rosto/selo e tema escatológico (Gog & Magog): 2.690 views, pior da StickBait
 - Fonte: `pesquisa/tendencias/2026-11-26-batch.md`.
+
+## 2026-11-30 — 50 vídeos
+- Drama animal "mãe/filhote + predador + …But/Then" — AWA, 1 canal, 19 vídeos, mediana 235 mil, máx. 1,62M
+- Superlativo sombrio ("Deadliest/Cruelest/Weirdest/Strangest") — 2 canais, 10 vídeos, mediana 248,9 mil
+- "What If … for [N] Years?" — YOL, 4 vídeos, mediana 406 mil, máx. 1,43M
+- Reticências + virada no título — pelo menos 4 canais, 1,77M e 1,62M nos dois maiores
+- Thumb sem texto e com letterbox preto — AWA, The Merciless e IAmBeanz, 3 canais, 3 dos 5 vídeos acima de 1M
+- Thumb antes/depois "DAY 1 / 10 YEARS LATER" — YOL, 2 vídeos (964 mil e 96 mil)
+- Vídeos de sobrevivência "30 Days…" com menos de 18 min — YOL, 2 vídeos, 33 mil e 11 mil
+- Thumb com muitos selos, setas e círculos — Hadalogy e StickBait, 7 vídeos, todos abaixo de 60 mil (canais de 8 a 14 dias)
+- Fonte: `pesquisa/tendencias/2026-11-30-batch.md`.
