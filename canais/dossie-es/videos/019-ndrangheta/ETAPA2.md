@@ -1,0 +1,10 @@
+# ETAPA 2 · dossie-es 019 'Ndrangheta (id 69) · 29/11/2026
+Voz Fish (66 blocos, US$ 0,17; glossário de pronúncia em `tools/gera_blocos_voz.py` → `blocos-voz.json`), 193 imagens (190 cenas + 3 bases de thumb) **100% Codex (US$ 0, 0 fallback)**, 0 suspeitas no `checa_imagens.py`, build 13:23 (255 planos, 14 cartões, 28 rótulos, CTA HQ 4:24–4:40 a 32,9%), pré-QA (107 stills, bloqueante 0, US$ 0,26), render Runpod RTX 3090 Secure (US$ 0,16; 14 blocos, 0 refeitos, SSIM 480p mín. 0,994), QA, 3 thumbs, pacote e `entrega/` (sem Drive).
+- **Promessa paga:** a fuga e "Francisco Capeletto" em 0:00–0:20 (legendas.srt 0:15); frase-âncora "Esta es TODA la historia de la 'Ndrangheta, la mafia italiana que superó a la Cosa Nostra…" em **0:24,1–0:29,5** (conferido na `legendas.srt`).
+- **Mapas** (`src/labels.jsx`, pinos medidos nos stills): Itália (Calabria/Sicilia), América do Sul (Bogotá/São Paulo/Montevideo), Calábria (5 pontos), Atlântico, mundo; 2 rodadas de correção após a grade do pré-QA.
+- **Thumbs** (`src/Thumbnail.jsx`, 3 conceitos): A mapa da Itália com Calábria vermelha + "MAFIA ITALIANA" + rótulo 'NDRANGHETA; B bloco de mármore com carimbo vermelho; C muro arrombado com texto preto no céu (clareado no código, a lua some) + bandeirinha. A/B/C = T1/T2/T3; registradas em `youtube.embalagem_variantes`.
+- **QA voz:** média 96,2%; 12 blocos < 93% só por nomes próprios (Ndrangheta, Reggio, Decollo, Trimboli, Scipione, Capeletto, Assisi, Di Bella, Palermo, João Pessoa) e "621" (número); sem tag falada; não regerados (bíblia).
+- **QA render:** 1080p30 H.264+AAC, -15,2 LUFS, pico -4,2 dBFS, 0 telas pretas, 0 silêncios > 1,5 s; **cortes no 1º minuto por detector de cena: 11** (storyboard tem 23 planos; panos sobre imagens de paleta parecida, como no 018).
+- Pré-QA do mp4 (80 quadros, bloqueante 0, US$ 0,27): os 6 "alto" são animação de rótulo digitando/vazio no instante do quadro e anacronismo de estilo (picapes, bandeira) sem impacto; sem ação.
+- Capítulos do `youtube.txt` conferidos na `legendas.srt` (±1 s).
+- Pendências: o Rodrigo ouvir os nomes próprios; confirmar a ordem 251/243 no PDF da Comissão (herdada).

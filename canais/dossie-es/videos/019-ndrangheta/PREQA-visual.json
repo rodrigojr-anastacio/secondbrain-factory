@@ -1,0 +1,1204 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/dossie-es/videos/019-ndrangheta/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.2594,
+ "contagem": {
+  "bloqueante": 0,
+  "alto": 5,
+  "medio": 30,
+  "baixo": 28
+ },
+ "bloqueante": false,
+ "problemas": [
+  {
+   "quadro": "Q02",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Q02 é idêntico a Q01 (mesmo t=0:02). Possível quadro duplicado na grade; sem defeito visual.",
+   "t": 2.2666666666666666,
+   "arquivo": "68.png"
+  },
+  {
+   "quadro": "Q04",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A bandeira verde, branca e vermelha da Itália aparece atrás dos personagens. Pode ser intencional por ser dossiê da máfia italiana, mas a bandeira é um item sensível do checklist. Os uniformes escuros com insígnias vermelhas nos ombros e na gola também merecem conferência (Carabinieri?).",
+   "t": 22.0,
+   "arquivo": "660.png"
+  },
+  {
+   "quadro": "Q06",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Os sinais automáticos acusam faixas uniformes nas bordas esquerda (11%) e direita (25%), RGB(47,65,78). Visualmente é o mar liso em degradê atrás do mapa e parece fazer parte da cena. Conferir se não é faixa chapada de fundo ou emenda do mapa 3D; o lado direito tem 25% de área plana, o que é muito.",
+   "t": 29.2,
+   "arquivo": "876.png"
+  },
+  {
+   "quadro": "Q06",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Os rótulos estão posicionados de forma imprecisa. O ponto de Bogotá fica na borda da costa do Pacífico/Colômbia, mais a oeste do que deveria. O ponto de Montevidéu está dentro do mar, na foz do Rio da Prata. Conferir as coordenadas.",
+   "t": 29.2,
+   "arquivo": "876.png"
+  },
+  {
+   "quadro": "Q08",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'EXPEDIENTE 1 / LA CUENTA' cobre o centro da cena, e o carimbo 'CLASIFICADO' encosta no canto superior direito da placa. A leitura está ok, mas o carimbo ultrapassa a borda da placa e a sobreposição é apertada. Provavelmente intencional.",
+   "t": 35.766666666666666,
+   "arquivo": "1073.png"
+  },
+  {
+   "quadro": "Q08",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A placa pendurada na fachada à direita (letreiro de ferro) está em branco, sem letras inventadas. Só confirmar que o rótulo de código não vai colidir com ela.",
+   "t": 35.766666666666666,
+   "arquivo": "1073.png"
+  },
+  {
+   "quadro": "Q09",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Os dois quadros/placas na parede estão vazios, sem texto. Sem defeito de texto inventado, apenas superfícies em branco bem visíveis.",
+   "t": 42.0,
+   "arquivo": "1260.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Sinal automático de faixa uniforme na borda direita (~10%, RGB 46,65,80): é só o mar liso do mapa, sem listra nem emenda visível. Não parece defeito, mas vale conferir se o mapa não foi cortado à direita (a costa da Calábria termina bem antes da borda).",
+   "t": 58.63333333333333,
+   "arquivo": "1759.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Mapa com pontos mal posicionados: Nicotera, Gioia Tauro e Aspromonte ficam sobre ou muito perto da costa, e Nicotera/Gioia Tauro aparecem na água. Os rótulos ficam amontoados e quase se tocam. A posição exata pode ser aproximada, mas confira.",
+   "t": 58.63333333333333,
+   "arquivo": "1759.png"
+  },
+  {
+   "quadro": "Q16",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "A placa de título 'LAS CADENAS' cobre boa parte da cena de fundo, inclusive as pessoas sentadas no café, e o carimbo 'CLASIFICADO' invade o canto da placa. É estilo de placa de capítulo e legível, mas o carimbo encosta na borda da placa.",
+   "t": 99.9,
+   "arquivo": "2997.png"
+  },
+  {
+   "quadro": "Q18",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A ponte coberta ao fundo lembra a Ponte Coperta de Pavia, mas o contexto é Locri, na Calábria. Pode ser lugar real diferente do narrado; vale conferir com o roteiro.",
+   "t": 112.0,
+   "arquivo": "3360.png"
+  },
+  {
+   "quadro": "Q22",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "Duas placas em branco no canto superior direito (acima do prédio de tijolos) e uma placa vazia na fachada. Estão sem texto, mas parecem placeholders; confirmar se é intencional ou se um rótulo do código deveria ir por cima.",
+   "t": 152.0,
+   "arquivo": "4560.png"
+  },
+  {
+   "quadro": "Q24",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático indica faixa uniforme de 4% no topo, RGB(30,36,38). No quadro, é só céu escuro e fumaça, provavelmente parte da cena e do fundo do Q23. Na dúvida entre vinheta e faixa, vale conferir a borda superior no render.",
+   "t": 163.83333333333334,
+   "arquivo": "4915.png"
+  },
+  {
+   "quadro": "Q25",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa uniforme no topo (19%, RGB 66,84,94), mas é só o céu liso e escuro da cena, com o horizonte e as montanhas logo abaixo. Provável falso positivo. Registro por cautela.",
+   "t": 172.0,
+   "arquivo": "5160.png"
+  },
+  {
+   "quadro": "Q27",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Faixa uniforme no topo (7%) detectada, mas corresponde ao céu liso da cena. Provável falso positivo.",
+   "t": 192.0,
+   "arquivo": "5760.png"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Um Fiat 500 aparece à direita, modelo de 1957 a 1975. Pode ser anacronismo se a cena for anterior a 1957. Dúvida de época.",
+   "t": 212.0,
+   "arquivo": "6360.png"
+  },
+  {
+   "quadro": "Q30",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Um carro de estilo anos 80 aparece no canto inferior esquerdo, ao lado da palmeira. Pode destoar da época da narrativa. Dúvida.",
+   "t": 216.5,
+   "arquivo": "6495.png"
+  },
+  {
+   "quadro": "Q32",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Pessoas cortadas nas bordas esquerda e direita, o que é enquadramento normal. Os rostos do fundo estão um pouco repetitivos e a cena é muito escura, mas sem defeito bloqueante.",
+   "t": 232.0,
+   "arquivo": "6960.png"
+  },
+  {
+   "quadro": "Q37",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Fundo quase preto com as três capas de 'Expedientes Secretos' no centro. Os sinais automáticos de faixa escura nas bordas vêm da vinheta escura intencional, então não há faixa bloqueante. Em dúvida entre estilo e defeito: as margens escuras ocupam bastante área do quadro.",
+   "t": 267.3,
+   "arquivo": "8019.png"
+  },
+  {
+   "quadro": "Q37",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O texto miúdo nas capas (subtítulos, 'Operación Gambo', 'La Cosa', 'Hechos reales') é minúsculo e ilegível. Parece ser arte do próprio produto e não texto de tela, então só registro a baixa legibilidade.",
+   "t": 267.3,
+   "arquivo": "8019.png"
+  },
+  {
+   "quadro": "Q38",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "O pôster fica pequeno no canto superior esquerdo e deixa cerca de dois terços do quadro vazios, com fundo azul-escuro liso à direita e rodapé marrom chapado embaixo. Pode ser uma composição de espaço reservado para texto ou animação, mas, como está, o quadro parece desequilibrado ou incompleto.",
+   "t": 272.0,
+   "arquivo": "8160.png"
+  },
+  {
+   "quadro": "Q38",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O rótulo 'PÓSTER' fica pequeno e com pouco contraste sob o pôster. Além disso, a capa mostra Kremlin e Big Ben, o que sugere um tema de espionagem diferente do vídeo da máfia, mas isso é só peça de marca.",
+   "t": 272.0,
+   "arquivo": "8160.png"
+  },
+  {
+   "quadro": "Q41",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Cena de Calabria com carros pretos de formato sedan antigo e luzes azuis de polícia modernas; mistura de épocas duvidosa, pode ser estilo. Texto 'CALABRIA,' termina em vírgula (provável animação de digitação, não é defeito).",
+   "t": 283.8666666666667,
+   "arquivo": "8516.png"
+  },
+  {
+   "quadro": "Q44",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Notas de 100 dólares com retrato e números '100' legíveis, pequenos detalhes de texto/valor inventado pela IA; no contexto de dinheiro em armazém é aceitável mas vale conferir. Balança com visor vazio.",
+   "t": 312.0,
+   "arquivo": "9360.png"
+  },
+  {
+   "quadro": "Q45",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Avião a jato moderno estilo 737 com caminhão e jipe militares; época pode não bater com o contexto da máfia dos anos 80/90. Sem marcações ou bandeiras visíveis. Sinais automáticos de faixa na borda topo/base (12%) são só céu e asfalto lisos, parte da cena, não faixa de moldura.",
+   "t": 322.0,
+   "arquivo": "9660.png"
+  },
+  {
+   "quadro": "Q46",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Retrato de homem com bigode e braços cruzados na selva, claramente baseado em pessoa real (semelhança a figura pública); verificar se é intencional.",
+   "t": 332.0,
+   "arquivo": "9960.png"
+  },
+  {
+   "quadro": "Q48",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "Cena de banquete com guirlandas de papel picado (estilo mexicano) em um salão italiano, elemento cultural deslocado; placa de capítulo sobreposta cobre o centro da imagem, o que é intencional.",
+   "t": 346.06666666666666,
+   "arquivo": "10382.png"
+  },
+  {
+   "quadro": "Q53",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Imagem com dupla exposição: fachada de tribunal sobreposta a uma encosta com plantação e montanha, com aspecto de crossfade. Se for transição entre cenas, não é defeito. Se estiver parada, vira mistura confusa. Por isso registro como dúvida.",
+   "t": 392.0,
+   "arquivo": "11760.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "O fundo é uma cena urbana contemporânea (pessoas com celular e mochila, ônibus articulado, prédios modernos, montanhas), em estilo mais realista e colorido que o graphic novel do canal. Pode ser intencional, como abertura em tempo presente, mas há dúvida de coerência de estilo.",
+   "t": 402.0,
+   "arquivo": "12060.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Placa 'EXPEDIENTE 7 / CLASIFICADO / DOSSIER · MAFIA ITALIANA · Nº 019' em espanhol, enquanto o roteiro está em português. É texto do código e provavelmente intencional, mas convém conferir o número 019 e o idioma.",
+   "t": 402.0,
+   "arquivo": "12060.png"
+  },
+  {
+   "quadro": "Q55",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Mesmo fundo urbano contemporâneo do Q54, em estilo diferente do canal (celular, mochila, ônibus moderno). Pode ser um zoom lento, sem problema. A dúvida é só de estilo.",
+   "t": 403.3666666666667,
+   "arquivo": "12101.png"
+  },
+  {
+   "quadro": "Q56",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Os homens caminham com poses e espaçamento muito uniformes, quase repetidos (três de casaco claro iguais), com aspecto de clones. Detalhe pequeno de estética.",
+   "t": 412.0,
+   "arquivo": "12360.png"
+  },
+  {
+   "quadro": "Q57",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Caixa de legenda/placa bege vazia no canto inferior esquerdo (com filete vermelho à esquerda), sem texto. Pode ser placa de nome no início da animação de entrada, mas se ficar assim no render é uma placa chapada sem conteúdo sobre a imagem.",
+   "t": 422.0,
+   "arquivo": "12660.png"
+  },
+  {
+   "quadro": "Q59",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Letreiro grande em branco sobre a entrada do prédio e banner em branco no poste: sem texto inventado, mas painéis vazios que parecem placeholder. Detalhe discreto.",
+   "t": 442.0,
+   "arquivo": "13260.png"
+  },
+  {
+   "quadro": "Q60",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'LAS MESAS / Expediente 8' cobre o rosto e o tronco do policial no centro e fica por cima da van. Pode ser composição intencional, mas encobre o personagem. Também há inconsistência de idioma: 'Mafia Italiana' e 'Nº 019' em placa em espanhol, o que é aceitável no estilo es.",
+   "t": 452.0,
+   "arquivo": "13560.png"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A mesma placa de capítulo cobre a cabeça do policial central e boa parte da van. O quadro está na sequência imediata de Q60 (1 s depois), então a placa permanece estática. Dúvida entre enquadramento intencional e sobreposição.",
+   "t": 453.3333333333333,
+   "arquivo": "13600.png"
+  },
+  {
+   "quadro": "Q62",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Documento em sobreposição com linhas borradas simulando texto e emblema/selo com coroa de louros, sem letras legíveis. Provavelmente crossfade intencional, mas o selo e o brasão são genéricos e podem passar por símbolo oficial real.",
+   "t": 462.0,
+   "arquivo": "13860.png"
+  },
+  {
+   "quadro": "Q67",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Caminhões de carroceria de madeira, de estilo anos 1940-50, em frente a um galpão moderno. Pode não combinar com a época da cena, dependendo da narração.",
+   "t": 512.0,
+   "arquivo": "15360.png"
+  },
+  {
+   "quadro": "Q68",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Placa de capítulo 'EL HOTEL' com selo 'CLASIFICADO' e cabeçalho 'EXPEDIENTE 9'. O selo vermelho invade a borda superior da placa e o 'EXPEDIENTE 9' fica encostado nela. Provavelmente é o estilo intencional do canal, mas vale conferir se a sobreposição foi planejada e se o texto no fundo não atrapalha.",
+   "t": 520.6666666666666,
+   "arquivo": "15620.png"
+  },
+  {
+   "quadro": "Q69",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A legenda de lugar e data diz 'MONTEVIDEO, 2017', mas a cena mostra um homem de trench coat com maleta de couro e uma recepção de hotel com estética dos anos 1940-50. Pode ser estilo intencional, mas há dúvida sobre a época (2017 contra visual retrô).",
+   "t": 522.0,
+   "arquivo": "15660.png"
+  },
+  {
+   "quadro": "Q70",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "A colheitadeira vermelha ao fundo à direita parece moderna. Confira se combina com a época da cena.",
+   "t": 532.0,
+   "arquivo": "15960.png"
+  },
+  {
+   "quadro": "Q74",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "As notas de 100 dólares trazem texto/numeração inventados pela IA nos cantos (\"100\", rabiscos ilegíveis perto de \"50\"/\"$0\" no topo). O display da balança está vazio. Os maços são pequenos e discretos, então o risco é baixo, mas vale conferir.",
+   "t": 572.0,
+   "arquivo": "17160.png"
+  },
+  {
+   "quadro": "Q78",
+   "categoria": "outro",
+   "severidade": "alto",
+   "descricao": "Dupla exposição/overlay semitransparente de uma cena de rua com prédios e carro sobre o retrato do homem (camisa, braço e fundo). Parece um crossfade preso ou camada sobreposta por engano. A barra branca com faixa vermelha no canto inferior esquerdo está vazia, sem texto (placa/lower third sem conteúdo).",
+   "t": 602.0,
+   "arquivo": "18060.png"
+  },
+  {
+   "quadro": "Q80",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O rótulo \"MONTEVIDEO\" está translúcido/apagado, com contraste fraco, e o ponto vermelho está minúsculo e deslocado do rótulo. Pode ser animação de entrada em andamento; se não for, falta legibilidade. A posição do ponto também parece errada (rótulo no interior do continente, sobre a Argentina/Uruguai).",
+   "t": 622.0,
+   "arquivo": "18660.png"
+  },
+  {
+   "quadro": "Q80",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos acusaram faixa uniforme nas bordas esquerda e direita. Visualmente é o oceano liso do mapa 2D (fundo azul-ardósia com vinheta), que parece parte da cena. Sem defeito visível, só registro por precaução.",
+   "t": 622.0,
+   "arquivo": "18660.png"
+  },
+  {
+   "quadro": "Q81",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Mapa da América do Sul com localização duvidosa dos pontos: São Paulo está no interior, longe da costa, Montevidéu está colocado no litoral mas muito ao sul do mapa, e Bogotá está um pouco deslocada. Conferir o posicionamento dos marcadores.",
+   "t": 622.1333333333333,
+   "arquivo": "18664.png"
+  },
+  {
+   "quadro": "Q81",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos apontam faixas uniformes nas bordas esquerda e direita, mas é o mar liso azul-ardósia do mapa, com vinheta suave. Parece fundo intencional, sem faixa chapada de outra cor. Registrado só por precaução.",
+   "t": 622.1333333333333,
+   "arquivo": "18664.png"
+  },
+  {
+   "quadro": "Q84",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A bandeira à esquerda parece a italiana, o que é coerente com o tema da máfia italiana. Mas ela está parcialmente cortada pela borda e o desenho é ambíguo. Conferir se a bandeira foi pedida e se está correta.",
+   "t": 642.0,
+   "arquivo": "19260.png"
+  },
+  {
+   "quadro": "Q85",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A placa de capítulo 'LOS HIJOS' cobre grande parte do tronco do personagem. Há também uma bandeira italiana ao fundo, mas o enquadramento difere de Q84. Parece só uma variação de movimento de câmera.",
+   "t": 643.6,
+   "arquivo": "19308.png"
+  },
+  {
+   "quadro": "Q87",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Há um quadro/placa cinza em branco na parede da cozinha, sem texto. Não é defeito, só um elemento vazio. Registrado por precaução.",
+   "t": 662.0,
+   "arquivo": "19860.png"
+  },
+  {
+   "quadro": "Q91",
+   "categoria": "glifo",
+   "severidade": "baixo",
+   "descricao": "Lista com texto borrado intencionalmente (sem texto legível inventado) e um carimbo com check vermelho; o check é desenhado e não glifo de fonte, sem tofu. Apenas legibilidade fraca por estilo.",
+   "t": 702.0,
+   "arquivo": "21060.png"
+  },
+  {
+   "quadro": "Q92",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "Mapa da América do Sul com rótulos em lugares errados: o ponto de MONTEVIDEO está na costa do sul do Brasil/Uruguai mas muito deslocado, e o rótulo fica sobre o território da Argentina/Chile; BOGOTÁ está no litoral noroeste e fora do interior colombiano; SÃO PAULO está dentro da costa leste, mas o ponto aparece deslocado para o interior. Posições imprecisas de cidades.",
+   "t": 703.5,
+   "arquivo": "21105.png"
+  },
+  {
+   "quadro": "Q92",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos acusam faixas uniformes nas bordas esquerda e direita, mas visualmente é o fundo azul-ardósia do mar com vinheta suave, parte da cena; sem emenda visível. Só registro por precaução.",
+   "t": 703.5,
+   "arquivo": "21105.png"
+  },
+  {
+   "quadro": "Q95",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "A placa grande em branco pendurada sobre a porta do restaurante está vazia, sem texto. Pode ser intencional (o rótulo vai pelo código), mas se nada for sobreposto fica uma placa vazia estranha.",
+   "t": 722.0,
+   "arquivo": "21660.png"
+  },
+  {
+   "quadro": "Q96",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "Mapa-múndi: o ponto de MÉXICO está sobre o Golfo do México/costa leste, e o ponto de COLOMBIA fica no Pacífico, fora do território colombiano (no mar, a oeste do Panamá/Equador). ITALIA está sobre o Mediterrâneo, ao sul da Itália, não no território. Marcadores fora dos países.",
+   "t": 731.2,
+   "arquivo": "21936.png"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "Marcadores do mapa mal posicionados: o ponto ITALIA fica no Mediterrâneo, ao sul da Itália, e não sobre o território. O ponto COLOMBIA fica no litoral do Pacífico, na borda noroeste do continente. Há ainda três pontos vermelhos pequenos sem rótulo (Canadá/EUA e Atlântico), que parecem sobra.",
+   "t": 732.0,
+   "arquivo": "21960.png"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Os rótulos ITALIA e COLOMBIA aparecem sem acento ou com grafia espanhola em vídeo em português. 'MÉXICO' está acentuado e 'ITALIA' não ('ITÁLIA'). Há inconsistência de acentuação entre os rótulos.",
+   "t": 732.0,
+   "arquivo": "21960.png"
+  },
+  {
+   "quadro": "Q98",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A lista no documento é um borrão ilegível, sem letras reais. Parece intencional (texto desfocado), mas o carimbo com ✓ vermelho em círculo pode ser lido como placeholder. Registrado por dúvida de estilo.",
+   "t": 742.0,
+   "arquivo": "22260.png"
+  },
+  {
+   "quadro": "Q102",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Os sinais automáticos indicam faixa uniforme no topo (11%, RGB 67,85,99) e na base (6%). Visualmente o topo é céu azul liso e a base é o piso do pátio, ambos parte da cena. Parece falso positivo, mas convém conferir se não há letterbox.",
+   "t": 772.0,
+   "arquivo": "23160.png"
+  },
+  {
+   "quadro": "Q102",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O avião DC-3 e o carro anos 40 combinam com a época, mas o rótulo 'CIAMPINO' fica no canto inferior esquerdo, colado à borda. Está dentro do quadro, sem corte.",
+   "t": 772.0,
+   "arquivo": "23160.png"
+  },
+  {
+   "quadro": "Q104",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "Mapa com geografia errada: o marcador COLOMBIA cai na Venezuela, no norte da América do Sul, e não na Colômbia. O ponto GIOIA TAURO está sobre o mar, entre a Sicília e a Grécia, e não na costa da Calábria. A África aparece desproporcionalmente grande em relação à Europa.",
+   "t": 788.6,
+   "arquivo": "23658.png"
+  },
+  {
+   "quadro": "Q106",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "O ponto vermelho de 'CALABRIA' fica na costa leste da ponta da bota, mais para a Calábria/golfo de Squillace. Está aceitável, mas o rótulo 'SICILIA' sem acento e com o pino na ponta oeste/centro da ilha é discutível. Pode ser estilo ou grafia italiana intencional; vale confirmar.",
+   "t": 800.2333333333333,
+   "arquivo": "24007.png"
+  },
+  {
+   "quadro": "Q107",
+   "categoria": "valor_errado",
+   "severidade": "baixo",
+   "descricao": "Mesmo mapa de Q106 em enquadramento ligeiramente deslocado, provavelmente zoom ou pan de animação. Rótulos e pinos mantêm a mesma posição relativa, sem defeito claro. Só vale conferir que 'SICILIA' sem acento é intencional.",
+   "t": 802.0,
+   "arquivo": "24060.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 2.0,
+   "nome": "60.png",
+   "sinais": []
+  },
+  {
+   "id": "Q02",
+   "t": 2.2666666666666666,
+   "nome": "68.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 12.0,
+   "nome": "360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 22.0,
+   "nome": "660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 26.866666666666667,
+   "nome": "806.png",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 29.2,
+   "nome": "876.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 11% do quadro, cor RGB(47,65,78)",
+    "faixa uniforme na borda direita: 25% do quadro, cor RGB(46,64,78)"
+   ]
+  },
+  {
+   "id": "Q07",
+   "t": 32.0,
+   "nome": "960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 35.766666666666666,
+   "nome": "1073.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 42.0,
+   "nome": "1260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 52.0,
+   "nome": "1560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 58.63333333333333,
+   "nome": "1759.png",
+   "sinais": [
+    "faixa uniforme na borda direita: 10% do quadro, cor RGB(46,65,80)"
+   ]
+  },
+  {
+   "id": "Q12",
+   "t": 62.0,
+   "nome": "1860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 72.0,
+   "nome": "2160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 82.0,
+   "nome": "2460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 92.0,
+   "nome": "2760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 99.9,
+   "nome": "2997.png",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 102.0,
+   "nome": "3060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q18",
+   "t": 112.0,
+   "nome": "3360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q19",
+   "t": 122.0,
+   "nome": "3660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 132.0,
+   "nome": "3960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 142.0,
+   "nome": "4260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 152.0,
+   "nome": "4560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 162.0,
+   "nome": "4860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 163.83333333333334,
+   "nome": "4915.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(30,36,38)"
+   ]
+  },
+  {
+   "id": "Q25",
+   "t": 172.0,
+   "nome": "5160.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 19% do quadro, cor RGB(66,84,94)"
+   ]
+  },
+  {
+   "id": "Q26",
+   "t": 182.0,
+   "nome": "5460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 192.0,
+   "nome": "5760.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 7% do quadro, cor RGB(67,84,94)"
+   ]
+  },
+  {
+   "id": "Q28",
+   "t": 202.0,
+   "nome": "6060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 212.0,
+   "nome": "6360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q30",
+   "t": 216.5,
+   "nome": "6495.png",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 222.0,
+   "nome": "6660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q32",
+   "t": 232.0,
+   "nome": "6960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 242.0,
+   "nome": "7260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 251.43333333333334,
+   "nome": "7543.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 252.0,
+   "nome": "7560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 262.0,
+   "nome": "7860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 267.3,
+   "nome": "8019.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 21% do quadro, cor RGB(19,17,15)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda esquerda: 19% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda direita: 19% do quadro, cor RGB(14,13,12)"
+   ]
+  },
+  {
+   "id": "Q38",
+   "t": 272.0,
+   "nome": "8160.png",
+   "sinais": [
+    "faixa uniforme na borda base: 14% do quadro, cor RGB(44,33,23)",
+    "faixa uniforme na borda esquerda: 4% do quadro, cor RGB(27,31,37)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(27,31,37)"
+   ]
+  },
+  {
+   "id": "Q39",
+   "t": 281.6666666666667,
+   "nome": "8450.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 282.0,
+   "nome": "8460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 283.8666666666667,
+   "nome": "8516.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 292.0,
+   "nome": "8760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q43",
+   "t": 302.0,
+   "nome": "9060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 312.0,
+   "nome": "9360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q45",
+   "t": 322.0,
+   "nome": "9660.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(71,86,98)",
+    "faixa uniforme na borda base: 12% do quadro, cor RGB(74,78,78)"
+   ]
+  },
+  {
+   "id": "Q46",
+   "t": 332.0,
+   "nome": "9960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 342.0,
+   "nome": "10260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q48",
+   "t": 346.06666666666666,
+   "nome": "10382.png",
+   "sinais": []
+  },
+  {
+   "id": "Q49",
+   "t": 352.0,
+   "nome": "10560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q50",
+   "t": 362.0,
+   "nome": "10860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q51",
+   "t": 372.0,
+   "nome": "11160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q52",
+   "t": 382.0,
+   "nome": "11460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q53",
+   "t": 392.0,
+   "nome": "11760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q54",
+   "t": 402.0,
+   "nome": "12060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 403.3666666666667,
+   "nome": "12101.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 412.0,
+   "nome": "12360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 422.0,
+   "nome": "12660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 432.0,
+   "nome": "12960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q59",
+   "t": 442.0,
+   "nome": "13260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q60",
+   "t": 452.0,
+   "nome": "13560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 453.3333333333333,
+   "nome": "13600.png",
+   "sinais": []
+  },
+  {
+   "id": "Q62",
+   "t": 462.0,
+   "nome": "13860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 472.0,
+   "nome": "14160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q64",
+   "t": 482.0,
+   "nome": "14460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q65",
+   "t": 492.0,
+   "nome": "14760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q66",
+   "t": 502.0,
+   "nome": "15060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q67",
+   "t": 512.0,
+   "nome": "15360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q68",
+   "t": 520.6666666666666,
+   "nome": "15620.png",
+   "sinais": []
+  },
+  {
+   "id": "Q69",
+   "t": 522.0,
+   "nome": "15660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q70",
+   "t": 532.0,
+   "nome": "15960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 542.0,
+   "nome": "16260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q72",
+   "t": 552.0,
+   "nome": "16560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q73",
+   "t": 562.0,
+   "nome": "16860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q74",
+   "t": 572.0,
+   "nome": "17160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q75",
+   "t": 582.0,
+   "nome": "17460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q76",
+   "t": 592.0,
+   "nome": "17760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q77",
+   "t": 592.2666666666667,
+   "nome": "17768.png",
+   "sinais": []
+  },
+  {
+   "id": "Q78",
+   "t": 602.0,
+   "nome": "18060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q79",
+   "t": 612.0,
+   "nome": "18360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q80",
+   "t": 622.0,
+   "nome": "18660.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 11% do quadro, cor RGB(47,65,78)",
+    "faixa uniforme na borda direita: 24% do quadro, cor RGB(46,64,78)"
+   ]
+  },
+  {
+   "id": "Q81",
+   "t": 622.1333333333333,
+   "nome": "18664.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 11% do quadro, cor RGB(47,65,78)",
+    "faixa uniforme na borda direita: 24% do quadro, cor RGB(46,64,78)"
+   ]
+  },
+  {
+   "id": "Q82",
+   "t": 632.0,
+   "nome": "18960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 636.1666666666666,
+   "nome": "19085.png",
+   "sinais": [
+    "faixa uniforme na borda direita: 10% do quadro, cor RGB(46,65,80)"
+   ]
+  },
+  {
+   "id": "Q84",
+   "t": 642.0,
+   "nome": "19260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q85",
+   "t": 643.6,
+   "nome": "19308.png",
+   "sinais": []
+  },
+  {
+   "id": "Q86",
+   "t": 652.0,
+   "nome": "19560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q87",
+   "t": 662.0,
+   "nome": "19860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q88",
+   "t": 672.0,
+   "nome": "20160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q89",
+   "t": 682.0,
+   "nome": "20460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q90",
+   "t": 692.0,
+   "nome": "20760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q91",
+   "t": 702.0,
+   "nome": "21060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q92",
+   "t": 703.5,
+   "nome": "21105.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 11% do quadro, cor RGB(47,65,78)",
+    "faixa uniforme na borda direita: 24% do quadro, cor RGB(46,64,78)"
+   ]
+  },
+  {
+   "id": "Q93",
+   "t": 708.2666666666667,
+   "nome": "21248.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 11% do quadro, cor RGB(43,51,58)"
+   ]
+  },
+  {
+   "id": "Q94",
+   "t": 712.0,
+   "nome": "21360.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 3% do quadro, cor RGB(56,64,71)"
+   ]
+  },
+  {
+   "id": "Q95",
+   "t": 722.0,
+   "nome": "21660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q96",
+   "t": 731.2,
+   "nome": "21936.png",
+   "sinais": []
+  },
+  {
+   "id": "Q97",
+   "t": 732.0,
+   "nome": "21960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q98",
+   "t": 742.0,
+   "nome": "22260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q99",
+   "t": 752.0,
+   "nome": "22560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q100",
+   "t": 756.3,
+   "nome": "22689.png",
+   "sinais": []
+  },
+  {
+   "id": "Q101",
+   "t": 762.0,
+   "nome": "22860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q102",
+   "t": 772.0,
+   "nome": "23160.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 11% do quadro, cor RGB(67,85,99)",
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(70,74,75)"
+   ]
+  },
+  {
+   "id": "Q103",
+   "t": 782.0,
+   "nome": "23460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q104",
+   "t": 788.6,
+   "nome": "23658.png",
+   "sinais": []
+  },
+  {
+   "id": "Q105",
+   "t": 792.0,
+   "nome": "23760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q106",
+   "t": 800.2333333333333,
+   "nome": "24007.png",
+   "sinais": []
+  },
+  {
+   "id": "Q107",
+   "t": 802.0,
+   "nome": "24060.png",
+   "sinais": []
+  }
+ ]
+}

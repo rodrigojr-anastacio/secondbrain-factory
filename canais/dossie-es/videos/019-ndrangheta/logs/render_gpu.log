@@ -1,0 +1,39 @@
+[22:41:08] fazendo bundle
+[22:41:12] INQ: 30 fps, quadros 0–24096 em 14 bloco(s); 82 amostras; provas: 15 8115 16215 24091
+[22:41:13] imagem: ghcr.io/rodrigojr-anastacio/fabrica-render-gpu:latest
+[22:41:49] stills de referência na VPS: 82 novos em 36 s (cache em /home/hermes/cache/tmp/refs019)
+[22:41:49] saldo Runpod: US$ 26.3006
+[22:41:53] Pod 55xflwxyxyaiar (rp-render-1796002868-127713) criado após 1 tentativa(s); US$ 0.5/h; SECURE NVIDIA GeForce RTX 3090
+[22:44:30] SSH pronto em 157 s
+[22:45:52] envio ok em 239 s
+
+added 255 packages in 7s
+deps: npm ci (lock diferente do da imagem)
+[22:46:07] setup ok em 254 s
+[22:46:09] GPU: NVIDIA GeForce RTX 3090, 595.112.07
+[22:46:20] prova quadro 15: SSIM 1.000000
+[22:46:20] prova quadro 8115: SSIM 1.000000
+[22:46:20] prova quadro 16215: SSIM 1.000000
+[22:46:21] prova quadro 24091: SSIM 0.999831
+[22:46:26] concorrência 8 (vCPU do Pod: 256)
+[22:47:30] bloco 0 (0-1799) ok em 64 s (conc 8, pico GPU 1 MiB)
+[22:48:35] bloco 1 (1800-3599) ok em 65 s (conc 8, pico GPU 1 MiB)
+[22:49:40] bloco 2 (3600-5399) ok em 65 s (conc 8, pico GPU 1 MiB)
+[22:50:42] bloco 3 (5400-7199) ok em 62 s (conc 8, pico GPU 1 MiB)
+[22:51:58] bloco 4 (7200-8999) ok em 76 s (conc 8, pico GPU 1 MiB)
+[22:53:05] bloco 5 (9000-10799) ok em 67 s (conc 8, pico GPU 1 MiB)
+[22:54:08] bloco 6 (10800-12599) ok em 63 s (conc 8, pico GPU 1 MiB)
+[22:55:21] bloco 7 (12600-14399) ok em 73 s (conc 8, pico GPU 1 MiB)
+[22:56:23] bloco 8 (14400-16199) ok em 62 s (conc 8, pico GPU 1 MiB)
+[22:57:27] bloco 9 (16200-17999) ok em 64 s (conc 8, pico GPU 1 MiB)
+[22:58:31] bloco 10 (18000-19799) ok em 64 s (conc 8, pico GPU 1 MiB)
+[22:59:33] bloco 11 (19800-21599) ok em 62 s (conc 8, pico GPU 1 MiB)
+[23:00:36] bloco 12 (21600-23399) ok em 63 s (conc 8, pico GPU 4 MiB)
+[23:01:11] bloco 13 (23400-24096) ok em 35 s (conc 8, pico GPU 1 MiB)
+[23:01:11] render + conferência de 14 blocos em 885 s (0 refeito(s)); 82 amostras, SSIM 480p mín. 0.994060
+[23:01:12] Pod 55xflwxyxyaiar destruído após 1159 s (≈ US$ 0.161)
+[23:01:13] quadros no vídeo: 24097 (esperado: 24097)
+[23:01:27] RENDER_OK /home/hermes/workspace/fabrica-youtube/canais/dossie-es/videos/019-ndrangheta/out/video.mp4 (367448295 bytes)
+[23:01:33] API: nenhum Pod deste render; Pods na conta: 0; volumes: 0
+[23:01:33] custo do render ≈ US$ 0.161 (1159 s de Pod; NVIDIA GeForce RTX 3090@0.5/h:1159s); saldo Runpod 26.3006 → 26.1563 (o saldo atualiza com atraso)
+[23:01:34] custo registrado em financas.consumo (vídeo 69)
