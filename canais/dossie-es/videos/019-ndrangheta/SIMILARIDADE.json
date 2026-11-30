@@ -1,0 +1,497 @@
+{
+ "pasta": "canais/dossie-es/videos/019-ndrangheta",
+ "roteiro": "canais/dossie-es/videos/019-ndrangheta/blocos.json",
+ "idioma": "es",
+ "blocos": 66,
+ "nota": 6.5,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [
+  3,
+  6,
+  13,
+  22,
+  25,
+  30,
+  41
+ ],
+ "referencias": [
+  {
+   "cobertura": 0.07575757575757576,
+   "ordem": 0.8,
+   "ngramas": 0.010822510822510822,
+   "sim_media": 0.17558493455222673,
+   "gemeos": 5,
+   "blocos": 66,
+   "posicoes": [
+    [
+     3,
+     221
+    ],
+    [
+     22,
+     121
+    ],
+    [
+     25,
+     132
+    ],
+    [
+     42,
+     222
+    ],
+    [
+     64,
+     228
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 22,
+     "cos": 0.42,
+     "nosso": "Ocho meses después, el veintitrés de mayo de mil novecientos noventa y dos, la Cosa Nostra asesina al juez Giovanni Falcone con una bomba en la autopista de Capaci. Ese verano, Italia endurece la cárcel para los jefes mafiosos.",
+     "ref": "Nostra hizo estallar una bomba en la autopista de Capaci, matando al juez Falcone, a su esposa y a tres escoltas. 2 meses después, hicieron"
+    },
+    {
+     "bloco": 3,
+     "cos": 0.4,
+     "nosso": "Uno vivía en Uruguay como el brasileño Francisco Capeletto. Era Rocco Morabito, uno de los prófugos más buscados de Italia.",
+     "ref": "circulando. Rocco Morabito, conocido como el rey de la cocaína de Milán, fue durante 23 años uno de los prófugos más buscados de Italia. Dirigió enormes"
+    },
+    {
+     "bloco": 64,
+     "cos": 0.38,
+     "nosso": "Dos años después lo encuentran en João Pessoa, en Brasil, en el mismo edificio que otro prófugo de la 'Ndrangheta. Hoy cumple condena en Italia.",
+     "ref": "Brasil en mayo de 2021, tras otros 2 años prófugo. Fue extraditado a Italia en julio de 2022 para empezar a cumplir su condena de 30 años."
+    },
+    {
+     "bloco": 25,
+     "cos": 0.32,
+     "nosso": "Según la investigación, la cocaína viajaba en bloques de mármol. Una empresa de Bogotá los enviaba a una marmolería de Nicotera, en Calabria. Entraban por el puerto de Gioia Tauro.",
+     "ref": "enviaban por el puerto de Gioia Tauro, en Calabria, el mayor puerto de contenedores del Mediterráneo. Por ahí pasan unos 3 millones de contenedores al año. Los investigadores"
+    },
+    {
+     "bloco": 42,
+     "cos": 0.31,
+     "nosso": "Para entonces, uno de los prófugos más buscados de Italia llevaba más de una década en Uruguay. Con documentos brasileños.",
+     "ref": "23 años uno de los prófugos más buscados de Italia. Dirigió enormes operaciones de cocaína para la 'Ndrangheta antes de desaparecer en 1994. Los investigadores italianos lo localizaron"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-x8-guA2kG4g.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3736,
+   "nota": 6.5,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.07575757575757576,
+   "ordem": 0.8,
+   "ngramas": 0.007575757575757576,
+   "sim_media": 0.16184104375730002,
+   "gemeos": 5,
+   "blocos": 66,
+   "posicoes": [
+    [
+     13,
+     47
+    ],
+    [
+     14,
+     44
+    ],
+    [
+     21,
+     79
+    ],
+    [
+     25,
+     89
+    ],
+    [
+     30,
+     115
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 13,
+     "cos": 0.41,
+     "nosso": "Desde los años setenta, los secuestros dejaban mucho dinero a los clanes calabreses. El caso más famoso fue el de John Paul Getty, nieto del magnate petrolero, en mil novecientos setenta y tres: lo retuvieron en Calabria.",
+     "ref": "Paul Getty III, de 16 años, nieto de J. Paul Getty, el magnate del petróleo considerado el hombre más rico del mundo. Los secuestradores pedían"
+    },
+    {
+     "bloco": 30,
+     "cos": 0.39,
+     "nosso": "El salón es un centro social que lleva el nombre de Falcone y Borsellino, los jueces asesinados por la Cosa Nostra. Lo había inaugurado un año antes el hermano de Borsellino.",
+     "ref": "declaró la guerra al Estado. La Cosa Nostra asesinó a los jueces Falcone y Borsellino en 1992 y puso bombas en el continente. Ella absorbió toda la presión policial"
+    },
+    {
+     "bloco": 25,
+     "cos": 0.33,
+     "nosso": "Según la investigación, la cocaína viajaba en bloques de mármol. Una empresa de Bogotá los enviaba a una marmolería de Nicotera, en Calabria. Entraban por el puerto de Gioia Tauro.",
+     "ref": "importador de cocaína del mundo. La mercancía entraba sobre todo por Gioia Tauro, el gran puerto de contenedores de Calabria, situado en territorio de los 'Ndrangheta. Los investigadores italianos"
+    },
+    {
+     "bloco": 21,
+     "cos": 0.32,
+     "nosso": "Según la comisión antimafia, aquella guerra dejó seiscientas veintiuna víctimas. Para evitar otra, crean un órgano por encima de las familias: la Provincia.",
+     "ref": "Reggio Calabria dejó más de 600 muertos. La paz de 1991 creó un órgano colegiado para evitar nuevas guerras entre familias, la provincia. Con paz"
+    },
+    {
+     "bloco": 14,
+     "cos": 0.32,
+     "nosso": "Según la comisión antimafia, el dinero de los secuestros financió camiones, máquinas y empresas de construcción. Y esas empresas ya existían cuando llegó la obra más grande de Calabria.",
+     "ref": "70 y mediados de los 90. El dinero se invertía en empresas de construcción, camiones y maquinaria para competir por las obras públicas. Y el 10 de julio de 1973 en la Piazza"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-vidiSFJS8Wc.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2243,
+   "nota": 6.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.045454545454545456,
+   "ordem": 0.6666666666666666,
+   "ngramas": 0.00974025974025974,
+   "sim_media": 0.13986240567032557,
+   "gemeos": 3,
+   "blocos": 66,
+   "posicoes": [
+    [
+     6,
+     85
+    ],
+    [
+     30,
+     223
+    ],
+    [
+     61,
+     13
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 30,
+     "cos": 0.35,
+     "nosso": "El salón es un centro social que lleva el nombre de Falcone y Borsellino, los jueces asesinados por la Cosa Nostra. Lo había inaugurado un año antes el hermano de Borsellino.",
+     "ref": "80 dirigido por los jueces Giovanni Falcón y Paolo borsellino el destino de ambos jueces asesinados por la Mafia es un recordatorio constante del peligro que enfrentan"
+    },
+    {
+     "bloco": 6,
+     "cos": 0.34,
+     "nosso": "Son setecientos noventa y cuatro. De la Camorra napolitana, doscientos cincuenta y uno. De la Cosa Nostra siciliana, doscientos cuarenta y tres. De la 'Ndrangheta, solo cien.",
+     "ref": "precursores míticos de las tres principales mafias italianas la cosa nostra siciliana la camorra napolitana y la andrang gueta calabresa estos caballeros oso"
+    },
+    {
+     "bloco": 61,
+     "cos": 0.34,
+     "nosso": "En noviembre de dos mil veintiséis, el Tesoro de Estados Unidos vuelve a sancionar a la 'Ndrangheta. Según el Tesoro, opera en más de ochenta países. Y la vincula con el Cártel de Sinaloa, el Cártel Jalisco Nueva Generación y el Clan del Golfo.",
+     "ref": "traidores la drueta se unió con los dos cárteles más peligrosos de México El Cártel de Sinaloa y el cártel Jalisco nueva generación Esta no es una simple colaboración"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-BLT2IrKvoEw.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 4105,
+   "nota": 4.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.045454545454545456,
+   "ordem": 0.6666666666666666,
+   "ngramas": 0.007575757575757576,
+   "sim_media": 0.14974502677410287,
+   "gemeos": 3,
+   "blocos": 66,
+   "posicoes": [
+    [
+     7,
+     14
+    ],
+    [
+     15,
+     35
+    ],
+    [
+     43,
+     11
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 15,
+     "cos": 0.4,
+     "nosso": "La Siderúrgica. Gioia Tauro, mil novecientos setenta y cuatro. Para calmar una revuelta en Reggio, el gobierno italiano promete a Calabria una gran siderúrgica, con su puerto.",
+     "ref": "inyectó fondos en Calabria para una autopista, una planta siderúrgica prevista y un nuevo puerto en Gioia Tauro. El jefe de Gioia Tauro,"
+    },
+    {
+     "bloco": 7,
+     "cos": 0.34,
+     "nosso": "La 'Ndrangheta tiene sus raíces en el siglo diecinueve, en los pueblos de Calabria, la punta de la bota italiana. Su célula, la 'ndrina, se forma con parientes de sangre y con matrimonios entre clanes.",
+     "ref": "exactamente cómo. La historia comienza más de siglo y medio antes, en las montañas del sur de Calabria. Calabria es la punta de la bota italiana, y en el siglo 19 era uno de los rincones"
+    },
+    {
+     "bloco": 43,
+     "cos": 0.31,
+     "nosso": "Si te está gustando este expediente, suscríbete. Así nos ayudas a seguir investigando y contando historias como esta.",
+     "ref": "deja de romperla. Si te gusta seguir la trayectoria de un imperio criminal desde su primer juramento hasta su última sala de audiencias, suscríbete ahora. Esta historia"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-roBH47L9NaE.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2560,
+   "nota": 3.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.030303030303030304,
+   "ordem": 0.0,
+   "ngramas": 0.008658008658008658,
+   "sim_media": 0.1366646897189159,
+   "gemeos": 2,
+   "blocos": 66,
+   "posicoes": [
+    [
+     22,
+     81
+    ],
+    [
+     41,
+     65
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 22,
+     "cos": 0.37,
+     "nosso": "Ocho meses después, el veintitrés de mayo de mil novecientos noventa y dos, la Cosa Nostra asesina al juez Giovanni Falcone con una bomba en la autopista de Capaci. Ese verano, Italia endurece la cárcel para los jefes mafiosos.",
+     "ref": "1992, tras el asesinato del juez Giovanni Falcone, Italia endureció un régimen penitenciario llamado 41 bis, que aísla a los jefes mafiosos"
+    },
+    {
+     "bloco": 41,
+     "cos": 0.34,
+     "nosso": "En noviembre, según la prensa brasileña, la Policía Federal vincula por primera vez con la 'Ndrangheta al Primer Comando de la Capital, el PCC. El caso: más de tres toneladas de cocaína boliviana por Santos.",
+     "ref": "forjado una alianza con el Primer Comando de la Capital, el PCC de Brasil, que le dio acceso directo a la cocaína de Sudamérica. Los investigadores italianos afirmaron"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-968Z79exQTE.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 1762,
+   "nota": 2.4,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.030303030303030304,
+   "ordem": 0.0,
+   "ngramas": 0.008658008658008658,
+   "sim_media": 0.1623586820294309,
+   "gemeos": 2,
+   "blocos": 66,
+   "posicoes": [
+    [
+     25,
+     152
+    ],
+    [
+     41,
+     150
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 41,
+     "cos": 0.36,
+     "nosso": "En noviembre, según la prensa brasileña, la Policía Federal vincula por primera vez con la 'Ndrangheta al Primer Comando de la Capital, el PCC. El caso: más de tres toneladas de cocaína boliviana por Santos.",
+     "ref": "Primeiro Comando da Capital brasileño, el PCC, a cambio de nuevos cargamentos de cocaína. Era un sistema de trueque a escala industrial. La cocaína llegaba a Europa"
+    },
+    {
+     "bloco": 25,
+     "cos": 0.31,
+     "nosso": "Según la investigación, la cocaína viajaba en bloques de mármol. Una empresa de Bogotá los enviaba a una marmolería de Nicotera, en Calabria. Entraban por el puerto de Gioia Tauro.",
+     "ref": "mar, principalmente a través de dos puntos de entrada, el puerto de Gioia Tauro, en Calabria, el mayor puerto de contenedores del Mediterráneo, y el puerto de Amberes,"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-VHroxao7Ay8.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 4885,
+   "nota": 2.4,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.030303030303030304,
+   "ordem": 0.0,
+   "ngramas": 0.006493506493506494,
+   "sim_media": 0.14099902491175256,
+   "gemeos": 2,
+   "blocos": 66,
+   "posicoes": [
+    [
+     6,
+     70
+    ],
+    [
+     56,
+     46
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 6,
+     "cos": 0.32,
+     "nosso": "Son setecientos noventa y cuatro. De la Camorra napolitana, doscientos cincuenta y uno. De la Cosa Nostra siciliana, doscientos cuarenta y tres. De la 'Ndrangheta, solo cien.",
+     "ref": "fundaron las tres grandes mafias italianas como quien abre sucursales. La Cosa Nostra en Sicilia, la Endrángueta en Calabria y La Camorra en Nápoles. Hay que admitirlo, es una"
+    },
+    {
+     "bloco": 56,
+     "cos": 0.31,
+     "nosso": "Algunas mujeres que rompieron con la familia lo pagaron caro. Lea Garofalo fue asesinada en Milán en dos mil nueve; la justicia italiana condenó a su expareja.",
+     "ref": "2009 en Milán. Ese día estaba prevista una cita familiar. Carlo Cco, expareja de Lea Garofalo y miembro de la endrángueta, la atrajo para supuestamente"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-cRFfqsot0r8.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3566,
+   "nota": 2.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.030303030303030304,
+   "ordem": 0.0,
+   "ngramas": 0.005411255411255411,
+   "sim_media": 0.16987538236733055,
+   "gemeos": 2,
+   "blocos": 66,
+   "posicoes": [
+    [
+     3,
+     240
+    ],
+    [
+     13,
+     218
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 13,
+     "cos": 0.46,
+     "nosso": "Desde los años setenta, los secuestros dejaban mucho dinero a los clanes calabreses. El caso más famoso fue el de John Paul Getty, nieto del magnate petrolero, en mil novecientos setenta y tres: lo retuvieron en Calabria.",
+     "ref": "época. El caso más conocido en el extranjero fue el de John Paul Getty III, nieto del magnate del petróleo estadounidense, secuestrado en Roma en 1973 y retenido"
+    },
+    {
+     "bloco": 3,
+     "cos": 0.36,
+     "nosso": "Uno vivía en Uruguay como el brasileño Francisco Capeletto. Era Rocco Morabito, uno de los prófugos más buscados de Italia.",
+     "ref": "Pablo Escobar italiano. Después de él, y en paralelo, llega Rocco Morabito, de la Andrina Morabito de Africo. Prófugo durante 23 años en Sudamérica, entre Uruguay"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-KFZrOQ0jH5g.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 5605,
+   "nota": 2.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.015151515151515152,
+   "ordem": 0.0,
+   "ngramas": 0.004329004329004329,
+   "sim_media": 0.1311817029889421,
+   "gemeos": 1,
+   "blocos": 66,
+   "posicoes": [
+    [
+     19,
+     137
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 19,
+     "cos": 0.31,
+     "nosso": "Pero en los años ochenta, los clanes de Reggio estaban en guerra entre ellos.",
+     "ref": "cuenta que la Cosa Nostra siciliana es la más antigua y, de hecho, era la más poderosa en los años ochenta. Entonces, ¿qué pasó? Pues bien, en los años ochenta, el Estado italiano decidió"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-1KtuPpinF9M.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2476,
+   "nota": 1.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.015151515151515152,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.13042976144554194,
+   "gemeos": 1,
+   "blocos": 66,
+   "posicoes": [
+    [
+     25,
+     72
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 25,
+     "cos": 0.33,
+     "nosso": "Según la investigación, la cocaína viajaba en bloques de mármol. Una empresa de Bogotá los enviaba a una marmolería de Nicotera, en Calabria. Entraban por el puerto de Gioia Tauro.",
+     "ref": "97% de la cocaína que entra en Italia pasa por Gioia Tauro. Gioia Tauro siempre ha sido un puerto que usa la 'Ndrangheta. Y también porque está en su territorio, así"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-oG0K5l6unj4.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2226,
+   "nota": 0.8,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.003246753246753247,
+   "sim_media": 0.14403666854952873,
+   "gemeos": 0,
+   "blocos": 66,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-zkKR1xGfNo0.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 6190,
+   "nota": 0.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.13716918488591792,
+   "gemeos": 0,
+   "blocos": 66,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/019-ndrangheta/ref/manada-ZXqmmY3U36A.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 6212,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
