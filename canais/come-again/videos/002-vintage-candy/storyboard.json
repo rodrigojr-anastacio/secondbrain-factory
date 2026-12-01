@@ -1,10 +1,10 @@
 {
  "stats": {
-  "duracao_est_s": 996.0,
-  "planos": 384,
+  "duracao_est_s": 1020.5,
+  "planos": 397,
   "rotulos": 95,
-  "trocas_por_min": 23.1,
-  "algo_novo_a_cada_s": 2.08,
+  "trocas_por_min": 23.3,
+  "algo_novo_a_cada_s": 2.07,
   "planos_acima_4s": [],
   "stills_codex_novos": 45,
   "stills_foto": 10,
@@ -19,25 +19,25 @@
    "S28"
   ],
   "segundos_por_fonte": {
-   "terceiro": 54.6,
-   "Codex+Remotion": 504.3,
-   "liberado": 73.8,
-   "Remotion": 264.4,
-   "documento": 99.0
+   "terceiro": 54.3,
+   "Codex+Remotion": 522.3,
+   "liberado": 75.4,
+   "Remotion": 269.9,
+   "documento": 98.6
   },
-  "terceiros_s": 54.6,
-  "terceiros_pct": 5.5,
-  "maior_terceiro_s": 2.59,
+  "terceiros_s": 54.3,
+  "terceiros_pct": 5.3,
+  "maior_terceiro_s": 2.68,
   "liberado_pct": 7.4,
-  "documento_pct": 9.9,
+  "documento_pct": 9.7,
   "trechos_video_real": 62,
-  "intervalo_medio_video_real_s": 16.1,
+  "intervalo_medio_video_real_s": 16.5,
   "maiores_buracos_s": [
-   75.2,
-   48.3,
-   45.9,
-   34.4,
-   29.5
+   75.6,
+   49.4,
+   46.1,
+   35.4,
+   31.0
   ],
   "clipes_unicos_usados": 30,
   "clipes_faltando": []
@@ -49,7 +49,7 @@
    "item": null,
    "tipo": "TVRetro",
    "ini": 0.0,
-   "dur": 1.07,
+   "dur": 1.15,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -63,8 +63,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 1.07,
-   "dur": 1.33,
+   "ini": 1.15,
+   "dur": 1.44,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -79,7 +79,9 @@
    "props": {
     "objeto": "O41.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 0.832,
+    "escala": 0.95
    }
   },
   {
@@ -87,8 +89,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 2.4,
-   "dur": 1.6,
+   "ini": 2.59,
+   "dur": 1.72,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -103,7 +105,9 @@
    "props": {
     "objeto": "O47.png",
     "fundo": "memphis",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 0.723,
+    "escala": 0.95
    }
   },
   {
@@ -111,14 +115,16 @@
    "bloco": "H1",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 4.0,
-   "dur": 1.07,
+   "ini": 4.31,
+   "dur": 1.15,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O48.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.703,
+    "escala": 0.95
    }
   },
   {
@@ -126,8 +132,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "StillParallax",
-   "ini": 5.07,
-   "dur": 1.33,
+   "ini": 5.46,
+   "dur": 1.44,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -140,8 +146,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "TVRetro",
-   "ini": 6.4,
-   "dur": 1.33,
+   "ini": 6.9,
+   "dur": 1.44,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -155,8 +161,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 7.73,
-   "dur": 1.33,
+   "ini": 8.34,
+   "dur": 1.44,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -171,7 +177,9 @@
    "props": {
     "objeto": "O53.png",
     "fundo": "memphis-magenta",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.034,
+    "escala": 0.95
    }
   },
   {
@@ -179,8 +187,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "TituloVideo",
-   "ini": 9.07,
-   "dur": 2.4,
+   "ini": 9.78,
+   "dur": 2.59,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -193,8 +201,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "CheckX",
-   "ini": 11.47,
-   "dur": 1.33,
+   "ini": 12.36,
+   "dur": 1.44,
    "fonte": "Remotion",
    "rotulos": [
     {
@@ -229,8 +237,8 @@
    "bloco": "Y1",
    "item": 1,
    "tipo": "CartaoItem",
-   "ini": 12.8,
-   "dur": 3.13,
+   "ini": 13.8,
+   "dur": 2.74,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -247,7 +255,7 @@
    "bloco": "Y1",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 15.93,
+   "ini": 16.54,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -271,8 +279,8 @@
    "bloco": "Y1",
    "item": 1,
    "tipo": "StillParallax",
-   "ini": 17.23,
-   "dur": 2.82,
+   "ini": 17.84,
+   "dur": 2.57,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -294,8 +302,8 @@
    "bloco": "Y1",
    "item": 1,
    "tipo": "TVRetro",
-   "ini": 20.05,
-   "dur": 2.82,
+   "ini": 20.41,
+   "dur": 2.57,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -309,8 +317,8 @@
    "bloco": "Y1",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 22.86,
-   "dur": 2.82,
+   "ini": 22.99,
+   "dur": 2.57,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -325,7 +333,9 @@
    "props": {
     "objeto": "O41.png",
     "fundo": "papel",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 0.832,
+    "escala": 0.95
    }
   },
   {
@@ -333,8 +343,8 @@
    "bloco": "Y1",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 25.68,
-   "dur": 3.22,
+   "ini": 25.56,
+   "dur": 2.94,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -349,7 +359,9 @@
    "props": {
     "objeto": "O60.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.057,
+    "escala": 0.95
    }
   },
   {
@@ -357,14 +369,16 @@
    "bloco": "Y2",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 28.9,
-   "dur": 1.42,
+   "ini": 28.5,
+   "dur": 1.38,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O40.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.596,
+    "escala": 0.95
    }
   },
   {
@@ -372,8 +386,8 @@
    "bloco": "Y2",
    "item": 1,
    "tipo": "Datilo",
-   "ini": 30.32,
-   "dur": 2.55,
+   "ini": 29.87,
+   "dur": 2.48,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -389,8 +403,8 @@
    "bloco": "Y2",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 32.87,
-   "dur": 2.55,
+   "ini": 32.35,
+   "dur": 2.48,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -422,8 +436,8 @@
    "bloco": "Y2",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 35.42,
-   "dur": 2.27,
+   "ini": 34.82,
+   "dur": 2.2,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -455,8 +469,8 @@
    "bloco": "Y2",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 37.68,
-   "dur": 2.83,
+   "ini": 37.02,
+   "dur": 2.75,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -488,8 +502,8 @@
    "bloco": "Y2",
    "item": 1,
    "tipo": "TVRetro",
-   "ini": 40.52,
-   "dur": 1.98,
+   "ini": 39.77,
+   "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -503,8 +517,8 @@
    "bloco": "Y3",
    "item": 1,
    "tipo": "TVRetro",
-   "ini": 42.5,
-   "dur": 2.0,
+   "ini": 41.7,
+   "dur": 1.91,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -518,8 +532,8 @@
    "bloco": "Y3",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 44.5,
-   "dur": 2.67,
+   "ini": 43.61,
+   "dur": 2.55,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -534,7 +548,9 @@
    "props": {
     "objeto": "O60.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.057,
+    "escala": 0.95
    }
   },
   {
@@ -542,8 +558,8 @@
    "bloco": "Y3",
    "item": 1,
    "tipo": "Grade",
-   "ini": 47.18,
-   "dur": 3.01,
+   "ini": 46.15,
+   "dur": 2.86,
    "fonte": "Remotion",
    "rotulos": [
     {
@@ -566,8 +582,8 @@
    "bloco": "Y3",
    "item": 1,
    "tipo": "DocGrifo",
-   "ini": 50.18,
-   "dur": 3.04,
+   "ini": 49.02,
+   "dur": 2.84,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -590,7 +606,7 @@
    "bloco": "Y3",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 53.23,
+   "ini": 51.85,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -614,8 +630,8 @@
    "bloco": "Y3",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 54.53,
-   "dur": 2.67,
+   "ini": 53.15,
+   "dur": 2.55,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -630,7 +646,9 @@
    "props": {
     "objeto": "O40.png",
     "fundo": "memphis-roxo",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.596,
+    "escala": 0.95
    }
   },
   {
@@ -638,8 +656,8 @@
    "bloco": "Y4",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 57.2,
-   "dur": 2.49,
+   "ini": 55.7,
+   "dur": 2.7,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -671,8 +689,8 @@
    "bloco": "Y4",
    "item": 1,
    "tipo": "Grade",
-   "ini": 59.69,
-   "dur": 3.11,
+   "ini": 58.4,
+   "dur": 3.37,
    "fonte": "Remotion",
    "rotulos": [
     {
@@ -695,8 +713,8 @@
    "bloco": "Y4",
    "item": 1,
    "tipo": "DocGrifo",
-   "ini": 62.81,
-   "dur": 3.43,
+   "ini": 61.77,
+   "dur": 3.71,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -719,8 +737,8 @@
    "bloco": "Y4",
    "item": 1,
    "tipo": "TVRetro",
-   "ini": 66.23,
-   "dur": 1.87,
+   "ini": 65.48,
+   "dur": 2.02,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -734,8 +752,8 @@
    "bloco": "Y5",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 68.1,
-   "dur": 2.3,
+   "ini": 67.5,
+   "dur": 2.24,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -750,7 +768,9 @@
    "props": {
     "objeto": "O40.png",
     "fundo": "papel",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 1.596,
+    "escala": 0.95
    }
   },
   {
@@ -758,8 +778,8 @@
    "bloco": "Y5",
    "item": 1,
    "tipo": "Numero",
-   "ini": 70.4,
-   "dur": 2.88,
+   "ini": 69.74,
+   "dur": 2.8,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -776,8 +796,8 @@
    "bloco": "Y5",
    "item": 1,
    "tipo": "StillParallax",
-   "ini": 73.28,
-   "dur": 2.02,
+   "ini": 72.54,
+   "dur": 1.96,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -799,8 +819,8 @@
    "bloco": "Y6",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 75.3,
-   "dur": 2.91,
+   "ini": 74.5,
+   "dur": 2.84,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -832,8 +852,8 @@
    "bloco": "Y6",
    "item": 1,
    "tipo": "CheckX",
-   "ini": 78.21,
-   "dur": 3.23,
+   "ini": 77.34,
+   "dur": 3.15,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -855,8 +875,8 @@
    "bloco": "Y6",
    "item": 1,
    "tipo": "TVRetro",
-   "ini": 81.44,
-   "dur": 2.26,
+   "ini": 80.49,
+   "dur": 2.21,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -870,8 +890,8 @@
    "bloco": "Y7",
    "item": 1,
    "tipo": "TVRetro",
-   "ini": 83.7,
-   "dur": 2.44,
+   "ini": 82.7,
+   "dur": 2.58,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -885,8 +905,8 @@
    "bloco": "Y7",
    "item": 1,
    "tipo": "DocGrifo",
-   "ini": 86.14,
-   "dur": 2.97,
+   "ini": 85.28,
+   "dur": 3.22,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -909,7 +929,7 @@
    "bloco": "Y7",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 89.11,
+   "ini": 88.51,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -933,8 +953,8 @@
    "bloco": "Y7",
    "item": 1,
    "tipo": "LinhaTempo",
-   "ini": 90.41,
-   "dur": 3.05,
+   "ini": 89.81,
+   "dur": 3.23,
    "fonte": "Remotion",
    "rotulos": [
     {
@@ -965,8 +985,8 @@
    "bloco": "Y7",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 93.46,
-   "dur": 2.14,
+   "ini": 93.04,
+   "dur": 2.26,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -981,7 +1001,9 @@
    "props": {
     "objeto": "O60.png",
     "fundo": "memphis",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.057,
+    "escala": 0.95
    }
   },
   {
@@ -989,8 +1011,8 @@
    "bloco": "Y8",
    "item": 1,
    "tipo": "DocGrifo",
-   "ini": 95.6,
-   "dur": 3.18,
+   "ini": 95.3,
+   "dur": 3.15,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -1013,7 +1035,7 @@
    "bloco": "Y8",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 98.78,
+   "ini": 98.45,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -1037,8 +1059,8 @@
    "bloco": "Y8",
    "item": 1,
    "tipo": "TVRetro",
-   "ini": 100.08,
-   "dur": 2.41,
+   "ini": 99.75,
+   "dur": 2.39,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -1052,8 +1074,8 @@
    "bloco": "Y8",
    "item": 1,
    "tipo": "Grade",
-   "ini": 102.49,
-   "dur": 3.45,
+   "ini": 102.14,
+   "dur": 3.42,
    "fonte": "Remotion",
    "rotulos": [
     {
@@ -1076,8 +1098,8 @@
    "bloco": "Y8",
    "item": 1,
    "tipo": "Datilo",
-   "ini": 105.94,
-   "dur": 2.76,
+   "ini": 105.56,
+   "dur": 2.74,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1092,38 +1114,25 @@
    "bloco": "P1",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 108.7,
-   "dur": 1.94,
+   "ini": 108.3,
+   "dur": 3.02,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O40.png",
     "fundo": "memphis-roxo",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.596,
+    "escala": 0.95
    }
   },
   {
    "id": "P1-2",
    "bloco": "P1",
    "item": null,
-   "tipo": "ObjetoAnimado",
-   "ini": 110.64,
-   "dur": 1.94,
-   "fonte": "Codex+Remotion",
-   "rotulos": [],
-   "props": {
-    "objeto": "O40.png",
-    "fundo": "memphis-roxo",
-    "anim": "girar"
-   }
-  },
-  {
-   "id": "P1-3",
-   "bloco": "P1",
-   "item": null,
    "tipo": "NextUp",
-   "ini": 112.58,
-   "dur": 3.32,
+   "ini": 111.32,
+   "dur": 2.58,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1138,8 +1147,8 @@
    "bloco": "K1",
    "item": 2,
    "tipo": "CartaoItem",
-   "ini": 115.9,
-   "dur": 3.88,
+   "ini": 113.9,
+   "dur": 2.91,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1155,9 +1164,33 @@
    "id": "K1-2",
    "bloco": "K1",
    "item": 2,
+   "tipo": "KenBurns",
+   "ini": 116.81,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S44.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K1-3",
+   "bloco": "K1",
+   "item": 2,
    "tipo": "TVRetro",
-   "ini": 119.78,
-   "dur": 2.47,
+   "ini": 118.11,
+   "dur": 2.68,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -1167,12 +1200,12 @@
    }
   },
   {
-   "id": "K1-3",
+   "id": "K1-4",
    "bloco": "K1",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 122.24,
-   "dur": 2.82,
+   "ini": 120.78,
+   "dur": 3.06,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1187,16 +1220,18 @@
    "props": {
     "objeto": "O45.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.711,
+    "escala": 0.95
    }
   },
   {
-   "id": "K1-4",
+   "id": "K1-5",
    "bloco": "K1",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 125.06,
-   "dur": 2.82,
+   "ini": 123.84,
+   "dur": 3.06,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1224,18 +1259,20 @@
    }
   },
   {
-   "id": "K1-5",
+   "id": "K1-6",
    "bloco": "K1",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 127.88,
-   "dur": 2.11,
+   "ini": 126.91,
+   "dur": 2.29,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O48.png",
     "fundo": "memphis",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 1.703,
+    "escala": 0.95
    }
   },
   {
@@ -1243,8 +1280,8 @@
    "bloco": "K2",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 130.0,
-   "dur": 2.89,
+   "ini": 129.2,
+   "dur": 3.1,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1260,8 +1297,8 @@
    "bloco": "K2",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 132.89,
-   "dur": 2.56,
+   "ini": 132.3,
+   "dur": 2.75,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1293,8 +1330,8 @@
    "bloco": "K2",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 135.45,
-   "dur": 3.21,
+   "ini": 135.05,
+   "dur": 3.44,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1309,7 +1346,9 @@
    "props": {
     "objeto": "O45.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.711,
+    "escala": 0.95
    }
   },
   {
@@ -1317,8 +1356,8 @@
    "bloco": "K2",
    "item": 2,
    "tipo": "TVRetro",
-   "ini": 138.66,
-   "dur": 2.24,
+   "ini": 138.49,
+   "dur": 2.41,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -1333,7 +1372,7 @@
    "item": 2,
    "tipo": "DocGrifo",
    "ini": 140.9,
-   "dur": 3.25,
+   "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -1356,8 +1395,8 @@
    "bloco": "K3",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 144.15,
-   "dur": 1.3,
+   "ini": 144.5,
+   "dur": 1.42,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1380,8 +1419,8 @@
    "bloco": "K3",
    "item": 2,
    "tipo": "Numero",
-   "ini": 145.45,
-   "dur": 3.5,
+   "ini": 145.92,
+   "dur": 3.86,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1398,8 +1437,8 @@
    "bloco": "K3",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 148.95,
-   "dur": 2.45,
+   "ini": 149.78,
+   "dur": 2.7,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1414,7 +1453,9 @@
    "props": {
     "objeto": "O45.png",
     "fundo": "memphis-magenta",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.711,
+    "escala": 0.95
    }
   },
   {
@@ -1422,8 +1463,8 @@
    "bloco": "K3",
    "item": 2,
    "tipo": "TVRetro",
-   "ini": 151.4,
-   "dur": 2.1,
+   "ini": 152.48,
+   "dur": 2.32,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -1437,8 +1478,8 @@
    "bloco": "K4",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 153.5,
-   "dur": 3.58,
+   "ini": 154.8,
+   "dur": 2.1,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1453,9 +1494,26 @@
    "id": "K4-2",
    "bloco": "K4",
    "item": 2,
+   "tipo": "Datilo",
+   "ini": 156.9,
+   "dur": 2.1,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "LANCASTER, PA.",
+     "R. F. KEPPEL & BRO."
+    ],
+    "fundo": "S44.png"
+   }
+  },
+  {
+   "id": "K4-3",
+   "bloco": "K4",
+   "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 157.08,
-   "dur": 2.87,
+   "ini": 158.99,
+   "dur": 3.36,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1470,16 +1528,18 @@
    "props": {
     "objeto": "O42.png",
     "fundo": "papel",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 1.292,
+    "escala": 0.95
    }
   },
   {
-   "id": "K4-3",
+   "id": "K4-4",
    "bloco": "K4",
    "item": 2,
    "tipo": "StillParallax",
-   "ini": 159.95,
-   "dur": 3.58,
+   "ini": 162.35,
+   "dur": 2.1,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1488,12 +1548,26 @@
    }
   },
   {
-   "id": "K4-4",
+   "id": "K4-5",
+   "bloco": "K4",
+   "item": 2,
+   "tipo": "StillParallax",
+   "ini": 164.45,
+   "dur": 2.1,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F21.png",
+    "rotulo_ia": "ILLUSTRATION"
+   }
+  },
+  {
+   "id": "K4-6",
    "bloco": "K4",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 163.53,
-   "dur": 2.87,
+   "ini": 166.54,
+   "dur": 3.36,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1508,7 +1582,9 @@
    "props": {
     "objeto": "O44.png",
     "fundo": "carvao",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.214,
+    "escala": 0.95
    }
   },
   {
@@ -1516,8 +1592,8 @@
    "bloco": "K5",
    "item": 2,
    "tipo": "DocGrifo",
-   "ini": 166.4,
-   "dur": 2.93,
+   "ini": 169.9,
+   "dur": 2.69,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -1540,7 +1616,7 @@
    "bloco": "K5",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 169.33,
+   "ini": 172.59,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -1564,8 +1640,8 @@
    "bloco": "K5",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 170.63,
-   "dur": 2.6,
+   "ini": 173.89,
+   "dur": 2.46,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1580,7 +1656,9 @@
    "props": {
     "objeto": "O43.png",
     "fundo": "memphis",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.245,
+    "escala": 0.95
    }
   },
   {
@@ -1588,8 +1666,8 @@
    "bloco": "K5",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 173.23,
-   "dur": 2.27,
+   "ini": 176.35,
+   "dur": 2.15,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1621,8 +1699,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "TVRetro",
-   "ini": 175.5,
-   "dur": 1.63,
+   "ini": 178.5,
+   "dur": 1.53,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -1636,8 +1714,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 177.13,
-   "dur": 2.93,
+   "ini": 180.03,
+   "dur": 2.76,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1669,8 +1747,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 180.06,
-   "dur": 2.28,
+   "ini": 182.79,
+   "dur": 2.14,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1685,7 +1763,9 @@
    "props": {
     "objeto": "O45.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.711,
+    "escala": 0.95
    }
   },
   {
@@ -1693,8 +1773,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "Numero",
-   "ini": 182.34,
-   "dur": 3.26,
+   "ini": 184.93,
+   "dur": 3.06,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1711,8 +1791,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "TVRetro",
-   "ini": 185.59,
-   "dur": 2.28,
+   "ini": 188.0,
+   "dur": 2.14,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -1726,8 +1806,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "CheckX",
-   "ini": 187.87,
-   "dur": 2.93,
+   "ini": 190.14,
+   "dur": 2.76,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1753,8 +1833,8 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "TVRetro",
-   "ini": 190.8,
-   "dur": 2.59,
+   "ini": 192.9,
+   "dur": 2.61,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -1768,8 +1848,8 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "DocGrifo",
-   "ini": 193.39,
-   "dur": 3.23,
+   "ini": 195.51,
+   "dur": 3.27,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -1792,7 +1872,7 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 196.62,
+   "ini": 198.78,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -1816,8 +1896,8 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 197.92,
-   "dur": 3.24,
+   "ini": 200.08,
+   "dur": 3.26,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1833,8 +1913,8 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "TVRetro",
-   "ini": 201.16,
-   "dur": 1.94,
+   "ini": 203.34,
+   "dur": 1.96,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -1848,8 +1928,8 @@
    "bloco": "K8",
    "item": 2,
    "tipo": "CheckX",
-   "ini": 203.1,
-   "dur": 3.55,
+   "ini": 205.3,
+   "dur": 2.85,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1875,7 +1955,7 @@
    "bloco": "K8",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 206.65,
+   "ini": 208.15,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -1899,8 +1979,8 @@
    "bloco": "K8",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 207.95,
-   "dur": 3.23,
+   "ini": 209.45,
+   "dur": 2.77,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1915,7 +1995,9 @@
    "props": {
     "objeto": "O42.png",
     "fundo": "memphis-roxo",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 1.292,
+    "escala": 0.95
    }
   },
   {
@@ -1923,8 +2005,8 @@
    "bloco": "K8",
    "item": 2,
    "tipo": "TVRetro",
-   "ini": 211.18,
-   "dur": 2.42,
+   "ini": 212.22,
+   "dur": 2.08,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -1938,38 +2020,25 @@
    "bloco": "P2",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 213.6,
-   "dur": 1.82,
+   "ini": 214.3,
+   "dur": 3.25,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O44.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.214,
+    "escala": 0.95
    }
   },
   {
    "id": "P2-2",
    "bloco": "P2",
    "item": null,
-   "tipo": "ObjetoAnimado",
-   "ini": 215.43,
-   "dur": 1.82,
-   "fonte": "Codex+Remotion",
-   "rotulos": [],
-   "props": {
-    "objeto": "O44.png",
-    "fundo": "papel",
-    "anim": "girar"
-   }
-  },
-  {
-   "id": "P2-3",
-   "bloco": "P2",
-   "item": null,
    "tipo": "NextUp",
-   "ini": 217.25,
-   "dur": 3.65,
+   "ini": 217.55,
+   "dur": 3.25,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1984,8 +2053,8 @@
    "bloco": "O1",
    "item": 3,
    "tipo": "CartaoItem",
-   "ini": 220.9,
-   "dur": 3.88,
+   "ini": 220.8,
+   "dur": 2.84,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2001,9 +2070,33 @@
    "id": "O1-2",
    "bloco": "O1",
    "item": 3,
+   "tipo": "KenBurns",
+   "ini": 223.64,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S46.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "O1-3",
+   "bloco": "O1",
+   "item": 3,
    "tipo": "TVRetro",
-   "ini": 224.78,
-   "dur": 2.47,
+   "ini": 224.94,
+   "dur": 2.63,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -2013,12 +2106,12 @@
    }
   },
   {
-   "id": "O1-3",
+   "id": "O1-4",
    "bloco": "O1",
    "item": 3,
    "tipo": "StillParallax",
-   "ini": 227.24,
-   "dur": 2.82,
+   "ini": 227.57,
+   "dur": 3.01,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2027,12 +2120,12 @@
    }
   },
   {
-   "id": "O1-4",
+   "id": "O1-5",
    "bloco": "O1",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 230.06,
-   "dur": 2.82,
+   "ini": 230.58,
+   "dur": 3.01,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2044,12 +2137,12 @@
    }
   },
   {
-   "id": "O1-5",
+   "id": "O1-6",
    "bloco": "O1",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 232.88,
-   "dur": 2.82,
+   "ini": 233.59,
+   "dur": 3.01,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2064,7 +2157,9 @@
    "props": {
     "objeto": "O58.png",
     "fundo": "memphis",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 0.667,
+    "escala": 0.95
    }
   },
   {
@@ -2072,8 +2167,8 @@
    "bloco": "O2",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 235.7,
-   "dur": 2.54,
+   "ini": 236.6,
+   "dur": 2.61,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2088,8 +2183,8 @@
    "bloco": "O2",
    "item": 3,
    "tipo": "KenBurns",
-   "ini": 238.24,
-   "dur": 2.85,
+   "ini": 239.21,
+   "dur": 2.94,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2121,8 +2216,8 @@
    "bloco": "O2",
    "item": 3,
    "tipo": "Numero",
-   "ini": 241.09,
-   "dur": 3.17,
+   "ini": 242.16,
+   "dur": 3.27,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2139,14 +2234,16 @@
    "bloco": "O2",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 244.26,
-   "dur": 2.54,
+   "ini": 245.42,
+   "dur": 2.61,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O46.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.306,
+    "escala": 0.95
    }
   },
   {
@@ -2154,8 +2251,8 @@
    "bloco": "O2",
    "item": 3,
    "tipo": "TVRetro",
-   "ini": 246.8,
-   "dur": 1.9,
+   "ini": 248.04,
+   "dur": 1.96,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -2169,8 +2266,8 @@
    "bloco": "O3",
    "item": 3,
    "tipo": "DocGrifo",
-   "ini": 248.7,
-   "dur": 3.91,
+   "ini": 250.0,
+   "dur": 3.14,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -2192,9 +2289,33 @@
    "id": "O3-2",
    "bloco": "O3",
    "item": 3,
+   "tipo": "KenBurns",
+   "ini": 253.14,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S46.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "O3-3",
+   "bloco": "O3",
+   "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 252.61,
-   "dur": 2.61,
+   "ini": 254.44,
+   "dur": 2.96,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2209,16 +2330,18 @@
    "props": {
     "objeto": "O58.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 0.667,
+    "escala": 0.95
    }
   },
   {
-   "id": "O3-3",
+   "id": "O3-4",
    "bloco": "O3",
    "item": 3,
    "tipo": "CheckX",
-   "ini": 255.22,
-   "dur": 2.28,
+   "ini": 257.41,
+   "dur": 2.59,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2236,8 +2359,8 @@
    "bloco": "O4",
    "item": 3,
    "tipo": "KenBurns",
-   "ini": 257.5,
-   "dur": 3.16,
+   "ini": 260.0,
+   "dur": 3.12,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2269,8 +2392,8 @@
    "bloco": "O4",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 260.66,
-   "dur": 3.51,
+   "ini": 263.12,
+   "dur": 3.47,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2286,8 +2409,8 @@
    "bloco": "O4",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 264.17,
-   "dur": 1.93,
+   "ini": 266.58,
+   "dur": 1.91,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2303,8 +2426,8 @@
    "bloco": "O4",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 266.1,
-   "dur": 1.93,
+   "ini": 268.49,
+   "dur": 1.91,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2320,8 +2443,8 @@
    "bloco": "O4",
    "item": 3,
    "tipo": "TVRetro",
-   "ini": 268.03,
-   "dur": 2.11,
+   "ini": 270.4,
+   "dur": 2.08,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -2335,14 +2458,16 @@
    "bloco": "O4",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 270.14,
-   "dur": 2.46,
+   "ini": 272.47,
+   "dur": 2.43,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O46.png",
     "fundo": "memphis-magenta",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 1.306,
+    "escala": 0.95
    }
   },
   {
@@ -2350,7 +2475,7 @@
    "bloco": "O5",
    "item": 3,
    "tipo": "TVRetro",
-   "ini": 272.6,
+   "ini": 274.9,
    "dur": 2.95,
    "fonte": "liberado",
    "rotulos": [],
@@ -2365,8 +2490,8 @@
    "bloco": "O5",
    "item": 3,
    "tipo": "TVRetro",
-   "ini": 275.55,
-   "dur": 3.11,
+   "ini": 277.85,
+   "dur": 3.22,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -2380,8 +2505,8 @@
    "bloco": "O5",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 278.66,
-   "dur": 3.11,
+   "ini": 281.07,
+   "dur": 3.22,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2396,7 +2521,9 @@
    "props": {
     "objeto": "O59.png",
     "fundo": "papel",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.437,
+    "escala": 0.95
    }
   },
   {
@@ -2404,8 +2531,8 @@
    "bloco": "O5",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 281.78,
-   "dur": 2.72,
+   "ini": 284.28,
+   "dur": 2.82,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2420,7 +2547,7 @@
    "bloco": "O5b",
    "item": 3,
    "tipo": "DocGrifo",
-   "ini": 284.5,
+   "ini": 287.1,
    "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
@@ -2444,8 +2571,8 @@
    "bloco": "O5b",
    "item": 3,
    "tipo": "KenBurns",
-   "ini": 288.1,
-   "dur": 2.14,
+   "ini": 290.7,
+   "dur": 1.53,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2468,8 +2595,8 @@
    "bloco": "O5b",
    "item": 3,
    "tipo": "KenBurns",
-   "ini": 290.24,
-   "dur": 1.84,
+   "ini": 292.23,
+   "dur": 3.3,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2500,33 +2627,9 @@
    "id": "O5b-4",
    "bloco": "O5b",
    "item": 3,
-   "tipo": "KenBurns",
-   "ini": 292.09,
-   "dur": 1.84,
-   "fonte": "Codex+Remotion",
-   "rotulos": [],
-   "props": {
-    "img": "S55.png",
-    "de": [
-     0.5,
-     0.5,
-     1.12
-    ],
-    "para": [
-     0.5,
-     0.45,
-     1.22
-    ],
-    "cred": "Illustration"
-   }
-  },
-  {
-   "id": "O5b-5",
-   "bloco": "O5b",
-   "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 293.93,
-   "dur": 2.87,
+   "ini": 295.53,
+   "dur": 2.57,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2541,7 +2644,9 @@
    "props": {
     "objeto": "O46.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.306,
+    "escala": 0.95
    }
   },
   {
@@ -2549,7 +2654,7 @@
    "bloco": "O6",
    "item": 3,
    "tipo": "DocGrifo",
-   "ini": 296.8,
+   "ini": 298.1,
    "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
@@ -2573,8 +2678,8 @@
    "bloco": "O6",
    "item": 3,
    "tipo": "KenBurns",
-   "ini": 300.4,
-   "dur": 1.72,
+   "ini": 301.7,
+   "dur": 2.56,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2597,8 +2702,8 @@
    "bloco": "O6",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 302.12,
-   "dur": 3.04,
+   "ini": 304.26,
+   "dur": 3.52,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2614,8 +2719,8 @@
    "bloco": "O6",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 305.16,
-   "dur": 3.04,
+   "ini": 307.78,
+   "dur": 3.52,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2630,8 +2735,8 @@
    "bloco": "O7",
    "item": 3,
    "tipo": "TVRetro",
-   "ini": 308.2,
-   "dur": 1.68,
+   "ini": 311.3,
+   "dur": 1.72,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -2645,8 +2750,8 @@
    "bloco": "O7",
    "item": 3,
    "tipo": "CheckX",
-   "ini": 309.88,
-   "dur": 3.7,
+   "ini": 313.02,
+   "dur": 3.78,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2672,8 +2777,8 @@
    "bloco": "O7",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 313.59,
-   "dur": 2.69,
+   "ini": 316.79,
+   "dur": 2.75,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2688,7 +2793,9 @@
    "props": {
     "objeto": "O53.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.034,
+    "escala": 0.95
    }
   },
   {
@@ -2696,8 +2803,8 @@
    "bloco": "O7",
    "item": 3,
    "tipo": "TVRetro",
-   "ini": 316.28,
-   "dur": 2.02,
+   "ini": 319.54,
+   "dur": 2.06,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -2711,14 +2818,16 @@
    "bloco": "P3",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 318.3,
-   "dur": 3.23,
+   "ini": 321.6,
+   "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O46.png",
     "fundo": "memphis-roxo",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.306,
+    "escala": 0.95
    }
   },
   {
@@ -2726,8 +2835,8 @@
    "bloco": "P3",
    "item": null,
    "tipo": "TVRetro",
-   "ini": 321.53,
-   "dur": 2.31,
+   "ini": 324.48,
+   "dur": 2.06,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -2741,8 +2850,8 @@
    "bloco": "P3",
    "item": null,
    "tipo": "NextUp",
-   "ini": 323.83,
-   "dur": 2.77,
+   "ini": 326.53,
+   "dur": 2.47,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2757,8 +2866,8 @@
    "bloco": "T1",
    "item": 4,
    "tipo": "CartaoItem",
-   "ini": 326.6,
-   "dur": 3.94,
+   "ini": 329.0,
+   "dur": 3.86,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2775,8 +2884,8 @@
    "bloco": "T1",
    "item": 4,
    "tipo": "StillParallax",
-   "ini": 330.54,
-   "dur": 2.87,
+   "ini": 332.86,
+   "dur": 2.81,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2789,8 +2898,8 @@
    "bloco": "T1",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 333.4,
-   "dur": 2.87,
+   "ini": 335.67,
+   "dur": 2.81,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2805,7 +2914,9 @@
    "props": {
     "objeto": "O47.png",
     "fundo": "papel",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 0.723,
+    "escala": 0.95
    }
   },
   {
@@ -2813,8 +2924,8 @@
    "bloco": "T1",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 336.27,
-   "dur": 2.87,
+   "ini": 338.48,
+   "dur": 2.81,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2829,7 +2940,9 @@
    "props": {
     "objeto": "O48.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.703,
+    "escala": 0.95
    }
   },
   {
@@ -2837,8 +2950,8 @@
    "bloco": "T1",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 339.13,
-   "dur": 2.87,
+   "ini": 341.29,
+   "dur": 2.81,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2870,8 +2983,8 @@
    "bloco": "T2",
    "item": 4,
    "tipo": "Datilo",
-   "ini": 342.0,
-   "dur": 2.85,
+   "ini": 344.1,
+   "dur": 3.28,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2887,8 +3000,8 @@
    "bloco": "T2",
    "item": 4,
    "tipo": "TVRetro",
-   "ini": 344.85,
-   "dur": 1.9,
+   "ini": 347.38,
+   "dur": 2.19,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -2902,8 +3015,8 @@
    "bloco": "T2",
    "item": 4,
    "tipo": "Numero",
-   "ini": 346.75,
-   "dur": 3.17,
+   "ini": 349.56,
+   "dur": 3.64,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2920,8 +3033,8 @@
    "bloco": "T2",
    "item": 4,
    "tipo": "Numero",
-   "ini": 349.92,
-   "dur": 3.17,
+   "ini": 353.21,
+   "dur": 3.64,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2938,14 +3051,16 @@
    "bloco": "T2",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 353.08,
-   "dur": 2.22,
+   "ini": 356.85,
+   "dur": 2.55,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O47.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 0.723,
+    "escala": 0.95
    }
   },
   {
@@ -2953,8 +3068,8 @@
    "bloco": "T2b",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 355.3,
-   "dur": 2.98,
+   "ini": 359.4,
+   "dur": 3.5,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2969,7 +3084,9 @@
    "props": {
     "objeto": "O48.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.703,
+    "escala": 0.95
    }
   },
   {
@@ -2977,8 +3094,8 @@
    "bloco": "T2b",
    "item": 4,
    "tipo": "Blueprint",
-   "ini": 358.28,
-   "dur": 3.31,
+   "ini": 362.9,
+   "dur": 1.94,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2993,9 +3110,26 @@
    "id": "T2b-3",
    "bloco": "T2b",
    "item": 4,
+   "tipo": "Blueprint",
+   "ini": 364.84,
+   "dur": 1.94,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "modo": "teste",
+    "cotas": [
+     "SAME CHUTE AS THE GUM"
+    ],
+    "fase": null
+   }
+  },
+  {
+   "id": "T2b-4",
+   "bloco": "T2b",
+   "item": 4,
    "tipo": "StillParallax",
-   "ini": 361.58,
-   "dur": 2.32,
+   "ini": 366.78,
+   "dur": 2.72,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3008,8 +3142,8 @@
    "bloco": "T3",
    "item": 4,
    "tipo": "TVRetro",
-   "ini": 363.9,
-   "dur": 2.46,
+   "ini": 369.5,
+   "dur": 2.8,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -3023,7 +3157,7 @@
    "bloco": "T3",
    "item": 4,
    "tipo": "DocGrifo",
-   "ini": 366.36,
+   "ini": 372.3,
    "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
@@ -3047,8 +3181,8 @@
    "bloco": "T3",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 369.96,
-   "dur": 1.32,
+   "ini": 375.9,
+   "dur": 2.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3071,8 +3205,25 @@
    "bloco": "T3",
    "item": 4,
    "tipo": "Datilo",
-   "ini": 371.28,
-   "dur": 3.52,
+   "ini": 377.9,
+   "dur": 2.0,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“EASILY ASPIRATED AND",
+     "READILY SWALLOWED.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "T3-5",
+   "bloco": "T3",
+   "item": 4,
+   "tipo": "Datilo",
+   "ini": 379.9,
+   "dur": 2.0,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3088,7 +3239,7 @@
    "bloco": "T4",
    "item": 4,
    "tipo": "TVRetro",
-   "ini": 374.8,
+   "ini": 381.9,
    "dur": 1.56,
    "fonte": "terceiro",
    "rotulos": [],
@@ -3103,7 +3254,7 @@
    "bloco": "T4",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 376.36,
+   "ini": 383.46,
    "dur": 2.81,
    "fonte": "Codex+Remotion",
    "rotulos": [
@@ -3136,7 +3287,7 @@
    "bloco": "T4",
    "item": 4,
    "tipo": "CheckX",
-   "ini": 379.17,
+   "ini": 386.27,
    "dur": 3.43,
    "fonte": "Remotion",
    "rotulos": [],
@@ -3159,7 +3310,7 @@
    "bloco": "T4",
    "item": 4,
    "tipo": "Datilo",
-   "ini": 382.6,
+   "ini": 389.7,
    "dur": 2.5,
    "fonte": "Remotion",
    "rotulos": [],
@@ -3175,8 +3326,8 @@
    "bloco": "T5",
    "item": 4,
    "tipo": "TVRetro",
-   "ini": 385.1,
-   "dur": 1.82,
+   "ini": 392.2,
+   "dur": 1.55,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -3190,8 +3341,8 @@
    "bloco": "T5",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 386.93,
-   "dur": 2.92,
+   "ini": 393.75,
+   "dur": 2.48,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3206,7 +3357,9 @@
    "props": {
     "objeto": "O47.png",
     "fundo": "memphis-magenta",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 0.723,
+    "escala": 0.95
    }
   },
   {
@@ -3214,8 +3367,8 @@
    "bloco": "T5",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 389.85,
-   "dur": 2.55,
+   "ini": 396.23,
+   "dur": 2.17,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3230,7 +3383,9 @@
    "props": {
     "objeto": "O48.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.703,
+    "escala": 0.95
    }
   },
   {
@@ -3238,8 +3393,8 @@
    "bloco": "T6",
    "item": 4,
    "tipo": "DocGrifo",
-   "ini": 392.4,
-   "dur": 2.88,
+   "ini": 398.4,
+   "dur": 2.93,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -3262,7 +3417,7 @@
    "bloco": "T6",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 395.28,
+   "ini": 401.33,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -3286,8 +3441,8 @@
    "bloco": "T6",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 396.58,
-   "dur": 2.57,
+   "ini": 402.63,
+   "dur": 2.6,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3310,8 +3465,8 @@
    "bloco": "T6",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 399.15,
-   "dur": 2.25,
+   "ini": 405.23,
+   "dur": 2.27,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3326,7 +3481,9 @@
    "props": {
     "objeto": "O48.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.703,
+    "escala": 0.95
    }
   },
   {
@@ -3334,8 +3491,8 @@
    "bloco": "T7",
    "item": 4,
    "tipo": "TVRetro",
-   "ini": 401.4,
-   "dur": 1.09,
+   "ini": 407.5,
+   "dur": 1.24,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -3349,8 +3506,8 @@
    "bloco": "T7",
    "item": 4,
    "tipo": "TVRetro",
-   "ini": 402.49,
-   "dur": 1.64,
+   "ini": 408.74,
+   "dur": 1.86,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -3364,8 +3521,8 @@
    "bloco": "T7",
    "item": 4,
    "tipo": "DocGrifo",
-   "ini": 404.12,
-   "dur": 3.81,
+   "ini": 410.6,
+   "dur": 3.04,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -3387,9 +3544,33 @@
    "id": "T7-4",
    "bloco": "T7",
    "item": 4,
+   "tipo": "KenBurns",
+   "ini": 413.64,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S48.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "T7-5",
+   "bloco": "T7",
+   "item": 4,
    "tipo": "CheckX",
-   "ini": 407.94,
-   "dur": 2.73,
+   "ini": 414.94,
+   "dur": 3.1,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3407,18 +3588,20 @@
    }
   },
   {
-   "id": "T7-5",
+   "id": "T7-6",
    "bloco": "T7",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 410.67,
-   "dur": 1.64,
+   "ini": 418.04,
+   "dur": 1.86,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O57.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 0.644,
+    "escala": 0.95
    }
   },
   {
@@ -3426,8 +3609,8 @@
    "bloco": "T8",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 412.3,
-   "dur": 3.07,
+   "ini": 419.9,
+   "dur": 3.04,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3442,7 +3625,9 @@
    "props": {
     "objeto": "O43.png",
     "fundo": "papel",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.245,
+    "escala": 0.95
    }
   },
   {
@@ -3450,8 +3635,8 @@
    "bloco": "T8",
    "item": 4,
    "tipo": "LinhaTempo",
-   "ini": 415.37,
-   "dur": 3.84,
+   "ini": 422.94,
+   "dur": 3.8,
    "fonte": "Remotion",
    "rotulos": [
     {
@@ -3482,8 +3667,8 @@
    "bloco": "T8",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 419.21,
-   "dur": 2.69,
+   "ini": 426.74,
+   "dur": 2.66,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3498,7 +3683,9 @@
    "props": {
     "objeto": "O57.png",
     "fundo": "memphis-roxo",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 0.644,
+    "escala": 0.95
    }
   },
   {
@@ -3506,38 +3693,25 @@
    "bloco": "P4",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 421.9,
-   "dur": 2.08,
+   "ini": 429.4,
+   "dur": 3.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O47.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 0.723,
+    "escala": 0.95
    }
   },
   {
    "id": "P4-2",
    "bloco": "P4",
    "item": null,
-   "tipo": "ObjetoAnimado",
-   "ini": 423.97,
-   "dur": 2.08,
-   "fonte": "Codex+Remotion",
-   "rotulos": [],
-   "props": {
-    "objeto": "O47.png",
-    "fundo": "memphis",
-    "anim": "girar"
-   }
-  },
-  {
-   "id": "P4-3",
-   "bloco": "P4",
-   "item": null,
    "tipo": "NextUp",
-   "ini": 426.05,
-   "dur": 2.85,
+   "ini": 432.7,
+   "dur": 3.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3548,36 +3722,12 @@
    }
   },
   {
-   "id": "P4-4",
-   "bloco": "P4",
-   "item": null,
-   "tipo": "KenBurns",
-   "ini": 428.9,
-   "dur": 1.3,
-   "fonte": "Codex+Remotion",
-   "rotulos": [],
-   "props": {
-    "img": "S40.png",
-    "de": [
-     0.42,
-     0.5,
-     1.1
-    ],
-    "para": [
-     0.58,
-     0.46,
-     1.2
-    ],
-    "cred": "Illustration"
-   }
-  },
-  {
    "id": "W1-1",
    "bloco": "W1",
    "item": 5,
    "tipo": "CartaoItem",
-   "ini": 430.2,
-   "dur": 3.19,
+   "ini": 436.0,
+   "dur": 3.67,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3594,8 +3744,8 @@
    "bloco": "W1",
    "item": 5,
    "tipo": "TVRetro",
-   "ini": 433.39,
-   "dur": 1.45,
+   "ini": 439.67,
+   "dur": 1.67,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -3609,8 +3759,8 @@
    "bloco": "W1",
    "item": 5,
    "tipo": "ObjetoAnimado",
-   "ini": 434.84,
-   "dur": 2.03,
+   "ini": 441.33,
+   "dur": 2.33,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3625,7 +3775,9 @@
    "props": {
     "objeto": "O49.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.669,
+    "escala": 0.95
    }
   },
   {
@@ -3633,8 +3785,8 @@
    "bloco": "W1",
    "item": 5,
    "tipo": "StillParallax",
-   "ini": 436.87,
-   "dur": 2.03,
+   "ini": 443.67,
+   "dur": 2.33,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3647,8 +3799,8 @@
    "bloco": "W2",
    "item": 5,
    "tipo": "Datilo",
-   "ini": 438.9,
-   "dur": 2.5,
+   "ini": 446.0,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3664,8 +3816,8 @@
    "bloco": "W2",
    "item": 5,
    "tipo": "Datilo",
-   "ini": 441.4,
-   "dur": 2.19,
+   "ini": 448.98,
+   "dur": 2.61,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3680,8 +3832,8 @@
    "bloco": "W2",
    "item": 5,
    "tipo": "DocGrifo",
-   "ini": 443.59,
-   "dur": 3.08,
+   "ini": 451.59,
+   "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -3704,8 +3856,8 @@
    "bloco": "W2",
    "item": 5,
    "tipo": "KenBurns",
-   "ini": 446.66,
-   "dur": 1.3,
+   "ini": 455.19,
+   "dur": 1.61,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3728,8 +3880,26 @@
    "bloco": "W2",
    "item": 5,
    "tipo": "Datilo",
-   "ini": 447.96,
-   "dur": 3.44,
+   "ini": 456.8,
+   "dur": 2.05,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "5¢ A SHOT",
+     "NOT A CONFECTION",
+     "NOT TO BE SOLD TO MINORS"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "W2-6",
+   "bloco": "W2",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 458.85,
+   "dur": 2.05,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3746,8 +3916,8 @@
    "bloco": "W3",
    "item": 5,
    "tipo": "DocGrifo",
-   "ini": 451.4,
-   "dur": 3.11,
+   "ini": 460.9,
+   "dur": 3.59,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -3770,7 +3940,7 @@
    "bloco": "W3",
    "item": 5,
    "tipo": "KenBurns",
-   "ini": 454.51,
+   "ini": 464.49,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -3794,8 +3964,8 @@
    "bloco": "W3",
    "item": 5,
    "tipo": "ObjetoAnimado",
-   "ini": 455.81,
-   "dur": 2.94,
+   "ini": 465.79,
+   "dur": 3.26,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3810,7 +3980,9 @@
    "props": {
     "objeto": "O49.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.669,
+    "escala": 0.95
    }
   },
   {
@@ -3818,8 +3990,8 @@
    "bloco": "W3",
    "item": 5,
    "tipo": "CheckX",
-   "ini": 458.76,
-   "dur": 2.94,
+   "ini": 469.04,
+   "dur": 3.26,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3841,8 +4013,8 @@
    "bloco": "W4",
    "item": 5,
    "tipo": "TVRetro",
-   "ini": 461.7,
-   "dur": 1.86,
+   "ini": 472.3,
+   "dur": 1.5,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -3856,8 +4028,8 @@
    "bloco": "W4",
    "item": 5,
    "tipo": "KenBurns",
-   "ini": 463.56,
-   "dur": 3.34,
+   "ini": 473.8,
+   "dur": 2.7,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3889,8 +4061,8 @@
    "bloco": "W4",
    "item": 5,
    "tipo": "ObjetoAnimado",
-   "ini": 466.9,
-   "dur": 2.97,
+   "ini": 476.5,
+   "dur": 2.4,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3905,7 +4077,9 @@
    "props": {
     "objeto": "O49.png",
     "fundo": "memphis-roxo",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 1.669,
+    "escala": 0.95
    }
   },
   {
@@ -3913,8 +4087,8 @@
    "bloco": "W4",
    "item": 5,
    "tipo": "TVRetro",
-   "ini": 469.87,
-   "dur": 2.23,
+   "ini": 478.9,
+   "dur": 1.8,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -3928,8 +4102,8 @@
    "bloco": "W5",
    "item": 5,
    "tipo": "TVRetro",
-   "ini": 472.1,
-   "dur": 2.05,
+   "ini": 480.7,
+   "dur": 2.24,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -3943,8 +4117,8 @@
    "bloco": "W5",
    "item": 5,
    "tipo": "Numero",
-   "ini": 474.15,
-   "dur": 3.41,
+   "ini": 482.94,
+   "dur": 3.73,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3961,8 +4135,8 @@
    "bloco": "W5",
    "item": 5,
    "tipo": "Datilo",
-   "ini": 477.55,
-   "dur": 2.05,
+   "ini": 486.66,
+   "dur": 2.24,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3977,8 +4151,8 @@
    "bloco": "W5b",
    "item": 5,
    "tipo": "KenBurns",
-   "ini": 479.6,
-   "dur": 2.77,
+   "ini": 488.9,
+   "dur": 2.81,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4010,8 +4184,8 @@
    "bloco": "W5b",
    "item": 5,
    "tipo": "Datilo",
-   "ini": 482.37,
-   "dur": 3.46,
+   "ini": 491.71,
+   "dur": 3.51,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4027,8 +4201,8 @@
    "bloco": "W5b",
    "item": 5,
    "tipo": "Numero",
-   "ini": 485.83,
-   "dur": 3.46,
+   "ini": 495.22,
+   "dur": 3.51,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4045,8 +4219,8 @@
    "bloco": "W5b",
    "item": 5,
    "tipo": "StillParallax",
-   "ini": 489.3,
-   "dur": 2.42,
+   "ini": 498.73,
+   "dur": 2.46,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4059,8 +4233,8 @@
    "bloco": "W5b",
    "item": 5,
    "tipo": "ObjetoAnimado",
-   "ini": 491.72,
-   "dur": 2.08,
+   "ini": 501.19,
+   "dur": 2.11,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4075,7 +4249,9 @@
    "props": {
     "objeto": "O49.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.669,
+    "escala": 0.95
    }
   },
   {
@@ -4083,7 +4259,7 @@
    "bloco": "W6",
    "item": 5,
    "tipo": "DocGrifo",
-   "ini": 493.8,
+   "ini": 503.3,
    "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
@@ -4107,8 +4283,8 @@
    "bloco": "W6",
    "item": 5,
    "tipo": "KenBurns",
-   "ini": 497.4,
-   "dur": 1.49,
+   "ini": 506.9,
+   "dur": 2.05,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4131,8 +4307,8 @@
    "bloco": "W6",
    "item": 5,
    "tipo": "Numero",
-   "ini": 498.89,
-   "dur": 3.63,
+   "ini": 508.95,
+   "dur": 2.73,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4148,15 +4324,41 @@
    "id": "W6-4",
    "bloco": "W6",
    "item": 5,
+   "tipo": "KenBurns",
+   "ini": 511.68,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S51.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W6-5",
+   "bloco": "W6",
+   "item": 5,
    "tipo": "ObjetoAnimado",
-   "ini": 502.52,
-   "dur": 2.18,
+   "ini": 512.98,
+   "dur": 2.42,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O49.png",
     "fundo": "memphis",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.669,
+    "escala": 0.95
    }
   },
   {
@@ -4164,38 +4366,25 @@
    "bloco": "P5",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 504.7,
-   "dur": 1.93,
+   "ini": 515.4,
+   "dur": 3.4,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O49.png",
     "fundo": "memphis-magenta",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.669,
+    "escala": 0.95
    }
   },
   {
    "id": "P5-2",
    "bloco": "P5",
    "item": null,
-   "tipo": "ObjetoAnimado",
-   "ini": 506.62,
-   "dur": 1.93,
-   "fonte": "Codex+Remotion",
-   "rotulos": [],
-   "props": {
-    "objeto": "O49.png",
-    "fundo": "memphis-magenta",
-    "anim": "girar"
-   }
-  },
-  {
-   "id": "P5-3",
-   "bloco": "P5",
-   "item": null,
    "tipo": "NextUp",
-   "ini": 508.55,
-   "dur": 3.85,
+   "ini": 518.8,
+   "dur": 3.4,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4210,8 +4399,8 @@
    "bloco": "C1",
    "item": 6,
    "tipo": "CartaoItem",
-   "ini": 512.4,
-   "dur": 3.13,
+   "ini": 522.2,
+   "dur": 2.67,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4228,7 +4417,7 @@
    "bloco": "C1",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 515.53,
+   "ini": 524.87,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -4252,8 +4441,8 @@
    "bloco": "C1",
    "item": 6,
    "tipo": "StillParallax",
-   "ini": 516.83,
-   "dur": 3.22,
+   "ini": 526.17,
+   "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4266,8 +4455,8 @@
    "bloco": "C1",
    "item": 6,
    "tipo": "TVRetro",
-   "ini": 520.06,
-   "dur": 2.42,
+   "ini": 529.05,
+   "dur": 2.16,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -4281,8 +4470,8 @@
    "bloco": "C1",
    "item": 6,
    "tipo": "ObjetoAnimado",
-   "ini": 522.48,
-   "dur": 3.22,
+   "ini": 531.22,
+   "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4297,7 +4486,9 @@
    "props": {
     "objeto": "O50.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 0.774,
+    "escala": 0.95
    }
   },
   {
@@ -4305,8 +4496,8 @@
    "bloco": "C2",
    "item": 6,
    "tipo": "TVRetro",
-   "ini": 525.7,
-   "dur": 1.34,
+   "ini": 534.1,
+   "dur": 1.43,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -4320,8 +4511,8 @@
    "bloco": "C2",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 527.04,
-   "dur": 2.42,
+   "ini": 535.53,
+   "dur": 2.57,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4353,8 +4544,8 @@
    "bloco": "C2",
    "item": 6,
    "tipo": "DocGrifo",
-   "ini": 529.46,
-   "dur": 3.49,
+   "ini": 538.1,
+   "dur": 3.71,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -4377,8 +4568,8 @@
    "bloco": "C2",
    "item": 6,
    "tipo": "Datilo",
-   "ini": 532.95,
-   "dur": 2.15,
+   "ini": 541.81,
+   "dur": 2.29,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4394,8 +4585,8 @@
    "bloco": "C3",
    "item": 6,
    "tipo": "Datilo",
-   "ini": 535.1,
-   "dur": 3.24,
+   "ini": 544.1,
+   "dur": 2.87,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4411,8 +4602,8 @@
    "bloco": "C3",
    "item": 6,
    "tipo": "DocGrifo",
-   "ini": 538.34,
-   "dur": 3.88,
+   "ini": 546.97,
+   "dur": 3.44,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -4435,8 +4626,8 @@
    "bloco": "C3",
    "item": 6,
    "tipo": "Numero",
-   "ini": 542.22,
-   "dur": 3.24,
+   "ini": 550.41,
+   "dur": 2.87,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4453,8 +4644,8 @@
    "bloco": "C3",
    "item": 6,
    "tipo": "TVRetro",
-   "ini": 545.46,
-   "dur": 1.94,
+   "ini": 553.28,
+   "dur": 1.72,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -4468,8 +4659,8 @@
    "bloco": "C4",
    "item": 6,
    "tipo": "ObjetoAnimado",
-   "ini": 547.4,
-   "dur": 2.51,
+   "ini": 555.0,
+   "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4484,7 +4675,9 @@
    "props": {
     "objeto": "O50.png",
     "fundo": "memphis-magenta",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 0.774,
+    "escala": 0.95
    }
   },
   {
@@ -4492,8 +4685,8 @@
    "bloco": "C4",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 549.91,
-   "dur": 2.19,
+   "ini": 557.88,
+   "dur": 2.52,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4516,7 +4709,7 @@
    "bloco": "C5",
    "item": 6,
    "tipo": "TVRetro",
-   "ini": 552.1,
+   "ini": 560.4,
    "dur": 2.95,
    "fonte": "liberado",
    "rotulos": [],
@@ -4531,8 +4724,8 @@
    "bloco": "C5",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 555.05,
-   "dur": 2.12,
+   "ini": 563.35,
+   "dur": 2.17,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4564,8 +4757,8 @@
    "bloco": "C5",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 557.18,
-   "dur": 2.12,
+   "ini": 565.53,
+   "dur": 2.17,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4588,8 +4781,8 @@
    "bloco": "C5a",
    "item": 6,
    "tipo": "DocGrifo",
-   "ini": 559.3,
-   "dur": 3.41,
+   "ini": 567.7,
+   "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -4612,8 +4805,8 @@
    "bloco": "C5a",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 562.71,
-   "dur": 1.3,
+   "ini": 571.3,
+   "dur": 1.56,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4636,8 +4829,8 @@
    "bloco": "C5a",
    "item": 6,
    "tipo": "Numero",
-   "ini": 564.01,
-   "dur": 3.62,
+   "ini": 572.86,
+   "dur": 2.67,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4653,9 +4846,33 @@
    "id": "C5a-4",
    "bloco": "C5a",
    "item": 6,
+   "tipo": "KenBurns",
+   "ini": 575.52,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S53.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "C5a-5",
+   "bloco": "C5a",
+   "item": 6,
    "tipo": "ObjetoAnimado",
-   "ini": 567.63,
-   "dur": 2.17,
+   "ini": 576.82,
+   "dur": 2.38,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4670,7 +4887,9 @@
    "props": {
     "objeto": "O50.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 0.774,
+    "escala": 0.95
    }
   },
   {
@@ -4678,8 +4897,8 @@
    "bloco": "C5b",
    "item": 6,
    "tipo": "TVRetro",
-   "ini": 569.8,
-   "dur": 1.8,
+   "ini": 579.2,
+   "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -4693,8 +4912,8 @@
    "bloco": "C5b",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 571.6,
-   "dur": 2.88,
+   "ini": 581.12,
+   "dur": 3.07,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4726,8 +4945,8 @@
    "bloco": "C5b",
    "item": 6,
    "tipo": "Numero",
-   "ini": 574.47,
-   "dur": 3.59,
+   "ini": 584.19,
+   "dur": 3.84,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4744,8 +4963,8 @@
    "bloco": "C5b",
    "item": 6,
    "tipo": "Datilo",
-   "ini": 578.07,
-   "dur": 2.88,
+   "ini": 588.03,
+   "dur": 3.07,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4761,8 +4980,8 @@
    "bloco": "C5b",
    "item": 6,
    "tipo": "TVRetro",
-   "ini": 580.94,
-   "dur": 2.16,
+   "ini": 591.1,
+   "dur": 2.3,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -4776,8 +4995,8 @@
    "bloco": "C6",
    "item": 6,
    "tipo": "LinhaTempo",
-   "ini": 583.1,
-   "dur": 2.76,
+   "ini": 593.4,
+   "dur": 3.35,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4799,7 +5018,7 @@
    "bloco": "C6",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 585.86,
+   "ini": 596.75,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -4823,8 +5042,8 @@
    "bloco": "C6",
    "item": 6,
    "tipo": "CheckX",
-   "ini": 587.16,
-   "dur": 2.95,
+   "ini": 598.05,
+   "dur": 3.38,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4842,8 +5061,8 @@
    "bloco": "C6",
    "item": 6,
    "tipo": "StillParallax",
-   "ini": 590.12,
-   "dur": 2.58,
+   "ini": 601.44,
+   "dur": 2.96,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4865,23 +5084,42 @@
    "bloco": "P6",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 592.7,
-   "dur": 3.3,
+   "ini": 604.4,
+   "dur": 1.85,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O50.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 0.774,
+    "escala": 0.95
    }
   },
   {
    "id": "P6-2",
    "bloco": "P6",
    "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 606.25,
+   "dur": 1.85,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O50.png",
+    "fundo": "memphis",
+    "anim": "girar",
+    "aspecto": 0.774,
+    "escala": 0.95
+   }
+  },
+  {
+   "id": "P6-3",
+   "bloco": "P6",
+   "item": null,
    "tipo": "NextUp",
-   "ini": 596.0,
-   "dur": 3.3,
+   "ini": 608.1,
+   "dur": 3.7,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4896,8 +5134,8 @@
    "bloco": "V1",
    "item": 7,
    "tipo": "CartaoItem",
-   "ini": 599.3,
-   "dur": 3.73,
+   "ini": 611.8,
+   "dur": 3.79,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4914,8 +5152,8 @@
    "bloco": "V1",
    "item": 7,
    "tipo": "TVRetro",
-   "ini": 603.03,
-   "dur": 1.7,
+   "ini": 615.59,
+   "dur": 1.72,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -4929,8 +5167,8 @@
    "bloco": "V1",
    "item": 7,
    "tipo": "StillParallax",
-   "ini": 604.73,
-   "dur": 2.72,
+   "ini": 617.32,
+   "dur": 2.76,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4943,8 +5181,8 @@
    "bloco": "V1",
    "item": 7,
    "tipo": "ObjetoAnimado",
-   "ini": 607.45,
-   "dur": 2.72,
+   "ini": 620.07,
+   "dur": 2.76,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4959,7 +5197,9 @@
    "props": {
     "objeto": "O51.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.777,
+    "escala": 0.95
    }
   },
   {
@@ -4967,8 +5207,8 @@
    "bloco": "V1",
    "item": 7,
    "tipo": "TVRetro",
-   "ini": 610.16,
-   "dur": 2.04,
+   "ini": 622.83,
+   "dur": 2.07,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -4982,8 +5222,8 @@
    "bloco": "V2",
    "item": 7,
    "tipo": "ObjetoAnimado",
-   "ini": 612.2,
-   "dur": 2.89,
+   "ini": 624.9,
+   "dur": 3.3,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4998,7 +5238,9 @@
    "props": {
     "objeto": "O51.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.777,
+    "escala": 0.95
    }
   },
   {
@@ -5006,8 +5248,8 @@
    "bloco": "V2",
    "item": 7,
    "tipo": "KenBurns",
-   "ini": 615.09,
-   "dur": 2.89,
+   "ini": 628.2,
+   "dur": 3.3,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5039,8 +5281,8 @@
    "bloco": "V2",
    "item": 7,
    "tipo": "CheckX",
-   "ini": 617.98,
-   "dur": 3.25,
+   "ini": 631.51,
+   "dur": 3.72,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5058,8 +5300,8 @@
    "bloco": "V2",
    "item": 7,
    "tipo": "TVRetro",
-   "ini": 621.23,
-   "dur": 2.17,
+   "ini": 635.22,
+   "dur": 2.48,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -5073,8 +5315,8 @@
    "bloco": "V3",
    "item": 7,
    "tipo": "ObjetoAnimado",
-   "ini": 623.4,
-   "dur": 3.08,
+   "ini": 637.7,
+   "dur": 2.95,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5089,7 +5331,9 @@
    "props": {
     "objeto": "O52.png",
     "fundo": "papel",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 2.026,
+    "escala": 0.881
    }
   },
   {
@@ -5097,8 +5341,8 @@
    "bloco": "V3",
    "item": 7,
    "tipo": "CheckX",
-   "ini": 626.47,
-   "dur": 3.84,
+   "ini": 640.65,
+   "dur": 3.69,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5124,8 +5368,8 @@
    "bloco": "V3",
    "item": 7,
    "tipo": "KenBurns",
-   "ini": 630.32,
-   "dur": 3.08,
+   "ini": 644.34,
+   "dur": 2.95,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5157,8 +5401,8 @@
    "bloco": "V3",
    "item": 7,
    "tipo": "TVRetro",
-   "ini": 633.39,
-   "dur": 2.31,
+   "ini": 647.29,
+   "dur": 2.21,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -5172,8 +5416,8 @@
    "bloco": "V4",
    "item": 7,
    "tipo": "TVRetro",
-   "ini": 635.7,
-   "dur": 2.91,
+   "ini": 649.5,
+   "dur": 2.84,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -5187,8 +5431,8 @@
    "bloco": "V4",
    "item": 7,
    "tipo": "KenBurns",
-   "ini": 638.61,
-   "dur": 3.33,
+   "ini": 652.34,
+   "dur": 3.25,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5220,8 +5464,8 @@
    "bloco": "V4",
    "item": 7,
    "tipo": "ObjetoAnimado",
-   "ini": 641.93,
-   "dur": 3.33,
+   "ini": 655.59,
+   "dur": 3.25,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5236,41 +5480,43 @@
    "props": {
     "objeto": "O59.png",
     "fundo": "papel",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.437,
+    "escala": 0.95
    }
   },
   {
    "id": "V4-4",
    "bloco": "V4",
    "item": 7,
-   "tipo": "Blueprint",
-   "ini": 645.26,
-   "dur": 1.87,
+   "tipo": "Datilo",
+   "ini": 658.84,
+   "dur": 1.83,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
-    "modo": "teste",
-    "cotas": [
-     "TOXIC PROPERTIES"
+    "linhas": [
+     "COUMARIN:",
+     "TOXIC IN LAB ANIMALS"
     ],
-    "fase": null
+    "fundo": "#15121C"
    }
   },
   {
    "id": "V4-5",
    "bloco": "V4",
    "item": 7,
-   "tipo": "Blueprint",
-   "ini": 647.13,
-   "dur": 1.87,
+   "tipo": "Datilo",
+   "ini": 660.67,
+   "dur": 1.83,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
-    "modo": "teste",
-    "cotas": [
-     "TOXIC PROPERTIES"
+    "linhas": [
+     "COUMARIN:",
+     "TOXIC IN LAB ANIMALS"
     ],
-    "fase": null
+    "fundo": "#15121C"
    }
   },
   {
@@ -5278,8 +5524,8 @@
    "bloco": "V5",
    "item": 7,
    "tipo": "Datilo",
-   "ini": 649.0,
-   "dur": 2.62,
+   "ini": 662.5,
+   "dur": 2.33,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5295,8 +5541,8 @@
    "bloco": "V5",
    "item": 7,
    "tipo": "Datilo",
-   "ini": 651.62,
-   "dur": 2.62,
+   "ini": 664.83,
+   "dur": 2.33,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5312,8 +5558,8 @@
    "bloco": "V5",
    "item": 7,
    "tipo": "ObjetoAnimado",
-   "ini": 654.24,
-   "dur": 3.33,
+   "ini": 667.16,
+   "dur": 2.97,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5328,7 +5574,9 @@
    "props": {
     "objeto": "O51.png",
     "fundo": "memphis-magenta",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.777,
+    "escala": 0.95
    }
   },
   {
@@ -5336,8 +5584,8 @@
    "bloco": "V5",
    "item": 7,
    "tipo": "KenBurns",
-   "ini": 657.57,
-   "dur": 3.33,
+   "ini": 670.13,
+   "dur": 2.97,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5369,7 +5617,7 @@
    "bloco": "V6",
    "item": 7,
    "tipo": "DocGrifo",
-   "ini": 660.9,
+   "ini": 673.1,
    "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
@@ -5393,8 +5641,8 @@
    "bloco": "V6",
    "item": 7,
    "tipo": "KenBurns",
-   "ini": 664.5,
-   "dur": 1.65,
+   "ini": 676.7,
+   "dur": 2.85,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5417,8 +5665,8 @@
    "bloco": "V6",
    "item": 7,
    "tipo": "Datilo",
-   "ini": 666.15,
-   "dur": 3.0,
+   "ini": 679.55,
+   "dur": 1.84,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5433,9 +5681,26 @@
    "id": "V6-4",
    "bloco": "V6",
    "item": 7,
+   "tipo": "Datilo",
+   "ini": 681.39,
+   "dur": 1.84,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "OVETA CULP HOBBY",
+     "HEALTH SECRETARY"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "V6-5",
+   "bloco": "V6",
+   "item": 7,
    "tipo": "ObjetoAnimado",
-   "ini": 669.15,
-   "dur": 2.25,
+   "ini": 683.24,
+   "dur": 2.76,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5450,7 +5715,9 @@
    "props": {
     "objeto": "O52.png",
     "fundo": "memphis",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 2.026,
+    "escala": 0.881
    }
   },
   {
@@ -5458,8 +5725,8 @@
    "bloco": "V8",
    "item": 7,
    "tipo": "LinhaTempo",
-   "ini": 671.4,
-   "dur": 3.38,
+   "ini": 686.0,
+   "dur": 3.44,
    "fonte": "Remotion",
    "rotulos": [
     {
@@ -5490,14 +5757,16 @@
    "bloco": "V8",
    "item": 7,
    "tipo": "ObjetoAnimado",
-   "ini": 674.77,
-   "dur": 2.02,
+   "ini": 689.44,
+   "dur": 2.06,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O51.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.777,
+    "escala": 0.95
    }
   },
   {
@@ -5505,14 +5774,16 @@
    "bloco": "P7",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 676.8,
-   "dur": 3.4,
+   "ini": 691.5,
+   "dur": 3.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O59.png",
     "fundo": "memphis-roxo",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.437,
+    "escala": 0.95
    }
   },
   {
@@ -5520,8 +5791,8 @@
    "bloco": "P7",
    "item": null,
    "tipo": "NextUp",
-   "ini": 680.2,
-   "dur": 3.4,
+   "ini": 694.8,
+   "dur": 3.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5536,8 +5807,8 @@
    "bloco": "Q1",
    "item": 8,
    "tipo": "CartaoItem",
-   "ini": 683.6,
-   "dur": 3.27,
+   "ini": 698.1,
+   "dur": 3.64,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5554,8 +5825,8 @@
    "bloco": "Q1",
    "item": 8,
    "tipo": "TVRetro",
-   "ini": 686.87,
-   "dur": 1.49,
+   "ini": 701.74,
+   "dur": 1.65,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -5569,8 +5840,8 @@
    "bloco": "Q1",
    "item": 8,
    "tipo": "StillParallax",
-   "ini": 688.36,
-   "dur": 2.38,
+   "ini": 703.39,
+   "dur": 2.65,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5583,8 +5854,8 @@
    "bloco": "Q1",
    "item": 8,
    "tipo": "TVRetro",
-   "ini": 690.74,
-   "dur": 1.78,
+   "ini": 706.04,
+   "dur": 1.98,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -5598,8 +5869,8 @@
    "bloco": "Q1",
    "item": 8,
    "tipo": "CheckX",
-   "ini": 692.52,
-   "dur": 2.68,
+   "ini": 708.02,
+   "dur": 2.98,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5621,8 +5892,8 @@
    "bloco": "Q2",
    "item": 8,
    "tipo": "DocGrifo",
-   "ini": 695.2,
-   "dur": 3.35,
+   "ini": 711.0,
+   "dur": 3.83,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -5645,8 +5916,8 @@
    "bloco": "Q2",
    "item": 8,
    "tipo": "Numero",
-   "ini": 698.55,
-   "dur": 3.04,
+   "ini": 714.83,
+   "dur": 3.48,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5663,8 +5934,8 @@
    "bloco": "Q2",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 701.59,
-   "dur": 2.43,
+   "ini": 718.3,
+   "dur": 2.78,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5696,8 +5967,8 @@
    "bloco": "Q2",
    "item": 8,
    "tipo": "Numero",
-   "ini": 704.03,
-   "dur": 3.04,
+   "ini": 721.09,
+   "dur": 3.48,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5714,14 +5985,16 @@
    "bloco": "Q2",
    "item": 8,
    "tipo": "ObjetoAnimado",
-   "ini": 707.07,
-   "dur": 2.13,
+   "ini": 724.57,
+   "dur": 2.43,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O53.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.034,
+    "escala": 0.95
    }
   },
   {
@@ -5729,8 +6002,8 @@
    "bloco": "Q3",
    "item": 8,
    "tipo": "DocGrifo",
-   "ini": 709.2,
-   "dur": 3.6,
+   "ini": 727.0,
+   "dur": 3.48,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -5753,8 +6026,8 @@
    "bloco": "Q3",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 712.8,
-   "dur": 1.69,
+   "ini": 730.48,
+   "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5777,8 +6050,8 @@
    "bloco": "Q3",
    "item": 8,
    "tipo": "TVRetro",
-   "ini": 714.49,
-   "dur": 2.44,
+   "ini": 731.78,
+   "dur": 2.21,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -5792,25 +6065,8 @@
    "bloco": "Q3",
    "item": 8,
    "tipo": "Datilo",
-   "ini": 716.94,
-   "dur": 1.83,
-   "fonte": "Remotion",
-   "rotulos": [],
-   "props": {
-    "linhas": [
-     "REOPEN THE HEARING?",
-     "NO."
-    ],
-    "fundo": "#15121C"
-   }
-  },
-  {
-   "id": "Q3-5",
-   "bloco": "Q3",
-   "item": 8,
-   "tipo": "Datilo",
-   "ini": 718.77,
-   "dur": 1.83,
+   "ini": 733.99,
+   "dur": 3.31,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5826,7 +6082,7 @@
    "bloco": "Q3b",
    "item": 8,
    "tipo": "LinhaTempo",
-   "ini": 720.6,
+   "ini": 737.3,
    "dur": 3.6,
    "fonte": "Remotion",
    "rotulos": [],
@@ -5853,8 +6109,8 @@
    "bloco": "Q3b",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 724.2,
-   "dur": 1.48,
+   "ini": 740.9,
+   "dur": 1.43,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5877,8 +6133,8 @@
    "bloco": "Q3b",
    "item": 8,
    "tipo": "ObjetoAnimado",
-   "ini": 725.68,
-   "dur": 2.96,
+   "ini": 742.33,
+   "dur": 2.93,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5893,7 +6149,9 @@
    "props": {
     "objeto": "O53.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.034,
+    "escala": 0.95
    }
   },
   {
@@ -5901,8 +6159,8 @@
    "bloco": "Q3b",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 728.64,
-   "dur": 2.96,
+   "ini": 745.27,
+   "dur": 2.93,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5925,8 +6183,8 @@
    "bloco": "Q3c",
    "item": 8,
    "tipo": "TVRetro",
-   "ini": 731.6,
-   "dur": 1.52,
+   "ini": 748.2,
+   "dur": 1.58,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -5940,8 +6198,8 @@
    "bloco": "Q3c",
    "item": 8,
    "tipo": "Datilo",
-   "ini": 733.12,
-   "dur": 2.44,
+   "ini": 749.78,
+   "dur": 2.52,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5957,8 +6215,8 @@
    "bloco": "Q3c",
    "item": 8,
    "tipo": "Datilo",
-   "ini": 735.56,
-   "dur": 3.35,
+   "ini": 752.3,
+   "dur": 3.47,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5974,8 +6232,8 @@
    "bloco": "Q3c",
    "item": 8,
    "tipo": "CheckX",
-   "ini": 738.91,
-   "dur": 2.74,
+   "ini": 755.77,
+   "dur": 2.84,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5997,8 +6255,8 @@
    "bloco": "Q3c",
    "item": 8,
    "tipo": "TVRetro",
-   "ini": 741.65,
-   "dur": 1.83,
+   "ini": 758.61,
+   "dur": 1.89,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -6012,14 +6270,16 @@
    "bloco": "Q3c",
    "item": 8,
    "tipo": "ObjetoAnimado",
-   "ini": 743.47,
-   "dur": 1.83,
+   "ini": 760.51,
+   "dur": 1.89,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O58.png",
     "fundo": "memphis",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 0.667,
+    "escala": 0.95
    }
   },
   {
@@ -6027,8 +6287,8 @@
    "bloco": "Q4",
    "item": 8,
    "tipo": "ObjetoAnimado",
-   "ini": 745.3,
-   "dur": 2.88,
+   "ini": 762.4,
+   "dur": 2.03,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -6043,7 +6303,9 @@
    "props": {
     "objeto": "O53.png",
     "fundo": "memphis-magenta",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 1.034,
+    "escala": 0.95
    }
   },
   {
@@ -6051,8 +6313,8 @@
    "bloco": "Q4",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 748.18,
-   "dur": 2.52,
+   "ini": 764.43,
+   "dur": 1.77,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6075,8 +6337,8 @@
    "bloco": "Q5",
    "item": 8,
    "tipo": "TVRetro",
-   "ini": 750.7,
-   "dur": 2.64,
+   "ini": 766.2,
+   "dur": 2.46,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -6090,8 +6352,8 @@
    "bloco": "Q5",
    "item": 8,
    "tipo": "Numero",
-   "ini": 753.34,
-   "dur": 3.77,
+   "ini": 768.66,
+   "dur": 3.52,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6108,8 +6370,8 @@
    "bloco": "Q5",
    "item": 8,
    "tipo": "ObjetoAnimado",
-   "ini": 757.12,
-   "dur": 3.02,
+   "ini": 772.18,
+   "dur": 2.81,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -6124,7 +6386,9 @@
    "props": {
     "objeto": "O59.png",
     "fundo": "papel",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.437,
+    "escala": 0.95
    }
   },
   {
@@ -6132,8 +6396,8 @@
    "bloco": "Q5",
    "item": 8,
    "tipo": "StillParallax",
-   "ini": 760.14,
-   "dur": 2.26,
+   "ini": 774.99,
+   "dur": 2.11,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6146,8 +6410,8 @@
    "bloco": "Q6",
    "item": 8,
    "tipo": "TVRetro",
-   "ini": 762.4,
-   "dur": 2.07,
+   "ini": 777.1,
+   "dur": 2.51,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -6161,8 +6425,8 @@
    "bloco": "Q6",
    "item": 8,
    "tipo": "Datilo",
-   "ini": 764.47,
-   "dur": 3.11,
+   "ini": 779.61,
+   "dur": 1.88,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6177,9 +6441,26 @@
    "id": "Q6-3",
    "bloco": "Q6",
    "item": 8,
+   "tipo": "Datilo",
+   "ini": 781.49,
+   "dur": 1.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "AUGUST 1956.",
+     "BAN UPHELD."
+    ],
+    "fundo": "S26.png"
+   }
+  },
+  {
+   "id": "Q6-4",
+   "bloco": "Q6",
+   "item": 8,
    "tipo": "KenBurns",
-   "ini": 767.58,
-   "dur": 2.76,
+   "ini": 783.37,
+   "dur": 3.35,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -6207,12 +6488,12 @@
    }
   },
   {
-   "id": "Q6-4",
+   "id": "Q6-5",
    "bloco": "Q6",
    "item": 8,
    "tipo": "LinhaTempo",
-   "ini": 770.35,
-   "dur": 3.45,
+   "ini": 786.72,
+   "dur": 2.88,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6230,68 +6511,11 @@
    }
   },
   {
-   "id": "Q7-1",
-   "bloco": "Q7",
-   "item": 8,
-   "tipo": "ObjetoAnimado",
-   "ini": 773.8,
-   "dur": 3.35,
-   "fonte": "Codex+Remotion",
-   "rotulos": [
-    {
-     "txt": "STILL ON YOUR ORANGE",
-     "x": 0.6,
-     "y": 0.26,
-     "cor": "amarelo",
-     "t": 0.25,
-     "rot": -4
-    }
-   ],
-   "props": {
-    "objeto": "O61.png",
-    "fundo": "papel",
-    "anim": "girar"
-   }
-  },
-  {
-   "id": "Q7-2",
-   "bloco": "Q7",
-   "item": 8,
-   "tipo": "TVRetro",
-   "ini": 777.15,
-   "dur": 2.52,
-   "fonte": "terceiro",
-   "rotulos": [],
-   "props": {
-    "clip": "rv_supermarket_b.mp4",
-    "legenda": null,
-    "cred": "Source: Vista Stock Shots, c. 1970s"
-   }
-  },
-  {
-   "id": "Q7-3",
-   "bloco": "Q7",
-   "item": 8,
-   "tipo": "Numero",
-   "ini": 779.67,
-   "dur": 2.89,
-   "fonte": "Remotion",
-   "rotulos": [],
-   "props": {
-    "de": 0,
-    "ate": 196,
-    "rotulo": "PEOPLE",
-    "sub": "90 DAYS TOO LATE",
-    "prefixo": "",
-    "sufixo": ""
-   }
-  },
-  {
-   "id": "Q7-4",
-   "bloco": "Q7",
+   "id": "Q6-6",
+   "bloco": "Q6",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 782.56,
+   "ini": 789.6,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -6311,12 +6535,71 @@
    }
   },
   {
-   "id": "Q7-5",
+   "id": "Q7-1",
    "bloco": "Q7",
    "item": 8,
    "tipo": "ObjetoAnimado",
-   "ini": 783.86,
-   "dur": 2.94,
+   "ini": 790.9,
+   "dur": 3.1,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "STILL ON YOUR ORANGE",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O61.png",
+    "fundo": "papel",
+    "anim": "girar",
+    "aspecto": 0.952,
+    "escala": 0.95
+   }
+  },
+  {
+   "id": "Q7-2",
+   "bloco": "Q7",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 794.0,
+   "dur": 2.32,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_supermarket_b.mp4",
+    "legenda": null,
+    "cred": "Source: Vista Stock Shots, c. 1970s"
+   }
+  },
+  {
+   "id": "Q7-3",
+   "bloco": "Q7",
+   "item": 8,
+   "tipo": "Numero",
+   "ini": 796.32,
+   "dur": 3.87,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 196,
+    "rotulo": "PEOPLE",
+    "sub": "90 DAYS TOO LATE",
+    "prefixo": "",
+    "sufixo": ""
+   }
+  },
+  {
+   "id": "Q7-4",
+   "bloco": "Q7",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 800.19,
+   "dur": 2.71,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -6331,7 +6614,9 @@
    "props": {
     "objeto": "O53.png",
     "fundo": "carvao",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.034,
+    "escala": 0.95
    }
   },
   {
@@ -6339,14 +6624,16 @@
    "bloco": "P8",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 786.8,
-   "dur": 2.8,
+   "ini": 802.9,
+   "dur": 2.77,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O61.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 0.952,
+    "escala": 0.95
    }
   },
   {
@@ -6354,8 +6641,8 @@
    "bloco": "P8",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 789.6,
-   "dur": 2.8,
+   "ini": 805.67,
+   "dur": 2.77,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6378,8 +6665,8 @@
    "bloco": "P8",
    "item": null,
    "tipo": "NextUp",
-   "ini": 792.4,
-   "dur": 2.8,
+   "ini": 808.43,
+   "dur": 2.77,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6394,8 +6681,8 @@
    "bloco": "M1",
    "item": 9,
    "tipo": "CartaoItem",
-   "ini": 795.2,
-   "dur": 2.88,
+   "ini": 811.2,
+   "dur": 3.43,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6412,7 +6699,7 @@
    "bloco": "M1",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 798.08,
+   "ini": 814.63,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -6436,8 +6723,8 @@
    "bloco": "M1",
    "item": 9,
    "tipo": "DocGrifo",
-   "ini": 799.38,
-   "dur": 3.8,
+   "ini": 815.93,
+   "dur": 3.0,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -6459,9 +6746,33 @@
    "id": "M1-4",
    "bloco": "M1",
    "item": 9,
+   "tipo": "KenBurns",
+   "ini": 818.93,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S58.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M1-5",
+   "bloco": "M1",
+   "item": 9,
    "tipo": "TVRetro",
-   "ini": 803.18,
-   "dur": 2.28,
+   "ini": 820.23,
+   "dur": 2.58,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -6471,12 +6782,12 @@
    }
   },
   {
-   "id": "M1-5",
+   "id": "M1-6",
    "bloco": "M1",
    "item": 9,
    "tipo": "ObjetoAnimado",
-   "ini": 805.46,
-   "dur": 2.66,
+   "ini": 822.81,
+   "dur": 3.01,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -6491,16 +6802,18 @@
    "props": {
     "objeto": "O59.png",
     "fundo": "papel",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.437,
+    "escala": 0.95
    }
   },
   {
-   "id": "M1-6",
+   "id": "M1-7",
    "bloco": "M1",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 808.12,
-   "dur": 2.28,
+   "ini": 825.82,
+   "dur": 2.58,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6515,8 +6828,8 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 810.4,
-   "dur": 1.81,
+   "ini": 828.4,
+   "dur": 2.03,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6532,8 +6845,8 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 812.21,
-   "dur": 1.81,
+   "ini": 830.43,
+   "dur": 2.03,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6549,8 +6862,8 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "DocGrifo",
-   "ini": 814.01,
-   "dur": 3.39,
+   "ini": 832.46,
+   "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -6573,8 +6886,8 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 817.41,
-   "dur": 1.3,
+   "ini": 836.06,
+   "dur": 1.67,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6597,8 +6910,8 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "TVRetro",
-   "ini": 818.71,
-   "dur": 2.17,
+   "ini": 837.73,
+   "dur": 2.43,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -6612,14 +6925,16 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "ObjetoAnimado",
-   "ini": 820.87,
-   "dur": 2.53,
+   "ini": 840.16,
+   "dur": 2.84,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O54.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.686,
+    "escala": 0.95
    }
   },
   {
@@ -6627,8 +6942,8 @@
    "bloco": "M2b",
    "item": 9,
    "tipo": "Numero",
-   "ini": 823.4,
-   "dur": 3.8,
+   "ini": 843.0,
+   "dur": 3.89,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6645,8 +6960,8 @@
    "bloco": "M2b",
    "item": 9,
    "tipo": "Numero",
-   "ini": 827.2,
-   "dur": 3.8,
+   "ini": 846.89,
+   "dur": 3.89,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6663,8 +6978,8 @@
    "bloco": "M2b",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 831.0,
-   "dur": 3.04,
+   "ini": 850.77,
+   "dur": 3.11,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6679,8 +6994,8 @@
    "bloco": "M2b",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 834.04,
-   "dur": 2.66,
+   "ini": 853.88,
+   "dur": 2.72,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6703,7 +7018,7 @@
    "bloco": "M3",
    "item": 9,
    "tipo": "DocGrifo",
-   "ini": 836.7,
+   "ini": 856.6,
    "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
@@ -6727,8 +7042,8 @@
    "bloco": "M3",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 840.3,
-   "dur": 1.91,
+   "ini": 860.2,
+   "dur": 2.03,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6751,8 +7066,8 @@
    "bloco": "M3",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 842.21,
-   "dur": 3.39,
+   "ini": 862.23,
+   "dur": 3.47,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -6784,7 +7099,7 @@
    "bloco": "M3b",
    "item": 9,
    "tipo": "DocGrifo",
-   "ini": 845.6,
+   "ini": 865.7,
    "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
@@ -6808,8 +7123,8 @@
    "bloco": "M3b",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 849.2,
-   "dur": 1.69,
+   "ini": 869.3,
+   "dur": 1.8,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6832,8 +7147,8 @@
    "bloco": "M3b",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 850.89,
-   "dur": 2.2,
+   "ini": 871.1,
+   "dur": 2.25,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6849,8 +7164,8 @@
    "bloco": "M3b",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 853.1,
-   "dur": 2.2,
+   "ini": 873.35,
+   "dur": 2.25,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6866,8 +7181,8 @@
    "bloco": "M4",
    "item": 9,
    "tipo": "TVRetro",
-   "ini": 855.3,
-   "dur": 1.81,
+   "ini": 875.6,
+   "dur": 1.67,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -6881,8 +7196,8 @@
    "bloco": "M4",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 857.11,
-   "dur": 2.53,
+   "ini": 877.27,
+   "dur": 2.33,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6898,8 +7213,8 @@
    "bloco": "M4",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 859.64,
-   "dur": 3.26,
+   "ini": 879.6,
+   "dur": 3.0,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6914,8 +7229,8 @@
    "bloco": "M5",
    "item": 9,
    "tipo": "TVRetro",
-   "ini": 862.9,
-   "dur": 1.57,
+   "ini": 882.6,
+   "dur": 1.61,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -6929,8 +7244,8 @@
    "bloco": "M5",
    "item": 9,
    "tipo": "ObjetoAnimado",
-   "ini": 864.47,
-   "dur": 2.83,
+   "ini": 884.21,
+   "dur": 2.91,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -6945,7 +7260,9 @@
    "props": {
     "objeto": "O55.png",
     "fundo": "papel",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 1.374,
+    "escala": 0.95
    }
   },
   {
@@ -6953,8 +7270,8 @@
    "bloco": "M5",
    "item": 9,
    "tipo": "StillParallax",
-   "ini": 867.3,
-   "dur": 2.51,
+   "ini": 887.12,
+   "dur": 2.58,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6967,8 +7284,8 @@
    "bloco": "M5",
    "item": 9,
    "tipo": "CheckX",
-   "ini": 869.81,
-   "dur": 2.51,
+   "ini": 889.7,
+   "dur": 2.58,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6986,8 +7303,8 @@
    "bloco": "M5",
    "item": 9,
    "tipo": "TVRetro",
-   "ini": 872.33,
-   "dur": 1.57,
+   "ini": 892.29,
+   "dur": 1.61,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -7001,8 +7318,8 @@
    "bloco": "M6",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 873.9,
-   "dur": 3.19,
+   "ini": 893.9,
+   "dur": 1.89,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -7033,9 +7350,33 @@
    "id": "M6-2",
    "bloco": "M6",
    "item": 9,
+   "tipo": "KenBurns",
+   "ini": 895.79,
+   "dur": 1.89,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S59.png",
+    "de": [
+     0.5,
+     0.5,
+     1.12
+    ],
+    "para": [
+     0.5,
+     0.45,
+     1.22
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M6-3",
+   "bloco": "M6",
+   "item": 9,
    "tipo": "Datilo",
-   "ini": 877.09,
-   "dur": 3.19,
+   "ini": 897.68,
+   "dur": 1.89,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7047,12 +7388,29 @@
    }
   },
   {
-   "id": "M6-3",
+   "id": "M6-4",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 899.57,
+   "dur": 1.89,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "SOCIETY FOR THE RESTORATION",
+     "OF RED"
+    ],
+    "fundo": "S59.png"
+   }
+  },
+  {
+   "id": "M6-5",
    "bloco": "M6",
    "item": 9,
    "tipo": "LinhaTempo",
-   "ini": 880.28,
-   "dur": 3.54,
+   "ini": 901.46,
+   "dur": 2.9,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7070,12 +7428,36 @@
    }
   },
   {
-   "id": "M6-4",
+   "id": "M6-6",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 904.36,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S58.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M6-7",
    "bloco": "M6",
    "item": 9,
    "tipo": "ObjetoAnimado",
-   "ini": 883.82,
-   "dur": 2.48,
+   "ini": 905.66,
+   "dur": 2.94,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -7090,7 +7472,9 @@
    "props": {
     "objeto": "O54.png",
     "fundo": "memphis-magenta",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.686,
+    "escala": 0.95
    }
   },
   {
@@ -7098,14 +7482,16 @@
    "bloco": "P9",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 886.3,
-   "dur": 2.87,
+   "ini": 908.6,
+   "dur": 2.9,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O54.png",
     "fundo": "memphis",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.686,
+    "escala": 0.95
    }
   },
   {
@@ -7113,8 +7499,8 @@
    "bloco": "P9",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 889.17,
-   "dur": 2.87,
+   "ini": 911.5,
+   "dur": 2.9,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7137,8 +7523,8 @@
    "bloco": "P9",
    "item": null,
    "tipo": "NextUp",
-   "ini": 892.03,
-   "dur": 2.87,
+   "ini": 914.4,
+   "dur": 2.9,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7153,8 +7539,8 @@
    "bloco": "E1",
    "item": 10,
    "tipo": "CartaoItem",
-   "ini": 894.9,
-   "dur": 3.63,
+   "ini": 917.3,
+   "dur": 3.13,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7170,9 +7556,33 @@
    "id": "E1-2",
    "bloco": "E1",
    "item": 10,
+   "tipo": "KenBurns",
+   "ini": 920.43,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E1-3",
+   "bloco": "E1",
+   "item": 10,
    "tipo": "TVRetro",
-   "ini": 898.53,
-   "dur": 1.65,
+   "ini": 921.73,
+   "dur": 2.01,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
@@ -7182,12 +7592,12 @@
    }
   },
   {
-   "id": "E1-3",
+   "id": "E1-4",
    "bloco": "E1",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 900.18,
-   "dur": 3.3,
+   "ini": 923.74,
+   "dur": 2.73,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -7206,12 +7616,36 @@
    }
   },
   {
-   "id": "E1-4",
+   "id": "E1-5",
+   "bloco": "E1",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 926.47,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E1-6",
    "bloco": "E1",
    "item": 10,
    "tipo": "StillParallax",
-   "ini": 903.48,
-   "dur": 2.31,
+   "ini": 927.77,
+   "dur": 2.82,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7220,12 +7654,12 @@
    }
   },
   {
-   "id": "E1-5",
+   "id": "E1-7",
    "bloco": "E1",
    "item": 10,
    "tipo": "ObjetoAnimado",
-   "ini": 905.79,
-   "dur": 2.31,
+   "ini": 930.58,
+   "dur": 2.82,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -7240,7 +7674,9 @@
    "props": {
     "objeto": "O56.png",
     "fundo": "papel",
-    "anim": "girar"
+    "anim": "girar",
+    "aspecto": 1.031,
+    "escala": 0.95
    }
   },
   {
@@ -7248,8 +7684,8 @@
    "bloco": "E2",
    "item": 10,
    "tipo": "CheckX",
-   "ini": 908.1,
-   "dur": 3.6,
+   "ini": 933.4,
+   "dur": 3.15,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7271,8 +7707,8 @@
    "bloco": "E2",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 911.7,
-   "dur": 1.35,
+   "ini": 936.55,
+   "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7295,8 +7731,8 @@
    "bloco": "E2",
    "item": 10,
    "tipo": "TVRetro",
-   "ini": 913.05,
-   "dur": 2.97,
+   "ini": 937.85,
+   "dur": 2.67,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -7310,14 +7746,16 @@
    "bloco": "E2",
    "item": 10,
    "tipo": "ObjetoAnimado",
-   "ini": 916.03,
-   "dur": 2.97,
+   "ini": 940.53,
+   "dur": 2.67,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O56.png",
     "fundo": "memphis",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.031,
+    "escala": 0.95
    }
   },
   {
@@ -7325,8 +7763,8 @@
    "bloco": "E2b",
    "item": 10,
    "tipo": "TVRetro",
-   "ini": 919.0,
-   "dur": 1.8,
+   "ini": 943.2,
+   "dur": 1.75,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
@@ -7340,8 +7778,8 @@
    "bloco": "E2b",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 920.8,
-   "dur": 2.88,
+   "ini": 944.95,
+   "dur": 2.8,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -7373,8 +7811,8 @@
    "bloco": "E2b",
    "item": 10,
    "tipo": "Datilo",
-   "ini": 923.68,
-   "dur": 2.52,
+   "ini": 947.75,
+   "dur": 2.45,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7390,8 +7828,8 @@
    "bloco": "E2c",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 926.2,
-   "dur": 3.48,
+   "ini": 950.2,
+   "dur": 3.1,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -7423,8 +7861,8 @@
    "bloco": "E2c",
    "item": 10,
    "tipo": "Datilo",
-   "ini": 929.68,
-   "dur": 1.96,
+   "ini": 953.3,
+   "dur": 3.48,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7439,26 +7877,9 @@
    "id": "E2c-3",
    "bloco": "E2c",
    "item": 10,
-   "tipo": "Datilo",
-   "ini": 931.64,
-   "dur": 1.96,
-   "fonte": "Remotion",
-   "rotulos": [],
-   "props": {
-    "linhas": [
-     "CENTER FOR SCIENCE",
-     "IN THE PUBLIC INTEREST"
-    ],
-    "fundo": "#15121C"
-   }
-  },
-  {
-   "id": "E2c-4",
-   "bloco": "E2c",
-   "item": 10,
    "tipo": "CheckX",
-   "ini": 933.6,
-   "dur": 3.48,
+   "ini": 956.78,
+   "dur": 3.1,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7472,12 +7893,12 @@
    }
   },
   {
-   "id": "E2c-5",
+   "id": "E2c-4",
    "bloco": "E2c",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 937.09,
-   "dur": 2.61,
+   "ini": 959.88,
+   "dur": 2.32,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7500,8 +7921,8 @@
    "bloco": "E3",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 939.7,
-   "dur": 3.22,
+   "ini": 962.2,
+   "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -7524,8 +7945,8 @@
    "bloco": "E3",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 942.92,
-   "dur": 1.3,
+   "ini": 965.8,
+   "dur": 2.17,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7548,8 +7969,8 @@
    "bloco": "E3",
    "item": 10,
    "tipo": "LinhaTempo",
-   "ini": 944.22,
-   "dur": 3.48,
+   "ini": 967.97,
+   "dur": 3.13,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7567,12 +7988,36 @@
    }
   },
   {
+   "id": "E3-4",
+   "bloco": "E3",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 971.1,
+   "dur": 1.3,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.42,
+     0.5,
+     1.1
+    ],
+    "para": [
+     0.58,
+     0.46,
+     1.2
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
    "id": "E3b-1",
    "bloco": "E3b",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 947.7,
-   "dur": 3.5,
+   "ini": 972.4,
+   "dur": 3.6,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -7595,8 +8040,8 @@
    "bloco": "E3b",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 951.2,
-   "dur": 1.3,
+   "ini": 976.0,
+   "dur": 2.23,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7619,8 +8064,8 @@
    "bloco": "E3b",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 952.5,
-   "dur": 3.2,
+   "ini": 978.23,
+   "dur": 1.94,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -7651,9 +8096,49 @@
    "id": "E3b-4",
    "bloco": "E3b",
    "item": 10,
+   "tipo": "KenBurns",
+   "ini": 980.17,
+   "dur": 1.94,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "S60.png",
+    "de": [
+     0.5,
+     0.5,
+     1.12
+    ],
+    "para": [
+     0.5,
+     0.45,
+     1.22
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E3b-5",
+   "bloco": "E3b",
+   "item": 10,
    "tipo": "Datilo",
-   "ini": 955.7,
-   "dur": 3.2,
+   "ini": 982.11,
+   "dur": 1.94,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "RED 3 = ERYTHROSINE"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "E3b-6",
+   "bloco": "E3b",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 984.06,
+   "dur": 1.94,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7668,8 +8153,8 @@
    "bloco": "E4",
    "item": 10,
    "tipo": "Datilo",
-   "ini": 958.9,
-   "dur": 2.23,
+   "ini": 986.0,
+   "dur": 2.21,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7685,8 +8170,8 @@
    "bloco": "E4",
    "item": 10,
    "tipo": "Datilo",
-   "ini": 961.13,
-   "dur": 2.23,
+   "ini": 988.21,
+   "dur": 2.21,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7702,8 +8187,8 @@
    "bloco": "E4",
    "item": 10,
    "tipo": "CheckX",
-   "ini": 963.36,
-   "dur": 3.16,
+   "ini": 990.42,
+   "dur": 3.12,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7725,7 +8210,7 @@
    "bloco": "E4",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 966.52,
+   "ini": 993.55,
    "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -7749,14 +8234,16 @@
    "bloco": "E4",
    "item": 10,
    "tipo": "ObjetoAnimado",
-   "ini": 967.82,
-   "dur": 2.68,
+   "ini": 994.85,
+   "dur": 2.65,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O59.png",
     "fundo": "papel",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.437,
+    "escala": 0.95
    }
   },
   {
@@ -7764,8 +8251,8 @@
    "bloco": "E5",
    "item": 10,
    "tipo": "LinhaTempo",
-   "ini": 970.5,
-   "dur": 3.6,
+   "ini": 997.5,
+   "dur": 3.39,
    "fonte": "Remotion",
    "rotulos": [
     {
@@ -7796,8 +8283,8 @@
    "bloco": "E5",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 974.1,
-   "dur": 1.65,
+   "ini": 1000.89,
+   "dur": 1.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7820,8 +8307,8 @@
    "bloco": "E5",
    "item": 10,
    "tipo": "ObjetoAnimado",
-   "ini": 975.75,
-   "dur": 3.15,
+   "ini": 1002.19,
+   "dur": 2.81,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -7836,7 +8323,9 @@
    "props": {
     "objeto": "O56.png",
     "fundo": "memphis-magenta",
-    "anim": "balancar"
+    "anim": "balancar",
+    "aspecto": 1.031,
+    "escala": 0.95
    }
   },
   {
@@ -7844,8 +8333,8 @@
    "bloco": "F1",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 978.9,
-   "dur": 3.38,
+   "ini": 1005.0,
+   "dur": 3.06,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -7877,8 +8366,8 @@
    "bloco": "F1",
    "item": null,
    "tipo": "LinhaTempo",
-   "ini": 982.27,
-   "dur": 2.83,
+   "ini": 1008.06,
+   "dur": 3.74,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -7908,42 +8397,20 @@
    }
   },
   {
-   "id": "F1-3",
-   "bloco": "F1",
-   "item": null,
-   "tipo": "KenBurns",
-   "ini": 985.1,
-   "dur": 1.3,
-   "fonte": "Codex+Remotion",
-   "rotulos": [],
-   "props": {
-    "img": "S40.png",
-    "de": [
-     0.42,
-     0.5,
-     1.1
-    ],
-    "para": [
-     0.58,
-     0.46,
-     1.2
-    ],
-    "cred": "Illustration"
-   }
-  },
-  {
    "id": "F2-1",
    "bloco": "F2",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 986.4,
-   "dur": 2.29,
+   "ini": 1011.8,
+   "dur": 2.07,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
     "objeto": "O40.png",
     "fundo": "memphis",
-    "anim": "pulsar"
+    "anim": "pulsar",
+    "aspecto": 1.596,
+    "escala": 0.95
    }
   },
   {
@@ -7951,7 +8418,7 @@
    "bloco": "F2",
    "item": null,
    "tipo": "CartaoVideo",
-   "ini": 988.69,
+   "ini": 1013.87,
    "dur": 3.6,
    "fonte": "Remotion",
    "rotulos": [],
@@ -7967,32 +8434,8 @@
    "bloco": "F2",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 992.29,
-   "dur": 1.86,
-   "fonte": "Codex+Remotion",
-   "rotulos": [],
-   "props": {
-    "img": "S40.png",
-    "de": [
-     0.42,
-     0.5,
-     1.1
-    ],
-    "para": [
-     0.58,
-     0.46,
-     1.2
-    ],
-    "cred": "Illustration"
-   }
-  },
-  {
-   "id": "F2-4",
-   "bloco": "F2",
-   "item": null,
-   "tipo": "KenBurns",
-   "ini": 994.14,
-   "dur": 1.86,
+   "ini": 1017.47,
+   "dur": 3.03,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {

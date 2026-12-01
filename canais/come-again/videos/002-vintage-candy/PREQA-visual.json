@@ -1,0 +1,1082 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/come-again/videos/002-vintage-candy/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.344,
+ "contagem": {
+  "bloqueante": 0,
+  "alto": 4,
+  "medio": 19,
+  "baixo": 29
+ },
+ "bloqueante": false,
+ "problemas": [
+  {
+   "quadro": "Q04",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O texto 'BOSTON. 1877.' em datilografia fica sobre a rua e o poste, com legibilidade só razoável. O cursor rosa indica animação em andamento, então não é defeito. O quadro não tem o crédito 'Illustration', mas o rótulo pode entrar depois.",
+   "t": 32.0,
+   "arquivo": "960.png"
+  },
+  {
+   "quadro": "Q05",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O rótulo ciano 'CHEMIST AT WORK' na base da TV fica cortado e coberto pela tarja de crédito 'Source: U.S. Department of Agriculture…'. Só se lê 'CHEMIS' e o resto some atrás do crédito. Os dois elementos se sobrepõem.",
+   "t": 42.0,
+   "arquivo": "1260.png"
+  },
+  {
+   "quadro": "Q06",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "A ilustração tem muitas etiquetas em branco nos potes, na caixa registradora e no pote grande. Não há letra falsa, então é só um possível espaço para rótulo no código. Se o plano não receber rótulos, as etiquetas vazias ficam estranhas.",
+   "t": 52.0,
+   "arquivo": "1560.png"
+  },
+  {
+   "quadro": "Q06",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A tarja 'Illustration' no canto inferior direito tem contraste muito baixo e quase não se lê sobre a madeira. O selo 'LEAD-YELLOW PENNY CANDY' no canto superior esquerdo cobre parte da janela.",
+   "t": 52.0,
+   "arquivo": "1560.png"
+  },
+  {
+   "quadro": "Q07",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "O documento está cortado no topo e a primeira linha ficou pela metade. Provavelmente é enquadramento normal de DocGrifo, mas a página não tem grifo nem carimbo de data, que a bíblia pede para documentos reais.",
+   "t": 62.0,
+   "arquivo": "1860.png"
+  },
+  {
+   "quadro": "Q12",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A palavra \"LEAD.\" fica parcialmente coberta pela fita de perigo amarela e preta no canto inferior direito, e o doce quebrado encosta no título \"NEXT UP ?\". A leitura continua possível, mas há dúvida se a sobreposição é intencional. O canto superior esquerdo, que deveria ficar livre para o selo, está vazio nesse quadro, o que provavelmente é intencional.",
+   "t": 112.0,
+   "arquivo": "3360.png"
+  },
+  {
+   "quadro": "Q13",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O fundo bege liso com vinheta, atrás do doce quebrado, difere do fundo escuro dos outros quadros. Pode ser a cena de ilustração intencional. O selo \"PENNY PRIZE BOXES\" aparece com fundo escuro sem a borda amarela dos outros quadros, pequena inconsistência.",
+   "t": 122.0,
+   "arquivo": "3660.png"
+  },
+  {
+   "quadro": "Q14",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "O texto \"CHARLESTON, S.C. 1931.\" em datilografia fica sobre a loja de doces sem tarja ou fundo atrás dele. Os doces claros ao fundo reduzem um pouco o contraste, mas o escurecimento aplicado à imagem mantém a leitura aceitável.",
+   "t": 132.0,
+   "arquivo": "3960.png"
+  },
+  {
+   "quadro": "Q15",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "O documento real (FDA Notices of Judgment) corta nas bordas inferior e laterais do quadro, e a tarja de crédito \"Source:\" cobre as últimas linhas do texto (\"Candy Co., a corporation, Charleston\"). Provavelmente é enquadramento intencional de DocGrifo, mas o crédito atrapalha a leitura e não há grifo visível.",
+   "t": 142.0,
+   "arquivo": "4260.png"
+  },
+  {
+   "quadro": "Q17",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa bege/cinza na base, mas é só o degradê da vinheta do fundo creme liso, que é intencional. Não há faixa chapada nem emenda. Registro só por precaução.",
+   "t": 162.0,
+   "arquivo": "4860.png"
+  },
+  {
+   "quadro": "Q18",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "O carimbo 'SEIZED · DEC 19…' sai pela borda direita e fica cortado (provavelmente animação de entrada). Se ficar assim no quadro final, o ano/data não aparece. O texto do documento também é cortado no topo e na base, o que é aceitável. O rótulo 'PENNY PRIZE BOXES' sobrepõe a primeira linha do documento.",
+   "t": 172.0,
+   "arquivo": "5160.png"
+  },
+  {
+   "quadro": "Q23",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O selo 'WARNING TOO ORANGE' encosta na borda do cartão e fica bem perto do letreiro superior. O texto 'WARNING' pequeno fica meio espremido sobre a borda do selo. Legibilidade fraca, mas aceitável.",
+   "t": 222.0,
+   "arquivo": "6660.png"
+  },
+  {
+   "quadro": "Q26",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Documento de 1907 ocupa só o centro. À esquerda há um bloco escuro chapado (~380 px) e à direita o papel muda para bege liso, com faixa amarela chapada atrás do texto. Parece enquadramento ou fundo mal preenchido. Se não for intencional (documento em DocGrifo com grifo), é defeito.",
+   "t": 252.0,
+   "arquivo": "7560.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "O vídeo real na TV mostra um close borrado e pouco legível, em preto e branco (dedos/mãos), sem relação clara com o tema de doce de Halloween. Dúvida entre material de arquivo intencional e cena errada.",
+   "t": 272.0,
+   "arquivo": "8160.png"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa uniforme bege na base (8%). Na imagem é só o fundo bege liso com vinheta, que faz parte da cena (gaiola com rato), sem emenda visível. Provável falso positivo; confira o rodapé no render.",
+   "t": 282.0,
+   "arquivo": "8460.png"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A tarja 'ALL DIED EARLY' cobre parte da base da gaiola e a pata do rato. É aceitável como rótulo que pula, mas esconde um pouco do desenho.",
+   "t": 282.0,
+   "arquivo": "8460.png"
+  },
+  {
+   "quadro": "Q34",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O selo \"WARNING PRIZE INSIDE?\" no canto superior direito do cartão tem o texto apertado e o triângulo de aviso encostado na palavra WARNING. Os anos \"1950-1966\" quebram com hífen solto no fim da primeira linha. Pode ser estilo, mas a legibilidade é fraca.",
+   "t": 332.0,
+   "arquivo": "9960.png"
+  },
+  {
+   "quadro": "Q37",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O fundo bege liso é intencional, mas o relógio de pulso é cortado pela borda inferior e o rótulo \"RINGS · WATCHES · BOOTS\" cobre parte do broche. Não atrapalha muito a leitura.",
+   "t": 362.0,
+   "arquivo": "10860.png"
+  },
+  {
+   "quadro": "Q38",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O vídeo real mostra a placa \"GENE SNYDER U.S. COURTHOUSE AND CUSTOMHOUSE\", com imagem borrada, de baixa resolução e com tarjas pretas no topo e na base da tela da TV. O crédito está presente. Vale checar se o tema combina com o item das bugigangas de chiclete.",
+   "t": 372.0,
+   "arquivo": "11160.png"
+  },
+  {
+   "quadro": "Q39",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "O vídeo real na TV é uma faixa estreita (letterbox) com tarjas pretas grandes em cima e embaixo, e mostra só um close de dedos, difícil de entender. O crédito \"Source: Harmon Foundation...\" no canto inferior direito está com contraste muito baixo, quase ilegível, e fica por cima da base da TV.",
+   "t": 382.0,
+   "arquivo": "11460.png"
+  },
+  {
+   "quadro": "Q42",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "O documento real (U.S. Statutes) está ampliado e cortado pelas bordas, com a última linha pela metade embaixo. O crédito 'Source' cobre parte do texto ('hazardous to health'). Isso é normal em DocGrifo, mas a página está borrada e o grifo amarelo cobre parte das palavras ('has partially', 'any nonnutritive').",
+   "t": 412.0,
+   "arquivo": "12360.png"
+  },
+  {
+   "quadro": "Q42",
+   "categoria": "moldura",
+   "severidade": "baixo",
+   "descricao": "O documento é uma imagem mais estreita que o quadro, com faixas escuras nas laterais e a página branca com bordas desbotadas. Provavelmente é o estilo do DocGrifo, mas o contraste do branco puro com o fundo escuro é fraco.",
+   "t": 412.0,
+   "arquivo": "12360.png"
+  },
+  {
+   "quadro": "Q43",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa uniforme de 8% na borda inferior (RGB 183,174,157). Visualmente é só o degradê da vinheta bege do fundo, sem emenda nem listra nítida. Dúvida entre estilo e defeito: vale conferir o render.",
+   "t": 422.0,
+   "arquivo": "12660.png"
+  },
+  {
+   "quadro": "Q47",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "O documento de 1906 está muito ampliado e pixelado/borrado, e as palavras na margem esquerda ficam com baixa legibilidade. O crédito cobre o canto inferior do texto.",
+   "t": 462.0,
+   "arquivo": "13860.png"
+  },
+  {
+   "quadro": "Q49",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O vídeo real mostra a fachada de um prédio com árvore, sem relação clara com 'Whiskey Chocolates'. A tarja preta no topo e na base da tela da TV está levemente desalinhada com o vídeo, deixando um recorte irregular no canto superior esquerdo. Pode ser só enquadramento do arquivo de origem.",
+   "t": 482.0,
+   "arquivo": "14460.png"
+  },
+  {
+   "quadro": "Q50",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Tela quase vazia: só aparece '“B' com cursor no canto esquerdo do fundo amarelo. É provável que seja o início da animação de digitação, então não é defeito. Se o quadro ficar assim por mais tempo, vira um buraco visual.",
+   "t": 492.0,
+   "arquivo": "14760.png"
+  },
+  {
+   "quadro": "Q52",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Na ilustração do bar, as garrafas na prateleira têm rótulos em branco, sem texto inventado. Mas a cena mistura brinquedos infantis (robô, pato, urso) com garrafas de uísque no mesmo balcão. Dúvida entre estilo e defeito: o conjunto pode passar a ideia errada, além de ser intencional na narrativa.",
+   "t": 512.0,
+   "arquivo": "15360.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa uniforme na base (RGB 183,174,157). Visualmente é só a vinheta escura do fundo bege, sem emenda nem faixa chapada. Provável falso positivo.",
+   "t": 532.0,
+   "arquivo": "15960.png"
+  },
+  {
+   "quadro": "Q55",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Há um cursor/barra rosa solto sobre a cabeça do robô à esquerda, sem texto associado, parecendo um resíduo da animação de digitação. Também há um prédio de capitólio ao fundo, possível lugar real (Nebraska), mas é compatível com o contexto do caso ND/NE.",
+   "t": 542.0,
+   "arquivo": "16260.png"
+  },
+  {
+   "quadro": "Q57",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "Na base da TV, a etiqueta azul ('WIR… STORY', parcialmente coberta) fica sobreposta pela tarja de crédito 'Source: Encyclopaedia Britannica Films, 1950'. O texto da etiqueta fica cortado e ilegível.",
+   "t": 562.0,
+   "arquivo": "16860.png"
+  },
+  {
+   "quadro": "Q59",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A ilustração de IA tem uma máquina de escrever com papel, mas o conteúdo não é legível. Não há texto falso visível, e o fichário está em branco. Caso seja uma capa propositalmente vazia, não é defeito.",
+   "t": 582.0,
+   "arquivo": "17460.png"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Foto emoldurada sobre fundo escuro liso, com faixa uniforme na borda inferior (detecção automática, 6%). Parece ser o fundo intencional do componente de foto com moldura, não um defeito. Fica a dúvida se o espaço vazio embaixo e nas laterais é estilo ou margem. O selo 'ILLUSTRATION' está presente.",
+   "t": 602.0,
+   "arquivo": "18060.png"
+  },
+  {
+   "quadro": "Q63",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa uniforme na base (bege), mas é o fundo liso com vinheta da ilustração das favas-tonka, que faz parte da cena. Provavelmente não é defeito. Não há crédito/rótulo 'Illustration' visível, ao contrário de outros quadros de ilustração.",
+   "t": 622.0,
+   "arquivo": "18660.png"
+  },
+  {
+   "quadro": "Q67",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "O blueprint 'DROP 01 / DROP TEST / WEIGHT / DROP HEIGHT' não combina com o item Tonka-Flavored Chocolate (toxicidade de cumarina). O rótulo amarelo 'TOXIC PROPERTIES' ainda cobre a área à direita e parece dado vazado de outro elemento sobre um diagrama de teste de queda, mecanismo que não faz sentido para chocolate.",
+   "t": 662.0,
+   "arquivo": "19860.png"
+  },
+  {
+   "quadro": "Q68",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A ilustração mostra a bandeira dos EUA e o Capitólio ao fundo, com brinquedos em primeiro plano, numa sala de audiência de brinquedos. O tema é chocolate com tonka, então o brinquedo destoa do item. O medalhão dourado atrás da mesa está vazio, sem texto, o que é aceitável. Há dúvida se é estilo ou erro de reaproveitamento de still.",
+   "t": 672.0,
+   "arquivo": "20160.png"
+  },
+  {
+   "quadro": "Q69",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "A datilografia mostra 'OVETA CU' com o cursor, sem o início legível, e o quadro fica quase todo vazio e escuro. Parece animação de digitação (não é defeito), mas o texto começa em 'OVETA' em vez de uma palavra completa, como se estivesse cortado à esquerda. Pode ser nome 'Oveta Culp' e a primeira letra pode ter sumido.",
+   "t": 682.0,
+   "arquivo": "20460.png"
+  },
+  {
+   "quadro": "Q70",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Gaiola de rato/hamster ilustrada no meio de um item de chocolate com tonka. É coerente com testes em animais, mas fica sem rótulo ou crédito 'Illustration' visível, ao contrário de Q68. Verificar se o crédito é exigido.",
+   "t": 692.0,
+   "arquivo": "20760.png"
+  },
+  {
+   "quadro": "Q71",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "O selo do item diz 'RED-DYED POPCORN', mas o vídeo real é de uma criança, Bianca Baker, do KSNN da NASA. Fica fora de contexto para pipoca com corante vermelho. O rosto de uma criança real aparece em moldura de TV, o que a bíblia visual evita para stills de IA. É vídeo real de domínio público, então é risco editorial e não bloqueante.",
+   "t": 702.0,
+   "arquivo": "21060.png"
+  },
+  {
+   "quadro": "Q72",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "O documento do Federal Register está cortado nas bordas superior e inferior, e a legenda de crédito cobre parte do texto ('that color has'). É enquadramento normal de documento, mas o crédito cobre linhas do texto grifado.",
+   "t": 712.0,
+   "arquivo": "21360.png"
+  },
+  {
+   "quadro": "Q74",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A placa real 'GENE SNYDER U.S. COURTHOUSE AND CUSTOMHOUSE' aparece na TV retrô, e o crédito diz 'U.S. GSA (public domain)'. O conteúdo é pouco relacionado ao tema (pipoca tingida/FDA, 1955), pois mostra um tribunal em Louisville dos anos 2000. Há dúvida se é B-roll intencional. Também há uma mancha clara translúcida no canto superior esquerdo do vídeo, sobre as folhas.",
+   "t": 732.0,
+   "arquivo": "21960.png"
+  },
+  {
+   "quadro": "Q75",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O selo 'RED-DYED POPCORN' no canto superior esquerdo fica sobre a ilustração e perto da vela e do candelabro, o que prejudica um pouco a leitura. O rótulo 'Illustration' está presente. Não há defeito grave.",
+   "t": 742.0,
+   "arquivo": "22260.png"
+  },
+  {
+   "quadro": "Q79",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A ilustração do tribunal traz uma bandeira dos EUA e uma bandeira azul com franja dourada. O estilo é de IA, sem texto inventado. A bandeira azul genérica pode ser lida como bandeira estadual ou federal sem identificação. O texto 'AUGUST' está em animação de digitação, o que não é defeito.",
+   "t": 782.0,
+   "arquivo": "23460.png"
+  },
+  {
+   "quadro": "Q83",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A TV retrô fica encostada na borda inferior e a base é cortada. A tarja de crédito 'Source: Candyland...' fica colada na TV e na borda. Detalhe pequeno de enquadramento.",
+   "t": 822.0,
+   "arquivo": "24660.png"
+  },
+  {
+   "quadro": "Q88",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Texto datilografado 'DATA DO NOT PER' em bege claro sobre fundo amarelo vivo: contraste muito fraco e legibilidade ruim. Os outros quadros de datilografia usam fundo escuro, então pode ser troca de estilo intencional ou erro de fundo. A frase está no meio da animação de digitação, o que não é defeito.",
+   "t": 872.0,
+   "arquivo": "26160.png"
+  },
+  {
+   "quadro": "Q89",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Citação “IT IS A CHARADE.” em tom bege/creme sobre fundo amarelo, com contraste fraco. Fica difícil de ler, embora legível. Pode ser estilo intencional. Não há atribuição da fonte da citação.",
+   "t": 882.0,
+   "arquivo": "26460.png"
+  },
+  {
+   "quadro": "Q92",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A ilustração de IA tem três placas de preço em branco na vitrine (uma na prateleira dos cupcakes e duas na de baixo). Parecem etiquetas vazias, sem texto. Pode ser intencional para receber rótulo no código. Se ficarem assim, ficam parecendo placeholder.",
+   "t": 912.0,
+   "arquivo": "27360.png"
+  },
+  {
+   "quadro": "Q93",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O selo do canto superior esquerdo diz 'RED DYE NO. 3' e entrou depois de Q89–Q91 com 'NO. 2'. A troca de item é plausível. Confirmar que não é erro de rótulo.",
+   "t": 922.0,
+   "arquivo": "27660.png"
+  },
+  {
+   "quadro": "Q94",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa uniforme na borda inferior (RGB 183,174,157). Na imagem é só a vinheta escura do fundo bege, e faz parte da cena. Provável falso positivo. O cupcake tem cerejas que parecem cortadas ou deformadas, detalhe pequeno.",
+   "t": 932.0,
+   "arquivo": "27960.png"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A bandeira no mastro à esquerda é inventada, com listras vermelhas e brancas e sem o campo de estrelas. Não corresponde a nenhuma bandeira real, e o contexto é uma agência dos EUA (FDA). Pode passar por bandeira errada. Dúvida entre estilo e defeito.",
+   "t": 962.0,
+   "arquivo": "28860.png"
+  },
+  {
+   "quadro": "Q98",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Os cartões de preço/etiqueta na vitrine estão em branco, sem letras falsas. Não há texto inventado, mas os cartões vazios ficam estranhos. A cena se repete em Q99 e Q101.",
+   "t": 972.0,
+   "arquivo": "29160.png"
+  },
+  {
+   "quadro": "Q100",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Os dois cartões têm o check verde ✓ para 'CANCER IN RATS' e 'LAW: ZERO TOLERANCE'. O check sobre 'câncer em ratos' passa a ideia de algo positivo ou aprovado, o que confunde semanticamente. Confirmar se é intencional (check = fato confirmado).",
+   "t": 992.0,
+   "arquivo": "29760.png"
+  },
+  {
+   "quadro": "Q102",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A cena com as balas amarelas não tem selo do item 'RED DYE NO. 3' no canto superior esquerdo, ao contrário dos quadros vizinhos. Também não tem crédito 'Illustration'. Pode ser uma troca de bloco intencional, mas vale conferir a consistência do selo.",
+   "t": 1012.0,
+   "arquivo": "30360.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 2.0,
+   "nome": "60.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 25% do quadro, cor RGB(17,15,23)",
+    "faixa uniforme na borda base: 16% do quadro, cor RGB(17,14,23)",
+    "faixa uniforme na borda esquerda: 24% do quadro, cor RGB(17,14,23)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(17,15,23)"
+   ]
+  },
+  {
+   "id": "Q02",
+   "t": 12.0,
+   "nome": "360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 22.0,
+   "nome": "660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 32.0,
+   "nome": "960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 42.0,
+   "nome": "1260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 52.0,
+   "nome": "1560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 62.0,
+   "nome": "1860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 72.0,
+   "nome": "2160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 82.0,
+   "nome": "2460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 92.0,
+   "nome": "2760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 102.0,
+   "nome": "3060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q12",
+   "t": 112.0,
+   "nome": "3360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 122.0,
+   "nome": "3660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 132.0,
+   "nome": "3960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 142.0,
+   "nome": "4260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 152.0,
+   "nome": "4560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 162.0,
+   "nome": "4860.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,174,157)"
+   ]
+  },
+  {
+   "id": "Q18",
+   "t": 172.0,
+   "nome": "5160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q19",
+   "t": 182.0,
+   "nome": "5460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 192.0,
+   "nome": "5760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 202.0,
+   "nome": "6060.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q22",
+   "t": 212.0,
+   "nome": "6360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 222.0,
+   "nome": "6660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 232.0,
+   "nome": "6960.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q25",
+   "t": 242.0,
+   "nome": "7260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 252.0,
+   "nome": "7560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 262.0,
+   "nome": "7860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q28",
+   "t": 272.0,
+   "nome": "8160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 282.0,
+   "nome": "8460.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,174,157)"
+   ]
+  },
+  {
+   "id": "Q30",
+   "t": 292.0,
+   "nome": "8760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 302.0,
+   "nome": "9060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q32",
+   "t": 312.0,
+   "nome": "9360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 322.0,
+   "nome": "9660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 332.0,
+   "nome": "9960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 342.0,
+   "nome": "10260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 352.0,
+   "nome": "10560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 362.0,
+   "nome": "10860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 372.0,
+   "nome": "11160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 382.0,
+   "nome": "11460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 392.0,
+   "nome": "11760.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q41",
+   "t": 402.0,
+   "nome": "12060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 412.0,
+   "nome": "12360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q43",
+   "t": 422.0,
+   "nome": "12660.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,174,157)"
+   ]
+  },
+  {
+   "id": "Q44",
+   "t": 432.0,
+   "nome": "12960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q45",
+   "t": 442.0,
+   "nome": "13260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q46",
+   "t": 452.0,
+   "nome": "13560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 462.0,
+   "nome": "13860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q48",
+   "t": 472.0,
+   "nome": "14160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q49",
+   "t": 482.0,
+   "nome": "14460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q50",
+   "t": 492.0,
+   "nome": "14760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q51",
+   "t": 502.0,
+   "nome": "15060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q52",
+   "t": 512.0,
+   "nome": "15360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q53",
+   "t": 522.0,
+   "nome": "15660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q54",
+   "t": 532.0,
+   "nome": "15960.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,174,157)"
+   ]
+  },
+  {
+   "id": "Q55",
+   "t": 542.0,
+   "nome": "16260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 552.0,
+   "nome": "16560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 562.0,
+   "nome": "16860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 572.0,
+   "nome": "17160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q59",
+   "t": 582.0,
+   "nome": "17460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q60",
+   "t": 592.0,
+   "nome": "17760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 602.0,
+   "nome": "18060.png",
+   "sinais": [
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(16,12,21)"
+   ]
+  },
+  {
+   "id": "Q62",
+   "t": 612.0,
+   "nome": "18360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 622.0,
+   "nome": "18660.png",
+   "sinais": [
+    "faixa uniforme na borda base: 7% do quadro, cor RGB(183,174,157)"
+   ]
+  },
+  {
+   "id": "Q64",
+   "t": 632.0,
+   "nome": "18960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q65",
+   "t": 642.0,
+   "nome": "19260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q66",
+   "t": 652.0,
+   "nome": "19560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q67",
+   "t": 662.0,
+   "nome": "19860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q68",
+   "t": 672.0,
+   "nome": "20160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q69",
+   "t": 682.0,
+   "nome": "20460.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q70",
+   "t": 692.0,
+   "nome": "20760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 702.0,
+   "nome": "21060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q72",
+   "t": 712.0,
+   "nome": "21360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q73",
+   "t": 722.0,
+   "nome": "21660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q74",
+   "t": 732.0,
+   "nome": "21960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q75",
+   "t": 742.0,
+   "nome": "22260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q76",
+   "t": 752.0,
+   "nome": "22560.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q77",
+   "t": 762.0,
+   "nome": "22860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q78",
+   "t": 772.0,
+   "nome": "23160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q79",
+   "t": 782.0,
+   "nome": "23460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q80",
+   "t": 792.0,
+   "nome": "23760.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,174,157)"
+   ]
+  },
+  {
+   "id": "Q81",
+   "t": 802.0,
+   "nome": "24060.png",
+   "sinais": [
+    "faixa uniforme na borda base: 16% do quadro, cor RGB(17,14,23)"
+   ]
+  },
+  {
+   "id": "Q82",
+   "t": 812.0,
+   "nome": "24360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 822.0,
+   "nome": "24660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q84",
+   "t": 832.0,
+   "nome": "24960.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q85",
+   "t": 842.0,
+   "nome": "25260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q86",
+   "t": 852.0,
+   "nome": "25560.png",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(14,12,19)"
+   ]
+  },
+  {
+   "id": "Q87",
+   "t": 862.0,
+   "nome": "25860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q88",
+   "t": 872.0,
+   "nome": "26160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q89",
+   "t": 882.0,
+   "nome": "26460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q90",
+   "t": 892.0,
+   "nome": "26760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q91",
+   "t": 902.0,
+   "nome": "27060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q92",
+   "t": 912.0,
+   "nome": "27360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q93",
+   "t": 922.0,
+   "nome": "27660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q94",
+   "t": 932.0,
+   "nome": "27960.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(183,174,157)"
+   ]
+  },
+  {
+   "id": "Q95",
+   "t": 942.0,
+   "nome": "28260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q96",
+   "t": 952.0,
+   "nome": "28560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q97",
+   "t": 962.0,
+   "nome": "28860.png",
+   "sinais": []
+  },
+  {
+   "id": "Q98",
+   "t": 972.0,
+   "nome": "29160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q99",
+   "t": 982.0,
+   "nome": "29460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q100",
+   "t": 992.0,
+   "nome": "29760.png",
+   "sinais": []
+  },
+  {
+   "id": "Q101",
+   "t": 1002.0,
+   "nome": "30060.png",
+   "sinais": []
+  },
+  {
+   "id": "Q102",
+   "t": 1012.0,
+   "nome": "30360.png",
+   "sinais": []
+  }
+ ]
+}

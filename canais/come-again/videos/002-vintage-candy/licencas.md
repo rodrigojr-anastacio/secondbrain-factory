@@ -40,3 +40,6 @@ Consulta: 30/11/2026 (campos de licença lidos nos metadados dos itens do Intern
 - `rv_whiskey` (uísque servido em copo/bar antigo): nada achado como PD sem rosto de ator; só filmes educativos de bebida com adolescentes e propaganda de cerveja (Brown Derby, 1937, PD no Internet Archive, mas só jantar com cerveja). Sugestão: ilustração ou foto de acervo.
 - `rv_candycorn` (candy corn/balas de Halloween em close): nenhum vídeo PD/CC encontrado. Sugestão: ilustração ou imagem gerada.
 - Ressalvas de qualidade: `rv_mm_red` não é M&M's (o único vídeo achado, comercial dos anos 1960 no Commons, tem a marca em destaque e marca d'água); usa-se balas vermelhas de fábrica. `rv_lab`/`rv_inspector` são do USDA (carne), não do FDA: não achei filme histórico do FDA ("Poison Squad", Bureau of Chemistry) em domínio público.
+
+## Ajuste na etapa 2 (30/11/2026)
+- `rv_popcorn.mp4`: os primeiros 0,45 s do recorte original mostravam uma criança identificada na tela (apresentadora do NASA KSNN). Recortado de novo a partir de 0,45 s (2,43 s restantes: só grãos de milho); original guardado em `midia/brutos/rv_popcorn_orig.mp4` (fora do git).

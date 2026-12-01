@@ -304,7 +304,7 @@ PL = {
  "V3": [obj(BARRA, "papel", "balancar", 0.8, [R("MILK CHOCOLATE", 0.62, 0.26)]), cx([["MILK CHOCOLATE", True], ["SWEET CHOCOLATE", True], ["COCOA", True]], 1.0, titulo="COUMARIN ALLOWED"),
         kb(FABRICA, 0.8, [R("ON THE LIST", 0.62, 0.74, "magenta")]), tv("rv_chocolate.mp4", 0.6)],
  "V4": [tv("rv_lab.mp4", 0.7), kb(LABFDA, 0.8, [R("MAKERS' OWN TESTS", 0.62, 0.26)]), obj(RATO, "papel", "pulsar", 0.8, [R("LIVERS", 0.62, 0.74, "vermelho")]),
-        bp("teste", ["TOXIC PROPERTIES"], 0.9)],
+        dat(["COUMARIN:", "TOXIC IN LAB ANIMALS"], "#15121C", 0.9)],
  "V5": [dat(["“IT WILL NO LONGER BE", "SOLD FOR FOOD USE.”"], "#FFD23F", 1.1), obj(TONKA, "memphis-magenta", "girar", 0.7, [R("SELLERS QUIT", 0.62, 0.26)]),
         kb(MESA, 0.7, [R("NO 2ND OPINION", 0.62, 0.74)])],
  "V6": [doc("doc_fr_1954_coumarin.png", "MARCH 5, 1954", 1.4, cred=FR.format(1954)), dat(["OVETA CULP HOBBY", "HEALTH SECRETARY"], "#15121C", 0.8),
