@@ -159,8 +159,382 @@ b("Según la enciclopedia de tatuajes de Danzig Baldáiev, guardia de una prisi�
 b("Durante décadas, su ley vivió en la palabra y en la piel. Ninguna ley del Estado castigaba ser un ladrón en ley. Hasta dos mil diecinueve. Y al final, la piel fue la prueba.", ideia=True)
 b("Y tú, ¿crees que un tatuaje debería servir como prueba en un juicio? Déjalo en los comentarios.")
 
-SB = []
-THUMBS = []
+# ───────────────────────── STORYBOARD ─────────────────────────
+SEM = ", no lettering anywhere, every sign blank"
+NOFLAG = ", no flags"
+FAR = ", seen from far away, no bodies, no blood"
+ILEG = "the writing only as faint completely illegible blurred lines, no readable letters"
+MAPA = "flat scan of an old printed paper map seen from directly above, muted colors, only coastlines, rivers and terrain shading, completely blank: no labels, no text, no letters, no pins, no markers, no arrows, no table, no frame, no ocean names"
+GUARDA = "guards in long plain grey greatcoats without any insignia"
+# Personagens ("resembling" só para figura pública, nunca foto; roupa civil sem insígnias; adultos realistas)
+LIJ = "a thin young Russian man of twenty-two in 1928 resembling a young Dmitry Likhachev, short dark hair, narrow intelligent face, bareheaded, worn quilted prisoner jacket"
+LIJ35 = "a slim Russian man of about twenty-nine in 1935 resembling Dmitry Likhachev, narrow intelligent face, short dark hair, plain jacket and tie"
+KOMIS = "a tough Russian professional thief of about thirty-five in 1928, shaved head, sharp cheekbones, heavy-lidded confident eyes, worn dark jacket over a collarless shirt, bareheaded"
+SHAL = "a gaunt Russian man of about sixty in the 1960s resembling the writer Varlam Shalamov, deeply lined hollow face, deep-set eyes, short grey hair, plain dark jacket"
+SEROV = "a Soviet official of about forty-five in 1950 resembling Ivan Serov, round heavy face, thinning hair combed back, dark civilian suit and tie, bareheaded"
+RUANO = "a thin Spanish man of about thirty around 1950, cropped dark hair, dark eyes, unshaven hollow cheeks, grey quilted padded camp jacket (telogreika), bareheaded"
+BULAT = "a former Soviet prisoner of about forty in 1955, cropped greying hair, hard lined face, plain worn civilian jacket over a collarless shirt"
+CASSO = "an Italian-American man of about fifty-four in 1996 resembling Anthony Casso, heavy-set, dark receding hair, dark suit and tie"
+IVAN = "a Russian man of about fifty-five in 1995 resembling Vyacheslav Ivankov, thick dark moustache, dark hair, heavy brows, intense eyes, dark leather jacket"
+FAIN = "a burly man of about thirty-five in the 1990s resembling Ludwig Fainberg, broad face, short dark hair, open-collar dark shirt"
+KALA = "a Georgian man of about fifty in 2003 resembling Zakhar Kalashov, short greying dark hair, heavy dark brows, dark eyes, dark suit with an open-collar shirt"
+PETROV = "a Russian man of about sixty in 2008 resembling Gennady Petrov, grey hair, round fleshy face, light summer shirt"
+GRINDA = "a Spanish prosecutor of about forty-five in 2010 resembling José Grinda, short greying hair, serious face, dark suit and tie"
+OZM = "a man of about thirty-four with short dark hair and stubble, his face half in shadow, plain dark sweater"
+
+SB = [
+ # N001 Moscú 2020: un hombre de 34 años escucha su sentencia
+ ["moscow_court_ext|The modern grey building of the Moscow City Court on an overcast October day in 2020, wide steps, a few people with umbrellas outside" + SEM + NOFLAG,
+  f"ozm_cage|{OZM} standing inside a glass defendant's cage in a Russian courtroom, arms at his sides, listening, cold light" + SEM + NOFLAG,
+  "judge_bench|A Russian judge in a black robe reading from completely blank sheets at a raised bench with dark wood panels, seen from the side" + SEM + NOFLAG],
+ # N002 una nota de criminales que lo llaman hermano; peritaje de tatuajes
+ ["evidence_note|A small folded handwritten note inside a clear plastic evidence bag on a court table, " + ILEG,
+  "tattoo_photos|Several photographs of tattooed shoulders and knees with eight-pointed stars, no faces, spread on a desk beside a large magnifying glass" + SEM,
+  "expert_report|A thick expert report bound with string lying on a court table, completely blank cover, no writing"],
+ # N003 once años; nueve por ser ladrón en ley, la cima del mundo criminal
+ ["prison_gate_ru|The gate of a Russian prison colony in winter: high grey concrete wall, coils of barbed wire, a watchtower, snow" + SEM + NOFLAG,
+  "star_shoulder|Close view of a man's bare shoulder and collarbone with a large eight-pointed star tattooed in blue-black ink, no face, cold side light" + SEM,
+  "throne_chair|A single heavy empty wooden armchair at the head of a long dark table in a dim room, many plain chairs along the sides" + SEM],
+ # N004 frase-ancla: TODA la historia; nacieron en el Gulag de Stalin; una ley nunca puesta en papel
+ ["dossier_desk|A thick brown cardboard dossier on a dark desk under a green lamp, a red rubber stamp beside it, a few loose photographs without visible faces" + SEM,
+  "ussr_map|" + MAPA + ", showing the whole Soviet Union from the Baltic and the Black Sea on the left to the Pacific coast on the right, with the White Sea in the north",  # o código desenha pinos: Solovki (mar Blanco), Moscú, Járkov, Krasnoyarsk, Vanino, Kolimá
+  "gulag_camp_snow|A Stalin-era Gulag camp in deep snow: rows of long wooden barracks, watchtowers, barbed wire, a column of prisoners in grey padded jackets very small in the distance" + FAR + SEM,
+  "stalin_office|A Soviet office of the 1940s with a framed portrait of a man resembling Joseph Stalin on the wall above an empty desk with a green lamp" + SEM + NOFLAG,
+  "blank_paper_hand|A hand holding a pen above a completely blank sheet of paper without touching it, dark wooden desk, cold light, no writing"],
+ # N005 Solovki 1928: mar Blanco, uno de los primeros campos, con teatro
+ ["solovki_monastery|The Solovetsky monastery on an island in the White Sea in 1928: massive walls of huge boulders, round stone towers, old domes, grey sea and a small wooden boat in front" + SEM + NOFLAG,
+  "white_sea|Low forested islands of the White Sea seen from a boat, cold grey water with floating ice, pale sky" + SEM,
+  f"solovki_work|Prisoners in worn 1920s coats carrying logs along the monastery wall, {GUARDA} watching" + FAR + SEM,
+  "camp_theatre|A small camp theatre inside an old monastery hall in 1928: a wooden stage with a painted mountain backdrop and a dark red curtain, benches of prisoners seen from behind" + SEM],
+ # N006 llega Lijachov, 22 años; comparte celda con Komisárov, rey de los urkas
+ [f"lij_arrival|{LIJ} stepping off a wooden boat onto a pier at Solovki with a small bundle, the boulder walls of the monastery behind him" + SEM + "@@DMITRI LIJACHOV",
+  "cell_solovki|A crowded prison cell in a former monastery: low vaulted stone ceiling, plank bunks in rows, a small deep window" + SEM,
+  f"komis_portrait|{KOMIS} sitting on a plank bunk in a vaulted cell, relaxed and in command, other prisoners keeping their distance" + SEM + "@@IVÁN KOMISÁROV",
+  "lij_komis|A thin young prisoner on a lower bunk and a shaved-head older prisoner on the opposite bunk talking across a vaulted stone cell, a candle between them" + SEM,
+  "urkas_cards|A group of professional thieves of the 1920s in caps playing cards face down on a bunk, seen from across a dim cell" + SEM],
+ # N007 en un drama de Lérmontov, Komisárov era el suplente del actor principal
+ ["lermontov_stage|On the small camp theatre stage, actors in 19th-century Caucasian costumes perform a romantic drama before a painted backdrop of mountains, footlights" + SEM,
+  f"komis_wings|{KOMIS} standing in the wings of the small theatre holding a rolled script, watching the stage" + SEM,
+  "theatre_costumes|A cramped backstage room under a vaulted ceiling with a rack of theatre costumes, a Circassian coat with cartridge pockets and a sabre made of wood" + SEM],
+ # N008 1935: Lijachov publica un estudio sobre el habla de los ladrones; reglas estrictas
+ [f"lij_desk_1935|{LIJ35} writing at a desk piled with books in a Leningrad room, a tall window" + SEM,
+  "journal_open|An open 1930s scholarly journal on a desk beside a pen and glasses, " + ILEG,
+  "thieves_circle|Thieves in a camp barracks sitting in a circle on the floor around an older thief who speaks while the others listen, seen from above" + SEM,
+  "thief_bunk_details|A thief's few belongings laid out with care on a plank bunk: a folded scarf, a comb, a tin mug, a deck of cards face down, all perfectly aligned" + SEM],
+ # N009 esas reglas no estaban en ningún código; el Estado iba a escribir una ley
+ ["law_codes|A shelf of thick Soviet law code volumes with plain dark spines, no titles, in a dim office" + SEM,
+  "kremlin_1947|The Kremlin walls and towers with red stars seen across the frozen Moskva river in winter 1947, grey sky" + SEM + NOFLAG,
+  "train_east|A long freight train of wooden boxcars crossing the snowy taiga toward the east, smoke from the locomotive" + FAR + SEM],
+ # N010 Moscú 1947: el parlamento soviético firma un decreto contra el robo de bienes del Estado
+ ["presidium_hall|A grand Kremlin hall in 1947 with a long table covered in green cloth, older officials in dark civilian suits seated, chandeliers, tall windows" + SEM + NOFLAG,
+  "decree_sign|A hand with a fountain pen signing a typed decree with a round stamp, " + ILEG,
+  "kolkhoz_grain|A woman in a headscarf on a collective farm in 1947 slipping a handful of grain into her apron pocket beside a heap of grain, seen from behind" + SEM,
+  "factory_1947|A Soviet factory gate in 1947, workers in caps passing a guard post, one with a small bundle under his coat" + SEM + NOFLAG],
+ # N011 de siete a diez años; en grupo, de diez a veinticinco
+ ["courtroom_1947|A small bare Soviet courtroom in 1947 with a judge and two assessors behind a table and a defendant standing" + SEM + NOFLAG,
+  "group_dock|Four men in worn coats standing together in a wooden court dock in 1947, heads lowered, a guard in a plain grey greatcoat without any insignia behind them" + SEM,
+  "prison_wagon|Prisoners in worn coats climbing into a barred railway prison car on a station platform" + FAR + SEM + NOFLAG],
+ # N012 monografía de Georgia: el papel negro; los campos se llenan de reincidentes
+ ["georgia_monograph|An open academic book on a library table in Tbilisi, the Caucasus mountains through the window, " + ILEG,
+  "black_paper|A single sheet of black paper lying on a desk beside a white typed sheet, hard lamp light, no writing on either",
+  "camp_crowd|Hundreds of prisoners in grey padded jackets standing in rows in the snow in front of camp barracks, seen from a watchtower" + FAR + SEM],
+ # N013 un millón de presos al ejército (Varese); quien tomaba un fusil dejaba de ser ladrón
+ ["varese_study|A man of about fifty resembling the criminologist Federico Varese, short dark hair, plain jacket, sitting in a book-lined university study" + SEM + "@@FEDERICO VARESE",
+  "prisoners_to_front|A column of prisoners in a camp yard in 1942 receiving army greatcoats from the back of a truck" + FAR + SEM,
+  "soviet_trench|Soviet soldiers in plain greatcoats with rifles in a snowy trench line in 1943, seen from behind" + FAR + SEM + NOFLAG,
+  "rifle_hand|Close view of a hand taking a rifle with a plain wooden stock from a rack, no markings" + SEM,
+  "thieves_turn_back|A group of thieves in a barracks turning their backs on a man in an old army greatcoat standing at the door" + SEM,
+  "old_thief_glare|An older thief with tattooed hands sitting on a bunk, staring coldly toward the door" + SEM],
+ # N014 muchos volvieron a los campos; un puerto del Pacífico; la ley en la piel
+ ["veterans_return|Men in worn army greatcoats without any insignia marching back through a camp gate in the snow under guard" + FAR + SEM,
+  "pacific_port_dusk|A bleak port on the Pacific coast at dusk with wooden piers, a cargo steamer, barbed wire and bare hills" + SEM + NOFLAG,
+  "tattoo_back|Close view of a man's bare back with old blue tattoos of a church with domes, cold light, no face" + SEM],
+ # N015 Vanino 1948: puerto de tránsito camino de Kolimá
+ ["vanino_port|The transit port of Vanino on the Pacific coast in 1948: a huge transit camp of wooden barracks and barbed wire on the hillside above a bay, a steamer at the pier" + SEM + NOFLAG,
+  "transit_zone|Thousands of prisoners in grey padded jackets sitting on the ground in a vast transit camp zone, seen from high above" + FAR + SEM,
+  "kolyma_ship|A rusty steamer heading north through a cold sea with ice floes, a plume of smoke, low clouds" + SEM + NOFLAG + "@@CAMINO DE KOLIMÁ"],
+ # N016 Shalámov, 17 años preso; ladrones que fueron a la guerra anuncian ley nueva; el Rey
+ [f"shal_portrait|{SHAL} sitting at a small table in a modest room, looking up from a page" + SEM + "@@VARLAM SHALÁMOV",
+  "kolyma_mine|A Kolyma gold mine in winter, prisoners with wheelbarrows on a frozen slope" + FAR + SEM,
+  "suka_gang|A gang of hard men in a transit camp, some in old army greatcoats without any insignia, others in padded jackets, standing together confidently" + SEM,
+  "the_king|A big man of about forty in an old army greatcoat without any insignia, broad face, standing in the middle of his gang with arms crossed like a chief" + SEM + "@@EL REY"],
+ # N017 les ordena quitarse la camisa; los reconocen por los tatuajes
+ ["line_shirts|A line of prisoners in a transit camp yard pulling off their shirts, seen from behind, tattoos visible on their backs" + FAR + SEM,
+  "tattoo_chest|Close view of a bare chest with two blue eight-pointed stars tattooed below the collarbones, no face, cold light" + SEM,
+  "finger_points|A man in an army greatcoat pointing at one prisoner in a line, seen from behind his shoulder" + FAR + SEM],
+ # N018 besar un cuchillo y aceptar la ley nueva; a los que se negaban los mataban
+ ["knife_table|A crude camp knife with a wooden handle lying alone on a rough plank table, cold light" + SEM,
+  "knife_offered|A hand holding a crude knife out flat toward a prisoner, only hands and torsos visible, tense" + SEM,
+  "barracks_dark|The dark doorway of a barracks at night in a transit camp, shadows of men inside" + FAR + SEM],
+ # N019 suki, perras; el Ministerio del Interior empieza a poner la guerra por escrito
+ ["two_groups|Two groups of prisoners facing each other across a frozen camp yard at a distance, tense, seen from a watchtower" + FAR + SEM,
+  "transit_zone#médio-dir",
+  "mvd_office_1950|A Moscow ministry office around 1950 with a big desk, a green lamp, black telephones, tall windows and a typist in the corner" + SEM + NOFLAG,
+  "typewriter_report|An old typewriter with a half-typed sheet in it, " + ILEG],
+ # N020 Moscú 1950: el viceministro Iván Serov firma una orden
+ ["mvd_building|A massive Stalin-era ministry building in Moscow in winter 1950, heavy columns, black cars at the entrance" + SEM + NOFLAG,
+  f"serov_desk|{SEROV} signing a document at a large desk under a green lamp" + SEM + NOFLAG + "@@IVÁN SEROV",
+  "order_stamp|A typed order with a red round stamp at the bottom lying on a desk, " + ILEG],
+ # N021 identificar 15–20 criminales arrepentidos; régimen suave; informantes
+ ["camp_office_file|A camp commandant's office with card files, a man in a plain dark tunic without any insignia at a desk sorting small portrait photographs" + SEM,
+  "prisoner_interview|A prisoner in a padded jacket sitting across a table from an official in a plain dark tunic without any insignia, a lamp between them" + SEM,
+  "mvd_office_1950#médio-esq",
+  "barracks_dark#médio-esq"],
+ # N022 campo de obras 508, 1952: 51 contra 42; los guardias disparan
+ ["construction_camp|A Gulag construction camp in 1952: a railway embankment being built through the taiga, barracks and watchtowers" + SEM + "@@CAMPO DE OBRAS 508",
+  "clash_far|Two crowds of prisoners rushing at each other across a snowy camp yard, seen from a watchtower very far away" + FAR + SEM,
+  "tower_guard|A watchtower in the snow with a guard in a long plain greatcoat aiming a rifle down, seen from below" + FAR + SEM,
+  "report_1952|A typed camp report with columns of figures on a desk, " + ILEG,
+  "gulag_camp_snow#médio-dir"],
+ # N023 conferencia de jefes del Gulag: se aprovecharon de la enemistad; pierden el control
+ ["gulag_conference|A meeting hall in 1952 with camp chiefs in plain dark tunics without any insignia at long tables, a speaker at a lectern, seen from the back" + SEM + NOFLAG,
+  "two_groups#detalhe-centro",
+  "transit_zone#detalhe-alto",
+  "archive_reading|A historian reading yellowed documents at a table in a Moscow archive reading room, " + ILEG],
+ # N024 en un barracón de Ucrania, doce españoles
+ ["ukraine_barracks|A prisoner camp of wooden barracks on the flat snowy steppe of Ukraine around 1950" + SEM,
+  "spaniards_group|Twelve thin dark-haired Spanish prisoners in grey padded jackets standing together in the snow" + FAR + SEM,
+  "camp_crowd#médio-esq"],
+ # N025 Járkov c. 1950: José Ruano, de Almansa, División Azul, con otros once
+ ["kharkov_camp|A prisoner camp on the outskirts of Kharkov around 1950, factory chimneys in the distance, snow" + SEM + NOFLAG,
+  f"ruano_portrait|{RUANO} standing in a snowy camp yard, looking at the camera, tired and wary" + SEM + "@@JOSÉ RUANO",
+  "almansa|The town of Almansa in Albacete around 1940, its castle on a rocky outcrop above white houses, dry plain" + SEM + NOFLAG + "@@ALMANSA, ALBACETE",
+  "barracks_enter|Twelve men in grey padded jackets entering the door of a wooden barracks, seen from behind" + SEM],
+ # N026 25 presos rusos; blanóis/blatnói: bandidos armados en banda
+ ["barracks_inside|Inside a crowded wooden barracks in 1950: two-tier plank bunks, an iron stove, about twenty hard-faced Russian prisoners staring at the newcomers" + SEM,
+  "blatnoi_group|Three Russian criminals sitting on an upper bunk, one with tattooed hands, caps tilted, watching" + SEM,
+  "urkas_cards#médio-dir"],
+ # N027 el balde de agua caliente; pelea; el balde sirve de arma
+ ["bucket_stove|A dented metal bucket of hot water steaming on a barracks stove" + SEM,
+  "fight_far|A brawl in a dim barracks seen from across the room, men grappling between bunks, a bucket flying" + FAR + SEM,
+  "bucket_stove#detalhe-baixo"],
+ # N028 se hicieron amigos; otro campo, asesinados entre bandos; carnicería consentida
+ ["shared_bread|Spanish and Russian prisoners sitting together on a bunk sharing bread and tea, talking" + SEM,
+  "camp_crowd#detalhe-alto",
+  f"guards_smoke|Two {GUARDA} smoking by a watchtower with their backs to the camp" + SEM,
+  "ruano_portrait#médio-dir"],
+ # N029 Ruano vuelve en 1954 en el Semíramis; un año después la ley en un papel; la escribe uno que la dejó
+ ["semiramis_ship|The white steamship Semiramis arriving at the port of Barcelona in April 1954, crowds on the quay, plain hull without any lettering" + SEM + NOFLAG + "@@SEMÍRAMIS",
+  "quay_embrace|On the quay, a thin man in a worn coat embraced by an elderly woman in black, a crowd around them" + SEM,
+  "ruano_portrait#detalhe-alto",
+  "letter_pen|A man's hand writing a letter by hand at a table at night under a bare bulb, " + ILEG,
+  "dossier_desk#médio-dir"],
+ # N030 URSS 1955: Bulátov escribe al fiscal general
+ [f"bulat_writes|{BULAT} writing a letter at a small table by a window" + SEM + "@@BULÁTOV",
+  "prosecutor_office|The office of the Soviet Prosecutor General in Moscow in 1955, a large desk, heavy curtains, an official opening mail" + SEM + NOFLAG,
+  "envelope_1955|A plain envelope lying on a desk, completely blank, no writing, no stamps",
+  "letter_pen#detalhe-centro"],
+ # N031 trece reglas; primera versión escrita que se conserva
+ ["thirteen_rules|A handwritten letter page divided into thirteen short paragraphs, on a desk under a lamp, " + ILEG,
+  "envelope_1955#detalhe-centro",
+  "archive_reading#médio-dir"],
+ # N032 no trabaja para el Estado, no sirve en el ejército, no declara; las leyes soviéticas no existen para él
+ ["thief_refuses|A thief lying on his bunk with arms behind his head while the other prisoners march out to work" + SEM,
+  "rifle_hand#detalhe-centro",
+  "prisoner_interview#médio-dir",
+  "law_codes#detalhe-baixo"],
+ # N033 el título a escondidas; Krasnoyarsk: notas de celda en celda; "si su alma es pura, que entre"
+ ["krasnoyarsk_prison|A grim brick prison in Krasnoyarsk on the Yenisei river in winter in the 1950s" + SEM + NOFLAG + "@@KRASNOYARSK",
+  "isolation_cells|A corridor of solitary confinement cells with heavy iron doors and small hatches" + SEM,
+  "note_hatch|A tiny folded paper note being passed through the food hatch of a cell door, a hand only" + SEM,
+  "note_string|A folded paper note tied to a string swinging between the barred windows of two cells at night" + SEM,
+  "note_unfold|Hands unfolding a small creased paper note in a dark cell, " + ILEG,
+  "varese_study#médio-dir"],
+ # N034 veinticuatro años después, un velorio en Georgia
+ ["tbilisi_old|Old Tbilisi in 1979 with carved wooden balconies over the Kura river and churches on the hill" + SEM + NOFLAG,
+  "dossier_desk#detalhe-alto"],
+ # N035 Tiflis 1979: ladrones de Georgia, Armenia, Rostov, Odesa y Sochi llegan al velorio
+ ["lux_house|A luxurious house in Tbilisi in 1979 with a carved wooden balcony and a courtyard, black Volga cars parked outside" + SEM + NOFLAG,
+  "mourners_arrive|Men in dark coats and caps from many cities climbing the steps of the house" + FAR + SEM,
+  "coffin_room|A richly furnished room with carpets and a crystal chandelier, a closed coffin draped in dark cloth among candles and flowers" + SEM,
+  "tbilisi_old#médio-dir"],
+ # N036 el jefe de Rostov mira el lujo; se acerca al ataúd; le agarra la oreja al muerto
+ ["rostov_boss|A stern older thief of about sixty in a plain dark coat, cropped grey hair, looking around the room with contempt" + SEM,
+  "lux_house#detalhe-centro",
+  "coffin_approach|The stern older man walking toward a coffin through a crowd of mourners, seen from behind, the inside of the coffin not visible" + SEM,
+  "hand_reach|Close view of a hand reaching toward the edge of a coffin, nothing inside visible, candles behind" + SEM],
+ # N037 "un ladrón debe vivir como ladrón, no como ministro"; todos salen; pierde el título
+ ["rostov_boss#médio-dir",
+  "mourners_leave|All the men in dark coats walking out of the luxurious house, leaving the door open, seen from the courtyard" + SEM,
+  "coffin_room#médio-esq"],
+ # N038 relatos nunca probados: pacto con empresarios clandestinos, 10 o 20 %
+ ["south_dacha|A dacha in the south of Russia in 1979, men in suits and men in leather jackets seated facing each other at a garden table" + FAR + SEM,
+  "cash_rubles|Stacks of Soviet ruble banknotes being divided into two piles on a table, hands only" + SEM,
+  "underground_workshop|A clandestine workshop in a Soviet basement in 1979, workers sewing clothes at machines under bare bulbs" + SEM],
+ # N039 el dinero cambiaba a los ladrones; en Moscú la policía decide estudiarlos
+ ["thief_furcoat|A thief in an expensive fur hat and leather coat stepping out of a black Volga in winter in the 1980s" + SEM,
+  "moscow_1985|A Moscow street in winter 1985 with Stalinist buildings, a trolleybus and snow" + SEM + NOFLAG,
+  "cash_rubles#detalhe-centro"],
+ # N040 Moscú 1985: el MVD reparte en secreto el informe 324
+ ["mvd_1985|A Soviet Interior Ministry office in 1985 with a big desk, several telephones, net curtains and a filing cabinet" + SEM + NOFLAG,
+  "secret_folder|A grey folder with a red diagonal band lying on a desk, completely blank cover, no writing",
+  "mvd_office_1950#detalhe-centro",
+  "typewriter_report#médio-dir"],
+ # N041 primer intento del gobierno central de analizarlos como institución
+ ["georgia_monograph#médio-dir",
+  "chart_blank|A blackboard with a chalk diagram of empty boxes connected by lines, one box at the top, no letters" + SEM],
+ # N042 Georgia lanza una campaña: 52 ladrones detenidos; armas, drogas, destierro
+ ["tbilisi_police_night|Unmarked Volga cars of the Georgian police in a Tbilisi street at night, officers small in the distance" + FAR + SEM + NOFLAG,
+  "tbilisi_police_night#médio-esq",
+  "pistol_table|A pistol and a small paper packet on a police evidence table with a blank tag" + SEM,
+  "tbilisi_old#detalhe-alto",
+  "exile_village|A remote snowy village far from any city, a lone man in a coat walking down the only road" + SEM],
+ # N043 a ninguno por ser ladrón en ley; muchos se mudan a Moscú
+ ["law_codes#médio-esq",
+  "train_moscow|A passenger train arriving at a Moscow station in 1986, men with suitcases on the platform" + SEM + NOFLAG,
+  "thief_furcoat#médio-dir"],
+ # N044 la URSS desaparece; en Nueva York los rusos ya pagaban a otra mafia
+ ["kremlin_1991|The Kremlin at night in December 1991, snow, the dome of the Senate building with an empty flagpole" + SEM,
+  "brooklyn_90s|A Brooklyn street in the early 1990s under the elevated subway, storefronts with blank signs" + SEM + NOFLAG,
+  "cash_rubles#médio-esq"],
+ # N045 CTA de inscripción (2 planos calmos de reuso del expediente 8, sin rótulo)
+ ["exile_village#médio-esq",
+  "train_moscow#médio-dir"],
+ # N046 Washington 1996: subcomité del Senado; Anthony Casso, número dos de los Lucchese
+ ["capitol_1996|The US Capitol in Washington in May 1996, spring trees, clear sky" + SEM + NOFLAG,
+  "senate_hearing|A US Senate hearing room in 1996: senators on a raised wooden dais facing a witness table with microphones" + SEM + NOFLAG,
+  f"casso_witness|{CASSO} seated at a witness table with a microphone, speaking" + SEM + "@@ANTHONY CASSO",
+  "senators_listen|Three senators in suits listening from the dais, one leaning toward a microphone" + SEM + NOFLAG],
+ # N047 fraude de la gasolina en Brooklyn; empresas fantasma
+ ["gas_brooklyn|A gas station in Brooklyn at night in the early 1990s with blank price signs and a fuel tanker truck" + SEM + NOFLAG,
+  "tanker_terminal|Fuel tanker trucks lined up at a terminal with big storage tanks, dusk" + SEM,
+  "tanker_terminal#médio-dir"],
+ # N048 un centavo por galón a tres familias; 500.000 dólares al mes
+ ["casso_witness#médio-dir",
+  "penny_pump|Close view of a single copper penny resting on a gasoline pump nozzle" + SEM,
+  "club_payment|Two men in leather jackets handing an envelope to three men in suits at a Brooklyn social club table" + FAR + SEM,
+  "dollar_bag|Stacks of dollar bills in an open gym bag on a car seat" + SEM],
+ # N049 Brighton Beach 1995: el FBI detiene a Viacheslav Ivankov
+ ["brighton_beach|Brighton Beach Avenue in 1995 under the elevated subway, shops with blank signs, Russian émigrés walking" + SEM + NOFLAG + "@@BRIGHTON BEACH",
+  "brooklyn_90s#médio-dir",
+  "fbi_arrest|Plainclothes agents in plain dark windbreakers without lettering leading a man out of an apartment building at dawn" + FAR + SEM + NOFLAG,
+  f"ivan_portrait|{IVAN} looking straight ahead with a hard stare, a brick wall behind" + SEM + "@@VIACHESLAV IVANKOV",
+  "arrivals_1992|A man in a leather jacket with a suitcase walking through an airport arrivals hall in 1992, seen from behind" + SEM],
+ # N050 en Miami, otro emigrante soviético negociaba con un cártel colombiano
+ ["miami_90s|Miami Beach in the 1990s with art deco hotels, palm trees and blank signs" + SEM + NOFLAG,
+  "cartel_booth|Two men in pale suits meeting a heavyset man in a dark shirt in a dim nightclub booth" + FAR + SEM,
+  "dollar_bag#detalhe-centro"],
+ # N051 Hialeah, años 90: Ludwig Fainberg y su club Porky's
+ ["porkys_club|A low strip-mall nightclub in Hialeah near Miami at night in the 1990s, a neon outline around a completely blank sign board, a parking lot with cars" + SEM + NOFLAG + "@@HIALEAH",
+  f"fain_portrait|{FAIN} standing at the bar of a dim nightclub" + SEM + "@@LUDWIG FAINBERG",
+  "odessa_port|The port city of Odessa in the 1960s with the long Potemkin stairs and ships in the harbour" + SEM + NOFLAG + "@@ODESA"],
+ # N052 ofrece al cártel de Cali un submarino soviético por 35 millones
+ ["cali_city|The city of Cali in Colombia in the 1990s, low towers and green hills behind" + SEM + NOFLAG + "@@CALI",
+  "napkin_sub|Three men at a nightclub table, one sketching the outline of a submarine on a paper napkin, no writing" + SEM,
+  "submarine_sea|A Soviet diesel submarine on the surface of a grey sea, plain dark hull without any number or marking" + FAR + SEM + NOFLAG],
+ # N053 fotos junto a un submarino en una base naval rusa; nunca se entrega
+ ["naval_base|A grey Russian naval base in the 1990s with rusting diesel submarines moored at a concrete pier, cranes, overcast, hulls without any number" + SEM + NOFLAG,
+  "photo_sub|Three men in civilian coats posing for a photograph on a pier in front of a moored submarine" + FAR + SEM + NOFLAG,
+  "naval_base#médio-dir"],
+ # N054 agentes federales lo graban; 1997 acusado; culpable; deportado
+ ["wiretap_van|Inside a surveillance van at night, a federal agent with headphones beside a cassette recorder" + SEM,
+  "miami_courthouse|A federal courthouse in Miami with columns and palm trees in 1998" + SEM + NOFLAG,
+  "deport_plane|A man in a plain shirt climbing the airstair of a plain white plane without any logo, two agents beside him" + FAR + SEM + NOFLAG],
+ # N055 otros nombres buscaban un lugar al sol: la costa de España
+ ["costa_blanca|The Spanish Mediterranean coast near Alicante in the early 2000s with white high-rises along a beach and palm trees" + SEM + NOFLAG,
+  "spain_map|" + MAPA + ", showing the Iberian Peninsula and the western Mediterranean with the Balearic Islands, alone in a plain sea, no other land except the African coast at the bottom",  # o código desenha pinos: Madrid, Alicante, Mallorca (Calviá), Marbella
+  "miami_90s#médio-dir"],
+ # N056 cerca de Alicante 2003: un hotel celebra los 50 años de Zajar Kalashov
+ ["alicante_hotel|A large resort hotel near Alicante at night in March 2003, lit terraces and palms, blank signs" + SEM + NOFLAG,
+  "banquet_hall|A banquet hall with round tables and a big birthday cake, guests in suits raising glasses" + SEM,
+  f"kala_portrait|{KALA} seated at the head of a banquet table, calm, a glass in his hand" + SEM + "@@ZAJAR KALASHOV",
+  "spain_map#detalhe-centro"],
+ # N057 un informante avisó; cámaras ocultas filman a los invitados
+ ["informant_phone|A man in a coat making a call from a public phone booth at night, face turned away" + SEM,
+  "hidden_camera|Close view of a tiny hidden camera lens in a ceiling fixture of a banquet hall" + SEM,
+  "monitor_guests|A police monitor showing grainy footage of banquet guests, an officer's silhouette in front of it" + SEM],
+ # N058 2005 operación Avispa: 28 detenidos, 800 cuentas; Oniani huye horas antes
+ ["avispa_raid|Police cars with blue lights outside a luxury villa on the Spanish coast at dawn in 2005, officers small in the distance" + FAR + SEM + NOFLAG + "@@OPERACIÓN AVISPA",
+  "dollar_bag#médio-esq",
+  "oniani_leave|A man in a dark coat getting hurriedly into a car at night, face not visible" + FAR + SEM + "@@TARIEL ONIANI",
+  "monitor_guests#médio-dir"],
+ # N059 Kalashov cae en Dubái 2006; extradición; 2010 Audiencia Nacional: 7 años y medio
+ ["dubai_2006|The skyline of Dubai in 2006 with towers under construction and cranes in the desert haze" + SEM + NOFLAG + "@@DUBÁI",
+  "extradition_jet|A plain white jet without any logo on a runway at night, two officers escorting a man up the stairs" + FAR + SEM + NOFLAG,
+  "audiencia_nacional|The sober stone courthouse of the Audiencia Nacional in Madrid, a few lawyers outside, grey day" + SEM + NOFLAG + "@@AUDIENCIA NACIONAL",
+  "spanish_court|A Spanish courtroom with judges in black robes on a raised bench and a defendant behind a glass screen" + SEM + NOFLAG,
+  "kala_portrait#médio-dir"],
+ # N060 el jefe ruso de más rango preso fuera de Rusia; en Mallorca, otra operación
+ ["cable_paper|A diplomatic cable printout on an embassy desk, " + ILEG,
+  f"kala_cell|{KALA} sitting on the bunk of a plain prison cell in Spain, hands clasped" + SEM,
+  "mallorca_coast|The coast of Mallorca with cliffs, pine trees, turquoise sea and villas on the hillside" + SEM + NOFLAG,
+  "alicante_hotel#detalhe-alto"],
+ # N061 Mallorca 2008: operación Troika; en Calviá detienen a Guennadi Petrov; Tambov
+ ["calvia_villa|A luxury villa above the sea in Calvià, Mallorca, at dawn in June 2008, pool and palms, police cars at the gate far away" + SEM + NOFLAG + "@@CALVIÁ",
+  "troika_raid|Officers in plain dark clothes without lettering entering a villa garden at dawn" + FAR + SEM + NOFLAG + "@@OPERACIÓN TROIKA",
+  f"petrov_portrait|{PETROV} standing on a villa terrace above the sea, unsmiling" + SEM + "@@GUENNADI PETROV",
+  "stpete_canal|Saint Petersburg in the 1990s, a grey canal embankment with old pastel facades and a dark Lada parked by the railing, overcast sky" + SEM + NOFLAG + "@@SAN PETERSBURGO"],
+ # N062 17 millones en efectivo y dos yates; un icono ortodoxo que valía más que el Bentley
+ ["cash_seized|Stacks of euro and dollar banknotes laid out on a long table, hands of officers counting" + SEM,
+  "yachts|Two large white yachts moored at a Mallorca marina, plain hulls without names" + SEM + NOFLAG,
+  "icon_bentley|An old Russian Orthodox icon with gold leaf hanging on the wall of a villa salon, through the window a dark green Bentley parked in the driveway" + SEM],
+ # N063 2010: el fiscal José Grinda: Rusia, Bielorrusia y Chechenia, estados mafiosos
+ [f"grinda_portrait|{GRINDA} sitting at a desk in a Madrid office with case files" + SEM + NOFLAG + "@@JOSÉ GRINDA",
+  "grinda_portrait#médio-dir",
+  "east_map|" + MAPA + ", showing eastern Europe and the Caucasus from the Baltic Sea to the Caspian Sea",  # o código desenha pinos: Rusia (Moscú), Bielorrusia (Minsk), Chechenia (Grozni)
+  "cable_paper#médio-dir"],
+ # N064 Petrov se va a Rusia en 2012 y no vuelve; 2018: absueltos los 17
+ ["airport_departure|A man of about sixty-four in a light jacket walking alone toward a departure gate in an airport, seen from behind" + SEM,
+  "petrov_portrait#médio-dir",
+  "audiencia_nacional#médio-dir",
+  "spanish_court#médio-esq",
+  "ruling_bound|A thick bound court ruling on a bench, completely blank cover, no writing"],
+ # N065 la justicia española no pudo probarlo; Washington y Moscú, otros papeles
+ ["ruling_bound#detalhe-alto",
+  "icon_bentley#detalhe-centro",
+  "treasury_dc|The neoclassical facade of the US Treasury building in Washington with its long colonnade on a winter day" + SEM + NOFLAG],
+ # N066 Washington 2017: el Tesoro sanciona a los ladrones en ley
+ ["treasury_office|An office inside the US Treasury in December 2017, an official signing documents at a desk, snow outside the window" + SEM + NOFLAG,
+  "treasury_dc#detalhe-alto",
+  "sanctions_list|A printed list of names with an official seal lying on a desk, " + ILEG],
+ # N067 nacida en los campos estalinistas; biografía criminal ideal; Kalashov en la lista
+ ["gulag_camp_snow#médio-esq",
+  "ring_tattoos|A man's hand resting on a table with tattooed rings on the fingers and a star on the back of the hand, simple symbols, no letters" + SEM,
+  "kala_portrait#detalhe-alto",
+  "sanctions_list#detalhe-centro"],
+ # N068 abril 2019: el presidente firma la reforma del Código Penal: 8 a 15 años por el rango
+ ["kremlin_2019|The Kremlin in spring 2019 seen from the Moskva river embankment, red walls and towers" + SEM + NOFLAG,
+  "kremlin_2019#detalhe-alto",
+  "putin_sign|A man resembling Vladimir Putin in a dark suit signing a completely blank document at a desk in a Kremlin office, " + ILEG + SEM + NOFLAG,
+  "criminal_code|A thick Russian criminal code volume with a plain dark cover, no lettering, on a desk",
+  "throne_chair#médio-dir"],
+ # N069 bastaba probar el rango; la policía buscó lo que siempre llevaban encima
+ ["chart_blank#detalhe-alto",
+  "police_photo_tattoo|A Russian police investigator photographing the tattooed back of a man standing against a wall, seen from behind" + SEM,
+  "star_shoulder#médio-esq",
+  "tattoo_chest#médio-dir"],
+ # N070 Cierre: Moscú 2020: Shalva Ozmanov, sobrino nieto de Kalashov
+ ["moscow_court_ext#médio-dir",
+  f"ozm_seated|{OZM} seated inside the glass cage of a Russian courtroom, looking down at his hands" + SEM + NOFLAG + "@@SHALVA OZMANOV",
+  "ozm_cage#detalhe-centro",
+  "kala_cell#médio-dir",
+  "kala_portrait#médio-esq"],
+ # N071 primera condena en Moscú por ese delito; el peritaje lee los tatuajes
+ ["expert_tattoo|A forensic expert in a white lab coat examining enlarged photographs of tattoos with a magnifying glass at a desk" + SEM,
+  "expert_report#médio-dir",
+  "judge_bench#médio-esq"],
+ # N072 Danzig Baldáiev, guardia en Leningrado; estrellas en las rodillas
+ ["kresty_prison|The red-brick Kresty prison in Leningrad on the bank of the Neva, cross-shaped blocks and a church dome, winter" + SEM + NOFLAG,
+  "baldaev_drawing|A man of about sixty in the 1980s, a former prison guard with short grey hair, drawing tattoo designs in ink at a desk in a Leningrad flat" + SEM + "@@DANZIG BALDÁIEV",
+  "tattoo_drawings|Sheets of ink drawings of tattoo designs (stars, churches with domes, daggers) spread on a desk, simple symbols, no letters or words" + SEM,
+  "knee_stars|Close view of two bare knees each tattooed with a large eight-pointed star in blue-black ink" + SEM],
+ # N073 su ley vivió en la palabra y en la piel; hasta 2019; la piel fue la prueba
+ ["thieves_circle#médio-dir",
+  "tattoo_back#detalhe-centro",
+  "criminal_code#detalhe-alto",
+  "evidence_easel|An enlarged photograph of a tattooed eight-pointed star on an easel in a Russian courtroom beside the empty witness stand" + SEM + NOFLAG],
+ # N074 pregunta final
+ ["ozm_cage#médio-dir",
+  "star_shoulder#detalhe-alto",
+  "dossier_desk#detalhe-centro"],
+]
+
+THUMBS = [
+    {"id": "thumb-A", "prompt": "Ink graphic novel illustration: extreme close-up of the bare shoulder and collarbone of a man, no face, filling the left half of the frame, a large eight-pointed star tattooed on the skin below the collarbone in blue-black ink with clean sharp points, cold side light from the left with hard shadows on the skin, the entire right half of the frame plain empty dark slate, no yellow, not a compass rose, no other tattoos, no lettering, no text, no letters, no numbers, no hex codes"},
+    {"id": "thumb-B", "prompt": "Ink graphic novel illustration: one large wooden coat hanger (at least 60% of the frame height) hanging on a nail on a frosty plank wall of a labour camp barracks at night, on it a grey quilted padded prisoner jacket (telogreika) with a plain blank chest patch, and on the hook a grey Soviet ushanka fur hat with a large red Soviet star on the front, cold bluish light, frost on the boards, no people, no lettering, no text, no letters, no numbers, no hex codes"},
+    {"id": "thumb-B2", "prompt": "Ink graphic novel illustration: in bright daylight, one large wooden coat hanger (at least 60% of the frame height) hooked on a shiny chrome rail of a yacht, on it a white linen suit jacket, directly behind the jacket only the dark navy-blue hull of the yacht, around and above it a vivid blue sunny sea and a clear pale sky filling the upper part, the whole image much brighter than a night scene, no people, no villa, no flag, no lettering, no text, no letters, no numbers, no hex codes"},
+    {"id": "thumb-C", "prompt": "Ink graphic novel illustration: a Russian courtroom with dark wood panels, in the left foreground a man standing inside a large glass defendant's cage, the glass cage the largest element and the brightest area of the frame, the man facing the viewer with both hands on the glass, his face half in shadow, plain dark sweater, no visible tattoos, in the right background behind an empty judges' bench a large Russian double-headed eagle coat of arms in pale bronze relief (at least a quarter of the frame height) and a Russian flag on a pole with three horizontal stripes white on top, blue in the middle, red at the bottom, cold light, no other people, no lettering, no text, no letters, no numbers, no hex codes"},
+]
 
 _textos = [x for x in B if "t" in x]
 if SB:
