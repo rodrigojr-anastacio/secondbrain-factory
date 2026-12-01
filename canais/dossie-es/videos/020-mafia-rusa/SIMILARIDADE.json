@@ -1,0 +1,357 @@
+{
+ "pasta": "canais/dossie-es/videos/020-mafia-rusa",
+ "roteiro": "canais/dossie-es/videos/020-mafia-rusa/blocos.json",
+ "idioma": "es",
+ "blocos": 74,
+ "nota": 3.6,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [],
+ "referencias": [
+  {
+   "cobertura": 0.04054054054054054,
+   "ordem": 1.0,
+   "ngramas": 0.0042643923240938165,
+   "sim_media": 0.1549791183947608,
+   "gemeos": 3,
+   "blocos": 74,
+   "posicoes": [
+    [
+     13,
+     42
+    ],
+    [
+     61,
+     187
+    ],
+    [
+     68,
+     204
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 68,
+     "cos": 0.39,
+     "nosso": "Primero de abril de dos mil diecinueve. En Moscú, el presidente firma una reforma del Código Penal: ocupar la posición más alta en la jerarquía criminal se castiga con ocho a quince años de cárcel.",
+     "ref": "federal añadió el artículo 210.1 al Código Penal ruso, que convierte en delito ocupar la posición más alta de la jerarquía"
+    },
+    {
+     "bloco": 13,
+     "cos": 0.31,
+     "nosso": "Muchos ya habían pasado por el frente: según el historiador Federico Varese, en la guerra cerca de un millón de presos salieron de los campos al ejército. Para la ley de los ladrones, quien tomaba un fusil del Estado dejaba de ser uno de ellos.",
+     "ref": "años de la guerra, según el relato de Galiotti, Stalin amnistió a cerca de 1 millón de presos y los incorporó al ejército, y esa decisión"
+    },
+    {
+     "bloco": 61,
+     "cos": 0.3,
+     "nosso": "El Icono. Mallorca, trece de junio de dos mil ocho: operación Troika. En Calviá detienen a Guennadi Petrov. Para la Fiscalía española, es uno de los jefes de la organización de Tambov.",
+     "ref": "cabo la Operación Troika contra los grupos Tambovskaya y Malyshevskaya y arrestó a Gennady Petrov en Mallorca. Los investigadores identificaron 500"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-DaJDIyl8224.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2835,
+   "nota": 3.6,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.013513513513513514,
+   "ordem": 0.0,
+   "ngramas": 0.0010660980810234541,
+   "sim_media": 0.12992474769022005,
+   "gemeos": 1,
+   "blocos": 74,
+   "posicoes": [
+    [
+     55,
+     147
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 55,
+     "cos": 0.33,
+     "nosso": "Para entonces, otros nombres de la mafia rusa buscaban otro lugar al sol: la costa de España.",
+     "ref": "operaciones, comprando negocios, lavando dinero. España se convirtió en destino favorito. Costa del Sol era paraíso para criminales rusos."
+    }
+   ],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-dljXXv-gLIs.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3845,
+   "nota": 0.8,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.013513513513513514,
+   "ordem": 0.0,
+   "ngramas": 0.0010660980810234541,
+   "sim_media": 0.12898646355394067,
+   "gemeos": 1,
+   "blocos": 74,
+   "posicoes": [
+    [
+     44,
+     244
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 44,
+     "cos": 0.31,
+     "nosso": "Cinco años después, la Unión Soviética desaparece. Y en Nueva York, mafiosos rusos ya le pagaban a otra mafia.",
+     "ref": "mafia sin embargo aquello no era más que una oportunidad más para enriquecerse mientras los rusos de Nueva York y los hombres de mogilevich cerraban sus tratos"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-st4biMwaOEY.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 4367,
+   "nota": 0.8,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.013513513513513514,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.13092024922893086,
+   "gemeos": 1,
+   "blocos": 74,
+   "posicoes": [
+    [
+     72,
+     138
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 72,
+     "cos": 0.35,
+     "nosso": "Según la enciclopedia de tatuajes de Danzig Baldáiev, guardia de una prisión de Leningrado, las estrellas en las rodillas querían decir: no me arrodillaré ante la autoridad.",
+     "ref": "significado simbólico. Una estrella en las rodillas significa que nunca se arrodillará ante nadie. Ahora bien, si estás pensando que los tatuajes"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-A6Q72R1aYwA.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3463,
+   "nota": 0.7,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0021321961620469083,
+   "sim_media": 0.14787291573971204,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-bUTjr6tx9Z0.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3432,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0010660980810234541,
+   "sim_media": 0.13334076298626732,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-kGtGYEKwjL8.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3376,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0010660980810234541,
+   "sim_media": 0.13896994306982496,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-lj7E82AFpz4.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2185,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0010660980810234541,
+   "sim_media": 0.12330811946453754,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-obGS1qOMZhc.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 2082,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.14224943061483486,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada--ryS7fEtLts.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 5561,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.10508778035901742,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-0oAGEoPzUu4.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1274,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.09784362615795159,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-1OjmnH4zcP8.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 727,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12271651289171343,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-9gO1GRG1dmM.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2502,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.10116275983933398,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-PwfsEx58VWk.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2754,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.10253694358796789,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-YTYeQdgVBeE.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1518,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.13175750902258346,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-fkciItLCLJ4.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 4191,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.1220028349582754,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-s3wFqsqRFHU.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1530,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.1363024585342463,
+   "gemeos": 0,
+   "blocos": 74,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/020-mafia-rusa/ref/manada-zEJrivfLKGc.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3762,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
