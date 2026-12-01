@@ -4,6 +4,7 @@ import { Audio } from '@remotion/media';
 import { loadFont as loadElite } from '@remotion/google-fonts/SpecialElite';
 import { loadFont as loadBebas } from '@remotion/google-fonts/BebasNeue';
 import timeline from './timeline.json';
+import { BotonSuscribete } from './BotonSuscribete.jsx';
 import { labelsDe } from './labels.jsx';
 
 // Identidade do Dossier en Minutos (canais/dossie-es/estilo.md e identidade.md):
@@ -148,7 +149,7 @@ export const Expediente = ({ title, dur }) => {
         <div style={{ width: 1100, padding: '46px 70px 54px', background: PASTA, borderRadius: '0 14px 14px 14px', boxShadow: '12px 14px 0 rgba(0,0,0,.5)',
           borderTop: `6px solid ${PASTA_ESC}` }}>
           <div style={{ background: PAPEL, padding: '26px 40px 18px', transform: 'rotate(0.8deg)', boxShadow: '3px 3px 0 rgba(0,0,0,.25)' }}>
-            <div style={{ fontFamily: TYPE, fontSize: 28, color: '#5b4a33', letterSpacing: 4 }}>DOSSIER · MAFIA ITALIANA · Nº 019</div>
+            <div style={{ fontFamily: TYPE, fontSize: 28, color: '#5b4a33', letterSpacing: 4 }}>DOSSIER · MAFIA RUSA · Nº 020</div>
             <div style={{ fontFamily: DISPLAY, fontSize: 168, lineHeight: 1, color: TINTA, letterSpacing: 4 }}>{m[2].toUpperCase()}</div>
           </div>
         </div>
@@ -198,6 +199,7 @@ export const INQ = () => {
         <Sequence key={`k${i}`} from={c.from + 4} durationInFrames={CARD_DUR}><Expediente title={c.title} dur={CARD_DUR} /></Sequence>
       ))}
       {timeline.cta && <Sequence from={timeline.cta.from} durationInFrames={timeline.cta.dur}><CtaHQ c={timeline.cta} /></Sequence>}
+      {timeline.inscricao && <Sequence from={timeline.inscricao.from} durationInFrames={timeline.inscricao.dur}><BotonSuscribete dur={timeline.inscricao.dur} clique={timeline.inscricao.clique} /></Sequence>}
       <Audio src={staticFile('audio/mix.wav')} />
     </AbsoluteFill>
   );

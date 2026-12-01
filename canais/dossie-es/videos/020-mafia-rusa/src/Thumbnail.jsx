@@ -2,49 +2,49 @@ import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
 import { TYPE, DISPLAY, PAPEL, ROJO, TINTA, PASTA } from './Video.jsx';
 
-// 019 'Ndrangheta. 3 conceitos DIFERENTES (EMBALAGEM.md, crivo r3):
-// A (mapa-lugar): bota da Itália, ponta (Calábria) vermelha e Sicília cinza; "MAFIA ITALIANA" cor papel sobre o mar + rótulo datilografado "'NDRANGHETA" com fio.
-// B (objeto-simbolo): bloco de mármore serrado com pacotes; carimbo vermelho "MAFIA ITALIANA" batido na face do bloco.
-// C (cena-acao): muro arrombado à noite, homem saindo e olhando para trás; "MAFIA ITALIANA" preto sobre o céu (clareado no código) + bandeirinha italiana.
+// 020 Mafia rusa. 3 conceitos DIFERENTES (EMBALAGEM.md, crivo r3):
+// A (objeto-simbolo): estrela de oito pontas tatuada em close; "MAFIA RUSA" cor papel + sello "PRUEBA" sobre a pele (fora da linha da sigla).
+// B (antes-depois): mesmo cabide (ushanka + telogreika × paletó branco no iate); faixa de papel "MAFIA RUSA" + sello "1948 → 2008".
+// C (cena-acao): réu na jaula de vidro, águia bicéfala + bandeira; rótulo datilografado "MAFIA RUSA" colado no vidro.
 const Aba = () => (
   <div style={{ position: 'absolute', right: 34, top: 0, background: PASTA, padding: '14px 28px 12px', borderRadius: '0 0 14px 14px',
-    fontFamily: TYPE, fontSize: 30, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 019</div>
+    fontFamily: TYPE, fontSize: 30, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 020</div>
 );
+const img = (n, st = {}) => <Img src={staticFile(`img/${n}.jpg`)} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', ...st }} />;
 
 const A = () => (
   <AbsoluteFill style={{ background: '#2E3A46' }}>
-    <Img src={staticFile('img/thumb-A.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
-    <div style={{ position: 'absolute', left: 690, top: 135, fontFamily: DISPLAY, fontSize: 200, lineHeight: 0.92, color: PAPEL, letterSpacing: 3, whiteSpace: 'nowrap',
-      textShadow: '6px 7px 0 rgba(0,0,0,.8)' }}>MAFIA<br />ITALIANA</div>
-    <div style={{ position: 'absolute', left: 530, top: 556, width: 150, height: 5, background: PAPEL, transform: 'rotate(-4deg)', transformOrigin: 'left center', boxShadow: '2px 2px 0 rgba(0,0,0,.5)' }} />
-    <div style={{ position: 'absolute', left: 676, top: 520, background: PAPEL, padding: '8px 22px 6px', transform: 'rotate(-2deg)', boxShadow: '5px 6px 0 rgba(0,0,0,.55)',
-      fontFamily: TYPE, fontWeight: 700, fontSize: 54, color: TINTA, letterSpacing: 3, whiteSpace: 'nowrap' }}>'NDRANGHETA</div>
+    {img('thumb-A')}
+    <div style={{ position: 'absolute', left: 640, top: 150, fontFamily: DISPLAY, fontSize: 215, lineHeight: 0.92, color: PAPEL, letterSpacing: 3, whiteSpace: 'nowrap',
+      textShadow: '6px 7px 0 rgba(0,0,0,.8)' }}>MAFIA<br />RUSA</div>
+    <div style={{ position: 'absolute', left: 170, top: 620, transform: 'rotate(-9deg)', border: `8px solid ${ROJO}`, padding: '4px 26px 0', fontFamily: DISPLAY,
+      fontSize: 92, color: ROJO, letterSpacing: 6, borderRadius: 8, background: 'rgba(233,223,201,.22)' }}>PRUEBA</div>
     <Aba />
   </AbsoluteFill>
 );
 
+const Meia = ({ n, esq }) => (
+  <div style={{ position: 'absolute', top: 0, bottom: 0, [esq ? 'left' : 'right']: 0, width: 640, overflow: 'hidden' }}>
+    <Img src={staticFile(`img/${n}.jpg`)} style={{ position: 'absolute', top: 70, height: 720, left: -(1280 - 640) / 2, width: 1280, objectFit: 'cover' }} />
+  </div>
+);
 const B = () => (
-  <AbsoluteFill style={{ background: '#2a2f36' }}>
-    <Img src={staticFile('img/thumb-B.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
-    <div style={{ position: 'absolute', left: 20, top: 50, transform: 'rotate(-7deg)', background: ROJO, border: `7px solid ${ROJO}`, outline: `3px solid ${PAPEL}`, outlineOffset: -16,
-      padding: '12px 40px 6px', fontFamily: DISPLAY, fontSize: 108, color: PAPEL, letterSpacing: 5, whiteSpace: 'nowrap', boxShadow: '7px 9px 0 rgba(0,0,0,.55)' }}>MAFIA ITALIANA</div>
-    <Aba />
+  <AbsoluteFill style={{ background: '#1d2530' }}>
+    <Meia n="thumb-B" esq />
+    <Meia n="thumb-B2" />
+    <div style={{ position: 'absolute', left: 632, top: 0, width: 16, height: 720, background: TINTA }} />
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 128, background: PAPEL, borderBottom: `8px solid ${TINTA}`, display: 'flex', alignItems: 'center', justifyContent: 'center',
+      fontFamily: DISPLAY, fontSize: 120, color: '#1A1A1A', letterSpacing: 6, whiteSpace: 'nowrap' }}>MAFIA RUSA</div>
+    <div style={{ position: 'absolute', left: 640, bottom: 24, transform: 'translateX(-50%) rotate(-3deg)', border: `8px solid ${ROJO}`, padding: '4px 30px 0', fontFamily: DISPLAY,
+      fontSize: 84, color: ROJO, letterSpacing: 5, borderRadius: 8, background: 'rgba(233,223,201,.92)', whiteSpace: 'nowrap' }}>1948 → 2008</div>
   </AbsoluteFill>
 );
 
 const C = () => (
   <AbsoluteFill style={{ background: '#1d1d1a' }}>
-    <Img src={staticFile('img/thumb-C.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
-    {/* céu clareado só na área do céu (clip) para o preto ler (a lua some sob o gradiente) */}
-    <div style={{ position: 'absolute', inset: 0, clipPath: 'polygon(500px 0, 1280px 0, 1280px 720px, 1042px 720px, 1012px 325px)',
-      background: 'linear-gradient(180deg, #c3d0da 0%, #a2b3c1 45%, #5d7183 100%)' }} />
-    <div style={{ position: 'absolute', right: 22, top: 6, textAlign: 'right', fontFamily: DISPLAY, fontSize: 136, lineHeight: 0.9, color: '#1A1A1A', letterSpacing: 3, whiteSpace: 'nowrap' }}>MAFIA<br />ITALIANA</div>
-    <div style={{ position: 'absolute', right: 30, top: 270, display: 'flex', alignItems: 'flex-start' }}>
-      <div style={{ width: 6, height: 104, background: '#1A1A1A' }} />
-      <div style={{ display: 'flex', width: 150, height: 96, boxShadow: '3px 4px 0 rgba(0,0,0,.4)' }}>
-        <div style={{ flex: 1, background: '#1F8A4C' }} /><div style={{ flex: 1, background: '#F4EFE0' }} /><div style={{ flex: 1, background: '#C8312B' }} />
-      </div>
-    </div>
+    {img('thumb-C')}
+    <div style={{ position: 'absolute', left: 70, top: 64, transform: 'rotate(-3deg)', background: PAPEL, padding: '14px 34px 8px', fontFamily: TYPE, fontWeight: 700, fontSize: 112,
+      color: TINTA, letterSpacing: 3, whiteSpace: 'nowrap', boxShadow: '6px 7px 0 rgba(0,0,0,.5)', border: '3px solid #5b4a33' }}>MAFIA RUSA</div>
   </AbsoluteFill>
 );
 

@@ -1,10 +1,6 @@
 import json,re
-# Glossário só para a VOZ (019 'Ndrangheta; REVISAO-NATIVA.md): respelling para o Fish. Tela e SCRIPT.md mantêm a grafia correta.
-G={"'Ndrangheta":"Ndranguéta","'ndrangheta":"ndranguéta","'ndrina":"ndrína","Gioia Tauro":"Yoya Táuro","Reggio":"Rédyo",
-"Paderno Dugnano":"Padérno Duñáno","João Pessoa":"Yuáo Pesóa","São Paulo":"Sao Paulo","Pannunzi":"Panúntsi","Santo Scipione":"Santo Shipióne",
-"Scipione":"Shipióne","Borsellino":"Borselíno","Giovanni":"Yováni","Capaci":"Capáchi","Cesare":"Chésare","Casella":"Casela","Arlacchi":"Arláki",
-"Decollo":"Decólo","Nicotera":"Nicótera","Monte Pollino":"Monte Políno","Di Bella":"Di Béla","Capeletto":"Capeléto","Giuseppe":"Yusépe",
-"Il Sole 24 Ore":"Il Sóle veinticuatro Óre","Il Sole":"Il Sóle","InSight Crime":"Insáit Craim","Eurojust":"Eurojúst","Praia Grande":"Prája Grande","Trimboli":"Trimbóli","Assisi":"Asísi"}
+# Glossário só para a VOZ (020 Mafia rusa; REVISAO-NATIVA.md): respelling para o Fish. Tela e SCRIPT.md mantêm a grafia correta.
+G={"Lucchese":"Luquesi","Porky's":"Pórkis","Solovetski":"Solovétski","Varese":"Varése","Kalashov":"Kalashóv","Shalva":"Shálva","Ozmanov":"Ozmánov","Oniani":"Oniáni","Ivankov":"Ivánkov","Mogilevich":"Mogilévich","Sochi":"Sóchi","Calviá":"Calvía"}
 b=json.load(open("blocos.json"))
 ks=sorted(G,key=len,reverse=True)
 pat=re.compile("(?<!\\w)("+"|".join(map(re.escape,ks))+")(?!\\w)")
