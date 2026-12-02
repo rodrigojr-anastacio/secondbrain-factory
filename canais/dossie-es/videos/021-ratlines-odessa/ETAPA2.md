@@ -1,0 +1,7 @@
+# ETAPA 2 · dossie-es 021 Ratlines/ODESSA (id 73) · 02/12/2026
+Voz Fish s2.1-pro (68 blocos, US$ 0,19; respellings em `tools/gera_blocos_voz.py` → `blocos-voz.json`: Júdal, Shtáinaker, Fúldner, Vízental, Áijman, Pávelich, Draganóvich…), 211 imagens (208 cenas + 3 bases de thumb) **todas Codex, 0 fallback pago** (+ 1 regeneração de I022 por bandeira inventada), 0 suspeitas no `checa_imagens.py`; janela Codex 02/12 ~17:30–18:40 (cota 5 h 55%, semana 9% no fim); build 15:03 (284 planos, 13 cartões, 36 rótulos, CTA HQ 5:37 a 37,3%, CTA de inscrição 63,8%); pré-QA (148 stills, bloqueante 0, US$ 0,285); render Runpod (RTX A4000, US$ 0,094, 0 blocos refeitos, SSIM mín. 0,9937); QA; 3 thumbs; pacote e `entrega/` (sem Drive e sem `video.mp4` duplicado: está em `out/`).
+- **Promessa paga:** 0:09 (carta com cinco mil visados), âncora 0:28 (`legendas.srt`).
+- Herdado do 020 e trocado: placa "DOSSIER · LA RED NAZI · Nº 021" no `Video.jsx`, `labels.jsx` com 4 mapas (Génova/Roma/Buenos Aires; Zagreb/Jasenovac; Bolzano/Génova/Roma; Alemania/Polonia/URSS), `Thumbnail.jsx` reescrito (A/B/C).
+- Render: `render_runpod.sh` lançado em unidade `systemd-run --user --unit=render-021` (33 min, mais que o timeout de 10 min da ferramenta) e esperado em laços; o Pod do Em Relevo 009 rodava ao mesmo tempo (não é nosso).
+- Custos: voz 0,19 + render 0,094 + pré-QA 0,285 ≈ US$ 0,57, teto 12.
+- Pendências: o Rodrigo ouvir os nomes próprios (lista no checklist do `youtube.txt`); mapa do Génova/Bolzano é posição estimada por grade; 14 cortes no detector do 1º minuto (planos parecidos).

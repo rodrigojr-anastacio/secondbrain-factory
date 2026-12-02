@@ -208,7 +208,7 @@ SB = [
   "passport_page|An open passport page of cream paper with faint light-blue guilloche, the fields and the photo glued on completely illegible, " + ILEG + "@@NACIDO EN: BUENOS AIRES",
   "german_men_cafe|Two men in 1940s civilian suits at a Madrid café table with coffee cups, one sliding a small booklet across the table, seen from across the room, faces in shadow" + SEM],
  # N007 condición: seguir trabajando para la Patria
- ["signing_pledge|A man in a dark suit signing a sheet of paper at a consulate desk while an official watches, the sheet completely blank, " + ILEG,
+ ["signing_pledge|A man in a dark suit signing a sheet of paper at a consulate desk while an official watches, plain wall behind them, no flag, no banner, no flagpole anywhere, the sheet completely blank, " + ILEG,
   "embassy_gate|A quiet Madrid street with the closed iron gate of a villa behind a hedge, a black car parked, evening light" + SEM + NOFLAG,
   "pledge_paper|A single sheet with a wax seal and a ribbon lying on a dark desk, " + ILEG],
  # N008 Barcelona oct. 1945: el cónsul vende pasaportes por 5-7 mil dólares
