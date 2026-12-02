@@ -1,0 +1,843 @@
+{
+ "_doc": "Etapa 1: plano por bloco (tempos estimados). A etapa 2 converte em cues.json amarrado ao Whisper.",
+ "duracao_est_s": 616.6,
+ "blocos": [
+  {
+   "id": "b01",
+   "cap": "BOA VISTA (RR) · 26 NOV 2026",
+   "t_est": 0.4,
+   "dur_est": 11.8,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Abre na FOTO de chão do leito seco do rio Branco em Boa Vista (gente caminhando na areia, ponte ao fundo), push-in 3 s; na palavra 'régua', a câmera sobe e vira o satélite: o mesmo rio visto de cima (HLS 25/11) com a água medida em ciano, fina.",
+   "camadas": [
+    "cartão BOA VISTA (RR) · 26 NOV 2026",
+    "na palavra 'doze': régua animada 12 CM · MENOR DA HISTÓRIA NA ESTAÇÃO",
+    "na palavra 'janeiro': chip PICO DO FOGO EM RR: JAN–MAR"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/rio-branco-boa-vista-seco.jpg",
+     "gatilho": "Boa Vista",
+     "formato": "tela cheia 3 s, push-in"
+    },
+    {
+     "arquivo": "dl/fotos/boa-vista-orla.jpg",
+     "gatilho": "medição",
+     "formato": "foto 2 s: a cidade e a ponte, gente na orla"
+    },
+    {
+     "arquivo": "dl/fotos-candidatas/hls-rio-branco-20261125.jpg",
+     "gatilho": "régua",
+     "formato": "satélite de cima"
+    },
+    {
+     "arquivo": "dl/fotos-candidatas/dswx-hi-2026-11-25.png",
+     "gatilho": "régua",
+     "formato": "água em ciano"
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "cap": "AMAZÔNIA · NOV 2026",
+   "t_est": 12.2,
+   "dur_est": 9.1,
+   "estilo": "G",
+   "transicao": "voo para o sudeste, a câmera sobe até ver a Amazônia inteira (whoosh)",
+   "plano": "ASSINATURA 1 (estreia): a câmera sobe de Boa Vista até o bloco 3D da Amazônia brasileira (Blue Marble claro + relevo leve); os focos reais de novembro caem como pontos em brasa; a LINHA DE MANAUS (3°S) tracejada acende; PA, AP e RR piscam em contorno branco.",
+   "camadas": [
+    "cartão AMAZÔNIA · NOV 2026",
+    "contador ACIMA DA LINHA DE MANAUS: 12.587 FOCOS · MAIOR DESDE 2003",
+    "carimbos RECORDE sobre PA, AP, RR"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-lat.json",
+     "gatilho": "focos",
+     "formato": "pontos de nov/2026"
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "cap": "O MAPA",
+   "t_est": 21.3,
+   "dur_est": 22.4,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "A câmera desliza para o sul do bloco: MT e RO quase sem pontos (contorno branco + chip ABAIXO DA MÉDIA); volta ao norte cheio de pontos; nas palavras 'Santarém, Macapá, Boa Vista', três pinos acendem. No fim, a camada IMERG (anomalia laranja) cobre o Norte por 2 s.",
+   "camadas": [
+    "chips MT · RO ABAIXO DA MÉDIA",
+    "pinos SANTARÉM · MACAPÁ · BOA VISTA",
+    "na palavra 'noventa e oito': medidor 98% EL NIÑO FORTE OU MUITO FORTE (DEZ–FEV) · INMET"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/nasa-eo-amazonfires-20261012.jpg",
+     "gatilho": "Santarém",
+     "formato": "satélite real 2 s: fumaça de out/2026"
+    },
+    {
+     "arquivo": "dados/nasa/imerg-NORTE-out-nov-anomalia-camada.png",
+     "gatilho": "chuva",
+     "formato": "camada 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "cap": "O MAPA",
+   "t_est": 43.7,
+   "dur_est": 13.6,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Câmera gira devagar por cima da Amazônia de satélite, de sul para norte (o sentido da onda); a linha do Equador se desenha no topo.",
+   "camadas": [
+    "pergunta: POR QUE O FOGO DA AMAZÔNIA SUBIU PARA O NORTE?",
+    "subtítulo: E ATÉ QUANDO?",
+    "na palavra '2027': seta tracejada para o sul aparece 1 s e some (o loop)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b05",
+   "cap": "1 · O MAPA DE NOVEMBRO",
+   "t_est": 57.3,
+   "dur_est": 14.2,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "ASSINATURA 1: o mapa de novembro inteiro, pontos em brasa caindo em ondas; legenda de 1 ponto = 1 foco.",
+   "camadas": [
+    "aba 1 · O MAPA DE NOVEMBRO",
+    "contador 21.638 FOCOS · NOV 2026",
+    "chip 2º MAIOR NOVEMBRO DESDE 2003 · INPE (SATÉLITE DE REFERÊNCIA)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "focos",
+     "formato": "total nov"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "cap": "1 · O MAPA DE NOVEMBRO",
+   "t_est": 71.6,
+   "dur_est": 16.8,
+   "estilo": "doc",
+   "transicao": "o mapa encolhe para o canto",
+   "plano": "Barras grossas por ano (2003–2026): razão novembro ÷ setembro; quase todas baixas (0,2–0,6) e a de 2026 em brasa, 1,7.",
+   "camadas": [
+    "eixo só com 2003 · 2015 · 2026",
+    "rótulo NOV ÷ SET",
+    "ficha 2026: 1,7×"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "setembro",
+     "formato": "razão por ano"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "cap": "1 · O MAPA DE NOVEMBRO",
+   "t_est": 88.4,
+   "dur_est": 12.7,
+   "estilo": "G",
+   "transicao": "volta ao mapa",
+   "plano": "A linha de Manaus (3°S) em destaque; os pontos acima dela ficam em brasa forte, os de baixo em cinza; contador sobe até 12.587; ao lado, a média (6.712) como barra fantasma.",
+   "camadas": [
+    "rótulo LINHA DE MANAUS (3°S)",
+    "contador 12.587 · MAIOR DESDE 2003 · QUASE 2× A MÉDIA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-lat.json",
+     "gatilho": "linha",
+     "formato": "acima de 3°S"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "cap": "1 · O MAPA DE NOVEMBRO",
+   "t_est": 101.1,
+   "dur_est": 18.2,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Zoom em sequência: Pará (contorno + ficha), Amapá, Roraima; depois corte para Mato Grosso com pouquíssimos pontos e duas barras (497 × média 2.838).",
+   "camadas": [
+    "ficha PARÁ · OUT 12.457 · RECORDE",
+    "ficha AMAPÁ · NOV 1.951 · RECORDE",
+    "ficha RORAIMA · OUT E NOV · RECORDE",
+    "barras MT OUT 497 × MÉDIA 2.838"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/para-queimada.jpg",
+     "gatilho": "Pará",
+     "formato": "inserto 2 s"
+    },
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "Pará",
+     "formato": "por UF"
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "cap": "1 · O MAPA DE NOVEMBRO",
+   "t_est": 119.2,
+   "dur_est": 16.5,
+   "estilo": "A",
+   "transicao": "voo longo para oeste por cima dos Andes (sem corte)",
+   "plano": "ASSINATURA 3: o globo gira até o Pacífico; a faixa Niño 3.4 se desenha em linha branca e pulsa em brasa (OISST do dia); volta ao Brasil no fim.",
+   "camadas": [
+    "termômetro grande +3,6 °C · 28 NOV 2026",
+    "régua LIMITE DO EL NIÑO: +0,5 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/oisst-009.json",
+     "gatilho": "três vírgula seis",
+     "formato": "valor do dia"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+   "t_est": 135.7,
+   "dur_est": 13.7,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "ASSINATURA 1 em animação de calendário: a média 2003–2025 de cada mês (set → out → nov → dez → jan → fev → mar) cai no mapa como nuvem de pontos que anda de sul para norte; o contador de % acima da linha de Manaus muda (7% → 50%); em março, metade acima do Equador.",
+   "camadas": [
+    "aba 2 · O FOGO QUE MUDA DE ENDEREÇO",
+    "relógio de meses no canto (SET … MAR)",
+    "contadores 7 EM 100 → METADE"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-lat.json",
+     "gatilho": "setembro",
+     "formato": "% por mês, média"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+   "t_est": 149.4,
+   "dur_est": 17.5,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Mapa editorial do Norte com faixas de estação seca por latitude (sul: JUN–SET; centro: até NOV; acima do Equador: OUT–MAR), uma seta grande de sul para norte acompanhando a fala.",
+   "camadas": [
+    "faixas SECA JUN–SET · SECA ATÉ NOV · SECA OUT–MAR",
+    "seta A SECA ANDA PARA O NORTE"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/lavrado-roraima.jpg",
+     "gatilho": "Equador",
+     "formato": "inserto 2 s: lavrado seco de Roraima"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+   "t_est": 166.9,
+   "dur_est": 13.7,
+   "estilo": "G",
+   "transicao": "corte",
+   "plano": "Lado a lado: setembro médio × setembro de 2026 (pontos acima da linha de Manaus: 7% × 20%); depois novembro médio × novembro de 2026.",
+   "camadas": [
+    "chips SET MÉDIO 7% · SET 2026 20% (3×)",
+    "chip NOV 2026 · QUASE 2× A MÉDIA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-lat.json",
+     "gatilho": "setembro",
+     "formato": "comparação"
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+   "t_est": 180.6,
+   "dur_est": 25.1,
+   "estilo": "A",
+   "transicao": "a câmera sobe para ver o continente e o Pacífico",
+   "plano": "Setas brancas de ar subindo sobre o Pacífico quente e descendo sobre o norte/leste da Amazônia (camada desenhada em código, simples); a camada IMERG de anomalia (laranja = abaixo) cobre o Norte; na palavra 'card', miniatura do 002.",
+   "camadas": [
+    "rótulo AR DESCE · MENOS NUVEM",
+    "contador NORTE: 58% DA CHUVA NORMAL (OUT–NOV) · NASA",
+    "card do vídeo 002"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/nasa-modis-aqua-para-20261124.jpg",
+     "gatilho": "nuvem",
+     "formato": "satélite real 3 s: céu sem nuvem e fumaça sobre o Pará, 24/11"
+    },
+    {
+     "arquivo": "dados/nasa/imerg-NORTE-out-nov-anomalia-camada.png",
+     "gatilho": "satélite",
+     "formato": "camada IMERG"
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+   "t_est": 205.7,
+   "dur_est": 12.0,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Ficha simples sobre o mapa: ícone de raio com 1% ao lado, o resto do círculo vazio (sem ilustração de pessoas).",
+   "camadas": [
+    "ficha RAIOS: MENOS DE 1% DOS FOCOS · NASA"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b15",
+   "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+   "t_est": 217.7,
+   "dur_est": 17.8,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Duas barras grossas: jan–nov 2026 (70 mil) × média 2003–2025 (105 mil); depois o mapa volta com os pontos se deslocando para o norte.",
+   "camadas": [
+    "barras 2026 70 MIL × MÉDIA 105 MIL (JAN–NOV)",
+    "selo O FOGO MUDOU DE ENDEREÇO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "janeiro",
+     "formato": "totais"
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "cap": "3 · PARÁ E AMAPÁ",
+   "t_est": 235.5,
+   "dur_est": 9.2,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Ponte: botão INSCREVA-SE 2 s sobre o mapa; a câmera começa a subir pelo mapa.",
+   "camadas": [
+    "botão INSCREVA-SE (2 s)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b17",
+   "cap": "3 · PARÁ E AMAPÁ",
+   "t_est": 244.7,
+   "dur_est": 14.0,
+   "estilo": "A",
+   "transicao": "pouso oblíquo no baixo Amazonas",
+   "plano": "Bloco 3D do baixo Amazonas (Santarém → foz) em satélite claro com os focos de out–nov em brasa ao longo do rio; FOTO real de queimada no oeste do Pará por 3 s; volta ao bloco.",
+   "camadas": [
+    "aba 3 · PARÁ E AMAPÁ",
+    "rótulos SANTARÉM · FOZ DO AMAZONAS",
+    "ficha PARÁ · NOV 14.582 × MÉDIA 8 MIL"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/para-queimada.jpg",
+     "gatilho": "Pará",
+     "formato": "tela cheia 3 s"
+    },
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "novembro",
+     "formato": "PA nov"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "cap": "3 · PARÁ E AMAPÁ",
+   "t_est": 258.8,
+   "dur_est": 10.6,
+   "estilo": "A",
+   "transicao": "a câmera segue o vento rio acima",
+   "plano": "IMAGEM real da NASA (MODIS, 12/10/2026): a fumaça cinza sobre o rio entre Santarém e Manaus; seta de vento rio acima até o pino de Manaus.",
+   "camadas": [
+    "legenda MANAUS–SANTARÉM · 12 OUT 2026",
+    "fichas AGO −95% · SET −60% DE CHUVA (MANAUS)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/nasa-eo-amazonfires-20261012.jpg",
+     "gatilho": "fumaça",
+     "formato": "satélite real 4 s, push-in"
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "cap": "3 · PARÁ E AMAPÁ",
+   "t_est": 269.4,
+   "dur_est": 12.7,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Zoom no Amazonas com os pontos de outubro; duas barras: 2.271 × média 1.620; pino em Manaus.",
+   "camadas": [
+    "ficha AMAZONAS · OUT 2.271 × MÉDIA 1.620"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "Amazonas",
+     "formato": "AM out"
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "cap": "3 · PARÁ E AMAPÁ",
+   "t_est": 282.1,
+   "dur_est": 18.5,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Sobre o bloco do baixo Amazonas, manchas tracejadas das áreas que queimaram em 2015 e 2023 (camada desenhada a partir do mapa da NASA/INPE se houver; senão só rótulo) e os focos de 2026 por cima.",
+   "camadas": [
+    "rótulo AS MESMAS FLORESTAS DE 2015 E 2023 · NASA"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b21",
+   "cap": "3 · PARÁ E AMAPÁ",
+   "t_est": 300.6,
+   "dur_est": 14.4,
+   "estilo": "A",
+   "transicao": "voo para o norte, a linha do Equador passa por baixo",
+   "plano": "Bloco 3D do Amapá cortado pela linha do Equador (branca); FOTO real do Marco Zero em Macapá 2 s; pontos de novembro em brasa; barras 1.951 × 772.",
+   "camadas": [
+    "ficha AMAPÁ · NOV 1.951 · RECORDE (2,5× A MÉDIA)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/macapa-equador.jpg",
+     "gatilho": "Equador",
+     "formato": "inserto 2 s"
+    },
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "novembro",
+     "formato": "AP nov"
+    }
+   ]
+  },
+  {
+   "id": "b22",
+   "cap": "3 · PARÁ E AMAPÁ",
+   "t_est": 315.0,
+   "dur_est": 7.2,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Câmera parada um instante nos três pinos (Santarém, Macapá, Boa Vista), depois começa a subir para Roraima.",
+   "camadas": [
+    "pergunta ATÉ QUANDO?"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b23",
+   "cap": "4 · ACIMA DO EQUADOR",
+   "t_est": 322.1,
+   "dur_est": 8.2,
+   "estilo": "A",
+   "transicao": "subida longa até Roraima (whoosh leve)",
+   "plano": "Bloco 3D de Roraima (relevo: Monte Roraima e serras ao norte, lavrado claro, floresta ao sul) com a linha do Equador no sul do estado; o estado fica quase todo acima dela.",
+   "camadas": [
+    "aba 4 · ACIMA DO EQUADOR",
+    "rótulo LINHA DO EQUADOR"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b24",
+   "cap": "4 · ACIMA DO EQUADOR",
+   "t_est": 330.3,
+   "dur_est": 11.6,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Dois calendários de barras lado a lado (focos médios por mês, 2003–2025): Amazonas × Roraima; o de Roraima com o pico em jan–mar (março 637 × outubro 132).",
+   "camadas": [
+    "rótulos MANAUS: CHUVA DEZ–MAI · RORAIMA: SECA OUT–MAR",
+    "ficha MARÇO ≈ 5× OUTUBRO (RR)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "pico",
+     "formato": "média mensal RR × AM"
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "cap": "4 · ACIMA DO EQUADOR",
+   "t_est": 341.9,
+   "dur_est": 18.9,
+   "estilo": "G",
+   "transicao": "pouso em Boa Vista",
+   "plano": "ASSINATURA 2: o rio Branco em Boa Vista no satélite, tela dividida JUNHO × NOVEMBRO, a água medida em ciano: larga, cobrindo a várzea × canal estreito entre bancos de areia; a divisória desliza da esquerda para a direita (cortina).",
+   "camadas": [
+    "chips JUNHO · NOVEMBRO",
+    "rótulo RIO BRANCO · BOA VISTA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/hls-rio-branco-20260618.jpg",
+     "gatilho": "junho",
+     "formato": "metade esquerda"
+    },
+    {
+     "arquivo": "dl/fotos-candidatas/dswx-hi-2026-06-18.png",
+     "gatilho": "junho",
+     "formato": "água"
+    },
+    {
+     "arquivo": "dl/fotos-candidatas/hls-rio-branco-20261125.jpg",
+     "gatilho": "novembro",
+     "formato": "metade direita"
+    },
+    {
+     "arquivo": "dl/fotos-candidatas/dswx-hi-2026-11-25.png",
+     "gatilho": "novembro",
+     "formato": "água"
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "cap": "4 · ACIMA DO EQUADOR",
+   "t_est": 360.8,
+   "dur_est": 15.8,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Régua do rio animada até 12 cm; ficha de chuva de outubro (18,6 × 67 mm, barras); mapa de RR com 7 municípios hachurados (61 dias sem chuva).",
+   "camadas": [
+    "régua 12 CM · 26 NOV 2026",
+    "barras OUT 18,6 MM × MÉDIA 67",
+    "rótulo 61 DIAS SEM CHUVA (7 MUNICÍPIOS)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/boa-vista-orla.jpg",
+     "gatilho": "Boa Vista",
+     "formato": "inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "cap": "4 · ACIMA DO EQUADOR",
+   "t_est": 376.6,
+   "dur_est": 10.3,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "O rio fino de novembro volta à tela por 2 s e o calendário de barras de RR aparece por cima, com outubro e novembro de 2026 em brasa acima de todos os anos.",
+   "camadas": [
+    "chip O RIO SECOU ANTES DO PICO DO FOGO",
+    "fichas RR OUT 453 · NOV 525 · RECORDES"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/hls-rio-branco-20261125.jpg",
+     "gatilho": "rio",
+     "formato": "reuso com outro recorte"
+    }
+   ]
+  },
+  {
+   "id": "b28",
+   "cap": "4 · ACIMA DO EQUADOR",
+   "t_est": 386.9,
+   "dur_est": 15.4,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Mapa de RR com os pontos de set–nov/2026; Bonfim, Normandia e Caracaraí com pino; as terras indígenas Raposa Serra do Sol e São Marcos em contorno tracejado (área, sem pessoas); FOTO do lavrado seco 2 s.",
+   "camadas": [
+    "ficha 1.135 FOCOS (1 SET–25 NOV)",
+    "rótulos BONFIM · NORMANDIA · CARACARAÍ",
+    "ficha TERRAS INDÍGENAS: 35,8%"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/lavrado-roraima.jpg",
+     "gatilho": "Raposa",
+     "formato": "tela cheia 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "cap": "4 · ACIMA DO EQUADOR",
+   "t_est": 402.3,
+   "dur_est": 9.2,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Linha do tempo horizontal: 15 OUT (proibição) → 30 NOV → +45 DIAS (meados de JAN), em blocos.",
+   "camadas": [
+    "rótulo QUEIMADA PROIBIDA EM RR · 15 OUT → MEADOS DE JAN"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/brigada-roraima.jpg",
+     "gatilho": "proibiu",
+     "formato": "inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b30",
+   "cap": "4 · ACIMA DO EQUADOR",
+   "t_est": 411.5,
+   "dur_est": 13.0,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Bloco de RR em tom de arquivo (dessaturado) com o rótulo 1997–1998; mancha translúcida grande sobre o estado (representação, sem pretender o contorno exato).",
+   "camadas": [
+    "cartão RORAIMA · 1997–1998",
+    "ficha DEZENAS DE MILHARES DE KM² · INPA"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b31",
+   "cap": "5 · O PICO DO FOGO",
+   "t_est": 424.5,
+   "dur_est": 15.8,
+   "estilo": "A",
+   "transicao": "corte para o satélite de 2024",
+   "plano": "IMAGEM real da NASA (Landsat 9, 23/02/2024): cicatrizes vermelhas e fumaça em Roraima; push-in; barras de fevereiro por ano com 2024 em brasa (2.057).",
+   "camadas": [
+    "aba 5 · O PICO DO FOGO",
+    "legenda RORAIMA · 23 FEV 2024",
+    "ficha FEV 2024: 2.057 FOCOS · 5× A MÉDIA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/nasa-eo-landsat-roraima-20240223.jpg",
+     "gatilho": "fevereiro",
+     "formato": "tela cheia 4 s"
+    }
+   ]
+  },
+  {
+   "id": "b32",
+   "cap": "5 · O PICO DO FOGO",
+   "t_est": 440.3,
+   "dur_est": 12.0,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "IMAGEM real do Sentinel-2 (22/02/2024), começando no quadro largo (65 km) e fechando até a frente de fogo da Thumb C, com a fumaça branca saindo dela.",
+   "camadas": [
+    "legenda RORAIMA · 22 FEV 2024"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/sentinel2-roraima-20240222-markuse.jpg",
+     "gatilho": "Sentinel",
+     "formato": "zoom contínuo 6 s"
+    }
+   ]
+  },
+  {
+   "id": "b33",
+   "cap": "5 · O PICO DO FOGO",
+   "t_est": 452.3,
+   "dur_est": 21.3,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Barras jan–mar por ano (2003–2026) na Amazônia: 2016 e 2024 em brasa, as mais altas; marcadores EL NIÑO 2015–16 e 2023–24 acima delas; ficha RR ~3×.",
+   "camadas": [
+    "rótulos 2016 · 2024",
+    "ficha RORAIMA JAN–MAR ≈ 3× O NORMAL"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "janeiro",
+     "formato": "jan–mar por ano"
+    }
+   ]
+  },
+  {
+   "id": "b34",
+   "cap": "5 · O PICO DO FOGO",
+   "t_est": 473.6,
+   "dur_est": 19.2,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Mapa de RR com as estradas principais (BR-174, BR-210, BR-401, BR-432; OSM) em linhas finas e os focos de fev/2024 colados nelas.",
+   "camadas": [
+    "rótulo PESQUISA (2017): ESTRADAS + EFEITO DO EL NIÑO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos-candidatas/copernicus-s3-roraima-20240221.jpg",
+     "gatilho": "estrada",
+     "formato": "satélite real de fundo 3 s, recortado sem rótulos"
+    }
+   ]
+  },
+  {
+   "id": "b35",
+   "cap": "5 · O PICO DO FOGO",
+   "t_est": 492.8,
+   "dur_est": 15.8,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Medidor de probabilidade (INMET) sobre o mapa do Norte; o rio Branco fino no canto.",
+   "camadas": [
+    "medidor CHUVA ABAIXO DA MÉDIA NO NORTE ATÉ FEV · INMET",
+    "chip RIO BRANCO: NO FUNDO"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b36",
+   "cap": "6 · A CHUVA QUE FALTA",
+   "t_est": 508.5,
+   "dur_est": 19.6,
+   "estilo": "G",
+   "transicao": "a câmera desce para o Amazonas",
+   "plano": "Camada IMERG de anomalia (laranja × azul) sobre o Norte inteiro; contador AMAZONAS 65%; FOTO do rio Negro em Manaus em vazante 3 s com a régua 15,83 M.",
+   "camadas": [
+    "aba 6 · A CHUVA QUE FALTA",
+    "contador AMAZONAS: 65% DA CHUVA NORMAL",
+    "régua RIO NEGRO 15,83 M · 1 DEZ 2026"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-AM-anomalia-camada.png",
+     "gatilho": "satélite",
+     "formato": "camada"
+    },
+    {
+     "arquivo": "dl/fotos/rio-negro-manaus.jpg",
+     "gatilho": "Negro",
+     "formato": "tela cheia 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b37",
+   "cap": "6 · A CHUVA QUE FALTA",
+   "t_est": 528.1,
+   "dur_est": 18.2,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Mesma camada IMERG, câmera sobre Rondônia: laranja (seco) e quase nenhum ponto de fogo por cima; barras 303 × 2.214.",
+   "camadas": [
+    "ficha RONDÔNIA · OUT 303 × MÉDIA 2.214",
+    "rótulo SECO, MAS COM POUCO FOGO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-inpe.json",
+     "gatilho": "Rondônia",
+     "formato": "RO out"
+    }
+   ]
+  },
+  {
+   "id": "b38",
+   "cap": "A RESPOSTA",
+   "t_est": 546.3,
+   "dur_est": 15.4,
+   "estilo": "G",
+   "transicao": "a câmera sobe até ver a Amazônia inteira (volta ao mapa do b02)",
+   "plano": "ASSINATURA 1: o calendário da onda em fast-forward (set → nov) com os pontos de 2026 andando para o norte mais cedo que a média (fantasma cinza).",
+   "camadas": [
+    "aba A RESPOSTA",
+    "chips SET 20% (3×) · NOV RECORDE"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/focos-lat.json",
+     "gatilho": "setembro",
+     "formato": "2026 × média"
+    }
+   ]
+  },
+  {
+   "id": "b39",
+   "cap": "A RESPOSTA",
+   "t_est": 561.7,
+   "dur_est": 24.4,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "O mesmo mapa com a camada IMERG por baixo dos pontos; o termômetro do Pacífico pequeno no canto (+3,6 °C); o rio Branco fino aparece em inserto no topo (acima do Equador).",
+   "camadas": [
+    "fichas PACÍFICO +3,6 °C · NORTE 58% DA CHUVA",
+    "rótulo ACIMA DO EQUADOR: SECA ATÉ MARÇO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-NORTE-out-nov-anomalia-camada.png",
+     "gatilho": "chuva",
+     "formato": "camada"
+    },
+    {
+     "arquivo": "dl/fotos-candidatas/hls-rio-branco-20261125.jpg",
+     "gatilho": "rio",
+     "formato": "inserto"
+    }
+   ]
+  },
+  {
+   "id": "b40",
+   "cap": "A RESPOSTA",
+   "t_est": 586.1,
+   "dur_est": 16.8,
+   "estilo": "A",
+   "transicao": "a câmera gira para o sul",
+   "plano": "Pagamento do loop: seta grande tracejada do norte de volta para o sul da Amazônia e o Paraguai; o sul acende em laranja translúcido com o rótulo AGO–SET 2027 (previsão NASA).",
+   "camadas": [
+    "rótulo PICO DO RISCO NO SUL DA AMAZÔNIA · AGO–SET 2027 · NASA"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b41",
+   "cap": "A RESPOSTA",
+   "t_est": 602.9,
+   "dur_est": 13.7,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Fecho útil sobre o mapa do Norte: ficha da proibição em RR até meados de janeiro; ícone de telefone 193 (SVG); 'manda este vídeo' com pinos de Boa Vista, Macapá e Santarém.",
+   "camadas": [
+    "ficha QUEIMADA PROIBIDA EM RR ATÉ MEADOS DE JAN",
+    "ficha FOGO FORA DE CONTROLE: 193",
+    "tela final com o vídeo 002"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/brigada-roraima.jpg",
+     "gatilho": "fogo",
+     "formato": "reuso 2 s com outro recorte"
+    }
+   ]
+  }
+ ]
+}
