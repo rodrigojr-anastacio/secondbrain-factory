@@ -1,5 +1,26 @@
 [
-  {"letra": "A", "titulo": "Cómo los nazis llegaron a Argentina con papeles de un obispo, la Cruz Roja y Perón", "padrao_titulo": "Cómo + sujeito + verbo concreto + alvo triplo", "padrao_thumb": "objeto-simbolo", "thumb_conceito": "maleta de couro gasta com etiqueta da Cruz Vermelha e etiqueta celeste-e-branca, fundo ardósia", "thumb_texto": "APÁTRIDA"},
-  {"letra": "B", "titulo": "ODESSA: la red nazi que sacó a criminales de guerra hacia Argentina", "padrao_titulo": "NOME: explicador + aposto", "padrao_thumb": "mapa-lugar", "thumb_conceito": "mapa em tinta com a Argentina listrada celeste-branca e linha vermelha tracejada de Gênova a Buenos Aires", "thumb_texto": "RED NAZI"},
-  {"letra": "C", "titulo": "Perón y el obispo que le pidió 5.000 visados para nazis | Expedientes de la red nazi", "padrao_titulo": "Caso concreto + | plural de expedientes", "padrao_thumb": "rosto-emocao", "thumb_conceito": "Perón meio corpo de uniforme branco e quepe, meio sorriso, Casa Rosada desfocada", "thumb_texto": "«SOLDADOS»"}
+ {
+  "letra": "A",
+  "titulo": "Cómo los nazis llegaron a Argentina con papeles de un obispo, la Cruz Roja y Perón",
+  "padrao_titulo": "Cómo + sujeito + verbo concreto + alvo triplo",
+  "padrao_thumb": "objeto-simbolo",
+  "thumb_conceito": "maleta de couro gasta com etiqueta da Cruz Vermelha e etiqueta celeste-e-branca, fundo ardósia",
+  "thumb_texto": "APÁTRIDA"
+ },
+ {
+  "letra": "B",
+  "titulo": "ODESSA: la red nazi que sacó a criminales de guerra hacia Argentina",
+  "padrao_titulo": "NOME: explicador + aposto",
+  "padrao_thumb": "documento-evidencia",
+  "thumb_conceito": "uma página aberta de passaporte argentino de 1944, escudo nacional grande, \"BUENOS AIRES\" no campo de nascimento, foto vazia, fundo ardósia",
+  "thumb_texto": "RED NAZI"
+ },
+ {
+  "letra": "C",
+  "titulo": "Perón y el obispo que le pidió 5.000 visados para nazis | Expedientes de la red nazi",
+  "padrao_titulo": "Caso concreto + | plural de expedientes",
+  "padrao_thumb": "rosto-emocao",
+  "thumb_conceito": "Perón meio corpo de uniforme branco e quepe, meio sorriso, Casa Rosada desfocada; palavra em tira datilografada",
+  "thumb_texto": "«SOLDADOS»"
+ }
 ]
