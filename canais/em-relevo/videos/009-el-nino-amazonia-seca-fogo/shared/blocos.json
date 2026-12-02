@@ -1,0 +1,412 @@
+[
+ {
+  "id": "b01",
+  "cap": "BOA VISTA (RR) · 26 NOV 2026",
+  "marcha": 1,
+  "fala": "Boa Vista, Roraima, vinte e seis de novembro. A régua do rio Branco marca doze centímetros. É a menor medição da história ali. E o pico do fogo em Roraima, de janeiro a março, ainda nem chegou.",
+  "fala_tts": "[serious] Boa Vista, Roraima, vinte e seis de novembro. A régua do rio Branco marca doze centímetros. É a menor medição da história ali. E o pico do fogo em Roraima, de janeiro a março, ainda nem chegou.",
+  "tela": "Boa Vista, Roraima, 26 de novembro. A régua do rio Branco marca 12 cm. | É a menor medição da história ali. | E o pico do fogo em Roraima, de janeiro a março, ainda nem chegou.",
+  "fonte": "F5 (rio Branco 12 cm, Defesa Civil/ANA), F2/F3 + P1 (pico jan–mar) — paga T2/Thumb B",
+  "ideia": true
+ },
+ {
+  "id": "b02",
+  "cap": "AMAZÔNIA · NOV 2026",
+  "marcha": 1,
+  "fala": "No mesmo mês, o satélite contou o maior número de focos de fogo no norte da Amazônia desde dois mil e três. Pará, Amapá e Roraima bateram recorde.",
+  "fala_tts": "No mesmo mês, o satélite contou o maior número de focos de fogo no norte da Amazônia desde dois mil e três. Pará, Amapá e Roraima bateram recorde.",
+  "tela": "No mesmo mês, o satélite contou o maior número de focos de fogo no norte da Amazônia desde 2003. | Pará, Amapá e Roraima bateram recorde.",
+  "fonte": "P2 (12.587 ao norte de 3°S, recorde), P1 (recordes por UF) — frase-âncora",
+  "ideia": false
+ },
+ {
+  "id": "b03",
+  "cap": "O MAPA",
+  "marcha": 1,
+  "fala": "Enquanto isso, no sul da Amazônia, onde o fogo costuma se concentrar, Mato Grosso e Rondônia ficaram muito abaixo da média. Se você mora em Santarém, em Macapá ou em Boa Vista, o fogo veio para o seu lado do mapa. E o INMÉT prevê chuva abaixo da média em grande parte do Norte até fevereiro, com noventa e oito por cento de chance de um El Niño forte ou muito forte.",
+  "fala_tts": "Enquanto isso, no sul da Amazônia, onde o fogo costuma se concentrar, Mato Grosso e Rondônia ficaram muito abaixo da média. Se você mora em Santarém, em Macapá ou em Boa Vista, o fogo veio para o seu lado do mapa. E o INMÉT prevê chuva abaixo da média em grande parte do Norte até fevereiro, com noventa e oito por cento de chance de um El Niño forte ou muito forte.",
+  "tela": "Enquanto isso, no sul da Amazônia, onde o fogo costuma se concentrar, Mato Grosso e Rondônia ficaram muito abaixo da média. | Se você mora em Santarém, em Macapá ou em Boa Vista, o fogo veio para o seu lado do mapa. | E o INMET prevê chuva abaixo da média em grande parte do Norte até fevereiro, com 98% de chance de um El Niño forte ou muito forte.",
+  "fonte": "P1 (MT/RO × PA/AP/RR), F6 (INMET 01/12; 98%) — contraste próprio + 'você' + horizonte com probabilidade (paga T3 cedo)",
+  "ideia": false
+ },
+ {
+  "id": "b04",
+  "cap": "O MAPA",
+  "marcha": 1,
+  "fala": "Então por que o fogo da Amazônia subiu para o norte? E até quando ele pode durar lá? A resposta está no mapa. E, no fim, eu mostro onde a NÁSA espera que essa onda chegue em dois mil e vinte e sete.",
+  "fala_tts": "[curious] Então por que o fogo da Amazônia subiu para o norte? E até quando ele pode durar lá? A resposta está no mapa. E, no fim, eu mostro onde a NÁSA espera que essa onda chegue em dois mil e vinte e sete.",
+  "tela": "Então por que o fogo da Amazônia subiu para o norte? E até quando ele pode durar lá? | A resposta está no mapa. | E, no fim, eu mostro onde a NASA espera que essa onda chegue em 2027.",
+  "fonte": "pergunta do T1 + loop adiado (pago no b40, F1)",
+  "ideia": false
+ },
+ {
+  "id": "b05",
+  "cap": "1 · O MAPA DE NOVEMBRO",
+  "marcha": 1,
+  "fala": "A primeira peça da resposta é este mapa. Cada ponto é um foco de calor de novembro, visto pelo satélite de referência do INPÊ. Foram vinte e um mil seiscentos e trinta e oito na Amazônia: o segundo maior novembro desde dois mil e três.",
+  "fala_tts": "[serious] A primeira peça da resposta é este mapa. Cada ponto é um foco de calor de novembro, visto pelo satélite de referência do INPÊ. Foram vinte e um mil seiscentos e trinta e oito na Amazônia: o segundo maior novembro desde dois mil e três.",
+  "tela": "A primeira peça da resposta é este mapa. | Cada ponto é um foco de calor de novembro, visto pelo satélite de referência do INPE. | Foram 21.638 na Amazônia: o segundo maior novembro desde 2003.",
+  "fonte": "P1",
+  "ideia": true
+ },
+ {
+  "id": "b06",
+  "cap": "1 · O MAPA DE NOVEMBRO",
+  "marcha": 2,
+  "fala": "E novembro costuma ser o mês em que o fogo vai embora. Na maioria dos anos, ele tem de um quinto a pouco mais da metade do fogo de setembro. Em dois mil e vinte e seis, novembro teve um vírgula sete vez o fogo de setembro.",
+  "fala_tts": "E novembro costuma ser o mês em que o fogo vai embora. Na maioria dos anos, ele tem de um quinto a pouco mais da metade do fogo de setembro. Em dois mil e vinte e seis, novembro teve um vírgula sete vez o fogo de setembro.",
+  "tela": "E novembro costuma ser o mês em que o fogo vai embora. | Na maioria dos anos, ele tem de um quinto a pouco mais da metade do fogo de setembro. | Em 2026, novembro teve 1,7 vez o fogo de setembro.",
+  "fonte": "P1 (razão nov/set 0,2–0,6 na maioria dos anos; 2026 = 1,72) — paga 'EM NOVEMBRO?'",
+  "ideia": false
+ },
+ {
+  "id": "b07",
+  "cap": "1 · O MAPA DE NOVEMBRO",
+  "marcha": 2,
+  "fala": "Agora olhe onde estão os pontos. Acima da linha de Manaus, foram doze mil quinhentos e oitenta e sete focos em novembro. O maior número desde dois mil e três, quase o dobro da média.",
+  "fala_tts": "Agora olhe onde estão os pontos. Acima da linha de Manaus, foram doze mil quinhentos e oitenta e sete focos em novembro. O maior número desde dois mil e três, quase o dobro da média.",
+  "tela": "Agora olhe onde estão os pontos. | Acima da linha de Manaus, foram 12.587 focos em novembro. | O maior número desde 2003, quase o dobro da média.",
+  "fonte": "P2 (ao norte de 3°S; média 6.712 → 1,9×)",
+  "ideia": false
+ },
+ {
+  "id": "b08",
+  "cap": "1 · O MAPA DE NOVEMBRO",
+  "marcha": 2,
+  "fala": "O Pará teve o outubro com mais fogo da série: doze mil quatrocentos e cinquenta e sete focos. O Amapá, o novembro com mais fogo. Roraima, recorde nos dois meses. Em Mato Grosso, outubro teve quatrocentos e noventa e sete focos. A média é dois mil oitocentos e trinta e oito.",
+  "fala_tts": "O Pará teve o outubro com mais fogo da série: doze mil quatrocentos e cinquenta e sete focos. O Amapá, o novembro com mais fogo. Roraima, recorde nos dois meses. Em Mato Grosso, outubro teve quatrocentos e noventa e sete focos. A média é dois mil oitocentos e trinta e oito.",
+  "tela": "O Pará teve o outubro com mais fogo da série: 12.457 focos. | O Amapá, o novembro com mais fogo. Roraima, recorde nos dois meses. | Em Mato Grosso, outubro teve 497 focos. A média é 2.838.",
+  "fonte": "P1 (PA out recorde; AP nov recorde; RR out/nov recordes; MT/RO 3–7× abaixo)",
+  "ideia": false
+ },
+ {
+  "id": "b09",
+  "cap": "1 · O MAPA DE NOVEMBRO",
+  "marcha": 2,
+  "fala": "E por trás desse mapa está o termômetro do Pacífico. No dia vinte e oito de novembro, a faixa do oceano que a NOA usa para medir o El Niño estava três vírgula seis graus acima do normal. O limite do El Niño é meio grau.",
+  "fala_tts": "E por trás desse mapa está o termômetro do Pacífico. No dia vinte e oito de novembro, a faixa do oceano que a NOA usa para medir o El Niño estava três vírgula seis graus acima do normal. O limite do El Niño é meio grau.",
+  "tela": "E por trás desse mapa está o termômetro do Pacífico. | No dia 28 de novembro, a faixa do oceano que a NOAA usa para medir o El Niño estava 3,6 °C acima do normal. | O limite do El Niño é meio grau.",
+  "fonte": "P5 (Niño 3.4 OISST 28/11 = +3,60) — assinatura da temporada",
+  "ideia": false
+ },
+ {
+  "id": "b10",
+  "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+  "marcha": 2,
+  "fala": "Só que o fogo da Amazônia sobe para o norte todo ano. Em setembro, em média, só sete de cada cem focos ficam acima da linha de Manaus. Em novembro, metade. Em março, metade fica acima do Equador.",
+  "fala_tts": "[serious] Só que o fogo da Amazônia sobe para o norte todo ano. Em setembro, em média, só sete de cada cem focos ficam acima da linha de Manaus. Em novembro, metade. Em março, metade fica acima do Equador.",
+  "tela": "Só que o fogo da Amazônia sobe para o norte todo ano. | Em setembro, em média, só 7 de cada 100 focos ficam acima da linha de Manaus. | Em novembro, metade. Em março, metade fica acima do Equador.",
+  "fonte": "P2 (set 6,6%; nov 50%; mar 50,6% ao norte do Equador)",
+  "ideia": true
+ },
+ {
+  "id": "b11",
+  "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+  "marcha": 2,
+  "fala": "É o calendário da seca. No sul da Amazônia, o tempo seco vai de junho a setembro. Mais ao norte, a chuva demora mais a voltar. E acima do Equador, a estação seca vai de outubro a março. A seca anda para o norte, e o fogo vai atrás.",
+  "fala_tts": "É o calendário da seca. No sul da Amazônia, o tempo seco vai de junho a setembro. Mais ao norte, a chuva demora mais a voltar. E acima do Equador, a estação seca vai de outubro a março. A seca anda para o norte, e o fogo vai atrás.",
+  "tela": "É o calendário da seca. | No sul da Amazônia, o tempo seco vai de junho a setembro. | Mais ao norte, a chuva demora mais a voltar. E acima do Equador, a estação seca vai de outubro a março. | A seca anda para o norte, e o fogo vai atrás.",
+  "fonte": "F2 (sul: jul–set; Roraima: out–mar), F3, F9",
+  "ideia": false
+ },
+ {
+  "id": "b12",
+  "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+  "marcha": 2,
+  "fala": "Em dois mil e vinte e seis, essa subida veio diferente. Em setembro, vinte de cada cem focos já estavam acima da linha de Manaus. Três vezes o normal. Em novembro, quase o dobro de focos da média.",
+  "fala_tts": "Em dois mil e vinte e seis, essa subida veio diferente. Em setembro, vinte de cada cem focos já estavam acima da linha de Manaus. Três vezes o normal. Em novembro, quase o dobro de focos da média.",
+  "tela": "Em 2026, essa subida veio diferente. | Em setembro, 20 de cada 100 focos já estavam acima da linha de Manaus. Três vezes o normal. | Em novembro, quase o dobro de focos da média.",
+  "fonte": "P2 (set/2026 20,2% × 6,6%; nov 1,9×)",
+  "ideia": false
+ },
+ {
+  "id": "b13",
+  "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+  "marcha": 2,
+  "fala": "Por quê? Com o Pacífico quente, o ar úmido sobe lá no meio do oceano e volta a descer sobre o norte e o leste da Amazônia. Ar descendo não vira nuvem. O satélite de chuva da NÁSA mediu: em outubro e novembro, a região Norte recebeu só cinquenta e oito por cento da chuva normal. O passo a passo está no vídeo do El Niño aqui do canal, no card.",
+  "fala_tts": "Por quê? Com o Pacífico quente, o ar úmido sobe lá no meio do oceano e volta a descer sobre o norte e o leste da Amazônia. Ar descendo não vira nuvem. O satélite de chuva da NÁSA mediu: em outubro e novembro, a região Norte recebeu só cinquenta e oito por cento da chuva normal. O passo a passo está no vídeo do El Niño aqui do canal, no card.",
+  "tela": "Por quê? Com o Pacífico quente, o ar úmido sobe lá no meio do oceano e volta a descer sobre o norte e o leste da Amazônia. | Ar descendo não vira nuvem. | O satélite de chuva da NASA mediu: em outubro e novembro, a região Norte recebeu só 58% da chuva normal. | O passo a passo está no vídeo do El Niño aqui do canal, no card.",
+  "fonte": "mecanismo (fato obrigatório do tema, palavras nossas), P4 (IMERG Norte 58%) + callback ao 002 (FeSLzHvlkbo)",
+  "ideia": false
+ },
+ {
+  "id": "b14",
+  "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+  "marcha": 2,
+  "fala": "Um dado da NÁSA ajuda a ler esses pontos. Na Amazônia, raios acendem menos de um por cento dos focos. O que mudou de lugar foram as condições para o fogo se espalhar.",
+  "fala_tts": "[serious] Um dado da NÁSA ajuda a ler esses pontos. Na Amazônia, raios acendem menos de um por cento dos focos. O que mudou de lugar foram as condições para o fogo se espalhar.",
+  "tela": "Um dado da NASA ajuda a ler esses pontos. | Na Amazônia, raios acendem menos de 1% dos focos. | O que mudou de lugar foram as condições para o fogo se espalhar.",
+  "fonte": "F1 (raio < 1%)",
+  "ideia": true
+ },
+ {
+  "id": "b15",
+  "cap": "2 · O FOGO QUE MUDA DE ENDEREÇO",
+  "marcha": 2,
+  "fala": "E tem um número que muda a leitura. Somando janeiro a novembro, dois mil e vinte e seis tem menos focos que a média na Amazônia: setenta mil, contra cento e cinco mil. Não é o ano de mais fogo. É o ano em que o fogo mudou de endereço.",
+  "fala_tts": "E tem um número que muda a leitura. Somando janeiro a novembro, dois mil e vinte e seis tem menos focos que a média na Amazônia: setenta mil, contra cento e cinco mil. Não é o ano de mais fogo. É o ano em que o fogo mudou de endereço.",
+  "tela": "E tem um número que muda a leitura. | Somando janeiro a novembro, 2026 tem menos focos que a média na Amazônia: 70 mil, contra 105 mil. | Não é o ano de mais fogo. É o ano em que o fogo mudou de endereço.",
+  "fonte": "P1 (jan–nov 2026 = 70.285 × média 105.528)",
+  "ideia": false
+ },
+ {
+  "id": "b16",
+  "cap": "3 · PARÁ E AMAPÁ",
+  "marcha": 2,
+  "fala": "Se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo. Porque agora a gente sobe o mapa, estado por estado.",
+  "fala_tts": "Se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo. Porque agora a gente sobe o mapa, estado por estado.",
+  "tela": "Se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo. | Porque agora a gente sobe o mapa, estado por estado.",
+  "fonte": "CTA ponte (~4:00)",
+  "ideia": false
+ },
+ {
+  "id": "b17",
+  "cap": "3 · PARÁ E AMAPÁ",
+  "marcha": 2,
+  "fala": "Comece pelo Pará. O fogo de outubro e novembro se espalhou ao longo do rio Amazonas, de Santarém até a foz. Em novembro, o estado teve catorze mil quinhentos e oitenta e dois focos. A média é oito mil.",
+  "fala_tts": "[serious] Comece pelo Pará. O fogo de outubro e novembro se espalhou ao longo do rio Amazonas, de Santarém até a foz. Em novembro, o estado teve catorze mil quinhentos e oitenta e dois focos. A média é oito mil.",
+  "tela": "Comece pelo Pará. | O fogo de outubro e novembro se espalhou ao longo do rio Amazonas, de Santarém até a foz. | Em novembro, o estado teve 14.582 focos. A média é 8 mil.",
+  "fonte": "F1 (Santarém até a foz), P1 (PA nov 14.582 × 8.116)",
+  "ideia": true
+ },
+ {
+  "id": "b18",
+  "cap": "3 · PARÁ E AMAPÁ",
+  "marcha": 2,
+  "fala": "O vento levou essa fumaça rio acima, até Manaus. Na cidade, agosto teve noventa e cinco por cento menos chuva que o normal, e setembro, sessenta por cento menos.",
+  "fala_tts": "O vento levou essa fumaça rio acima, até Manaus. Na cidade, agosto teve noventa e cinco por cento menos chuva que o normal, e setembro, sessenta por cento menos.",
+  "tela": "O vento levou essa fumaça rio acima, até Manaus. | Na cidade, agosto teve 95% menos chuva que o normal, e setembro, 60% menos.",
+  "fonte": "F1 (INMET via NASA EO: ago −95%, set −60%); fumaça em Manaus em 1 frase (cena do 002)",
+  "ideia": false
+ },
+ {
+  "id": "b19",
+  "cap": "3 · PARÁ E AMAPÁ",
+  "marcha": 2,
+  "fala": "No Amazonas, o fogo também passou da média em outubro: dois mil duzentos e setenta e um focos, contra mil seiscentos e vinte. Se você mora em Manaus, foi essa conta que chegou pela janela.",
+  "fala_tts": "No Amazonas, o fogo também passou da média em outubro: dois mil duzentos e setenta e um focos, contra mil seiscentos e vinte. Se você mora em Manaus, foi essa conta que chegou pela janela.",
+  "tela": "No Amazonas, o fogo também passou da média em outubro: 2.271 focos, contra 1.620. | Se você mora em Manaus, foi essa conta que chegou pela janela.",
+  "fonte": "P1 (AM out 2.271 × 1.620)",
+  "ideia": false
+ },
+ {
+  "id": "b20",
+  "cap": "3 · PARÁ E AMAPÁ",
+  "marcha": 2,
+  "fala": "E a NÁSA notou outra coisa. Muitas das florestas que queimam agora são as mesmas que queimaram nos El Niños de dois mil e quinze e de dois mil e vinte e três. E, segundo a NÁSA, parte delas deve queimar com mais força, porque o fogo anterior deixou as árvores chamuscadas.",
+  "fala_tts": "E a NÁSA notou outra coisa. Muitas das florestas que queimam agora são as mesmas que queimaram nos El Niños de dois mil e quinze e de dois mil e vinte e três. E, segundo a NÁSA, parte delas deve queimar com mais força, porque o fogo anterior deixou as árvores chamuscadas.",
+  "tela": "E a NASA notou outra coisa. | Muitas das florestas que queimam agora são as mesmas que queimaram nos El Niños de 2015 e de 2023. | E, segundo a NASA, parte delas deve queimar com mais força, porque o fogo anterior deixou as árvores chamuscadas.",
+  "fonte": "F1 ('many of the same forests that burned during the El Niño events in 2023 and 2015 are burning again')",
+  "ideia": false
+ },
+ {
+  "id": "b21",
+  "cap": "3 · PARÁ E AMAPÁ",
+  "marcha": 2,
+  "fala": "Mais acima, o Amapá, cortado pelo Equador. Novembro de dois mil e vinte e seis foi o mês de novembro com mais fogo da série no estado: mil novecentos e cinquenta e um focos. Duas vezes e meia a média.",
+  "fala_tts": "Mais acima, o Amapá, cortado pelo Equador. Novembro de dois mil e vinte e seis foi o mês de novembro com mais fogo da série no estado: mil novecentos e cinquenta e um focos. Duas vezes e meia a média.",
+  "tela": "Mais acima, o Amapá, cortado pelo Equador. | Novembro de 2026 foi o mês de novembro com mais fogo da série no estado: 1.951 focos. | Duas vezes e meia a média.",
+  "fonte": "P1 (AP nov 1.951 × 772; recorde anterior 1.424 em 2015)",
+  "ideia": false
+ },
+ {
+  "id": "b22",
+  "cap": "3 · PARÁ E AMAPÁ",
+  "marcha": 2,
+  "fala": "E se você mora em Santarém, em Macapá ou em Boa Vista, a pergunta é a mesma. Até quando?",
+  "fala_tts": "[curious] E se você mora em Santarém, em Macapá ou em Boa Vista, a pergunta é a mesma. Até quando?",
+  "tela": "E se você mora em Santarém, em Macapá ou em Boa Vista, a pergunta é a mesma. | Até quando?",
+  "fonte": "transição (abre o cap. 4 na mesma frase)",
+  "ideia": false
+ },
+ {
+  "id": "b23",
+  "cap": "4 · ACIMA DO EQUADOR",
+  "marcha": 2,
+  "fala": "Para responder, suba mais um pouco no mapa. Roraima fica quase todo acima do Equador. E acima do Equador, o calendário vira.",
+  "fala_tts": "[serious] Para responder, suba mais um pouco no mapa. Roraima fica quase todo acima do Equador. E acima do Equador, o calendário vira.",
+  "tela": "Para responder, suba mais um pouco no mapa. | Roraima fica quase todo acima do Equador. | E acima do Equador, o calendário vira.",
+  "fonte": "F9 (Boa Vista ~2°49'N)",
+  "ideia": true
+ },
+ {
+  "id": "b24",
+  "cap": "4 · ACIMA DO EQUADOR",
+  "marcha": 2,
+  "fala": "Quando Manaus entra na época de chuva, Roraima entra na seca. O pico do fogo lá é de janeiro a março. Em média, março tem quase cinco vezes os focos de outubro.",
+  "fala_tts": "Quando Manaus entra na época de chuva, Roraima entra na seca. O pico do fogo lá é de janeiro a março. Em média, março tem quase cinco vezes os focos de outubro.",
+  "tela": "Quando Manaus entra na época de chuva, Roraima entra na seca. | O pico do fogo lá é de janeiro a março. | Em média, março tem quase cinco vezes os focos de outubro.",
+  "fonte": "F2, F3, P1 (média RR 2003–2025: out 132, jan 421, fev 449, mar 637)",
+  "ideia": false
+ },
+ {
+  "id": "b25",
+  "cap": "4 · ACIMA DO EQUADOR",
+  "marcha": 2,
+  "fala": "É aí que entra o rio Branco, o rio de Boa Vista. Depois da cheia de junho, ele baixa até março, junto com a seca. Em junho de dois mil e vinte e seis, o satélite via o rio largo, cobrindo a várzea. Em novembro, sobrou um canal estreito entre bancos de areia.",
+  "fala_tts": "É aí que entra o rio Branco, o rio de Boa Vista. Depois da cheia de junho, ele baixa até março, junto com a seca. Em junho de dois mil e vinte e seis, o satélite via o rio largo, cobrindo a várzea. Em novembro, sobrou um canal estreito entre bancos de areia.",
+  "tela": "É aí que entra o rio Branco, o rio de Boa Vista. | Depois da cheia de junho, ele baixa até março, junto com a seca. | Em junho de 2026, o satélite via o rio largo, cobrindo a várzea. Em novembro, sobrou um canal estreito entre bancos de areia.",
+  "fonte": "F4 (SGB: vazante até março), imagem NASA HLS + OPERA DSWx (18/06 × 25/11/2026) — paga T2/Thumb B",
+  "ideia": false
+ },
+ {
+  "id": "b26",
+  "cap": "4 · ACIMA DO EQUADOR",
+  "marcha": 2,
+  "fala": "No dia vinte e seis de novembro, a régua de Boa Vista marcou doze centímetros. Em outubro, choveu dezoito vírgula seis milímetros em Roraima, segundo a Embrapa. A média é sessenta e sete. Partes de sete municípios passaram sessenta e um dias sem chuva.",
+  "fala_tts": "No dia vinte e seis de novembro, a régua de Boa Vista marcou doze centímetros. Em outubro, choveu dezoito vírgula seis milímetros em Roraima, segundo a Embrapa. A média é sessenta e sete. Partes de sete municípios passaram sessenta e um dias sem chuva.",
+  "tela": "No dia 26 de novembro, a régua de Boa Vista marcou 12 cm. | Em outubro, choveu 18,6 mm em Roraima, segundo a Embrapa. A média é 67. | Partes de sete municípios passaram 61 dias sem chuva.",
+  "fonte": "F5 (12 cm; 18,6 × 67,1 mm; 61 dias)",
+  "ideia": false
+ },
+ {
+  "id": "b27",
+  "cap": "4 · ACIMA DO EQUADOR",
+  "marcha": 2,
+  "fala": "Ou seja: o rio secou antes do pico do fogo. E Roraima já bateu recorde de focos em outubro e em novembro, os meses mais fracos da temporada.",
+  "fala_tts": "Ou seja: o rio secou antes do pico do fogo. E Roraima já bateu recorde de focos em outubro e em novembro, os meses mais fracos da temporada.",
+  "tela": "Ou seja: o rio secou antes do pico do fogo. | E Roraima já bateu recorde de focos em outubro e em novembro, os meses mais fracos da temporada.",
+  "fonte": "P1 (RR out 453, nov 525 = recordes) — paga o T2",
+  "ideia": false
+ },
+ {
+  "id": "b28",
+  "cap": "4 · ACIMA DO EQUADOR",
+  "marcha": 2,
+  "fala": "De setembro até vinte e cinco de novembro, Roraima somou mil cento e trinta e cinco focos. Bonfim e Normandia, na fronteira com a Guiana, e Caracaraí lideram. E mais de um terço caiu em terras indígenas, sobretudo a Raposa Serra do Sol.",
+  "fala_tts": "De setembro até vinte e cinco de novembro, Roraima somou mil cento e trinta e cinco focos. Bonfim e Normandia, na fronteira com a Guiana, e Caracaraí lideram. E mais de um terço caiu em terras indígenas, sobretudo a Raposa Serra do Sol.",
+  "tela": "De setembro até 25 de novembro, Roraima somou 1.135 focos. | Bonfim e Normandia, na fronteira com a Guiana, e Caracaraí lideram. | E mais de um terço caiu em terras indígenas, sobretudo a Raposa Serra do Sol.",
+  "fonte": "F5 (Femarh/INPE: 1.135 focos; Bonfim 173, Caracaraí 147, Normandia 136; TIs 406 = 35,8%; Raposa Serra do Sol 211)",
+  "ideia": false
+ },
+ {
+  "id": "b29",
+  "cap": "4 · ACIMA DO EQUADOR",
+  "marcha": 2,
+  "fala": "O governo do estado proibiu qualquer queimada desde quinze de outubro. E estendeu a proibição por mais quarenta e cinco dias a partir de dezembro.",
+  "fala_tts": "O governo do estado proibiu qualquer queimada desde quinze de outubro. E estendeu a proibição por mais quarenta e cinco dias a partir de dezembro.",
+  "tela": "O governo do estado proibiu qualquer queimada desde 15 de outubro. | E estendeu a proibição por mais 45 dias a partir de dezembro.",
+  "fonte": "F5 (Comitê Estadual, 26/11/2026)",
+  "ideia": false
+ },
+ {
+  "id": "b30",
+  "cap": "4 · ACIMA DO EQUADOR",
+  "marcha": 2,
+  "fala": "Roraima já viu isso. No El Niño de mil novecentos e noventa e sete e mil novecentos e noventa e oito, o fogo queimou dezenas de milhares de quilômetros quadrados no estado, segundo pesquisadores do INPÁ.",
+  "fala_tts": "Roraima já viu isso. No El Niño de mil novecentos e noventa e sete e mil novecentos e noventa e oito, o fogo queimou dezenas de milhares de quilômetros quadrados no estado, segundo pesquisadores do INPÁ.",
+  "tela": "Roraima já viu isso. | No El Niño de 1997 e 1998, o fogo queimou dezenas de milhares de km² no estado, segundo pesquisadores do INPA.",
+  "fonte": "F7 (Barbosa & Fearnside 1999; versão segura do número)",
+  "ideia": false
+ },
+ {
+  "id": "b31",
+  "cap": "5 · O PICO DO FOGO",
+  "marcha": 2,
+  "fala": "E o último El Niño mostra o que pode vir. Em fevereiro de dois mil e vinte e quatro, os satélites da NÁSA contaram dois mil e cinquenta e sete focos em Roraima. Cinco vezes a média de fevereiro. O maior fevereiro da série.",
+  "fala_tts": "[serious] E o último El Niño mostra o que pode vir. Em fevereiro de dois mil e vinte e quatro, os satélites da NÁSA contaram dois mil e cinquenta e sete focos em Roraima. Cinco vezes a média de fevereiro. O maior fevereiro da série.",
+  "tela": "E o último El Niño mostra o que pode vir. | Em fevereiro de 2024, os satélites da NASA contaram 2.057 focos em Roraima. | Cinco vezes a média de fevereiro. O maior fevereiro da série.",
+  "fonte": "F2 (NASA EO: 2.057, 5× a média, recorde de fevereiro), P3",
+  "ideia": true
+ },
+ {
+  "id": "b32",
+  "cap": "5 · O PICO DO FOGO",
+  "marcha": 2,
+  "fala": "Esta é uma das frentes de fogo daquele mês, vista pelo satélite europeu Sentinel-dois, no dia vinte e dois de fevereiro. A fumaça branca sai do fogo e se espalha sobre a floresta.",
+  "fala_tts": "Esta é uma das frentes de fogo daquele mês, vista pelo satélite europeu Sentinel-dois, no dia vinte e dois de fevereiro. A fumaça branca sai do fogo e se espalha sobre a floresta.",
+  "tela": "Esta é uma das frentes de fogo daquele mês, vista pelo satélite europeu Sentinel-2, no dia 22 de fevereiro. | A fumaça branca sai do fogo e se espalha sobre a floresta.",
+  "fonte": "imagem Copernicus Sentinel-2/Pierre Markuse (CC BY 2.0), 22/02/2024 — Thumb C",
+  "ideia": false
+ },
+ {
+  "id": "b33",
+  "cap": "5 · O PICO DO FOGO",
+  "marcha": 2,
+  "fala": "E não foi só dois mil e vinte e quatro. Somando janeiro a março, os dois anos com mais fogo na Amazônia desde dois mil e três são dois mil e dezesseis e dois mil e vinte e quatro. Os dois logo depois de um El Niño forte. Em Roraima, esses verões tiveram perto de três vezes o fogo normal.",
+  "fala_tts": "E não foi só dois mil e vinte e quatro. Somando janeiro a março, os dois anos com mais fogo na Amazônia desde dois mil e três são dois mil e dezesseis e dois mil e vinte e quatro. Os dois logo depois de um El Niño forte. Em Roraima, esses verões tiveram perto de três vezes o fogo normal.",
+  "tela": "E não foi só 2024. | Somando janeiro a março, os dois anos com mais fogo na Amazônia desde 2003 são 2016 e 2024. | Os dois logo depois de um El Niño forte. Em Roraima, esses verões tiveram perto de três vezes o fogo normal.",
+  "fonte": "P3 (jan–mar 2016 = 8.240; 2024 = 7.860; RR 3.338 e 4.090 × 1.297)",
+  "ideia": false
+ },
+ {
+  "id": "b34",
+  "cap": "5 · O PICO DO FOGO",
+  "marcha": 2,
+  "fala": "Depois do El Niño de dois mil e quinze e dois mil e dezesseis, pesquisadores brasileiros estudaram o fogo de Roraima. As duas coisas que mais explicavam onde ele aparecia eram a distância até uma estrada e o efeito direto do El Niño. Ou seja: onde a gente chega, e onde a chuva some.",
+  "fala_tts": "Depois do El Niño de dois mil e quinze e dois mil e dezesseis, pesquisadores brasileiros estudaram o fogo de Roraima. As duas coisas que mais explicavam onde ele aparecia eram a distância até uma estrada e o efeito direto do El Niño. Ou seja: onde a gente chega, e onde a chuva some.",
+  "tela": "Depois do El Niño de 2015 e 2016, pesquisadores brasileiros estudaram o fogo de Roraima. | As duas coisas que mais explicavam onde ele aparecia eram a distância até uma estrada e o efeito direto do El Niño. | Ou seja: onde a gente chega, e onde a chuva some.",
+  "fonte": "F8 (Fonseca et al. 2017, Ecological Applications)",
+  "ideia": false
+ },
+ {
+  "id": "b35",
+  "cap": "5 · O PICO DO FOGO",
+  "marcha": 2,
+  "fala": "Isso não quer dizer que dois mil e vinte e sete vai repetir. Depende da chuva que vier e de quem acender fogo. Mas a previsão oficial aponta chuva abaixo da média no Norte até fevereiro, e o rio Branco já está no fundo.",
+  "fala_tts": "Isso não quer dizer que dois mil e vinte e sete vai repetir. Depende da chuva que vier e de quem acender fogo. Mas a previsão oficial aponta chuva abaixo da média no Norte até fevereiro, e o rio Branco já está no fundo.",
+  "tela": "Isso não quer dizer que 2027 vai repetir. | Depende da chuva que vier e de quem acender fogo. | Mas a previsão oficial aponta chuva abaixo da média no Norte até fevereiro, e o rio Branco já está no fundo.",
+  "fonte": "F6 (INMET), F4/F5 — probabilidade, não certeza",
+  "ideia": false
+ },
+ {
+  "id": "b36",
+  "cap": "6 · A CHUVA QUE FALTA",
+  "marcha": 2,
+  "fala": "Do espaço, o satélite de chuva da NÁSA mostra quase toda a região Norte abaixo da média em outubro e novembro. O Amazonas recebeu sessenta e cinco por cento da chuva normal. E, em Manaus, o rio Negro entrou em dezembro parado em quinze vírgula oitenta e três metros, abaixo do esperado para a época.",
+  "fala_tts": "[serious] Do espaço, o satélite de chuva da NÁSA mostra quase toda a região Norte abaixo da média em outubro e novembro. O Amazonas recebeu sessenta e cinco por cento da chuva normal. E, em Manaus, o rio Negro entrou em dezembro parado em quinze vírgula oitenta e três metros, abaixo do esperado para a época.",
+  "tela": "Do espaço, o satélite de chuva da NASA mostra quase toda a região Norte abaixo da média em outubro e novembro. | O Amazonas recebeu 65% da chuva normal. | E, em Manaus, o rio Negro entrou em dezembro parado em 15,83 metros, abaixo do esperado para a época.",
+  "fonte": "P4 (IMERG AM 65%), F4 (SGB 1/12: 15,83 m)",
+  "ideia": true
+ },
+ {
+  "id": "b37",
+  "cap": "6 · A CHUVA QUE FALTA",
+  "marcha": 2,
+  "fala": "Mas olhe Rondônia no mesmo mapa. Também choveu abaixo da média lá, e o estado teve trezentos e três focos em outubro, contra uma média de dois mil duzentos e catorze. A falta de chuva, sozinha, não desenha esse mapa: o que pesa é onde a seca chegou antes da hora.",
+  "fala_tts": "Mas olhe Rondônia no mesmo mapa. Também choveu abaixo da média lá, e o estado teve trezentos e três focos em outubro, contra uma média de dois mil duzentos e catorze. A falta de chuva, sozinha, não desenha esse mapa: o que pesa é onde a seca chegou antes da hora.",
+  "tela": "Mas olhe Rondônia no mesmo mapa. | Também choveu abaixo da média lá, e o estado teve 303 focos em outubro, contra uma média de 2.214. | A falta de chuva, sozinha, não desenha esse mapa: o que pesa é onde a seca chegou antes da hora.",
+  "fonte": "P4 (mapa IMERG: RO abaixo), P1 (RO out 303 × 2.214)",
+  "ideia": false
+ },
+ {
+  "id": "b38",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "Então, por que o fogo da Amazônia subiu para o norte? Porque a seca subiu antes da hora. Em setembro, vinte de cada cem focos já estavam acima da linha de Manaus, três vezes o normal. Em novembro, veio o recorde da série.",
+  "fala_tts": "[serious] Então, por que o fogo da Amazônia subiu para o norte? Porque a seca subiu antes da hora. Em setembro, vinte de cada cem focos já estavam acima da linha de Manaus, três vezes o normal. Em novembro, veio o recorde da série.",
+  "tela": "Então, por que o fogo da Amazônia subiu para o norte? | Porque a seca subiu antes da hora. | Em setembro, 20 de cada 100 focos já estavam acima da linha de Manaus, três vezes o normal. Em novembro, veio o recorde da série.",
+  "fonte": "P2 — síntese pelos números do próprio vídeo",
+  "ideia": true
+ },
+ {
+  "id": "b39",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "O calendário do fogo já sobe para o norte todo ano. Em dois mil e vinte e seis, com o Pacífico três vírgula seis graus acima do normal, o Norte recebeu cinquenta e oito por cento da chuva de outubro e novembro, e essa subida veio mais cedo e mais cheia. E acima do Equador, onde o rio Branco já está no fundo, a seca só termina em março.",
+  "fala_tts": "O calendário do fogo já sobe para o norte todo ano. Em dois mil e vinte e seis, com o Pacífico três vírgula seis graus acima do normal, o Norte recebeu cinquenta e oito por cento da chuva de outubro e novembro, e essa subida veio mais cedo e mais cheia. E acima do Equador, onde o rio Branco já está no fundo, a seca só termina em março.",
+  "tela": "O calendário do fogo já sobe para o norte todo ano. | Em 2026, com o Pacífico 3,6 °C acima do normal, o Norte recebeu 58% da chuva de outubro e novembro, e essa subida veio mais cedo e mais cheia. | E acima do Equador, onde o rio Branco já está no fundo, a seca só termina em março.",
+  "fonte": "P2, P5, P4, F2, F4",
+  "ideia": false
+ },
+ {
+  "id": "b40",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "E para onde a onda vai depois? A NÁSA espera o pico do risco de fogo no sul da Amazônia brasileira e no Paraguai em agosto e setembro de dois mil e vinte e sete. É a mesma onda, voltando para o sul com a próxima seca.",
+  "fala_tts": "E para onde a onda vai depois? A NÁSA espera o pico do risco de fogo no sul da Amazônia brasileira e no Paraguai em agosto e setembro de dois mil e vinte e sete. É a mesma onda, voltando para o sul com a próxima seca.",
+  "tela": "E para onde a onda vai depois? | A NASA espera o pico do risco de fogo no sul da Amazônia brasileira e no Paraguai em agosto e setembro de 2027. | É a mesma onda, voltando para o sul com a próxima seca.",
+  "fonte": "F1 (Morton: ago–set/2027) — pagamento do loop do b04",
+  "ideia": false
+ },
+ {
+  "id": "b41",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "Se você mora em Roraima, no Amapá ou no Pará: em Roraima, qualquer queimada está proibida até meados de janeiro. Fogo fora de controle, ligue cento e noventa e três. E manda este vídeo para quem mora lá.",
+  "fala_tts": "Se você mora em Roraima, no Amapá ou no Pará: em Roraima, qualquer queimada está proibida até meados de janeiro. Fogo fora de controle, ligue cento e noventa e três. E manda este vídeo para quem mora lá.",
+  "tela": "Se você mora em Roraima, no Amapá ou no Pará: em Roraima, qualquer queimada está proibida até meados de janeiro. | Fogo fora de controle, ligue 193. | E manda este vídeo para quem mora lá.",
+  "fonte": "F5 (proibição até ~15/01/2027); fecho útil",
+  "ideia": false
+ }
+]
