@@ -1,0 +1,332 @@
+{
+ "pasta": "canais/dossie-es/videos/021-ratlines-odessa",
+ "roteiro": "canais/dossie-es/videos/021-ratlines-odessa/blocos.json",
+ "idioma": "es",
+ "blocos": 68,
+ "nota": 2.3,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0076,
+ "blocos_consenso_manada": [
+  15,
+  52
+ ],
+ "referencias": [
+  {
+   "cobertura": 0.029411764705882353,
+   "ordem": 0.0,
+   "ngramas": 0.008205128205128205,
+   "sim_media": 0.17268668167528303,
+   "gemeos": 2,
+   "blocos": 68,
+   "posicoes": [
+    [
+     17,
+     240
+    ],
+    [
+     44,
+     215
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 44,
+     "cos": 0.34,
+     "nosso": "El diez de abril de mil novecientos cincuenta y siete, le disparan en El Palomar, cerca de Buenos Aires. Sobrevive, huye a Chile y luego a la España de Franco. Muere en Madrid en mil novecientos cincuenta y nueve.",
+     "ref": "final. En abril de 1957 un hombre le disparó cerca de su casa en el Palomar, en el Gran Buenos Aires. Sobrevivió, pero Perón ya había caído en 1955 y Argentina ya no era segura"
+    },
+    {
+     "bloco": 17,
+     "cos": 0.33,
+     "nosso": "El truco, según Steinacher: declararse apátrida, o alemán del Tirol del Sur, con la carta de un sacerdote. Una delegada de la Cruz Roja en Roma lo resumió: ¿cómo íbamos a negar la palabra de un sacerdote?",
+     "ref": "Segunda, una ruta que funcionaba, sacerdotes en Roma, funcionarios en el Tirol, pasaportes de la Cruz Roja y el puerto de Génova. Tercera, una comunidad alemana"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-56bhlHXbwjc.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3704,
+   "nota": 2.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.029411764705882353,
+   "ordem": 0.0,
+   "ngramas": 0.006153846153846154,
+   "sim_media": 0.1622694494344727,
+   "gemeos": 2,
+   "blocos": 68,
+   "posicoes": [
+    [
+     15,
+     67
+    ],
+    [
+     37,
+     87
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 37,
+     "cos": 0.5,
+     "nosso": "No se conoce una respuesta de Perón. Pero años más tarde, en un libro de memorias, Perón llamó a los juicios de Núremberg una infamia.",
+     "ref": "mejores científicos alemanes. Perón quería su parte. Años después, en sus memorias, Perón llegó a decir que los juicios de Núremberg le habían parecido una infamia."
+    },
+    {
+     "bloco": 15,
+     "cos": 0.49,
+     "nosso": "El Formulario. Roma, después de la guerra. El Comité Internacional de la Cruz Roja entrega documentos de viaje a quienes la guerra dejó sin papeles.",
+     "ref": "Cruz Roja. En la Europa de posguerra, había millones de refugiados sin documentos y la Cruz Roja Internacional les entregaba pasaportes de viaje casi sin poder comprobar quiénes"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-9wqH0Fz-h08.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3340,
+   "nota": 2.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.014705882352941176,
+   "ordem": 0.0,
+   "ngramas": 0.003076923076923077,
+   "sim_media": 0.13689975005457997,
+   "gemeos": 1,
+   "blocos": 68,
+   "posicoes": [
+    [
+     15,
+     98
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 15,
+     "cos": 0.34,
+     "nosso": "El Formulario. Roma, después de la guerra. El Comité Internacional de la Cruz Roja entrega documentos de viaje a quienes la guerra dejó sin papeles.",
+     "ref": "identidad les tramitaban pasaportes de viaje que les eran expedidos por el comité Internacional de la Cruz Roja y es que eran tantos los miles de millones de refugiados que había dejado la guerra"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-RZENfMAqlDg.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2675,
+   "nota": 1.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.014705882352941176,
+   "ordem": 0.0,
+   "ngramas": 0.0020512820512820513,
+   "sim_media": 0.1442057937362244,
+   "gemeos": 1,
+   "blocos": 68,
+   "posicoes": [
+    [
+     52,
+     24
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 52,
+     "cos": 0.37,
+     "nosso": "Y anuncia algo más: existe una organización de antiguos miembros de las SS que protege a los criminales de guerra. Se llama Odessa.",
+     "ref": "nombres, en realidad, pero el más conocido es uno. ODESSA. ODESSA, las siglas en alemán significan Organización de Antiguos Miembros de las SS. Según algunos historiadores, era una red"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-zlJU3ucfpas.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1925,
+   "nota": 1.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.014705882352941176,
+   "ordem": 0.0,
+   "ngramas": 0.0010256410256410256,
+   "sim_media": 0.12490887326812967,
+   "gemeos": 1,
+   "blocos": 68,
+   "posicoes": [
+    [
+     52,
+     57
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 52,
+     "cos": 0.32,
+     "nosso": "Y anuncia algo más: existe una organización de antiguos miembros de las SS que protege a los criminales de guerra. Se llama Odessa.",
+     "ref": "esperaría: el Vaticano. En 1947 se creó una red clandestina llamada Odessa, que significaba la Organización de los miembros de las SS, una organización secreta de escape desarrollada"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-rFlMupRFe70.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 1652,
+   "nota": 0.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.014705882352941176,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.09679668783070161,
+   "gemeos": 1,
+   "blocos": 68,
+   "posicoes": [
+    [
+     19,
+     43
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 19,
+     "cos": 0.33,
+     "nosso": "Pero no todos. Y en la embajada estadounidense en Roma, un funcionario empezó a hacer preguntas.",
+     "ref": "secretario de Estado cardenal a reunirse con el embajador alemán ante la Santa Sede para preguntarle: ¿realmente es necesario llegar a esto? ¿Puede hacer algo al respecto?"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-T7fV1KOcR7U.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 1074,
+   "nota": 0.8,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.014705882352941176,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.10378464912794119,
+   "gemeos": 1,
+   "blocos": 68,
+   "posicoes": [
+    [
+     22,
+     22
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 22,
+     "cos": 0.31,
+     "nosso": "Y apunta a la Iglesia: llama al Vaticano la mayor organización de ese tráfico. Steinacher cree que exagera: fueron clérigos y oficinas de la Iglesia, no el Vaticano como institución.",
+     "ref": "recibieron documentos falsos de la comisión de refugi ados del Vaticano los historiadores siguen debatiendo si existía una complicidad institucional de la Iglesia Católica o si solo fueron"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-toAnsivPT9Y.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1256,
+   "nota": 0.8,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0020512820512820513,
+   "sim_media": 0.12782850934039405,
+   "gemeos": 0,
+   "blocos": 68,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-3u2SShxQ2FA.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3731,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0010256410256410256,
+   "sim_media": 0.11839659820221815,
+   "gemeos": 0,
+   "blocos": 68,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-4pdRmEQPl18.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1843,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0010256410256410256,
+   "sim_media": 0.10673624130466877,
+   "gemeos": 0,
+   "blocos": 68,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-IaT-yOiSffI.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 1612,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0010256410256410256,
+   "sim_media": 0.1046397731680796,
+   "gemeos": 0,
+   "blocos": 68,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-Z-SSWIZxywg.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1379,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12503000705781495,
+   "gemeos": 0,
+   "blocos": 68,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-FKTpLaOqubE.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2754,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.1032948708527663,
+   "gemeos": 0,
+   "blocos": 68,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/021-ratlines-odessa/ref/manada-aqTaxy1Emxo.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1240,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
