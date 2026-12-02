@@ -64,9 +64,9 @@ b("Los americanos guardan el informe en su caja fuerte. Según el historiador Ge
 
 # ───────────────────────── 3. EL FORMULARIO ─────────────────────────
 cap("3. El Formulario")
-b("El Formulario. Roma, después de la guerra. El Comité Internacional de la Cruz Roja entrega documentos de viaje a quienes la guerra dejó sin papeles.", card="ROMA, 1946")
-b("El primer modelo es el formulario diez mil cien. Para llenarlo bastan dos testigos. Cuesta cincuenta liras.")
-b("El truco, según Steinacher: declararse apátrida, o alemán del Tirol del Sur, con la carta de un sacerdote. Una delegada de la Cruz Roja en Roma lo explicó así: era obispo, ¿cómo íbamos a negar la palabra de un sacerdote?")
+b("El Formulario. Roma, mil novecientos cuarenta y seis. En una oficina de la Cruz Roja Internacional se llena el formulario diez mil cien: un documento de viaje para quien la guerra dejó sin papeles.", card="ROMA, 1946")
+b("Para llenarlo bastan dos testigos. Cuesta cincuenta liras.")
+b("El truco, según Steinacher: declararse apátrida, o alemán del Tirol del Sur, con la carta de un sacerdote. Una delegada de la Cruz Roja en Roma lo explicó hablando de un obispo que firmaba muchas de esas cartas: ¿cómo íbamos a negar la palabra de un sacerdote?")
 b("En julio de mil novecientos cuarenta y siete, la Cruz Roja informa a Estados Unidos de veinticinco mil documentos emitidos. Según Steinacher, para mil novecientos cincuenta y uno son al menos ciento veinte mil. La gran mayoría, para refugiados de verdad.")
 b("Pero no todos. Y en la embajada estadounidense en Roma, un funcionario ya había empezado a hacer preguntas.", ideia=True)
 
@@ -98,7 +98,7 @@ b("Según su secretario, en el Ánima siempre había cuatro o cinco nazis escond
 cap("7. La Carta")
 b("La Carta. Roma, treinta y uno de agosto de mil novecientos cuarenta y ocho. El obispo Hudal le escribe al presidente Perón.", card="ROMA, 1948")
 b("Le pide cinco mil visados: tres mil para alemanes y dos mil para austríacos. Según los historiadores que la leyeron, no los llama refugiados. Los llama combatientes antibolcheviques. Dice que su sacrificio salvó a Europa del dominio soviético.")
-b("No se conoce una respuesta de Perón. Pero años más tarde, en un libro autobiográfico, Perón llamó a los juicios de Núremberg una infamia.")
+b("No se conoce una respuesta de Perón. Pero en mil novecientos sesenta y nueve, Perón le contó al historiador Félix Luna qué les había dicho a sus amigos alemanes en mil novecientos cuarenta y cinco: si Argentina no entraba en la guerra, ellos irían a Núremberg.")
 b("Hudal tenía respaldo. En abril de mil novecientos cuarenta y nueve, según Steinacher, monseñor Giovanni Montini, de la Secretaría de Estado, le envía treinta mil liras para el comité de ayuda a austríacos que Hudal presidía. Y le escribe que el Papa bendice su trabajo. Montini sería Pablo Sexto.")
 b("En sus memorias, publicadas tras su muerte, Hudal escribió que había arrancado a muchos de los llamados criminales de guerra de sus verdugos, con documentos falsos. Dos meses después de su carta, llegaba a Buenos Aires otro papel de la Cruz Roja, emitido en Roma. Con un pasajero que no era quien decía ser.")
 
@@ -151,8 +151,393 @@ b("La ODESSA de las novelas tenía una jerarquía secreta que nadie pudo probar.
 b("Y tú, ¿quién crees que debió rendir cuentas primero: el obispo, la Cruz Roja, los americanos o el gobierno de Perón? Déjalo en los comentarios. Y cómo cayó otro viajero de esta ruta está en nuestro expediente del Mossad.")
 
 # ───────────────────────── STORYBOARD ─────────────────────────
-SB = []
-THUMBS = []
+SEM = ", no lettering anywhere, every sign blank"
+NOFLAG = ", no flags"
+FAR = ", seen from far away, no bodies, no blood"
+ILEG = "the writing only as faint completely illegible blurred lines, no readable letters"
+MAPA = "flat scan of an old printed paper map seen from directly above, muted colors, only coastlines, rivers and terrain shading, completely blank: no labels, no text, no letters, no pins, no markers, no arrows, no table, no frame, no ocean names"
+NOSALUTE = "arms at their sides, nobody saluting"
+# Personagens ("resembling" só para figura pública, nunca foto; roupa civil ou batina, sem insígnias, sem quepe; adultos realistas)
+HUDAL = "a bishop of about sixty-three in 1948 resembling Alois Hudal, heavy-set Austrian man, round glasses, grey hair, black cassock with a purple sash and a purple skullcap"
+HUDAL_OLD = "an elderly bishop in his seventies resembling Alois Hudal, thinning white hair, round glasses, black cassock with a purple sash and a purple skullcap"
+STANGL = "a tall man of about forty in 1948 resembling Franz Stangl, lean face, short dark hair, plain worn civilian jacket over an open-collar shirt, bareheaded"
+PERON = "a man of about fifty resembling Juan Perón in the late 1940s, confident half-smile, slicked-back dark hair, dark civilian suit and tie, bareheaded"
+PERON69 = "an elderly man of seventy-three resembling Juan Perón in exile in 1969, white hair, dark suit and tie, bareheaded"
+PAVE = "a heavy-set man of about fifty-nine in 1948 resembling Ante Pavelić, receding dark hair, heavy jowls, plain dark civilian suit and tie, bareheaded"
+DRAGA = "a Croatian priest of about forty-five in 1947 resembling Krunoslav Draganović, round face, dark hair, black cassock with a white collar, bareheaded"
+FULD = "a man of about thirty-seven in 1948 resembling Carlos Fuldner, fair hair, athletic build, light civilian suit and tie, bareheaded"
+FREUDE = "a stout man of about forty-five in 1947 resembling Rodolfo Freude, dark hair combed back, dark civilian suit and tie, bareheaded"
+WIES = "a man of about fifty-eight in 1967 resembling Simon Wiesenthal, grey hair, bushy grey moustache, dark suit and tie, bareheaded"
+WIES84 = "an old man of about eighty-four in 1992 resembling Simon Wiesenthal, white hair, bushy white moustache, dark suit and tie, bareheaded"
+GONI = "a man of about forty-five in 1998 resembling the journalist Uki Goñi, wavy dark hair, casual jacket over a plain shirt"
+MONTI = "a priest of about fifty-one in 1949 resembling Giovanni Montini, thin ascetic face, prominent ears, black cassock with a purple sash, bareheaded"
+LAVISTA = "an American embassy official of about forty in 1947 resembling Vincent La Vista, short dark hair, dark suit and tie, bareheaded"
+STEIN = "a historian of about fifty resembling Gerald Steinacher, short brown hair, glasses, tweed jacket"
+SERENY = "a woman journalist of about fifty in 1971 resembling Gitta Sereny, short brown-grey hair, plain cardigan"
+LUNA = "a historian of about forty-three in 1969 resembling Félix Luna, dark hair, glasses, plain jacket and tie"
+FORS = "a British writer of about thirty-four in 1972 resembling Frederick Forsyth, dark wavy hair, sideburns, open-collar shirt"
+MENEM = "a man of about sixty-two in 1992 resembling Carlos Menem, long sideburns, dark hair, dark suit and tie"
+FRANCO = "a heavy-set Argentine official of about fifty-five in 1998, thinning grey hair, grey suit and tie, bareheaded"
+
+SB = [
+ # N001 Roma 1948: el obispo escribe a Perón
+ [f"rome_1948|Rome in August 1948: terracotta rooftops and the great dome of Saint Peter's in hazy summer light seen from a hill" + SEM + NOFLAG,
+  f"hudal_desk|{HUDAL} sitting at a heavy desk in a book-lined study, writing with a fountain pen on a sheet of paper, warm lamp light" + SEM + "@@ALOIS HUDAL",
+  f"peron_portrait|{PERON} seated at a presidential desk in a formal office with tall windows, hands folded, looking at the viewer" + SEM + NOFLAG + "@@JUAN PERÓN"],
+ # N002 cinco mil visados; no para refugiados, para soldados
+ [f"letter_blank|A typed letter lying on a desk under a lamp beside a fountain pen, " + ILEG,
+  f"soldiers_far|A long column of weary men in plain grey worn uniforms without any insignia marching away along a country road, seen from behind and far away, {NOSALUTE}" + FAR],
+ # N003 seis días antes: fugitivo, Cruz Roja, apátrida, dirección del obispo; dirigió Treblinka
+ ["redcross_window|A plain wooden counter in a Red Cross office in Rome in 1948, a clerk in a dark suit behind it, a stamp pad, a queue of men in worn coats seen from behind" + SEM,
+  f"stangl_applicant|{STANGL} leaning over a counter filling in a printed form with a pen, a clerk across from him" + SEM + "@@FRANZ STANGL",
+  "form_blank|A blank printed travel-document form lying on a counter beside a round rubber stamp, the lines for the name left empty, " + ILEG,
+  "treblinka_far|An empty flat field in dusk light with a long barbed wire fence, a lone wooden watchtower and a railway spur ending in nothing, bare ground, no people" + FAR + SEM],
+ # N004 frase-ancla: TODA la historia de la ODESSA
+ ["papers_stack|A tall stack of old passports and travel documents tied with string on a dark desk under a green lamp, every cover blank, no lettering" + SEM,
+  "odessa_map|" + MAPA + ", showing Europe on the upper right, the Mediterranean, the Atlantic Ocean in the middle and South America on the lower left, Italy and Argentina clearly visible",  # o código desenha pinos: Roma, Génova, Buenos Aires + seta
+  "hand_stamp|A hand pressing a round rubber stamp onto a blank sheet of paper, an ink pad beside it, dark desk, cold light, no lettering",
+  "file_cabinet|Rows of dark grey steel filing cabinets in an archive hall, one drawer pulled open showing brown folders, no labels" + SEM],
+ # N005 El Cónsul: Madrid 30/08/1944, adjunto naval de EE. UU.
+ ["madrid_1944|A wide Madrid boulevard in 1944 with trams and tall stone buildings, a few cars of the 1930s, overcast light" + SEM + NOFLAG,
+  "naval_attache|An American naval attaché of 1944 in a plain dark civilian suit typing a report at a desk in an embassy office, a window with Madrid rooftops, the sheet in the typewriter blank, bareheaded" + SEM,
+  "secret_report|A thin folder with a plain red band lying on a desk beside a typewriter, completely blank cover, no writing",
+  "embassy_madrid|The stone facade of a 1940s embassy building in Madrid with a plain empty flagpole and a black car parked at the curb" + SEM + NOFLAG],
+ # N006 pasaportes argentinos en Lisboa; lugar de nacimiento Buenos Aires
+ ["lisbon_consulate|A narrow consulate building in Lisbon in 1944 on a hillside street with tiled walls, a blank brass plaque, a tram passing" + SEM + NOFLAG,
+  "argentine_passport|A closed dark-blue passport booklet lying on a desk, with a plain golden sun emblem on the cover, no lettering, no text",
+  "passport_page|An open passport page of cream paper with faint light-blue guilloche, the fields and the photo glued on completely illegible, " + ILEG + "@@NACIDO EN: BUENOS AIRES",
+  "german_men_cafe|Two men in 1940s civilian suits at a Madrid café table with coffee cups, one sliding a small booklet across the table, seen from across the room, faces in shadow" + SEM],
+ # N007 condición: seguir trabajando para la Patria
+ ["signing_pledge|A man in a dark suit signing a sheet of paper at a consulate desk while an official watches, the sheet completely blank, " + ILEG,
+  "embassy_gate|A quiet Madrid street with the closed iron gate of a villa behind a hedge, a black car parked, evening light" + SEM + NOFLAG,
+  "pledge_paper|A single sheet with a wax seal and a ribbon lying on a dark desk, " + ILEG],
+ # N008 Barcelona oct. 1945: el cónsul vende pasaportes por 5-7 mil dólares
+ ["barcelona_1945|The seafront promenade of Barcelona in October 1945 with palm trees, old harbour cranes and a grey morning sea" + SEM + NOFLAG,
+  "consul_desk|A stout Argentine consul of 1945 in a dark suit with a moustache counting a thick bundle of banknotes at his desk, a man in a hat standing opposite him, faces partly in shadow" + SEM + NOFLAG,
+  "banknotes_passports|A pile of plain banknotes without any numbers or lettering next to three closed passports on a wooden table",
+  "buyers_waiting|Three men in 1940s overcoats and hats waiting on a bench in a consulate corridor, faces turned away, suitcases at their feet" + SEM],
+ # N009 desde 1943 gobierno militar; papeles también saldrán de Roma
+ ["coup_1943|The pink presidential palace of Buenos Aires in 1943 with soldiers in plain khaki uniforms without any insignia standing far away in front of it, small figures, " + NOSALUTE + SEM + NOFLAG,
+  f"peron_colonel|{PERON} standing at a window of a government building in 1943 looking out at a plaza, hands behind his back" + SEM + NOFLAG,
+  "pink_palace|The pink presidential palace of Buenos Aires in 1944 seen across the plaza, a few passers-by, soft light" + SEM + NOFLAG,
+  "rome_street_1947|A narrow Roman street of 1947 leading to a plain stone building with shuttered windows, cobblestones, wet after rain" + SEM + NOFLAG],
+ # N010 El Colegio: Roma 12/02/1947, agente del CIC, Vía Tomacelli
+ ["via_tomacelli|A Roman street of 1947 (Via Tomacelli) with tall ochre buildings of five storeys, cobblestones, a few parked cars of the 1940s, overcast winter light" + SEM + NOFLAG + "@@VÍA TOMACELLI",
+  "cic_agent|An American Army counter-intelligence agent of 1947 in a plain trench coat and hat standing in a doorway across the street, hands in his pockets, hat brim low, observing" + SEM,
+  "cic_typewriter|An agent typing a report on a typewriter in a US Army office in Rome in 1947, a desk lamp, a window over rooftops, the sheet blank" + SEM,
+  "intel_folder|A brown folder with a blank cover on a metal desk, a red tab, an ashtray and a telephone, 1940s" + SEM],
+ # N011 Colegio de San Jerónimo: jóvenes ustachas armados de civil
+ ["san_girolamo|The Collegio San Girolamo degli Illirici in Rome: a plain old stone building with a modest facade, a closed wooden door and shuttered windows on a narrow street" + SEM + NOFLAG + "@@COLEGIO DE SAN JERÓNIMO",
+  "young_guards|Young men in plain civilian coats and caps standing at a college door, one with a pistol bulge under his jacket, " + NOSALUTE + ", seen from across the street, wary, faces small" + SEM,
+  "college_hall|A bare stone hall of a Catholic college in 1947 with a long wooden table, a crucifix on the wall and narrow windows, men in black cassocks seen from behind, " + NOSALUTE + SEM,
+  "cloister_corridor|A dim cloister corridor with arched windows, two priests in black cassocks walking away and a young man in civilian clothes watching from an alcove" + SEM],
+ # N012 ustachas aliados de Hitler; Jasenovac
+ ["croatia_map|" + MAPA + ", showing the Balkans, the Adriatic Sea, the Sava and Danube rivers and northern Italy on the left",  # o código desenha pinos: Zagreb, Jasenovac
+  "ustasha_far|Men in plain dark civilian jackets and caps with rifles standing in a snowy town square of 1942, small figures seen from far away, " + NOSALUTE + FAR + SEM + NOFLAG,
+  "jasenovac_field|An empty flat riverbank field beside the Sava with a long barbed wire fence and a lone low brick chimney in the distance, grey sky, no people" + FAR + SEM,
+  "holocaust_museum|A quiet hall of a Holocaust museum with dim lights and a long wall of plain blank panels, one visitor seen from behind" + SEM],
+ # N013 Pavelić; Draganović mueve los hilos
+ [f"pavelic_college|{PAVE} standing at a window of a dim room looking down at the street, a curtain half drawn" + SEM + "@@ANTE PAVELIĆ",
+  f"draga_portrait|{DRAGA} sitting at a desk in a small office with a crucifix on the wall and a black telephone, looking at the viewer" + SEM + "@@KRUNOSLAV DRAGANOVIĆ",
+  "list_names|A typed list of names on a sheet beside a pencil on a dark desk, " + ILEG],
+ # N014 caja fuerte; no avisan a los británicos; papel con cruz roja
+ ["us_safe|A large grey steel safe in a US Army office with its door open, a hand placing a thin folder inside, a man in a civilian suit seen from behind" + SEM,
+  "british_empty_tray|An empty in-tray on a polished desk in a London government office, a telephone and a green lamp, nobody present" + SEM,
+  "locked_drawer|A heavy key turning in the lock of a steel filing drawer in a dim office, a hand only",
+  "men_waiting|Men in worn coats waiting on a bench in a Roman office corridor, each holding a folded paper, seen from the side" + SEM,
+  "redcross_form_close|A close view of a cream travel document with a plain red cross at the top and blank lines below, " + ILEG],
+ # N015 El Formulario: Cruz Roja, Roma 1946, formulario 10.100
+ ["redcross_office|The interior of the Red Cross office in Rome in 1946: wooden counters, clerks in dark suits behind glass, a ceiling fan, a large plain red cross painted on the wall" + SEM,
+  "form_10100|A printed travel-document form with a plain red cross at the top, the lines for name and birthplace completely blank, lying on a counter" + SEM + "@@FORMULARIO 10.100",
+  "clerk_hands|A clerk's hands stamping a form with a round rubber stamp, an ink pad, the form blank",
+  "refugees_rome_1946|Ordinary displaced families with children and bundles gathered in a Roman square among ruined buildings in 1946, seen from across the square" + SEM],
+ # N016 dos testigos
+ ["two_witnesses|Two men in cheap suits standing beside a seated applicant at a counter while a clerk writes, all seen from the side, blank forms" + SEM],
+ # N017 apátrida o tirolés; carta de un sacerdote; delegada; "¿cómo íbamos a negar?"
+ ["stateless_man|A man in a worn overcoat with a suitcase standing at a counter with open hands, seen from the side, bareheaded" + SEM,
+  "tyrol_village|A South Tyrol mountain village with a church tower below snowy peaks, wooden balconies, late afternoon" + SEM + NOFLAG,
+  "priest_letter|A priest in a black cassock signing a letter at a small desk with a crucifix, the sheet blank" + SEM,
+  "delegate_woman|A woman Red Cross delegate of about forty in 1947, dark hair pinned up, plain dark dress and white blouse, sitting in an office with open hands in a questioning gesture" + SEM,
+  "hudal_desk#detalhe-centro",
+  "priest_letter#médio-esq"],
+ # N018 25 mil documentos; 120 mil en 1951; casi todos de refugiados verdaderos
+ ["redcross_ledgers|Rows of ledgers and index cards on long wooden shelves in a Red Cross office in Rome, spines completely blank" + SEM,
+  "refugee_queue|A long queue of ordinary refugee families in worn coats with suitcases and children waiting outside an office building in Rome in 1947, seen from across the street" + SEM,
+  "form_10100#detalhe-alto",
+  "docs_crates|Wooden crates filled with folded travel documents stacked in a warehouse, all blank" + SEM,
+  "refugees_rome_1946#médio-dir"],
+ # N019 pero no todos; embajada de EE. UU.
+ ["us_embassy_rome|The US embassy in Rome in 1947, a grand palace facade with a plain flagpole, cars at the curb, wet street" + SEM + NOFLAG,
+  "official_questions|A hand holding a Red Cross travel document up to a lamp in a dim embassy office, the door half open behind, a shadow of a man" + SEM,
+  "redcross_form_close#detalhe-centro"],
+ # N020 La Vista: informe secreto 15/05/1947
+ [f"lavista_desk|{LAVISTA} at an embassy desk signing a thick report, a window with Roman rooftops, a lamp" + SEM + "@@VINCENT LA VISTA",
+  "secret_report_rome|A thick report with a blank cover on a desk, its pages fanned out, " + ILEG,
+  "us_embassy_rome#médio-esq",
+  "italy_map|" + MAPA + ", showing the whole of Italy with the Alps to the north, the Tyrrhenian and Adriatic seas and Austria at the top"],  # o código desenha pinos/rota: Bolzano, Génova, Roma
+ # N021 documentos de la Cruz Roja no identifican nada: nombre inventado, foto con cola
+ ["photo_glue|A passport-sized photograph glued with a visible smear of common glue onto a blank cream document, the man in the photo turned away and out of focus",
+  "fake_name|A pen crossing out and rewriting a line on a blank form under a lamp, " + ILEG,
+  "redcross_form_close#detalhe-alto",
+  "glue_pot|A jar of common paste glue with a brush beside a small photograph and a blank travel document on a desk"],
+ # N022 el Vaticano / Steinacher: clérigos y oficinas
+ ["vatican_st_peters|Saint Peter's Square and the basilica in 1947 under a pale sky, a few tiny figures, wide view" + SEM + NOFLAG,
+  f"steinacher|{STEIN} sitting at a desk in an archive reading a folder, modern day, shelves behind him" + SEM + "@@GERALD STEINACHER",
+  "clergy_office|A small church office with a priest in a black cassock stamping papers, shelves of folders and a crucifix" + SEM,
+  "lavista_desk#detalhe-alto"],
+ # N023 La Vista pide suspender; reunión secreta en Washington; público en 1984
+ ["washington_1947|A neoclassical government building in Washington in 1947 with wide steps and cars of the 1940s, overcast" + SEM + NOFLAG,
+  "secret_meeting|A closed-door meeting around a long table: six men in dark suits seen from behind, venetian blinds, cigarette smoke, blank papers" + SEM,
+  "secret_report_rome#detalhe-centro",
+  "archive_1984|A reading room of a government archive in the 1980s: a researcher alone at a long table opening a grey box of folders" + SEM],
+ # N024 Perón mira hacia Italia
+ ["ba_port_1947|The port of Buenos Aires in 1947 with cranes, docked cargo ships and a customs building, wide, cloudy" + SEM + NOFLAG,
+  "pink_palace#médio-esq",
+  "ship_sea_chart|A large blank nautical sea chart on a table with a brass compass and a small model steamship, seen from above, no writing"],
+ # N025 Fuldner, enviado personal de Perón
+ [f"fuldner_portrait|{FULD} standing on a quay with a hat in his hand, a suitcase beside him, ships behind" + SEM + NOFLAG + "@@CARLOS FULDNER",
+  "liner_departure|A transatlantic liner leaving the dock with crowds waving from the quay, ropes, smoke, seen from the quay" + SEM + NOFLAG,
+  "ba_port_1947#detalhe-baixo"],
+ # N026 hijo de alemanes; capitán de las SS; Madrid 1945; huye 1947
+ ["fuldner_house|A middle-class house in Buenos Aires in the 1920s with a steep German-style gabled roof, a garden gate and a lemon tree" + SEM + NOFLAG,
+  "bombed_street|A bombed German street in 1945 with ruined facades, a lone man in a dark overcoat and hat walking away, seen from far away" + SEM + NOFLAG,
+  "german_men_cafe#médio-dir",
+  "atlantic_crossing|A small steamship crossing a grey Atlantic at night with a single lit porthole" + SEM + NOFLAG,
+  "ba_port_1947#médio-esq"],
+ # N027 Freude; Génova; Delegación Argentina de Inmigración
+ [f"freude_office|{FREUDE} at a large desk in a presidential information office in Buenos Aires, a telephone and a stack of folders, a tall window" + SEM + NOFLAG + "@@RODOLFO FREUDE",
+  "genoa_port|The port of Genoa in 1948 with ships at the quay, the tall old stone lighthouse, cranes and hills crowded with apartment blocks" + SEM + NOFLAG + "@@GÉNOVA",
+  "delegation_office|A small shipping office in Genoa with a counter, a wall map, clerks, a typewriter and windows onto the harbour" + SEM],
+ # N028 consulado en Roma: 400 visados por mes; más de mil en abril
+ ["argentine_consulate_rome|The facade of a consulate in Rome in 1948, a stone building with a plain flagpole and a queue of men at the door" + SEM + NOFLAG,
+  "visa_stamps|A long row of blank open passports on a table with many hands stamping each in sequence" + SEM,
+  "hand_stamp#detalhe-centro"],
+ # N029 cartas a un colegio de Roma; Don Carlos
+ ["letters_pile|A bundle of letters tied with string on a priest's desk, the envelopes blank" + SEM,
+  "fuldner_portrait#detalhe-centro",
+  "college_door|A heavy wooden door of a Roman college opening onto a dim hall, the silhouette of a priest waiting inside" + SEM],
+ # N030 Stangl fugado
+ ["stangl_walking|" + STANGL + " walking along a Roman street in summer carrying a small battered suitcase and glancing back" + SEM + NOFLAG,
+  "austrian_prison|A grey Austrian prison wall at night with a rope hanging from the top, an empty yard and a single lit window, seen from far away" + SEM,
+  "empty_clearing|A pine forest clearing with an abandoned railway siding and rusty rails ending in nothing, overcast, no people" + FAR + SEM,
+  "rome_1948#médio-dir"],
+ # N031 puente sobre el Tíber; antiguo camarada
+ [f"sereny_interview|{SERENY} sitting across a table from a man whose back is to the viewer, a tape recorder between them, a plain room" + SEM + "@@GITTA SERENY",
+  "tiber_bridge|A stone bridge over the Tiber in Rome with statues of angels, dusk, the river dark below" + SEM,
+  "two_men_bridge|Two men in worn civilian coats meeting on the stone bridge, one tall, shaking hands, river below" + SEM,
+  "comrade_whisper|An older man leaning to speak into the ear of a tall man, both in plain dark coats, faces partly turned" + SEM],
+ # N032 Santa María del Ánima; Hudal recibe con las manos extendidas
+ ["anima_church|The German national church Santa Maria dell'Anima in Rome near Piazza Navona: an Italian Renaissance-baroque stone facade with a small bell tower on a narrow street" + SEM + NOFLAG + "@@SANTA MARÍA DELL'ANIMA",
+  f"hudal_welcome|{HUDAL} standing in an open doorway of a college with both hands extended in welcome, a tall man in a plain jacket stepping in, warm interior light" + SEM,
+  "hudal_desk#detalhe-alto",
+  "anima_courtyard|The arcaded cloister courtyard of the Anima with a small fountain, quiet afternoon" + SEM],
+ # N033 25/08: Stangl pide documento como Paul Stangl; perro que duerme
+ ["stangl_application|A tall man's hand holding a pen over a blank Red Cross application form on a counter, the address line empty, " + ILEG,
+  "redcross_office#médio-esq",
+  "sleeping_dog|A big dog asleep on the stone floor of a cloister in warm light, a pair of black shoes beside it" + SEM,
+  f"hudal_stangl_talk|{HUDAL} speaking quietly with a tall man in a study, the tall man uneasy, a blank form on the desk between them" + SEM,
+  "anima_courtyard#detalhe-baixo"],
+ # N034 cuatro o cinco nazis escondidos; seis días después escribe a Buenos Aires
+ ["anima_rooms|A narrow upper corridor of a Roman college with identical closed doors and one lit door ajar, a man's shadow on the floor" + SEM,
+  "hidden_men|Four men in plain civilian clothes sitting silently around a small table in a shuttered room, faces turned away or in shadow" + SEM,
+  "hudal_desk#detalhe-baixo",
+  "airmail_envelope|A sealed airmail envelope with a blank face lying on a desk beside a fountain pen" + SEM],
+ # N035 La Carta: Roma 31/08/1948
+ ["hudal_letter_close|Close view of a bishop's hand in a black sleeve with a ring writing on cream paper, " + ILEG,
+  "hudal_desk#médio-esq",
+  "peron_portrait#médio-dir"],
+ # N036 5.000 visados: combatientes antibolcheviques
+ ["typed_pages|A typed multi-page letter lying open under a lamp on a bishop's desk, " + ILEG,
+  "soldiers_far#médio-esq",
+  "europe_east_map|" + MAPA + ", showing Germany, Austria, Poland, the Baltic coast and the plains of the Soviet Union to the east",  # o código desenha seta leste→oeste
+  "ex_soldiers_camp|Hundreds of men in plain civilian coats seated in a barbed-wire internment camp field in 1946, seen from far away, no insignia" + FAR + SEM,
+  "hudal_letter_close#detalhe-baixo"],
+ # N037 sin respuesta; 1969 Perón a Luna; Núremberg
+ ["unanswered_desk|An empty presidential desk with an unopened letter in the in-tray, evening light through tall windows" + SEM,
+  f"peron_exile|{PERON69} sitting in a Madrid living room with a tall window, speaking calmly" + SEM + NOFLAG,
+  f"luna_interview|{LUNA} listening intently with a notebook in hand on a sofa" + SEM + "@@FÉLIX LUNA",
+  "german_friends_1945|A Buenos Aires club interior in 1945 with men in dark suits around a table, cigar smoke, a tall window, faces in shadow" + SEM,
+  "nuremberg_courtroom|The Nuremberg Palace of Justice courtroom in 1946: a wide hall with wooden benches and tall windows, empty, seen from the back" + SEM + NOFLAG,
+  "peron_portrait#médio-esq"],
+ # N038 Montini: 30 mil liras; Pablo VI
+ [f"montini_portrait|{MONTI} at a desk of the Vatican Secretariat of State, a window with the dome of Saint Peter's behind him" + SEM + "@@GIOVANNI MONTINI",
+  "vatican_corridor|A long frescoed corridor of the Apostolic Palace with a priest carrying a folder, quiet" + SEM,
+  "lire_envelope|A bundle of plain old banknotes without numbers in a simple envelope on a desk beside a typed note, " + ILEG,
+  "hudal_committee|A small committee in a Roman room with a bishop in cassock presiding at a table with five men, a coffee pot, blank papers" + SEM,
+  "vatican_st_peters#médio-esq",
+  "hudal_desk#detalhe-centro"],
+ # N039 memorias; documentos falsos; dos meses después llega otro papel
+ ["hudal_memoir|A thick old memoir book with a plain dark blank cover on a desk beside a pair of round glasses and a lamp" + SEM,
+  f"old_hudal|{HUDAL_OLD} in a book-lined study, hands folded, looking at the viewer" + SEM,
+  "forger_desk|Hands forging a blank document with a fine pen under a magnifying lamp, a row of rubber stamps",
+  "form_10100#médio-esq",
+  "passenger_unknown|A passenger seen from behind in a plain overcoat and hat on the deck of a ship looking at the horizon" + SEM + NOFLAG,
+  "atlantic_crossing#médio-dir",
+  "hudal_committee#médio-dir"],
+ # N040 El Húngaro: Buenos Aires 06/11/1948, vapor Sestriere, documento 74.369
+ ["sestriere_dock|A mid-sized 1940s Italian passenger steamer with a single funnel moored at the port of Buenos Aires, gangway down, passengers descending, hull without lettering" + SEM + NOFLAG + "@@VAPOR SESTRIERE",
+  "ba_arrival_hall|Passengers with suitcases walking along a quay toward a customs shed in Buenos Aires in 1948, wide view" + SEM + NOFLAG,
+  f"hungarian_passenger|{PAVE}, wearing plain round glasses and a hat, descending a ship's gangway with a small suitcase, his face turned down" + SEM + NOFLAG,
+  "doc_74369|A Red Cross travel document held open in two hands under a lamp, cream paper, blank fields, " + ILEG + "@@Nº 74.369",
+  "ba_port_1947#detalhe-centro"],
+ # N041 Pál Aranyos = Pavelić
+ [f"aranyos_portrait|{PAVE}, wearing plain round glasses, sitting stiffly in a plain suit in a rented room, hands on his knees" + SEM + "@@PÁL ARANYOS",
+  "widower_photo|A framed photograph of three small children on a bedside table in a small rented room, the faces too small to see" + SEM,
+  "cic_ba_report|An American agent in a civilian suit reading a typed report at a desk in Buenos Aires in 1948, a window with palm trees" + SEM,
+  "pavelic_college#detalhe-centro",
+  "via_tomacelli#médio-dir",
+  "san_girolamo#médio-esq"],
+ # N042 1949: Diputados piden informes; el gobierno lo niega
+ ["argentine_congress|The Argentine National Congress with its green dome in 1949 seen across a plaza, overcast" + SEM + NOFLAG,
+  "deputies_session|The chamber of deputies in session with rows of men in dark suits at curved desks and a speaker at a lectern, blank papers" + SEM + NOFLAG,
+  "sestriere_dock#médio-dir",
+  "govt_denial|A government spokesman in a dark suit shaking his head before reporters with notebooks" + SEM + NOFLAG],
+ # N043 1957: atentado en El Palomar; Chile; España; muere en Madrid 1959
+ ["el_palomar_street|A quiet suburban street of El Palomar near Buenos Aires in 1957: low houses, a tree-lined road, a parked car and a city bus stopped at the curb, seen from far away, no bodies, no blood" + SEM,
+  "bus_stop|An old Buenos Aires city bus standing at a stop with its doors open on an empty street, seen from far away, no bodies, no blood" + SEM,
+  f"pavelic_clinic|{PAVE} wrapped in a blanket in a wicker chair on a clinic terrace, seen from behind, a nurse nearby" + SEM,
+  "andes_flight|Snow-capped Andes seen from the window of an old propeller plane, cold light",
+  "madrid_1959|A wide Madrid avenue in 1959 with a few old cars, grey sky, a hospital building on the corner" + SEM + NOFLAG,
+  "pavelic_college#detalhe-alto"],
+ # N044 los americanos lo pusieron por escrito
+ ["rat_line_folder|A manila folder lying on a metal table in a US Army office in Vienna, completely blank cover, a typewriter beside it" + SEM,
+  "cic_typewriter#detalhe-centro",
+  "us_safe#médio-esq"],
+ # N045 CTA de inscrição: reuso do expediente anterior (El Húngaro), calmo, sem rosto/objeto-chave no canto superior direito
+ ["sestriere_dock#detalhe-baixo",
+  "ba_arrival_hall#médio-esq"],
+ # N046 La Copia: Viena 12/07/1948, informe Rat Line
+ ["vienna_1948|Vienna in 1948: the Ringstrasse with bombed buildings under repair and the spire of Saint Stephen's in the distance, grey day, few cars" + SEM + NOFLAG,
+  "cic_vienna_office|Two US Army counter-intelligence agents in plain civilian suits signing a report in an office in Vienna, a typewriter, venetian blinds" + SEM,
+  "rat_line_report|The first page of a typed report on a desk with only faint illegible lines, a red tab and a paper clip, under a lamp, " + ILEG + "@@RAT LINE",
+  "rat_line_folder#detalhe-alto",
+  "alpine_route|A winding mountain road over an Alpine pass with a lone truck and patches of snow" + SEM],
+ # N047 trato con Draganović: él consigue visados argentinos
+ [f"draga_handshake|{DRAGA} shaking hands with an American agent in a civilian suit over a desk in a dim room, a crucifix on the wall" + SEM,
+  "draga_portrait#médio-esq",
+  "visas_exchange|Two stacks of blank paper exchanged across a table: a pile of blank travel documents slid toward one man and a pile of blank visas toward the other" + SEM,
+  "german_border|A snowy road checkpoint at a border with a striped barrier pole and a small hut, a car waiting" + SEM + NOFLAG],
+ # N048 la operación no puede recibir aprobación oficial
+ ["denaz_office|An office of an Allied denazification board in 1948: a clerk with filing cards, long shelves of index drawers, no labels" + SEM,
+  "soviet_watchers|Two men in long grey overcoats and hats watching a building from a parked car at night, seen from across the street, faces hidden" + SEM,
+  "rat_line_report#detalhe-centro",
+  "closing_drawer|A hand pushing a desk drawer shut on a folder, dim light" + SEM],
+ # N049 10/04/1950: Draganović fichado; Barbie 1951; expediente de la Gestapo
+ ["cic_report_1950|A thin typed report on a desk in a US Army office in Rome with cypress trees in the window, " + ILEG + "@@INFORME DEL CIC, 1950",
+  "draga_portrait#médio-dir",
+  "index_card|A police index-card drawer open to a single card with a small photograph of a man's face turned away, " + ILEG,
+  "barbie_boarding|A man in a plain dark overcoat and hat walking up the gangway of an ocean liner at Genoa carrying a suitcase, seen from behind" + SEM + NOFLAG,
+  "genoa_port#médio-dir",
+  "gestapo_file|A thick dossier tied with string, with a worn grey blank cover, lying on a desk in dim light, no lettering"],
+ # N050 copia número dos, quemada; ODESSA como rumor
+ ["handwritten_footnote|The bottom of a typed page with a faint handwritten pencil note, close view under a lamp, " + ILEG + "@@COPIA Nº 2 · QUEMADA 14 ABR",
+  "burning_paper|A metal wastebasket with burning papers in a dim office, smoke rising, no people" + SEM,
+  "rat_line_report#detalhe-alto",
+  "archive_rumor|A US Army archive shelf with a single folder pulled halfway out, its tab blank" + SEM,
+  "printing_press|A rotary printing press in motion with streams of blank paper, ink rollers, a dim factory" + SEM,
+  "cic_report_1950#médio-esq"],
+ # N051 marzo 1967: Wiesenthal, Stangl detenido en Brasil
+ [f"wiesenthal_press|{WIES} speaking to a small group of journalists with notebooks in a cramped Vienna office, files stacked behind him" + SEM + "@@SIMON WIESENTHAL",
+  "sao_paulo_1967|An industrial street in São Paulo in 1967 with smokestacks, old cars and a hazy sky" + SEM + NOFLAG,
+  "stangl_arrest|Two plain-clothed police officers walking a man in a plain jacket along a street, seen from far away" + SEM,
+  "stangl_walking#médio-esq"],
+ # N052 organización de antiguos SS: Odessa
+ ["wiesenthal_press#detalhe-alto",
+  "secret_society|A circle of shadowy men in dark coats around a table in a smoky cellar, faces hidden, one hanging lamp" + SEM,
+  "mystery_door|A door in a dark corridor with a keyhole and light shining beneath it" + SEM],
+ # N053 carpeta vieja de contrabandistas del Tirol con tapa nueva
+ ["austria_ministry|A Vienna ministry archive office with high ceilings, an official in a grey suit holding an old folder, shelves behind" + SEM,
+  "tyrol_smugglers|Men with rucksacks crossing a snowy Alpine pass at night, small figures far away" + FAR + SEM,
+  "new_cover|A hand pasting a new blank cardboard cover onto an old yellowed folder, glue and scissors on the desk, no lettering" + "@@ORGANISATION ODESSA"],
+ # N054 Forsyth 1972, película 1974
+ [f"forsyth_typing|{FORS} typing on a portable typewriter in a plain room, the sheet blank" + SEM + "@@FREDERICK FORSYTH",
+  "novel_paperback|A thick paperback thriller on a bedside table, completely blank dark cover, no lettering anywhere" + SEM,
+  "cinema_1974|A 1970s cinema facade at night with a blank marquee and empty poster frames, a small queue" + SEM + NOFLAG],
+ # N055 Ludwigsburg: no pudieron autenticar; firmas; números en Buenos Aires
+ ["ludwigsburg|A plain 1960s German government building with a long room of filing cabinets inside, a prosecutor in a dark suit reading" + SEM + NOFLAG,
+  "prosecutors|Two German prosecutors in dark suits at a table covered with stacks of document folders" + SEM,
+  "sereny_interview#detalhe-centro",
+  "signatures|A fanned stack of documents each with a faint illegible signature at the bottom, " + ILEG,
+  "file_cabinet#detalhe-baixo",
+  "numbers_ba|A row of old cardboard file folders on an archive shelf in Buenos Aires, each tab blank, a few with faint illegible numbers" + SEM],
+ # N056 Buenos Aires 1998: decreto de Menem; Wiesenthal: puro show
+ [f"menem_decree|{MENEM} signing a document at a presidential desk while press photographers wait, seen from the side" + SEM + NOFLAG + "@@CARLOS MENEM",
+  f"wiesenthal_old|{WIES84} shaking his head skeptically in a Vienna office with stacks of files" + SEM,
+  "pink_palace#detalhe-baixo",
+  "sealed_archive|A locked iron door at the end of a long government corridor with strips of tape across it" + SEM],
+ # N057 Goñi, archivo de Migraciones, Hotel de Inmigrantes
+ [f"goni_archive|{GONI} sitting alone at a table with grey document boxes in a dim archive, taking notes in a notebook" + SEM + "@@UKI GOÑI",
+  "hotel_inmigrantes|The old Hotel de Inmigrantes in Buenos Aires: a long reddish brick building with rows of windows beside the river docks, plain, no signs" + SEM + NOFLAG + "@@HOTEL DE INMIGRANTES",
+  "landing_files|Stacks of old landing records bound in canvas folders, each with a blank paper tag, on shelves in a dusty room" + SEM,
+  "goni_archive#detalhe-alto"],
+ # N058 211.712 y 211.713: Priebke y Mengele
+ ["consecutive_files|Two thin cardboard landing folders side by side on a wooden table, tabs completely blank with only a faint illegible number each, one slightly open, under a lamp" + SEM + "@@Nº 211.712 / 211.713",
+  "priebke_file|A thin folder with a clipped small photograph of a man of about thirty-five turned three-quarters and out of focus, bareheaded, in plain civilian clothes" + SEM + "@@ERICH PRIEBKE",
+  "mengele_file|A thin folder with a clipped small photograph of a man of about thirty-seven turned three-quarters and out of focus, bareheaded, in plain civilian clothes" + SEM + "@@JOSEF MENGELE",
+  "landing_files#detalhe-centro",
+  "goni_archive#médio-esq"],
+ # N059 barcos distintos; Eichmann
+ ["two_ships|Two different passenger steamers at different docks in the harbour of Genoa, one with a single funnel and one with two funnels, seen from the quay, hulls without lettering" + SEM + NOFLAG,
+  "eichmann_file|A single folder at the bottom of a drawer opened a crack, dust on it, its tab " + ILEG + "@@ADOLF EICHMANN",
+  "consecutive_files#médio-dir",
+  "ba_dock_1950|A passenger ship arriving at dusk in Buenos Aires in 1950 with a single passenger on deck, calm river" + SEM + NOFLAG],
+ # N060 sistema organizado; "no había nada"
+ [f"goni_asking|{GONI} standing at a counter of a government archive office while an official behind it shakes his head, bare shelves behind" + SEM,
+  "landing_files#médio-esq",
+  "empty_shelf|A long metal archive shelf with only dust and an empty gap where boxes once stood" + SEM],
+ # N061 La Hoguera: 26/10/1998, Hugo Franco
+ [f"franco_office|{FRANCO} behind a large desk in a government office, one hand raised dismissively" + SEM + NOFLAG + "@@HUGO FRANCO",
+  "goni_asking#médio-esq",
+  "hotel_inmigrantes#médio-dir"],
+ # N062 habría quemado; el Congreso no lo dejó
+ ["burn_wish|A man's hand holding a lit match above a stack of old papers in a metal bin, shadow on the wall, no face" + SEM,
+  "congress_night|A long corridor inside the Argentine Congress at night, marble floor, tall doors, empty" + SEM + NOFLAG,
+  "franco_office#detalhe-centro",
+  "argentine_congress#médio-esq"],
+ # N063 04/12: parque frente al hotel; destruidos hace dos años
+ ["park_hotel|A small park with plane trees in front of the old Hotel de Inmigrantes, two men on a path seen from behind, speaking low" + SEM,
+  "official_whisper|A middle-aged official in a grey suit glancing over his shoulder and speaking low to a man with a notebook beside a park bench, seen from the side" + SEM,
+  "hotel_inmigrantes#detalhe-alto",
+  "compromising_files|Heavy brown folders tied with ribbon in wooden crates on a loading cart in a corridor" + SEM,
+  "official_letter_blank|A blank official letterhead on a desk with an untouched fountain pen, no writing" + SEM],
+ # N064 hoguera de noche en 1996; todo desapareció
+ ["bonfire_night|A large bonfire at night on a concrete pier behind a long dark brick building, flames and sparks, a few tiny silhouettes far away, no faces" + FAR + SEM,
+  "pier_smoke|The edge of an old pier at night with black water and smoke drifting, ashes on the planks, no people" + SEM,
+  "hotel_inmigrantes#médio-esq",
+  "ashes|A pile of grey paper ash with a few charred corners of blank pages on dark concrete",
+  "bonfire_night#detalhe-alto"],
+ # N065 papeles en Ginebra, EE. UU., archivo del colegio en Roma
+ ["geneva|Geneva on a grey winter day: old-town rooftops with the lakeside quay and mountains beyond, a plain stone building with tall windows" + SEM + NOFLAG + "@@GINEBRA",
+  "us_archive|A large archive stack room in the United States with long aisles of grey archive boxes, no labels" + SEM,
+  "anima_archive|A small private church archive in a Roman college: an old oak cabinet with one drawer open and a letter lying inside, candlelight" + SEM,
+  "redcross_ledgers#médio-esq",
+  "anima_church#médio-dir"],
+ # N066 2023: el rector pide perdón; Perón sin respuesta
+ ["rector_apology|A priest rector of about fifty-five in 2023 in a black clerical suit with a white collar standing in a church nave before a small group of elderly people seated, head bowed" + SEM,
+  "survivors_pews|Elderly people seated in the pews of a church seen from behind, a few holding hands, soft light" + SEM,
+  "anima_church#detalhe-alto",
+  "unanswered_desk#detalhe-centro",
+  "hudal_letter_close#médio-esq"],
+ # N067 la ODESSA de las novelas vs papeles
+ ["secret_society#médio-esq",
+  "paper_chain|A long row of hands each passing the same blank sheet of paper to the next across a very long table, cold light" + SEM,
+  "signing_hands|Close view of a hand signing a blank sheet with a fountain pen, a stamp pad and a stack of papers waiting" + SEM,
+  "papers_stack#médio-esq",
+  "authority_row|Three men in dark suits, a bishop in cassock and purple sash and a clerk with a rubber stamp standing side by side behind a long desk, seen from the front at a distance, faces small" + SEM],
+ # N068 pregunta final; Mossad
+ ["four_seats|Four empty chairs in a row in a bare hearing room, each with an object on the seat: a purple bishop's skullcap, a white cloth with a plain red cross, a plain folded khaki army cap without any insignia, a folded light-blue and white sash" + SEM,
+  "hudal_desk#aberto",
+  "redcross_office#detalhe-centro",
+  "cic_vienna_office#médio-esq",
+  "peron_portrait#detalhe-alto",
+  "mossad_house|A modest suburban house on a dusty Buenos Aires street at dusk with a black car parked outside, seen from far away, no people" + SEM + NOFLAG],
+]
+
+THUMBS = [
+    {"id": "thumb-A", "prompt": "Ink graphic novel illustration: an old worn brown leather suitcase standing upright on the left half of the frame, seen at a three-quarter angle, with two large luggage tags tied to the handle, the tags big and clearly readable by shape: one cream paper tag with a large plain red cross, and one tag with light-blue, white and light-blue horizontal stripes and a small yellow sun, plain dark slate-blue smooth background, faint dock planks only at the very bottom, the entire right half of the frame empty dark slate, cold side light, no people, no lettering, no text, no letters, no numbers, no hex codes"},
+    {"id": "thumb-B", "prompt": "Ink graphic novel illustration: one single open page of a 1940s Argentine passport seen from the front, slightly tilted, on the left half of the frame, cream paper with light-blue guilloche pattern, the national coat of arms of Argentina drawn very large and dominating the top of the page (golden sun, oval divided light-blue and white, two clasped hands holding a pole with a red Phrygian cap, laurel wreath), below it only blank typed field lines as faint illegible marks, no photo window or only a very small secondary one, no table, no lamp, no stamp, plain dark slate-blue smooth background, the entire right half of the frame empty dark slate, cold light, no lettering, no text, no letters, no numbers, no hex codes"},
+    {"id": "thumb-C", "prompt": "Ink graphic novel illustration: half-body portrait on the left of the frame of a man resembling Juan Domingo Perón around 1948, wearing the white dress uniform of an Argentine general with a peaked cap, plain uniform without readable medals, insignia or badges, nobody saluting, arms down, his face about 45% of the frame height, a confident half-smile, looking straight at the viewer, behind him a blurred pink colonial government palace facade (the Casa Rosada) with no flags, plain dark slate background tones elsewhere, the entire right half of the frame empty dark slate, no lettering, no text, no letters, no numbers, no hex codes"},
+]
 
 _textos = [x for x in B if "t" in x]
 if SB:

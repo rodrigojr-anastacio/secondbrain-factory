@@ -4,7 +4,7 @@ Promessa: Papel por papel, quién firmó la salida de los criminales nazis hacia
 
 Títulos: T1 Cómo los nazis llegaron a Argentina con papeles de un obispo, la Cruz Roja y Perón / T2 ODESSA: la red nazi que sacó a criminales de guerra hacia Argentina / T3 Perón y el obispo que le pidió 5.000 visados para nazis | Expedientes de la red nazi
 
-Gerado por `roteiro.py` (fonte única; edite lá). 2063 palavras, ~14:33.6 estimados a 143 ppm (com as pausas entre frases).
+Gerado por `roteiro.py` (fonte única; edite lá). 2092 palavras, ~14:45.8 estimados a 143 ppm (com as pausas entre frases).
 Os blocos [Nxxx] são os mesmos de `blocos.json` (lá com as tags do Fish).
 
 ## Hook
@@ -46,11 +46,11 @@ Os blocos [Nxxx] são os mesmos de `blocos.json` (lá com as tags do Fish).
 
 ## 3. El Formulario
 
-**[N015]** El Formulario. Roma, después de la guerra. El Comité Internacional de la Cruz Roja entrega documentos de viaje a quienes la guerra dejó sin papeles.
+**[N015]** El Formulario. Roma, mil novecientos cuarenta y seis. En una oficina de la Cruz Roja Internacional se llena el formulario diez mil cien: un documento de viaje para quien la guerra dejó sin papeles.
 
-**[N016]** El primer modelo es el formulario diez mil cien. Para llenarlo bastan dos testigos. Cuesta cincuenta liras.
+**[N016]** Para llenarlo bastan dos testigos. Cuesta cincuenta liras.
 
-**[N017]** El truco, según Steinacher: declararse apátrida, o alemán del Tirol del Sur, con la carta de un sacerdote. Una delegada de la Cruz Roja en Roma lo explicó así: era obispo, ¿cómo íbamos a negar la palabra de un sacerdote?
+**[N017]** El truco, según Steinacher: declararse apátrida, o alemán del Tirol del Sur, con la carta de un sacerdote. Una delegada de la Cruz Roja en Roma lo explicó hablando de un obispo que firmaba muchas de esas cartas: ¿cómo íbamos a negar la palabra de un sacerdote?
 
 **[N018]** En julio de mil novecientos cuarenta y siete, la Cruz Roja informa a Estados Unidos de veinticinco mil documentos emitidos. Según Steinacher, para mil novecientos cincuenta y uno son al menos ciento veinte mil. La gran mayoría, para refugiados de verdad.
 
@@ -102,7 +102,7 @@ Os blocos [Nxxx] são os mesmos de `blocos.json` (lá com as tags do Fish).
 
 **[N036]** Le pide cinco mil visados: tres mil para alemanes y dos mil para austríacos. Según los historiadores que la leyeron, no los llama refugiados. Los llama combatientes antibolcheviques. Dice que su sacrificio salvó a Europa del dominio soviético.
 
-**[N037]** No se conoce una respuesta de Perón. Pero años más tarde, en un libro autobiográfico, Perón llamó a los juicios de Núremberg una infamia.
+**[N037]** No se conoce una respuesta de Perón. Pero en mil novecientos sesenta y nueve, Perón le contó al historiador Félix Luna qué les había dicho a sus amigos alemanes en mil novecientos cuarenta y cinco: si Argentina no entraba en la guerra, ellos irían a Núremberg.
 
 **[N038]** Hudal tenía respaldo. En abril de mil novecientos cuarenta y nueve, según Steinacher, monseñor Giovanni Montini, de la Secretaría de Estado, le envía treinta mil liras para el comité de ayuda a austríacos que Hudal presidía. Y le escribe que el Papa bendice su trabajo. Montini sería Pablo Sexto.
 
