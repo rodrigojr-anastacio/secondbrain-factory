@@ -92,3 +92,12 @@ Copiar o vídeo anterior **sem `node_modules`** e linkar: `remotion/node_modules
 - Fade-out até o preto no último quadro reprova a conferência SSIM (0,42) mesmo estável; não faça.
 - Chave ElevenLabs pode voltar 401: a reserva Fish #NATASHA drama-3 funcionou (hook 1,36×, corpo 1,08×, sem tags do v3).
 - Faixa de legenda ocupa y≈900–1010: etiquetas fixas vão em y≥1022; esquemas de tela cheia terminam em y≤840.
+
+## Lições do 009 (02/12/2026, motor 2D `Video9`, mapa de focos)
+- **Rótulos de cidade/linha vão numa camada ACIMA do canvas de pontos**; sob 18 mil pontos, "BOA VISTA" virava "OA VISTA" (pré-QA bloqueante). Caixa escura atrás do nome do pino. Rótulo de linha (Equador, Manaus) acompanha a borda esquerda da câmera e desce se a linha encosta no topo.
+- Pontos de média em células de 0,25° parecem grade: aplicar jitter determinístico e raio menor que o dos pontos reais.
+- Ficha/HUD nunca passa do fim do bloco (+0,3 s): fichas do bloco anterior ficavam sobre o mapa do Pacífico.
+- Contador com milhar: `12.587` (pt-BR), nunca `12587`. Ficha numérica longa quebrava ("+3,6 °C"): espaço sem quebra.
+- Landsat do NASA EO vem em falsa cor (verde-neon): dizer COR FALSA no rótulo; MODIS em faixa tem cunha preta: dar zoom com origem do lado cheio.
+- Render: o Remotion com canvas de 18 mil pontos rodou ~70 s por bloco de 60 s na RTX 3090 (US$ 0,12 o vídeo inteiro numa só passagem); um bloco deu "timeout setting up the headless browser" 2× e passou com concorrência 2. **O `package-lock.json` tem de existir na pasta remotion** (o script falha no envio sem ele). Comando de render > 10 min: `nohup` + espera por `kill -0 <pid>` (não use `pgrep -f` com o texto do próprio comando).
+- Cortes no 1º minuto com câmera contínua de mapa: 2 (o skill pede ≥ 21; não vale para o motor 2D do canal).
