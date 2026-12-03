@@ -67,3 +67,14 @@
 - Vídeos de sobrevivência "30 Days…" com menos de 18 min — YOL, 2 vídeos, 33 mil e 11 mil
 - Thumb com muitos selos, setas e círculos — Hadalogy e StickBait, 7 vídeos, todos abaixo de 60 mil (canais de 8 a 14 dias)
 - Fonte: `pesquisa/tendencias/2026-11-30-batch.md`.
+
+## 2026-12-03 — 79 vídeos
+- Thumb de render 3D frontal simétrico, fundo preto com luz azul e magenta, sem texto: 1 canal (Airspeed), 12 vídeos, mediana 701 mil views.
+- "Why [AERONAVE]…" (pergunta sobre anomalia ou fracasso): 1 canal, 11 de 12 vídeos acima de 230 mil.
+- Thumb de pôster (humano + criatura gigante, letterbox, azul-gelo contra âmbar), com título "Full Fantasy Movie 4K": Everflame, 20 vídeos, mediana 317 mil, média 1,37 mi, top 3 = 71% das views.
+- "Raised a Monster" no Everflame: original 10,2 mi, variações seguintes 57 a 97 mil, ou seja, a repetição de premissa decai.
+- "What If You…": 2 canais, 26 vídeos, mediana ~28 mil; só os 2 com número extremo passaram de 900 mil.
+- "Every [X] in/of [Y]": 2 canais, 3 vídeos, 161 mil a 1,55 mi.
+- Thumb antes/depois com contador ("DAY 1 / DAY 365", "LV. 0 / LV. 999"): Would You Have Lived?, mediana 5,2 mil; o pico é 931 mil e 8 dos 13 vídeos têm menos de 6 mil.
+- Hook com aposta ou quiz e loop aberto ("hold on to your answers"), Humanss, 1,55 mi: n=1, hipótese.
+- Fonte: `pesquisa/tendencias/2026-12-03-batch.md`.
