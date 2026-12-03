@@ -14,7 +14,7 @@ const fadeIO = (t, t0, t1, fi = 0.3, fo = 0.3) => cl((t - t0) / fi) * cl((t1 - t
 const Check = ({ h = 80, cor = 'currentColor' }) => <svg width={h} height={h} viewBox="0 0 24 24" style={{ verticalAlign: '-0.12em' }}><path d="M3 13 L9 19 L21 5" fill="none" stroke={cor} strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 const Txt = ({ s: tx, h }) => String(tx).split('✓').flatMap((x, i, a) => i < a.length - 1 ? [x, <Check key={i} h={h * 0.8} />] : [x]);
 const fmt = (v, d = 1) => v.toFixed(d).replace('.', ',');
-const IMGS = ['br', 'pac_base', 'pac_anom', 'rio-jun', 'rio-nov', 'hls-nov', 'landsat-rr', 'modis-0101', 'modis-pa', 's2-wide', 's3-rr', 'marco-zero', 'lavrado', 'imerg-NORTE', 'imerg-AM'].map((n) => 'm9/' + n + (n.startsWith('imerg') ? '.png' : '.jpg')).concat(['fotos/card002.jpg', 'fotos/logo.png']);
+const IMGS = ['br', 'pac_base', 'pac_anom', 'rio-jun', 'rio-nov', 's2-nov-inset', 'br-n', 'lavrado-bg', 'landsat-rr', 'modis-0101', 'modis-pa', 's2-wide', 's3-rr', 'marco-zero', 'lavrado', 'imerg-NORTE', 'imerg-AM'].map((n) => 'm9/' + n + (n.startsWith('imerg') ? '.png' : '.jpg')).concat(['fotos/card002.jpg', 'fotos/logo.png']);
 const FONTES = [['Anton', 'Anton-Regular.ttf', '400', 'normal'], ['PlexMono', 'IBMPlexMono-Medium.ttf', '500', 'normal'], ['PlexMono', 'IBMPlexMono-Bold.ttf', '700', 'normal'], ['Playfair', 'PlayfairDisplay-Italic.ttf', '400 900', 'italic']];
 const useRecursos = () => {
   const [h] = useState(() => delayRender('fontes+imagens', { timeoutInMilliseconds: 300000 }));
@@ -35,6 +35,8 @@ const PAC = { w: 3800, h: 1300 };
 const P = (lon, lat) => [(((lon % 360) + 360) % 360 - 140) * 20, (30 - lat) * 20];
 const BR = { w: 5280, h: 4920 };
 const B = (lon, lat) => [(lon + 76) * 120, (6 - lat) * 120];
+// detalhe do Norte (ajuste 03/12): mesma camada do br.jpg a 240 px/grau, lon -67..-45, lat 6..-4,5 (zoom até 1,9 sem passar de 1,3× de ampliação)
+const BRN = { x: (-67 + 76) * 120, y: 0, w: 22 * 120, h: 10.5 * 120 };
 const IM = {
   NORTE: { px: 0.0140625, x0: -74.49296875, y0: 5.5929698709, e: 0.0140602582, w: 2048, h: 1394, src: 'm9/imerg-NORTE.png' },
   AM: { px: 0.0087890625, x0: -73.9956054688, y0: 2.4956047820, e: 0.008790436, w: 2048, h: 1422, src: 'm9/imerg-AM.png' },
@@ -128,6 +130,7 @@ const CenaPac = ({ s, t }) => (
 const CenaFoto = ({ s, t }) => {
   const p = cl((t - s.t0) / Math.max(0.01, s.t1 - s.t0)); const z = s.z[0] + (s.z[1] - s.z[0]) * sm(p);
   const ox = (s.pan?.[0] ?? 0) * (p - 0.5), oy = (s.pan?.[1] ?? 0) * (p - 0.5);
+  if (s.caixa) return <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}><Img src={staticFile(s.bg)} style={{ position: 'absolute', left: 0, top: 0, width: 1920, height: 1080 }} /><Img src={staticFile(s.src)} style={{ position: 'absolute', left: '50%', top: '50%', width: s.caixa, transform: `translate(calc(-50% + ${ox}px), calc(-50% + ${oy}px)) scale(${z})`, boxShadow: '0 14px 40px rgba(0,0,0,.6)' }} /></AbsoluteFill>;
   return <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}><Img src={staticFile(s.src)} style={{ position: 'absolute', left: '50%', top: '50%', width: s.w || 1920, height: s.h || 'auto', minHeight: s.h ? undefined : 1080, objectFit: 'cover', transform: `translate(calc(-50% + ${ox}px), calc(-50% + ${oy}px)) scale(${z})`, filter: s.filter, transformOrigin: s.ori || '50% 50%' }} /></AbsoluteFill>;
 };
 
@@ -178,6 +181,7 @@ const CenaBr9 = ({ s, t }) => {
     <AbsoluteFill style={{ background: '#0c2347', overflow: 'hidden' }}>
       <div style={{ position: 'absolute', left: 0, top: 0, width: BR.w, height: BR.h, transformOrigin: '0 0', transform: `translate(${960 - c.x * c.z}px, ${540 - c.y * c.z}px) scale(${c.z})` }}>
         <Img src={staticFile('m9/br.jpg')} style={{ width: BR.w, height: BR.h, filter: s.filter ?? 'brightness(1.55) saturate(1.3) contrast(1.05)' }} />
+        <Img src={staticFile('m9/br-n.jpg')} style={{ position: 'absolute', left: BRN.x, top: BRN.y, width: BRN.w, height: BRN.h, filter: s.filter ?? 'brightness(1.55) saturate(1.3) contrast(1.05)' }} />
         {(s.imerg || []).map((m, i) => { const o = fadeIO(t, m.t0, m.t1 ?? 1e9, m.fi ?? 0.8, 0.5); return o > 0 ? <div key={i} style={{ opacity: o }}>{imerg(m.k, m.op ?? 0.8)}</div> : null; })}
         {svgW(BR.w, BR.h, <>
           {(s.ufs || []).map((u, i) => { const o = fadeIO(t, u.t0, u.t1 ?? 1e9, 0.6, 0.5); if (o <= 0) return null; return ufPolys(u.uf).map((r, j) => <path key={i + '-' + j} d={caminho(r.map(([lo, la]) => B(lo, la)))} fill={u.fill || 'none'} fillOpacity={u.fo ?? 0.25} stroke={u.cor || '#fff'} strokeWidth={(u.w || 3.5) / c.z} strokeDasharray={u.tr ? `${14 / c.z} ${10 / c.z}` : undefined} strokeLinejoin="round" opacity={o} />); })}

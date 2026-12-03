@@ -11,3 +11,11 @@
 - Legenda `.srt` gerada do texto de tela por proporção de palavras: conferir a sincronia no Studio.
 - Peças esquemáticas com selo: manchas de 1997–98 e de risco para 2027 (REPRESENTAÇÃO / previsão NASA); TI Raposa Serra do Sol como área aproximada; estradas (b34) omitidas (sem dado OSM): mostra só a nuvem média de focos de fevereiro.
 - Niño 3.4 (28/11) e rio Negro (1/12) não foram atualizados no dia da voz (02/12): a fala mantém as datas.
+
+## Ajuste satélite 03/12 (pedido do Rodrigo: gancho de Boa Vista "bem ruim")
+- Auditoria de 43 planos raster: **20 reprovados, 20 corrigidos** (`ajuste-satelite/AUDITORIA.md`; antes × depois em `ajuste-satelite/antes-depois.jpg`). Regra: escala efetiva ≤ 1,3×, sem máscara chapada, sem nuvem no assunto, rótulo com a data real.
+- Gancho, b25 (jun × nov) e b27: HLS 30 m + máscara OPERA ciano (7,5×) → **Sentinel-2 L2A 10 m de 18/06 e 25/11/2026**, cor natural, mesmo recorte e estiramento (1,02–1,15×); rótulo do gancho agora "SATÉLITE 25 NOV 2026 · SENTINEL-2" (antes dizia 26/11, data da régua). Inserto do b39 trocado pelo mesmo Sentinel-2. MODIS do Pará (1,92×) → GIBS nativo 250 m sem cunha (0,74×). Lavrado (1,65×) → foto a 1.600 px sobre fundo desfocado. Sentinel-2 do b32 (1,31×) → 7.600 px (0,90×). Mapa-base nos zooms de RR/AP (1,35–1,9×) → camada de detalhe Blue Marble a 240 px/grau (≤ 0,95×). IMERG serrilhado → suavizado (σ 0,45 célula).
+- Render Runpod (RTX A4000 Community, 1 passagem, 10 blocos, 0 refeitos): 18.000 quadros (esperado 18.000), 67 amostras SSIM 480p mín. 0,967; 6 provas SSIM 1,000; **Pod destruído e conferido pela API (0 Pods, 0 volumes)**; US$ 0,06.
+- `qa.sh`: **600,000 s** (igual ao anterior, Δ 0), 1920×1080 30 fps H.264 + AAC; 0 telas pretas; −15,2 LUFS, pico −1,3 dBFS, LRA 2,3; 0 silêncios > 1,5 s. **Áudio idêntico byte a byte** ao da versão de 02/12 (stream AAC copiada). Contact sheet: `ajuste-satelite/contact-sheet-depois-render.jpg`.
+- `entrega/video.mp4` = novo (hardlink de `out/video.mp4`); versão anterior em `out/video-antes-ajuste.mp4` (e `out/mudo-antes-ajuste.mp4`), fora do git, para apagar quando o Rodrigo aprovar. Drive: o orquestrador sobe.
+- Fica como estava (fora do pedido): Thumb B (HLS + máscara OPERA); rótulo "MANAUS" encostado na ficha 15,83 M no b36 (já existia).

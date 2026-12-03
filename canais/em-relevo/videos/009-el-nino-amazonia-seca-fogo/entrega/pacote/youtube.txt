@@ -28,13 +28,14 @@ CAPÍTULOS
 8:51 A resposta
 
 FONTES
-INPE, Programa Queimadas (dados abertos): focos de calor do satélite de referência (AQUA_M-T), bioma Amazônia, 2003–2026, cálculo próprio de médias, razões e totais · NASA GPM IMERG (GES DISC): chuva por satélite, out–nov/2026 × média · NASA GIBS: Blue Marble, HLS (Harmonized Landsat Sentinel-2) e OPERA DSWx-HLS (NASA/JPL, água em superfície) · NASA Earth Observatory: Landsat 9 (23/02/2024) e MODIS (12/10/2026) · NASA MODIS Aqua (24/11/2026) · NOAA OISST v2.1 (NCEI/PSL): Niño 3.4 em 28/11/2026 · Governo de Roraima / Defesa Civil / Femarh (régua do rio Branco, focos e proibição de queimadas, nota de 27/11/2026) · Embrapa Roraima (chuva de outubro) · Serviço Geológico do Brasil / ANA (boletim de monitoramento, rio Negro em 1/12/2026) · INMET (prognóstico e probabilidade de El Niño, 1/12/2026) · Barbosa & Fearnside (1999), incêndios de 1997–98 em Roraima, INPA · Fonseca et al. (2017), fogo em Roraima após o El Niño de 2015–2016 · Limites estaduais IBGE; países Natural Earth.
+INPE, Programa Queimadas (dados abertos): focos de calor do satélite de referência (AQUA_M-T), bioma Amazônia, 2003–2026, cálculo próprio de médias, razões e totais · NASA GPM IMERG (GES DISC): chuva por satélite, out–nov/2026 × média · NASA GIBS: Blue Marble, HLS (Harmonized Landsat Sentinel-2) e OPERA DSWx-HLS (NASA/JPL, água em superfície; thumbnail B) · Copernicus Sentinel-2 L2A (ESA, via Earth Search/AWS): rio Branco em Boa Vista em 18/06 e 25/11/2026 · NASA Earth Observatory: Landsat 9 (23/02/2024) e MODIS (12/10/2026) · NASA MODIS Aqua (24/11/2026) · NOAA OISST v2.1 (NCEI/PSL): Niño 3.4 em 28/11/2026 · Governo de Roraima / Defesa Civil / Femarh (régua do rio Branco, focos e proibição de queimadas, nota de 27/11/2026) · Embrapa Roraima (chuva de outubro) · Serviço Geológico do Brasil / ANA (boletim de monitoramento, rio Negro em 1/12/2026) · INMET (prognóstico e probabilidade de El Niño, 1/12/2026) · Barbosa & Fearnside (1999), incêndios de 1997–98 em Roraima, INPA · Fonseca et al. (2017), fogo em Roraima após o El Niño de 2015–2016 · Limites estaduais IBGE; países Natural Earth.
 
 CRÉDITOS DAS IMAGENS (cortadas e redimensionadas, sem outra alteração)
 - Imagem do Sentinel-2 (22/02/2024): contém dados modificados do Copernicus Sentinel [2024], processados por Pierre Markuse (CC BY 2.0, via Wikimedia Commons).
+- Imagens do rio Branco em Boa Vista (18/06 e 25/11/2026): contém dados modificados do Copernicus Sentinel [2026].
 - Marco Zero do Equador, Macapá (20/03/2023): Albenir Sousa / Governo do Estado do Amapá (GEA), CC BY 3.0 (Wikimedia Commons).
 - Lavrado em Roraima: Maissa Queiroz, CC BY 4.0 (Wikimedia Commons).
-- Imagens de satélite: NASA (domínio público) e NOAA (domínio público). A água em ciano no rio Branco é a medição NASA/JPL OPERA sobre a imagem HLS.
+- Imagens de satélite: NASA (domínio público) e NOAA (domínio público). Na thumbnail B, a água em ciano é a medição NASA/JPL OPERA sobre a imagem HLS.
 - Mapas: dados INPE, NASA e NOAA acima; as manchas de 1997–98 e de risco para 2027 são representações, não contornos oficiais.
 
 MÚSICA E EFEITOS
@@ -52,6 +53,6 @@ CHECKLIST DE PUBLICAÇÃO (para o Rodrigo; fora da descrição)
 - "Testar e comparar": 3 thumbs (A/B/C) + 3 títulos pareados (bloco no topo); mp4 1080p. Depois do resultado, avise qual venceu.
 - Upload manual; janela sugerida: ver planejamento da noite (decisão do Rodrigo). Card/tela final para o vídeo 002 (FeSLzHvlkbo); sem próximo vídeo.
 - Os números são INPE (satélite de referência, série 2003–2026) com corte em novembro; Niño 3.4 de 28/11 e rio Negro de 1/12 ficam com a data na fala. Focos de dezembro não entram.
-- Fotos reais: Marco Zero (CC BY 3.0, GEA) e lavrado (CC BY 4.0): crédito na descrição. Sem foto do rio Branco seco em Boa Vista (licença não confirmada): o gancho usa o satélite NASA HLS de 25/11; sem foto de queimada no Pará (plano B: MODIS).
+- Fotos reais: Marco Zero (CC BY 3.0, GEA) e lavrado (CC BY 4.0): crédito na descrição. Sem foto do rio Branco seco em Boa Vista (licença não confirmada): o gancho usa o Sentinel-2 de 25/11 (troca do HLS em 03/12, `ajuste-satelite/AUDITORIA.md`); sem foto de queimada no Pará (plano B: MODIS).
 - Manchas de 1997–98 e de risco para 2027 têm selo REPRESENTAÇÃO / previsão NASA; terras indígenas só como área aproximada, sem foto.
 - Descrição e tags sem "morte/morreu/vítimas".

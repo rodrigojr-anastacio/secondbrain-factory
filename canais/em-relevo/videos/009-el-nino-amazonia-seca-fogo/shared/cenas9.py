@@ -46,8 +46,8 @@ INF = 1e9
 
 # ============================================================ b01 hook: rio Branco (satélite) -> mapa
 b = "b01"; s0 = Bs(b)
-cena(0, "foto", src="m9/rio-nov.jpg", z=[1.04, 1.28], pan=[-60, 20], h=1080, w=1920)
-h("rotulo", s0 + 0.2, Be(b) + 2, text="BOA VISTA (RR) · 26 NOV 2026 · SATÉLITE NASA HLS")
+cena(0, "foto", src="m9/rio-nov.jpg", z=[1.02, 1.2], pan=[-60, 20], ori="55% 58%", h=1080, w=1920)
+h("rotulo", s0 + 0.2, Be(b) + 2, text="RIO BRANCO · BOA VISTA (RR) · SATÉLITE 25 NOV 2026 · SENTINEL-2")
 h("ficha", W(b, "12"), W(b, "12") + 5.5, x=1500, y=400, big="12 CM", sub="RÉGUA DO RIO BRANCO · MENOR DA HISTÓRIA ALI", cor=CI, size=150, subsize=24)
 h("ficha", W(b, "janeiro") - 0.2, Be(b) + 2.0, x=1500, y=760, big="JAN–MAR", sub="PICO DO FOGO EM RORAIMA", cor=AM, size=100, subsize=26)
 
@@ -180,7 +180,7 @@ h("botao", s0 + 0.3, s0 + 2.8, text="INSCREVA-SE")
 b = "b17"; s0 = Bs(b); tf = s0 + 6.8
 cena(s0, "br", K=K((0, -56, -3, 0.95), (6.5, -53, -2.3, 1.1)), focos=[foco(10, s0, INF, fall=1.5), foco(11, s0 + 1.5, INF, fall=2.5)], ufs=[{"uf": "PA", "t0": s0 + 0.5, "cor": "#fff"}],
      rot=[{"lon": SAN[0], "lat": SAN[1] - 0.5, "text": "SANTARÉM", "t0": W(b, "Santarem")}, {"lon": -50.6, "lat": -0.2, "text": "FOZ DO AMAZONAS", "t0": W(b, "foz|afois")}])
-cena(tf, "foto", src="m9/modis-pa.jpg", z=[1.45, 1.6], pan=[0, 0], ori="88% 50%", h=1080, w=1920)
+cena(tf, "foto", src="m9/modis-pa.jpg", z=[1.0, 1.12], pan=[0, 0], ori="62% 45%", h=1080, w=1920)
 h("rotulo", tf + 0.2, tf + 3.2, text="PARÁ · 24 NOV 2026 · NASA MODIS")
 cena(tf + 3.4, "br", K=K((0, -53, -2.3, 1.1), (Be(b) - tf - 3.4, -52.5, -2.0, 1.0)), focos=[foco(11, 0, INF, fi=0.1)], ufs=[{"uf": "PA", "t0": 0, "cor": "#fff"}])
 h("ficha", W(b, "14"), Be(b) + 1.3, x=1480, y=320, big="14.582", sub="PARÁ · NOV · MÉDIA 8 MIL", cor=BRASA, size=110, subsize=26)
@@ -234,7 +234,7 @@ h("ficha", W(b, "cinco") - 0.5, Be(b) + 1.3, x=1380, y=930, big="MARÇO ≈ 5× 
 # ============================================================ b25: rio Branco jun × nov
 b = "b25"; s0 = Bs(b)
 cena(s0, "split", a="m9/rio-jun.jpg", b="m9/rio-nov.jpg", t1=Be(b))
-h("rotulo", s0 + 0.5, Be(b) + 1, text="RIO BRANCO · BOA VISTA (RR) · SATÉLITE NASA HLS · ÁGUA: NASA/JPL OPERA")
+h("rotulo", s0 + 0.5, Be(b) + 1, text="RIO BRANCO · BOA VISTA (RR) · SENTINEL-2 · 18 JUN × 25 NOV 2026")
 
 # ============================================================ b26: régua e chuva
 b = "b26"; s0 = Bs(b)
@@ -260,7 +260,7 @@ cena(s0, "br", K=K((0, -60.8, 2.8, 1.5), (10, -60.4, 3.2, 1.9)), focos=[foco(9, 
      manchas=[{"lon": -60.15, "lat": 4.1, "rx": 0.62, "ry": 0.85, "cor": "#FFFFFF", "t0": W(b, "terras", 0, -0.3), "t1": tl}])
 h("ficha", W(b, "1951|1"), tl, x=1640, y=290, big="1.135", sub="FOCOS EM RORAIMA · SET–NOV", cor=BRASA, size=110, subsize=26)
 h("ficha", W(b, "terco"), tl, x=1640, y=620, big="35,8%", sub="EM TERRAS INDÍGENAS · ÁREA APROXIMADA DA RAPOSA SERRA DO SOL", cor="#FFFFFF", size=90, subsize=22)
-cena(tl, "foto", src="m9/lavrado.jpg", z=[1.0, 1.1], pan=[0, 0], h=1080, w=1920)
+cena(tl, "foto", src="m9/lavrado.jpg", bg="m9/lavrado-bg.jpg", caixa=1600, z=[1.0, 1.06], pan=[0, 0], h=1080, w=1920)
 h("rotulo", tl + 0.2, Be(b) + 1, text="LAVRADO DE RORAIMA · FOTO: MAISSA QUEIROZ (CC BY 4.0)")
 
 # ============================================================ b29: proibição
@@ -338,7 +338,7 @@ cena(s0, "br", K=K((0, -58, -1.5, 0.6), (Be(b) - s0, -60.5, 2.2, 1.0)), imerg=[{
 h("ficha", W(b, "3"), Be(b) + 1.3, x=1560, y=300, big="+3,6\u00a0°C", sub="PACÍFICO · 28 NOV 2026", cor=BRASA, size=84, subsize=22)
 h("ficha", W(b, "58"), Be(b) + 1.3, x=1560, y=580, big="58%", sub="DA CHUVA NO NORTE · OUT–NOV", cor=CI, size=84, subsize=22)
 h("rotulo", W(b, "Equador"), Be(b) + 1.3, text="ACIMA DO EQUADOR: SECA ATÉ MARÇO")
-h("imagem", W(b, "rio") - 0.2, Be(b) + 1.3, src="m9/hls-nov.jpg", x=1580, y=240, w=520, borda=True)
+h("imagem", W(b, "rio") - 0.2, Be(b) + 1.3, src="m9/s2-nov-inset.jpg", x=1580, y=240, w=520, borda=True)
 
 # ============================================================ b40: o loop
 b = "b40"; s0 = Bs(b)
