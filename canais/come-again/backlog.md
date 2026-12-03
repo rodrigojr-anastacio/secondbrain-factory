@@ -6,7 +6,7 @@ Fora da 1ª leva: remédios (YMYL) e bebê (pesado demais para "nada apelativo")
 
 <!-- backlog-vivo:inicio (gerado por tools/rotinas/backlog.py; não edite à mão) -->
 
-## Backlog vivo (30/11/2026 20:12)
+## Backlog vivo (03/12/2026 09:41)
 
 Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); esta seção é espelho, gerada por `tools/rotinas/backlog.py md`. Reordenação seg/qui depois do garimpo (rotina `backlog`); a produção noturna (`tools/rotinas/noturna.py`) produz 1 vídeo por canal nas noites de sáb, dom, seg e ter (20:00), pegando o 1º item agendado; a data abaixo é a **noite de produção**; quem escolhe o dia de ir ao ar é o Rodrigo (a fábrica só sugere a janela). Nota = (demanda × encaixe × urgência)^(1/3). Item em produção ou além é congelado.
 
@@ -14,8 +14,6 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 
 | noite | pode ir ao ar | tema | status |
 |---|---|---|---|
-| seg 30/11 | qua ou sex | — (vaga) | |
-| ter 01/12 | sex ou sáb | — (vaga) | |
 | sáb 05/12 | dom ou seg | — (vaga) | |
 | dom 06/12 | seg ou qua | — (vaga) | |
 | seg 07/12 | qua ou sex | — (vaga) | |
@@ -23,12 +21,12 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 | sáb 12/12 | dom ou seg | — (vaga) | |
 | dom 13/12 | seg ou qua | — (vaga) | |
 | seg 14/12 | qua ou sex | — (vaga) | |
+| ter 15/12 | sex ou sáb | — (vaga) | |
 
 ### Temas (ordem da fila)
 
 | id | tema | nota (D·E·U) | status | noite (ao ar) | janela do tema | evidência principal |
 |---|---|---|---|---|---|---|
-| 73 | 80s Toys (Lawn Darts, Clackers, Snacktime Cabbage Patch) | 9.0 (9·9·9) | em_producao | - | perene | ToyAutopsy (90s toys): 187 mil views |
 | 74 | Vintage Candy (1900–1970) | 8.0 (9·8·7) | em_producao | - | perene | Steve Talks Food (candy): 6,0 mi views |
 | 75 | Drinks (Radithor, refrigerantes com bromo, energéticos) | 7.7 (8·8·7) | proposto | - | perene | Crunchy History (energy drinks): 550 mil views |
 | 76 | Chemistry Sets & Science Kits (Gilbert U-238) | 7.6 (7·9·7) | proposto | - | perene | Crunchy History (toys): 166 mil views |
