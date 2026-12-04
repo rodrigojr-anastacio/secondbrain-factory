@@ -9,7 +9,7 @@ Pedido do Rodrigo: "gera esse parallax para eu ver um exemplo" (sem vídeo de IA
 | `comparativo.mp4` (5,3 MB) | A em cima, B embaixo |
 | `preview.gif` (7,5 MB, 480 px) | só a B |
 | `frames.jpg` | 3 quadros por plano da B (início, meio, fim): repare o sujeito descolando do fundo |
-| `camadas/*_labels.jpg`, `depth_*_vis.jpg` | recorte em camadas e mapas de profundidade (os 5 mapas; os PNG das camadas ficam fora do git) |
+| `camadas/*_labels.jpg`, `depth_*_vis.jpg` | recorte em camadas e mapas de profundidade dos planos 1, 2 e 4 (os PNG das camadas e de profundidade ficam fora do git) |
 
 mp4 fora do git (o orquestrador sobe ao Drive).
 
