@@ -1,0 +1,54 @@
+# Crivo lotr-fr/002-radagast · rodada 1 · 04/12/2026
+Conferido: videos.list (11 ids: JfPzfnaItB8, TO9B1W6MeUY, f3u9_sDFOcM, oqNjmQlEt6M, _uSTsJwzmeE, GZLIhx8-C1M, VUHvLLoMrfI, 2vkl34VMGEU, h10Kocuf80w, p-BR3xKGdXI, wpms4nPyCsc; todas as views batem com a proposta, diferença < 2%), `medianas.json` (FG 38.723, D.C. Arthur 1.550 n=15, GW 61.106, Mémoires 2.539), `refs.csv` (174 linhas, busca por "fool/idiot/qui/devenu/arrivé"), mosaicos (`mosaico-radagast.jpg`, `mosaico-fr.jpg`), grade do canal (`conhecimento/thumbnails/lotr-fr-001-*`), bíblia v2 (README, titulo.md, thumb.md), `canal.yaml` (gerador codex), `padroes.md` (O que NÃO funciona), fontes do BRIEF (Contos Inacabados "Les Istari", Silmarillion "D'Aulë et Yavanna", SdA II 2/II 3) e ANGULO.md. Sem RAMO.txt: vale `biblia/`.
+
+## Par A: REPROVADO — « Qu'est devenu Radagast le Brun ? » + Thumb A (padrão declarado `objeto-simbolo`)
+0 Assunto em < 1 s: ok — "Radagast" é a 3ª palavra do título; a thumb sozinha (casa na floresta) não identifica nada.
+0b Nome pouco conhecido: n/a — a bíblia v2 trata Radagast como personagem conhecido do público FR (filmes).
+1 Evidência: título ok com ressalva · thumb **falha** — título: a família "o que houve com X depois" tem prova (FG 292.497, 7,6×; Les Mystères « Où était Sauron après… » 16.138, 22,9× — mediana de só 6 vídeos, frágil; D.C. Arthur « ce qui arrive après… » 330.979, 213× é de estrutura parecida, não igual). Thumb: as 2 referências não têm o padrão alegado: Terres Oubliées é close de **mão com o Anel** (objeto em primeiro plano, e de 31/08/2024, fora da janela) e HELIOS é águia pousando numa colunata com figura em primeiro plano; nenhuma é "construção/lugar vazio, sem figura, visto de longe". Padrão diferente do alegado = reprova.
+2 Promessa: **falha** — T1 vende o destino de Radagast, e o próprio EMBALAGEM/ANGULO dão a ele **~50 s** (capítulo 10:45–11:35, depois do payoff) e uma resposta que é "o texto não diz; ficou entre os bichos". É exatamente o "caso de ~1 minuto vendido como o vídeo todo" + "pagamento só no fim" do CRIVO, e a armadilha registrada em `padroes.md` ("título-pergunta que não é a pergunta central… túmulo de Qin, ~35 s de 16 min"). Pior: "o que aconteceu com ele / casa vazia" é o **consenso da manada** (hook de 5–6 de 8; Rhosgobel vazia em 7 de 8; "destino é mistério" em 6), não o ângulo escolhido (pacto das Águias, duas réguas). A frase-âncora "sa maison est vide" até 0:10 só repete o mistério, não paga.
+3 Par como peça só: título e thumb conversam ("devenu?" × "MAISON VIDE"), mas juntos vendem o sumiço, não a mesma promessa de B e C (verdito/duas réguas/o que ele causou). Falha de coerência entre os 3 pares.
+4 Celular: fraco — casa pequena castanha contra floresta verde-negra e céu cinza = contraste baixo; os 6–8 pássaros "virados para a casa" somem a 320×180; o foco vira "paisagem escura com texto". Ao lado do 001 (Minas Tirith + texto), a grade do canal fica "lugar + 2 palavras" de novo.
+5 Diferenciação: título — forma idiomática francesa, sem "après…", não é cópia; mas é a pergunta dos 3 clones ingleses (FG/BS/RU) e das traduções automáticas deles. Thumb — diferente do mosaico (sem rosto), ok.
+6 Regras: 32 caracteres; sem palavra proibida. **Bíblia v2 (thumb.md): "figura ou objeto do mistério… (não só lugar bonito)"**: uma casa vista de longe numa paisagem é lugar, não objeto; o rótulo `objeto-simbolo` não corresponde (seria `mapa-lugar`). Desvio não declarado = falha.
+7 Faz sentido (o par): talvez. Num feed FR sem vídeo nativo do tema, "Qu'est devenu Radagast" pode atrair clique, mas o vídeo não entrega o que o par promete (destino), e a retenção paga a conta. Talvez = reprova.
+Correção pedida: trocar **o par inteiro** para vender o ângulo. Título dentro da família da bíblia que o vídeo inteiro paga, ex.: « Qui était vraiment Radagast le Brun ? » ou « Pourquoi Yavanna a envoyé Radagast » (confira colisão e traga ≥ 2 refs do padrão ≤ 400 d acima da mediana). Se quiser manter "Qu'est devenu", o roteiro teria de fazer do destino a espinha (não é o caso; não recomendado). Thumb: um **objeto do mistério** de verdade em primeiro plano, com contraste (ex.: o cajado castanho de Radagast fincado/abandonado com aves pousadas; ou uma pena de águia caída sobre folhas de Yavanna), texto que aponte para a régua/verdito e não para o sumiço; referências que sejam de fato "objeto em close + 2 palavras".
+
+## Par B: APROVADO — « Pourquoi Tolkien dit que Radagast a échoué » + Thumb B (padrão `conflito-xvy`)
+0 Assunto em < 1 s: ok — "Pourquoi Tolkien" já situa o universo; "Radagast" na 5ª palavra. A thumb sozinha não identifica (Manwë e Yavanna não são reconhecíveis para o público comum), o título resolve.
+0b Nome pouco conhecido: n/a (Radagast é conhecido; Manwë/Yavanna não são o sujeito do título).
+1 Evidência: título ok · thumb ok — "Pourquoi…": D.C. Arthur 333.182 (215×), Ledy 15.372 (15×, mediana 1.000 medida pelo propositor), nosso "Pourquoi Frodon…" 7,1 mil/CTR 5,74%. Conflito lado a lado: GW Gandalf × Radagast 334.019 (5,5×); D.C. Arthur Gandalf × Balrog 333.182 (215×).
+2 Promessa: ok, com obrigação a apertar (ver "Obrigações") — o verdito ("un seul resta fidèle"/"délaissa Elfes et Hommes") e as duas réguas (nota de Christopher Tolkien) estão nos Contos Inacabados; o pacto das Águias no Silmarillion. É o ângulo, e é a espinha do vídeo (placar de duas colunas).
+3 Par como peça só: bom — título afirma o julgamento do autor; a thumb mostra que havia dois senhores → "falhou com qual?". Não repete a ideia.
+4 Celular: ok com ressalva — azul × verde com o feixe dourado lê bem e foge de todo o mosaico (9/9 closes de rosto). O Radagast "minúsculo embaixo" vai sumir a 320×180: ou ele cresce o bastante para ler como "mago castanho" (figura de costas ~1/5 da altura) ou sai; não pode virar um 3º foco ilegível.
+5 Diferenciação: título — ninguém põe Tolkien como juiz; evita "trahi" (Chroniques). Thumb — nenhuma do tema tem Valar.
+6 Regras: 42 caracteres; sem palavra proibida; rostos pequenos, sem raio, Yavanna de verde (fichas canon). Atenção: Manwë e Yavanna **não** são inimigos (o ângulo é o pacto entre eles): poses "um diante do outro", severos, não hostis, sem armas apontadas.
+7 Faz sentido (o par): sim — no meio de 9 caras do filme, um duelo de cores divino com "DEUX MAÎTRES" e a afirmação polêmica de que Tolkien o considera um fracasso é um clique diferente e o vídeo paga.
+
+## Par C: REPROVADO — « Radagast, le magicien que Saroumane traitait d'idiot » + Thumb C (padrão `cena-acao`)
+0 Assunto em < 1 s: ok — "Radagast" é a 1ª palavra; Orthanc + águia são reconhecíveis.
+0b Nome pouco conhecido: n/a.
+1 Evidência: título **falha** · thumb ok — o padrão alegado ("X, le [epíteto] que Y traitait de…") **não aparece** em nenhuma das 3 referências: GW "The Betrayal of Radagast" é "The [substantivo] of X"; Mémoires « La Véritable Histoire de SARUMAN » é "a verdadeira história de X"; Nibor « Pourquoi Saroumane est un gros bébé » é "Pourquoi…" e veio sem link, data nem mediana. Padrão diferente do alegado = reprova. Thumb: Les Mystères (figura em ação, 16.138, 22,9×) e HELIOS (águia em movimento, 37.452, 19,2×, declarada como nicho amplo) servem para `cena-acao`.
+2 Promessa: ok no material (recado, "Bird-tamer… Fool", "the undoing of Saruman's plot", Gwaihir em noite de lua: SdA II 2), paga no hook até 0:15. Mas o par vende a tese **de consenso** ("salvou Gandalf sem saber", 7 de 8 da manada; o insulto, 5 de 8) e não o ângulo (por que a águia veio: o pacto). Isolado seria aceitável; junto com a falha de evidência, não passa.
+3 Par como peça só: bom — o insulto no título, a consequência na thumb ("GRÂCE À LUI"). Ressalva: na imagem "lui" pode ser lido como a águia; o título resolve.
+4 Celular: ok — silhueta da águia contra a lua, 1 foco, contraste forte; destaca-se no mosaico.
+5 Diferenciação: título — **colisão de ideia** com "Radagast the Brown: Why Saruman Called Him a Fool" (Ranger of the Realms, 8.522, 01/12/2026, 3 dias antes) e com o hook do In Deep Geek ("Saruman o achava tolo…", 955 mil). A forma francesa difere, mas o gancho é o mesmo. Thumb — única no tema.
+6 Regras: 52 caracteres; "idiot" não é palavra proibida; sem rosto (Gandalf de costas); Orthanc com 4 pilares, noite de lua, sem mariposa: ok.
+7 Faz sentido (o par): talvez — a imagem chama, e para quem só viu os filmes (onde a mariposa é de Gandalf) "grâce à lui" é novidade; mas o gancho do insulto já está em inglês e o título não tem prova de padrão. Talvez = reprova.
+Correção pedida: **só o título** (a thumb C pode ficar). Reescrever num padrão com ≥ 2 refs reais (≤ 400 d, acima da mediana, idealmente FR) e que aponte para o ângulo, não só para o insulto. Ex.: « Pourquoi l'Aigle est venu chercher Gandalf » / « L'appel de Radagast qui a sauvé Gandalf » (confira colisão e traga as refs do padrão). Se mantiver o insulto, prove o padrão "X, le … que Y …" com vídeos de verdade.
+
+## Diferenciação entre as 3 thumbs: ok (rótulos a corrigir)
+- A: "casa vazia, floresta escura, pássaros" — na prática `mapa-lugar`, não `objeto-simbolo`.
+- B: "dois deuses, azul contra verde".
+- C: "águia carrega mago, torre, lua".
+Composição, elemento dominante e tipo de texto distintos; `variantes.json` existe e bate com o EMBALAGEM.md; B e C fogem da grade do canal (001 = lugar + texto; acervo = rosto de orc); A fica perto do 001 (lugar + 2 palavras) — mais um motivo para a nova A ser objeto em close. Todas executáveis no Codex com as fichas do portão de lore.
+
+## Obrigações para o roteiro: vagas (o que falta)
+- T2: hoje "o porquê do verdito fecha até ~10:45" = pagamento só no fim. Exigir: **até 1:00**, a resposta literal de Tolkien (paráfrase marcada: épris des bêtes et des oiseaux, il délaissa Elfes et Hommes, mesurée à la mission de Manwë) como 1ª resposta; o payoff (~9:30–10:45) entrega a 2ª régua (Yavanna/pacto).
+- T1: frase-âncora e momento de pagamento terão de ser refeitos para o novo título A (a atual "sa maison est vide" não paga nada).
+- T3 novo: frase-âncora no hook e onde se paga o "porquê a águia veio" (payoff do pacto, com a interpretação marcada como leitura nossa).
+- Definir onde o "Fool/idiot" aparece (cartão de citação, palavra de Lauzon conferida) se o insulto continuar em algum título.
+
+## Veredito: REPROVADO (1 de 3) — rodada 1 de 3
+- Par A: trocar título **e** thumb — T1 vende o destino (~50 s no fim, consenso da manada, resposta "o texto não diz"); thumb é lugar e não objeto, referências não batem com o padrão. Novo par na família da bíblia que venda o ângulo (duas réguas/Yavanna), thumb `objeto-simbolo` real em close.
+- Par C: trocar só o título — padrão "X, le … que Y traitait de…" sem nenhuma referência real e gancho do insulto já usado ("Why Saruman Called Him a Fool", 01/12/2026); novo título com padrão provado que aponte para o porquê da águia.
+- Obrigações: T2 com 1ª resposta até 1:00; frases-âncora novas para A e C.
