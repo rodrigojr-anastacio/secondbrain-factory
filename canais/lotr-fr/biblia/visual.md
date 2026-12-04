@@ -20,6 +20,11 @@ O canal segue o **livro** (Hobbit, SdA, Silmarillion, Contos Inacabados, Cartas)
 - Validação: `../pesquisa/relancamento-2026-12-04/amostras-radagast/v2/` (LEIA.md + comparativo.jpg).
 - **Próximo passo (não implementado):** checar o **texto do roteiro** (SCRIPT.md / blocos.json) contra as mesmas fichas (fato, nome FR, cronologia) antes da voz.
 
+## Motion (preferência do Rodrigo, 04/12/2026)
+- **Motion em mapas** (rota se desenhando, câmera viajando no mapa) **e em números** (contadores, placar animado), **quando fizer sentido** ("gosto de motion nos mapas e números, quando fizer sentido").
+- **Parallax 2.5D em teste, aprovação pendente:** amostra em `../pesquisa/relancamento-2026-12-04/teste-parallax/` (NOTAS.md: método, custo US$ 0, onde usar e onde não). Até ele aprovar, segue Ken Burns.
+- **Vídeo de IA fora** por enquanto.
+
 ## Edição e texto na tela
 - Mapa esquemático em pergaminho, com rotas e marcadores (componente do 001).
 - Tipografia serifada (Cinzel/Cormorant); **legenda embaixo** e, na tela, no máximo palavras-chave (nome da cidade, Era, número estimado). Nunca a mesma frase em título grande e legenda ao mesmo tempo.
