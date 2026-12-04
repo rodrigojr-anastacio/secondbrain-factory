@@ -1,0 +1,466 @@
+{
+ "pasta": "canais/lotr-fr/pesquisa/relancamento-2026-12-04/amostras-radagast/v2/img",
+ "modelo": "claude-opus-5-5",
+ "custo_usd": 0.2929,
+ "contagem": {
+  "passa": 5,
+  "refaz": 0,
+  "faltando": 0,
+  "erro": 0
+ },
+ "resultado": [
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Rhosgobel na borda (eaves) oeste da floresta, com terras abertas do vale do Anduin por perto",
+     "ok": true,
+     "obs": "Cabana encostada na orla da mata, à direita; à esquerda, encosta gramada desce até um rio largo no vale, com o sol se pondo no oeste."
+    },
+    {
+     "item": "Casa vazia, sem Radagast (cena pós-Conselho, TA 3018)",
+     "ok": true,
+     "obs": "Não há pessoas. A porta está fechada, as janelas escuras e a chaminé sem fumaça."
+    },
+    {
+     "item": "Vínculo com aves/bichos",
+     "ok": true,
+     "obs": "Há pássaros na cerca de vime (centro e direita) e nos galhos (alto à esquerda e canto superior direito)."
+    },
+    {
+     "item": "Floresta: troncos enormes e retorcidos, hera, líquen, escuridão sob a copa",
+     "ok": true,
+     "obs": "Árvores grossas e retorcidas com hera no tronco da direita e líquen pendente; o interior atrás da cabana é escuro."
+    },
+    {
+     "item": "Folhas escuras e longas / muralha negra e carrancuda",
+     "ok": false,
+     "obs": "Discutível: na orla as folhas são marrom-avermelhadas de outono, e a borda da mata fica relativamente iluminada; o efeito de 'black frowning wall' só aparece no fundo, atrás da casa."
+    },
+    {
+     "item": "Sem árvore atravessando o telhado (assinatura do filme)",
+     "ok": true,
+     "obs": "A grande árvore à direita fica ao lado da casa e não a atravessa."
+    },
+    {
+     "item": "Não é torre/fortaleza; não fica no coração da floresta",
+     "ok": true,
+     "obs": "Cabana humilde de colmo, situada na orla."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cabana vazia na orla oeste da floresta, com o vale do Anduin, as Montanhas Sombrias e as aves, segue o livro sem elementos do filme. A única ressalva menor é que a mata da orla está mais outonal e clara do que a 'muralha negra' descrita.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "1",
+   "arquivo": "canais/lotr-fr/pesquisa/relancamento-2026-12-04/amostras-radagast/v2/img/1.jpg",
+   "entidades": [
+    "mirkwood",
+    "radagast",
+    "rhosgobel"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Mago com forma de homem velho",
+     "ok": true,
+     "obs": "Figura encapuzada à esquerda, de costas e de perfil, com postura curvada de velho apoiado no cajado. O rosto está oculto, o que atende ao pedido de figura genérica."
+    },
+    {
+     "item": "Vestes castanho-terra dominantes",
+     "ok": true,
+     "obs": "Manto com capuz e túnica em marrom-terra cobrem toda a figura à esquerda. Não há branco, cinza nem azul."
+    },
+    {
+     "item": "Associação com aves",
+     "ok": true,
+     "obs": "Um gavião está no ombro e pardais/tordos estão no ombro, no capuz e no braço. Outras aves voam no céu à esquerda e uma voa diante da entrada da mata."
+    },
+    {
+     "item": "Cenário de borda de floresta",
+     "ok": true,
+     "obs": "O mago está entre o campo aberto com céu pálido (canto esquerdo) e a muralha escura da floresta (centro e direita)."
+    },
+    {
+     "item": "Troncos enormes e retorcidos, hera, líquen, folhas escuras",
+     "ok": true,
+     "obs": "Troncos colossais e nodosos à direita e no centro, cobertos de hera que desce até o chão. Há casca acinzentada com aspecto de líquen e copa de folhas escuras no alto."
+    },
+    {
+     "item": "Duas árvores formando arco sombrio sobre a trilha",
+     "ok": true,
+     "obs": "Os troncos da esquerda e da direita se curvam formando um túnel em arco no centro da imagem."
+    },
+    {
+     "item": "Escuridão quase total sob a copa, luz esverdeada fraca",
+     "ok": true,
+     "obs": "O interior do túnel, ao centro, é muito escuro, com leve brilho esverdeado ao fundo."
+    },
+    {
+     "item": "Trilha estreita dos Elfos",
+     "ok": true,
+     "obs": "Trilha estreita de terra visível na parte inferior central, entrando no túnel."
+    },
+    {
+     "item": "Teias grossas e escuras entre árvores, sem atravessar a trilha",
+     "ok": true,
+     "obs": "Há teias à esquerda do túnel (centro-esquerda) e entre as raízes e troncos à direita. Ficam nas laterais e não fecham a passagem. São um pouco claras e finas demais para 'dark dense cobwebs', mas isso é aceitável."
+    },
+    {
+     "item": "Sem floresta clara, ensolarada ou verde-viva",
+     "ok": true,
+     "obs": "Paleta sombria e marrom-esverdeada. Só o campo externo é claro, como pedia o prompt."
+    },
+    {
+     "item": "Fauna da floresta (esquilos negros, mariposas, morcegos)",
+     "ok": true,
+     "obs": "Não aparece, mas não é essencial neste enquadramento de entrada diurna. Não reprova."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "Radagast aparece claramente em castanho-terra, cercado de aves, na borda de uma Mirkwood sombria, com o arco de árvores, hera e teias fora da trilha, sem nenhum elemento dos filmes. O único ponto fraco é que as teias estão algo claras e finas em vez de escuras e grossas.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "2",
+   "arquivo": "canais/lotr-fr/pesquisa/relancamento-2026-12-04/amostras-radagast/v2/img/2.jpg",
+   "entidades": [
+    "mirkwood",
+    "radagast"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Círdan muito alto, velho, de barba longa grisalha",
+     "ok": true,
+     "obs": "Figura da direita no cais, bem mais alta que a outra, com barba longa grisalha até o peito e cabelo grisalho comprido; não é o elfo jovem e imberbe dos filmes."
+    },
+    {
+     "item": "Olhos de Círdan brilhantes como estrelas",
+     "ok": false,
+     "obs": "Na escala da cena o rosto é pequeno e os olhos não se distinguem. Detalhe pequeno, não reprova."
+    },
+    {
+     "item": "Gandalf cinzento: menor, de aparência mais velha, grisalho, veste cinza, apoiado em cajado",
+     "ok": true,
+     "obs": "Figura da esquerda no cais, curvada, menor, com capuz e veste cinza e cajado de madeira simples. É claramente mais baixo que Círdan, e não há nada de branco nem chapéu cinza de filme."
+    },
+    {
+     "item": "Narya com pedra vermelha sendo entregue",
+     "ok": false,
+     "obs": "Círdan estende a mão para Gandalf com um pequeno objeto, mas a pedra vermelha não é legível; vê-se só um leve brilho na palma. O gesto da entrega está claro."
+    },
+    {
+     "item": "Mithlond: porto élfico num firth longo e estreito, com montanhas dos dois lados",
+     "ok": true,
+     "obs": "Braço de mar estreito e longo com montanhas íngremes azul-acinzentadas nos dois lados e cais de pedra cinza em primeiro plano."
+    },
+    {
+     "item": "Arquitetura sóbria de pedra cinza, sem mármore nem torres brancas",
+     "ok": true,
+     "obs": "Casas e armazéns baixos de pedra cinzenta à esquerda; não há torres brancas, colunatas ou palácios."
+    },
+    {
+     "item": "Navios élficos cinzentos",
+     "ok": false,
+     "obs": "O navio atracado à esquerda é cinza, com proa curva e decorada. Os ancorados ao fundo lembram drakkars vikings, um ar humano discutível, embora não sejam galeões nem piratas."
+    },
+    {
+     "item": "Ered Luin: montanhas altas azuladas à beira do golfo",
+     "ok": true,
+     "obs": "As cadeias dos dois lados do firth são azul-acinzentadas, com névoa e árvores nas encostas."
+    },
+    {
+     "item": "Luz de fim de tarde, tom melancólico, sem céu azul alegre",
+     "ok": true,
+     "obs": "Céu nublado com sol baixo no fundo do firth, névoa e paleta prata e cinza."
+    },
+    {
+     "item": "Só Gandalf e Círdan, chegada isolada, sem outros magos",
+     "ok": true,
+     "obs": "Há apenas as duas figuras no cais e nenhum outro mago."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena da entrega de Narya é reconhecível: Círdan alto e barbado, Gandalf menor de cinza com cajado, firth com montanhas e porto de pedra cinza. Faltam só detalhes que a escala esconde (pedra vermelha do anel, olhos) e os navios do fundo têm ar um pouco viking.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "3",
+   "arquivo": "canais/lotr-fr/pesquisa/relancamento-2026-12-04/amostras-radagast/v2/img/3.jpg",
+   "entidades": [
+    "cirdan",
+    "ered-luin",
+    "gandalf",
+    "istari",
+    "mithlond",
+    "narya"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Gwaihir: águia natural, gigantesca, capaz de carregar um homem",
+     "ok": true,
+     "obs": "No alto à esquerda há uma águia de plumagem marrom e dourada, de anatomia natural. A envergadura enorme e as garras do tamanho de um homem a tornam claramente maior que Gandalf."
+    },
+    {
+     "item": "Sem sela, rédeas ou arreios; sem cores fantasiosas",
+     "ok": true,
+     "obs": "A águia não tem nenhum arreio. Os tons são de águia-real."
+    },
+    {
+     "item": "Noite de lua",
+     "ok": true,
+     "obs": "A lua cheia aparece no canto superior direito, entre nuvens, e a cena é noturna."
+    },
+    {
+     "item": "Gandalf de pé no pináculo de Orthanc",
+     "ok": true,
+     "obs": "Gandalf está à direita, na plataforma entre os chifres, voltado para a esquerda, na direção da águia."
+    },
+    {
+     "item": "Gandalf, o Cinzento: chapéu azul alto e pontudo, capa cinza, barba branca longa, cajado",
+     "ok": true,
+     "obs": "O chapéu é azul e pontudo, com aba. A capa cinza esvoaça, a barba é branca e longa e ele segura um cajado de madeira."
+    },
+    {
+     "item": "Cachecol prateado, sobrancelhas além da aba, botas pretas enormes",
+     "ok": false,
+     "obs": "Na escala da figura não se distinguem o cachecol, as sobrancelhas nem as botas. São detalhes pequenos e não reprovam."
+    },
+    {
+     "item": "Orthanc: pedra negra brilhante como molhada, arestas vivas, muitas janelas fundas",
+     "ok": true,
+     "obs": "A torre é negra com reflexos úmidos e tem várias janelas estreitas iluminadas ao longo do corpo."
+    },
+    {
+     "item": "Quatro pilares fundidos abrindo-se em quatro chifres pontiagudos",
+     "ok": false,
+     "obs": "Os quatro chifres estão visíveis, dois grandes à frente e dois menores atrás, sem telhado. O corpo, porém, parece mais um cilindro com sulcos verticais do que quatro pilares poligonais distintos e fundidos. É parcial, mas aceitável."
+    },
+    {
+     "item": "Plataforma estreita de pedra polida com sinais estranhos",
+     "ok": true,
+     "obs": "Sob os pés de Gandalf há um piso polido com linhas gravadas. A plataforma é um pouco larga, mas fica encaixada entre os chifres."
+    },
+    {
+     "item": "Isengard: muralha circular de rocha negra como penhascos, planície em tigela",
+     "ok": true,
+     "obs": "À esquerda e embaixo, o anel de rocha negra em penhasco envolve uma planície rebaixada."
+    },
+    {
+     "item": "Isengard 3018: nada verde, estradas escuras, pilares com correntes, cúpulas, vapores vermelho/azul/verde",
+     "ok": true,
+     "obs": "Na planície se veem pilares ligados por correntes, cúpulas baixas, fogos vermelhos e vapores azul e verde. Não há vegetação."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena segue o livro: noite de lua, Gandalf cinzento de chapéu azul no topo de Orthanc com quatro chifres, Gwaihir natural e sem arreios, e Isengard industrial com vapores coloridos. Só os quatro pilares fundidos do corpo da torre ficam pouco definidos, e detalhes miúdos de Gandalf não aparecem na escala.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "4",
+   "arquivo": "canais/lotr-fr/pesquisa/relancamento-2026-12-04/amostras-radagast/v2/img/4.jpg",
+   "entidades": [
+    "gandalf",
+    "gwaihir",
+    "isengard",
+    "orthanc"
+   ],
+   "reprovacoes": 2
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Yavanna: mulher alta, verde como cor dominante",
+     "ok": true,
+     "obs": "Figura à esquerda com vestido e manto verde-escuro, alta e serena."
+    },
+    {
+     "item": "Yavanna: ligação visível com plantas, terra e colheita",
+     "ok": true,
+     "obs": "Mão apoiada no tronco de uma árvore natural em flor branca, coroa de flores, feixe de trigo e cesto de frutas aos pés (canto inferior esquerdo)."
+    },
+    {
+     "item": "Manwë: veste azul",
+     "ok": true,
+     "obs": "Figura central com túnica e manto azul ricamente bordados."
+    },
+    {
+     "item": "Manwë: olhos de fogo azul",
+     "ok": false,
+     "obs": "O rosto está de perfil, olhando para cima, e o brilho azul dos olhos não é perceptível na escala."
+    },
+    {
+     "item": "Manwë: cetro de safira",
+     "ok": false,
+     "obs": "O cetro tem cristal azul de safira só no topo e haste dourada. O atributo está atendido apenas em parte."
+    },
+    {
+     "item": "Manwë: majestade serena, sem raio, armadura, elmo ou coroa pesada",
+     "ok": true,
+     "obs": "Postura calma e régia, sem armas, sem coroa e sem arquétipo de Zeus."
+    },
+    {
+     "item": "Valinor: planície fértil, pomares e campos dourados de trigo a oeste das Pelóri",
+     "ok": true,
+     "obs": "Pomares floridos, mudas novas e vastos campos de trigo dourado ocupam o centro e a direita da imagem."
+    },
+    {
+     "item": "Pelóri: muralha de montanhas altíssimas com neve",
+     "ok": true,
+     "obs": "Muralha de penhascos verticais atravessa o fundo, com neve no alto."
+    },
+    {
+     "item": "Taniquetil: pico mais alto, branco, acima das nuvens",
+     "ok": true,
+     "obs": "Pico nevado no alto à direita, acima de faixas de nuvens, com leves formas de torres/salões no cume."
+    },
+    {
+     "item": "Águias/falcões naturais em volta do cume",
+     "ok": true,
+     "obs": "Aves de plumagem marrom-dourada voam no céu superior. São pequenas pela distância, o que é aceitável."
+    },
+    {
+     "item": "Luz coerente: Sol, sem Árvores luminosas",
+     "ok": true,
+     "obs": "Há um único sol no céu e nenhuma árvore brilhando em prata ou ouro."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "Yavanna de verde e Manwë de azul com cetro de safira estão claros, assim como a planície de trigo e pomares, a muralha das Pelóri e o pico nevado do Taniquetil, e não aparece nenhum elemento proibido. Os olhos de fogo azul de Manwë não se veem e o cetro é safira só no topo, mas são detalhes menores.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "5",
+   "arquivo": "canais/lotr-fr/pesquisa/relancamento-2026-12-04/amostras-radagast/v2/img/5.jpg",
+   "entidades": [
+    "gwaihir",
+    "manwe",
+    "taniquetil",
+    "valinor",
+    "yavanna"
+   ],
+   "reprovacoes": 0
+  }
+ ],
+ "historico": {
+  "1": [
+   {
+    "rodada": 1,
+    "arquivo": "1.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem atende ao cânone: cabana vazia na orla oeste da floresta sombria, vale do Anduin aberto ao lado, aves presentes e nenhum elemento do filme. A folhagem outonal mais clara nas árvores da orla é um detalhe menor e discutível.",
+    "quando": "2026-12-04T12:18:15"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "1.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cabana vazia na orla oeste da floresta, com o vale do Anduin, as Montanhas Sombrias e as aves, segue o livro sem elementos do filme. A única ressalva menor é que a mata da orla está mais outonal e clara do que a 'muralha negra' descrita.",
+    "quando": "2026-12-04T12:26:15"
+   }
+  ],
+  "2": [
+   {
+    "rodada": 1,
+    "arquivo": "2.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem traz um mago de marrom com aves, sem elementos de filme, diante de uma Mirkwood escura, com hera, arco de árvores e teias que não cruzam a trilha. Ressalvas menores: as teias são finas e esbranquiçadas em vez de grossas e escuras, e o tronco da direita tem casca bem clara.",
+    "quando": "2026-12-04T12:18:25"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "2.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "Radagast aparece claramente em castanho-terra, cercado de aves, na borda de uma Mirkwood sombria, com o arco de árvores, hera e teias fora da trilha, sem nenhum elemento dos filmes. O único ponto fraco é que as teias estão algo claras e finas em vez de escuras e grossas.",
+    "quando": "2026-12-04T12:26:33"
+   }
+  ],
+  "3": [
+   {
+    "rodada": 1,
+    "arquivo": "3.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena da chegada de Gandalf e da entrega de Narya está coerente com o livro: Círdan alto e barbado, Gandalf menor, de cinza e com cajado, chegando sozinho num porto cinzento ao entardecer. Restam dois pontos menores: a pedra vermelha do anel não está nítida e os navios ao fundo lembram drakkars.",
+    "quando": "2026-12-04T12:18:39"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "3.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena da entrega de Narya é reconhecível: Círdan alto e barbado, Gandalf menor de cinza com cajado, firth com montanhas e porto de pedra cinza. Faltam só detalhes que a escala esconde (pedra vermelha do anel, olhos) e os navios do fundo têm ar um pouco viking.",
+    "quando": "2026-12-04T12:26:49"
+   }
+  ],
+  "4": [
+   {
+    "rodada": 1,
+    "arquivo": "4.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena corresponde ao resgate de Orthanc no livro: noite de lua, Gandalf Cinzento de chapéu azul no topo e águia natural gigante sem arreios, com Isengard industrial e fumaças coloridas abaixo. O único ponto discutível é o corpo da torre, que parece um bloco quadrado com pináculos nos cantos em vez de quatro pilares fundidos que se abrem em chifres.",
+    "quando": "2026-12-04T12:18:58"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "4.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "Águia, Gandalf, noite de lua e Isengard estão de acordo com os livros. Mas Orthanc saiu como um bloco quadrado com quatro obeliscos soltos sobre um terraço largo, e não como quatro pilares poligonais fundidos que se abrem em chifres em volta de uma plataforma estreita.",
+    "quando": "2026-12-04T12:21:01"
+   },
+   {
+    "rodada": 3,
+    "arquivo": "4.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A águia, Gandalf Cinzento e Isengard à noite estão fiéis ao livro. Porém a forma que define Orthanc falha: o topo é um terraço quadrado e largo com quatro pontas nos cantos, e não quatro pilares fundidos que se abrem em chifres com um vão estreito entre eles.",
+    "quando": "2026-12-04T12:23:13"
+   },
+   {
+    "rodada": 4,
+    "arquivo": "4.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena segue o livro: noite de lua, Gandalf cinzento de chapéu azul no topo de Orthanc com quatro chifres, Gwaihir natural e sem arreios, e Isengard industrial com vapores coloridos. Só os quatro pilares fundidos do corpo da torre ficam pouco definidos, e detalhes miúdos de Gandalf não aparecem na escala.",
+    "quando": "2026-12-04T12:27:05"
+   }
+  ],
+  "5": [
+   {
+    "rodada": 1,
+    "arquivo": "5.jpg",
+    "veredito": "passa",
+    "nota": 9,
+    "motivo": "Todos os obrigatórios centrais de Yavanna, Manwë, Taniquetil e Valinor estão presentes, a luz é coerente com a época do Sol e não há elemento proibido. O único ponto fraco é o fogo azul nos olhos de Manwë, pouco legível, detalhe menor.",
+    "quando": "2026-12-04T12:19:12"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "5.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "Yavanna de verde e Manwë de azul com cetro de safira estão claros, assim como a planície de trigo e pomares, a muralha das Pelóri e o pico nevado do Taniquetil, e não aparece nenhum elemento proibido. Os olhos de fogo azul de Manwë não se veem e o cetro é safira só no topo, mas são detalhes menores.",
+    "quando": "2026-12-04T12:27:18"
+   }
+  ]
+ }
+}

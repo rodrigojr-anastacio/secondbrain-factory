@@ -1,0 +1,113 @@
+{
+ "cenas": "canais/lotr-fr/pesquisa/relancamento-2026-12-04/amostras-radagast/v2/cenas.json",
+ "canal": "lotr-fr",
+ "modelo": "claude-opus-5-5",
+ "custo_usd": 0.4056,
+ "contagem": {
+  "passa": 2,
+  "corrigir": 2,
+  "bloqueio": 1,
+  "erro": 0
+ },
+ "sem_ficha": [
+  "Montanhas Sombrias (Misty Mountains), ao fundo no horizonte"
+ ],
+ "resultado": [
+  {
+   "entidades": [
+    "mirkwood",
+    "radagast",
+    "rhosgobel"
+   ],
+   "sem_ficha": [
+    "Montanhas Sombrias (Misty Mountains), ao fundo no horizonte"
+   ],
+   "nota": 9,
+   "veredito": "bloqueio",
+   "falta_obrigatorio": [],
+   "induz_proibido": [],
+   "comentario": "O prompt mostra Rhosgobel como a ficha pede: casa humilde e vazia, sem Radagast, na borda oeste da floresta, com terras abertas descendo para o vale do Anduin. Não há torre, e a árvore atravessando o telhado do filme está negada. A Grand'Peur segue as citações do Hobbit da ficha mirkwood: muralha negra e carrancuda, troncos enormes e retorcidos, folhas escuras e longas, hera e líquen. O fim de outono combina com a ida dos batedores após o Conselho, em TA 3018, o que vem da minha memória do livro. A arquitetura de sapê e as aves são livres. As montanhas distantes são as Montanhas Sombrias, que não têm ficha, mas aparecem só como horizonte genérico e coerente com a geografia.",
+   "prompt_corrigido": "A small, humble rustic wooden cottage with a weathered thatched roof and a low wattle fence around an overgrown herb garden, standing silent and deserted on the western eaves of a vast ancient forest in late autumn, door shut, windows dark and cold, no smoke from the chimney. Behind it rises the forest like a black and frowning wall: huge gnarled trunks with twisted branches, long dark leaves, thick ivy trailing over the roots and ground, grey lichen hanging from the boughs, deep gloom beneath the canopy. In front of and beside the cottage, open grassy lands slope westward toward a broad river valley under a pale, cool late-afternoon sky, with distant misty mountains on the far horizon. A few wild birds perch on the fence and in the edge trees, scattered fallen brown and russet leaves in the grass, a melancholy, abandoned mood. Epic 19th-century romantic oil painting in the style of Thomas Cole and Albert Bierstadt, dramatic light, visible brushstrokes, no people, no tree growing through the roof, no text, no frame, no border, no blood",
+   "id": "1",
+   "prompt": "A small, humble rustic wooden cottage with a weathered thatched roof and a low wattle fence around an overgrown herb garden, standing silent and deserted on the western eaves of a vast ancient forest in late autumn, door shut, windows dark and cold, no smoke from the chimney. Behind it rises the forest like a black and frowning wall: huge gnarled trunks with twisted branches, long dark leaves, thick ivy trailing over the roots and ground, grey lichen hanging from the boughs, deep gloom beneath the canopy. In front of and beside the cottage, open grassy lands slope westward toward a broad river valley under a pale, cool late-afternoon sky, with distant misty mountains on the far horizon. A few wild birds perch on the fence and in the edge trees, scattered fallen brown and russet leaves in the grass, a melancholy, abandoned mood. Epic 19th-century romantic oil painting in the style of Thomas Cole and Albert Bierstadt, dramatic light, visible brushstrokes, no people, no tree growing through the roof, no text, no frame, no border, no blood"
+  },
+  {
+   "entidades": [
+    "mirkwood",
+    "radagast"
+   ],
+   "sem_ficha": [],
+   "nota": 9,
+   "veredito": "passa",
+   "falta_obrigatorio": [],
+   "induz_proibido": [],
+   "comentario": "O mago é Radagast por perífrase. Está fiel à ficha: vestes castanho-terra (\"earthen brown\", UT), aves comuns ao redor, barba curta castanha (opção preferida em Livre), aparência digna e nenhum elemento de filme (trenó de coelhos, ninho no chapéu, sujeira). A Mirkwood segue a ficha e The Hobbit caps. 7–8: muro negro e carrancudo, troncos retorcidos, hera, líquen, arco de duas árvores, penumbra esverdeada, ar parado, teias que não cruzam a trilha, tons escuros e nada de branco-acinzentado ou de borboletas azuis. Ressalva pela memória do livro, sem impedir a aprovação: Rhosgobel fica perto das bordas do sul, e a trilha élfica do Hobbit começa no oeste/norte; mas a cena não crava o local e não está em viagem de TA 3018, então não exige cavalo.",
+   "prompt_corrigido": "Full-body view from behind and slightly in profile of an old wizard in dignified, long earthen-brown robes and a brown hooded cloak, simple but well-kept, holding a plain wooden staff, face mostly hidden by the hood, a short brown beard barely visible, generic unrecognizable figure. Many common wild birds (thrushes, sparrows, a hawk) are perched calmly on his shoulders and arm and flying around him. He stands at the edge of a vast ancient forest and walks onto a narrow elf-path leading into it. The forest rises like a black, frowning wall: huge gnarled trunks with twisted branches, thick ivy trailing over the trunks and along the ground, grey lichen, long dark leaves forming a dense canopy. Two great old trees lean together over the path like a gloomy arch. Beneath the canopy there is near darkness, with only faint greenish light and still air. Thick dark cobwebs stretch from tree to tree beside the path, but none cross it. Late season, with a few fallen dark-brown leaves on the ground and somber muted tones, never bright or colorful. Behind the wizard, a pale sky over the open grassland at the forest border. Epic 19th-century romantic oil painting in the style of Thomas Cole and Claude Lorrain, dramatic light, visible brushstrokes, no text, no frame, no border, no blood",
+   "id": "2",
+   "prompt": "Full-body view from behind and slightly in profile of an old wizard in dignified, long earthen-brown robes and a brown hooded cloak, simple but well-kept, holding a plain wooden staff, face mostly hidden by the hood, a short brown beard barely visible, generic unrecognizable figure. Many common wild birds (thrushes, sparrows, a hawk) are perched calmly on his shoulders and arm and flying around him. He stands at the edge of a vast ancient forest and walks onto a narrow elf-path leading into it. The forest rises like a black, frowning wall: huge gnarled trunks with twisted branches, thick ivy trailing over the trunks and along the ground, grey lichen, long dark leaves forming a dense canopy. Two great old trees lean together over the path like a gloomy arch. Beneath the canopy there is near darkness, with only faint greenish light and still air. Thick dark cobwebs stretch from tree to tree beside the path, but none cross it. Late season, with a few fallen dark-brown leaves on the ground and somber muted tones, never bright or colorful. Behind the wizard, a pale sky over the open grassland at the forest border. Epic 19th-century romantic oil painting in the style of Thomas Cole and Claude Lorrain, dramatic light, visible brushstrokes, no text, no frame, no border, no blood"
+  },
+  {
+   "entidades": [
+    "cirdan",
+    "ered-luin",
+    "gandalf",
+    "istari",
+    "mithlond",
+    "narya"
+   ],
+   "sem_ficha": [],
+   "nota": 9,
+   "veredito": "passa",
+   "falta_obrigatorio": [],
+   "induz_proibido": [],
+   "comentario": "A cena da chegada de Gandalf (c. TA 1000) é fiel ao que as fichas registram. Ele desembarca sozinho, menor e mais envelhecido, de cabelo grisalho, vestes cinza-cinza e apoiado num cajado (UT, \"The Istari\"). Círdan aparece muito alto, velho, de barba longa e olhos \"keen as stars\", entregando Narya de pedra \"red as fire\". O porto segue a ficha: firth longo entre montanhas, navios cinzentos, paleta cinza e crepúsculo melancólico, sem torres brancas nem mármore. O aro de ouro é detalhe livre (o texto não especifica o metal), e o navio cinzento está correto porque o navio branco é só o da partida de 3021.",
+   "prompt_corrigido": "An elven grey ship moored at the Grey Havens, a quiet elven harbour of low grey stone quays, simple stone houses and storehouses at the head of a long, narrow firth of the sea, with dark blue-grey mountains rising on both sides of the inlet and other grey-hulled elven ships at anchor; a single robed figure has just stepped ashore alone: an old man, smaller and more aged-looking than one would expect, grey-haired and clad in plain ash-grey robes, leaning on a simple wooden staff; on the quay a very tall, ancient elf with a long grey beard and grey hair, his eyes bright and keen as stars, greets him and holds out a small gold ring set with a stone red as fire; no other wizards present; soft silver-grey evening light, pale mist over a calm grey sea, a melancholy, solemn mood, figures small in a vast landscape. Epic 19th-century romantic oil painting in the style of Claude Lorrain and Bierstadt, visible brushstrokes, generic faces, no white towers, no marble palaces, no text, no frame, no border",
+   "id": "3",
+   "prompt": "An elven grey ship moored at the Grey Havens, a quiet elven harbour of low grey stone quays, simple stone houses and storehouses at the head of a long, narrow firth of the sea, with dark blue-grey mountains rising on both sides of the inlet and other grey-hulled elven ships at anchor; a single robed figure has just stepped ashore alone: an old man, smaller and more aged-looking than one would expect, grey-haired and clad in plain ash-grey robes, leaning on a simple wooden staff; on the quay a very tall, ancient elf with a long grey beard and grey hair, his eyes bright and keen as stars, greets him and holds out a small gold ring set with a stone red as fire; no other wizards present; soft silver-grey evening light, pale mist over a calm grey sea, a melancholy, solemn mood, figures small in a vast landscape. Epic 19th-century romantic oil painting in the style of Claude Lorrain and Bierstadt, visible brushstrokes, generic faces, no white towers, no marble palaces, no text, no frame, no border"
+  },
+  {
+   "entidades": [
+    "gandalf",
+    "gwaihir",
+    "isengard",
+    "orthanc"
+   ],
+   "sem_ficha": [],
+   "nota": 8,
+   "veredito": "corrigir",
+   "falta_obrigatorio": [
+    "Gandalf: cachecol prateado sobre o qual cai a barba branca (ficha gandalf, Obrigatório)",
+    "Gandalf: sobrancelhas espessas saindo além da aba do chapéu e botas pretas enormes (ficha gandalf)",
+    "Orthanc: piso de pedra polida do topo 'written with strange signs' (ficha orthanc)"
+   ],
+   "induz_proibido": [],
+   "comentario": "A cena está muito fiel. Ela mostra a noite de lua no fim do verão e Gwaihir como águia-real natural e gigantesca, sem arreios. Gandalf aparece ainda Cinzento, com chapéu azul. Orthanc tem quatro pilares e quatro chifres, e Isengard está sem nada verde, com colunas acorrentadas e vapores coloridos (fichas gwaihir, orthanc, isengard). Faltam detalhes obrigatórios de Gandalf (cachecol prateado, sobrancelhas espessas, botas pretas) e os sinais estranhos gravados no piso do topo. Também há uma incoerência de enquadramento: 'low angle looking up' conflita com mostrar o anel de Isengard 'far below'; ajustei para uma vista no nível do topo.",
+   "prompt_corrigido": "A single gigantic eagle, Gwaihir the Windlord, a natural-looking golden eagle of immense size, large enough to carry a grown man, with dark brown and tawny-gold plumage, broad wings spread wide, no saddle or harness, swooping down out of a moonlit night sky toward the summit of a black stone tower. On the narrow platform of polished black stone between the tower's four horns, its floor engraved with strange faint signs, stands a lone old man, Gandalf the Grey: long grey cloak blowing in the wind, a silver scarf over which a long white beard hangs down to his waist, tall pointed blue hat with a brim, long bushy eyebrows jutting out beyond the brim, immense black boots, wooden staff in hand, looking up at the approaching eagle. The tower, Orthanc, is a sheer peak of black rock gleaming as if wet: four mighty many-sided stone piers welded into one massive solid block with sharp, freshly chiselled-looking edges and many deep narrow windows like little eyes. It rises straight and unbroken, not twisted, about five hundred feet, and near the summit it opens into exactly four sharp horns pointed like spear tips. Far below lies the vast circle of Isengard: a towering ring-wall of black rock like cliffs, jutting from the dark flank of a mountain and enclosing a shallow bowl-shaped plain about a mile across. Nothing green grows inside; there are dark paved roads lined with rows of marble, copper and iron pillars joined by heavy chains, low stone domes over shafts, and plumes of smoke and vapour rising from vents, lit from beneath with red, blue and venomous green glows that drift up around the tower. Late-summer night, a bright moon behind drifting clouds, epic dramatic viewpoint from mid-air level with the tower's summit, showing the eagle, the wizard on the pinnacle and the glowing ring of Isengard far below. Epic 19th-century romantic oil painting in the style of Thomas Cole and Caspar David Friedrich, dramatic moonlight, visible brushstrokes, generic face not resembling any actor, no text, no frame, no border, no blood",
+   "id": "4",
+   "prompt": "A single gigantic eagle, Gwaihir the Windlord, a natural-looking golden eagle of immense size with dark brown and tawny-gold plumage, broad wings spread wide, no saddle or harness, swooping down out of a moonlit night sky toward the summit of a black stone tower. On the narrow platform of polished stone between the tower's four horns stands a lone old man, Gandalf the Grey: long grey cloak blowing in the wind, tall pointed blue hat with a brim, long white beard, wooden staff in hand, looking up at the approaching eagle. The tower, Orthanc, is a sheer peak of black rock gleaming as if wet: four mighty many-sided stone piers welded into one massive solid block with sharp, freshly chiselled-looking edges and many deep narrow windows. It rises straight and unbroken, not twisted, about five hundred feet, and near the summit it opens into exactly four sharp horns pointed like spear tips. Far below lies the vast circle of Isengard: a towering ring-wall of black rock like cliffs, jutting from the dark flank of a mountain and enclosing a shallow bowl-shaped plain about a mile across. Nothing green grows inside; there are dark paved roads lined with rows of marble, copper and iron pillars joined by heavy chains, low stone domes over shafts, and plumes of smoke and vapour rising from vents, lit from beneath with red, blue and venomous green glows. Late-summer night, a bright moon behind drifting clouds, epic low dramatic angle looking up at the tower and the eagle. Epic 19th-century romantic oil painting in the style of Thomas Cole and Caspar David Friedrich, dramatic moonlight, visible brushstrokes, generic face not resembling any actor, no text, no frame, no border, no blood"
+  },
+  {
+   "entidades": [
+    "gwaihir",
+    "manwe",
+    "taniquetil",
+    "valinor",
+    "yavanna"
+   ],
+   "sem_ficha": [],
+   "nota": 8,
+   "veredito": "corrigir",
+   "falta_obrigatorio": [
+    "Valinor: campos dourados de trigo na planície a oeste das Pelóri (há só feixes aos pés de Yavanna)",
+    "Valinor: luz coerente com a época (Dias das Árvores sem Sol, ou Sol depois do Escurecimento); 'warm luminous light' deixa ambíguo"
+   ],
+   "induz_proibido": [
+    "'Pelóri rising along the edge of the sea' visto da planície de Valinor pode fazer o gerador pintar mar entre as figuras e as montanhas; do lado oeste o mar fica escondido atrás da muralha"
+   ],
+   "comentario": "Yavanna (alta, de verde dominante, ligada a frutos e árvores), Manwë (veste azul, olhos de fogo azul, cetro de safira, sem raio, elmo ou coroa de ouro maciça) e o Taniquetil (o pico mais alto, de neve eterna, acima das nuvens, com salões e águias) seguem bem as fichas. Para cumprir a ficha de Valinor, faltam os campos dourados de trigo e uma luz definida. Como as Árvores luminosas foram excluídas, fixei a época depois do Escurecimento, com o Sol no céu. Também tirei o mar da vista: a partir da planície de Valinor, ele fica atrás das Pelóri. As águias ganharam aparência natural, em tons de águia-real, conforme a ficha de Gwaihir.",
+   "prompt_corrigido": "Valinor, sacred scene of the Blessed Realm in the days after the Sun first rose, seen from the wide fertile plain west of the mountains: Yavanna, a very tall serene woman robed in flowing deep green garments, green as the dominant colour of her figure, wearing a simple circlet of leaves and golden wheat ears, ripe fruit and sheaves of grain at her feet, one hand resting on the trunk of a great ordinary green tree in white blossom (a natural tree, not glowing), standing on a grassy hill among orchards, young saplings and flowering meadows, with broad fields of tall golden wheat stretching across the plain below; beside her Manwë, a majestic and peaceful kingly figure in rich blue robes and mantle, his eyes shining with a clear blue fire, holding a slender sceptre of deep blue sapphire, calm benevolent bearing, no armour, no helmet, no lightning, no heavy gold crown; behind them, far across the plain, the vast sheer wall of the Pelóri mountain range closing the eastern horizon, the sea hidden beyond it and not visible, and above all the others the immense white peak of Taniquetil, the highest mountain of the world, clad in everlasting snow, its summit soaring above the clouds where faint pale halls glimmer, wind-swept sky with streaming clouds and great natural eagles with golden-brown plumage and hawks circling high around the pinnacle; warm golden sunlight from a single sun; divine figures large and softly glowing, serene generic faces not resembling any real person. Sacred romantic 19th-century oil painting in the style of Thomas Cole and Claude Lorrain, warm luminous light, visible brushstrokes, no glowing silver or golden magical trees, no Greek temples, no white tiered city, no sea in the foreground, no text, no frame, no border",
+   "id": "5",
+   "prompt": "Valinor, sacred scene of the Blessed Realm: Yavanna, a very tall serene woman robed in flowing deep green garments, green as the dominant colour of her figure, wearing a simple circlet of leaves and golden wheat ears, ripe fruit and sheaves of grain at her feet, one hand resting on the trunk of a great ordinary green tree in white blossom (a natural tree, not glowing), standing on a grassy hill among orchards, young saplings and flowering meadows; beside her Manwë, a majestic and peaceful kingly figure in rich blue robes and mantle, his eyes shining with a clear blue fire, holding a slender sceptre of deep blue sapphire, calm benevolent bearing, no armour, no helmet, no lightning, no heavy gold crown; behind them, far in the distance, the vast wall of the Pelóri mountain range rising along the edge of the sea, and above all the others the immense white peak of Taniquetil, the highest mountain of the world, clad in everlasting snow, its summit soaring above the clouds where faint pale halls glimmer, wind-swept sky with streaming clouds and great eagles and hawks circling high around the pinnacle; divine figures large and softly glowing, serene generic faces not resembling any real person. Sacred romantic 19th-century oil painting in the style of Thomas Cole and Claude Lorrain, warm luminous light, visible brushstrokes, no glowing silver or golden magical trees, no Greek temples, no text, no frame, no border"
+  }
+ ]
+}

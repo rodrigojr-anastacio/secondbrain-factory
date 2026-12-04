@@ -8,6 +8,18 @@ Regra de canal: **prevalece** sobre `conhecimento/anti-padroes.md`.
 - Fontes, em ordem: (1) ilustrações da Terra-média em estilo pictórico, com o artista creditado no canto e na descrição (autorizado pelo Rodrigo); (2) imagem gerada em pintura a óleo romântica do século XIX, creditada como "illustration générée". Pinturas genéricas de domínio público só em cenas de clima ou transição (mar, tempestade, ruínas sem identidade).
 - Erros já cometidos (2026-11-01): Minas Tirith ilustrada com o **Mont-Saint-Michel** (Haseltine), "inaceitável, ainda mais para o público francês"; na v2, cidades "geradas localmente" por código ficaram esquemáticas e amadoras. [AJUSTES_V2.md; out/QA.md 001]
 
+## Portão de lore (obrigatório desde 04/12/2026, Rodrigo: "os fãs de LOTR são muito criteriosos")
+O canal segue o **livro** (Hobbit, SdA, Silmarillion, Contos Inacabados, Cartas), **não os filmes**: elemento só de filme (trenó de coelhos do Radagast, Orthanc/Barad-dûr do Jackson, Círdan sem barba, Saruman do filme) é erro; o que o livro não descreve é "livre, sem contradizer". Quatro passos, nesta ordem:
+1. **Fichas** em [`canon/`](canon/INDICE.md): 1 por lugar/personagem/objeto/criatura, com citação + capítulo, Obrigatório, Proibido, Livre, certeza e fonte (formato `canon/_MODELO.md`; nunca citação inventada).
+2. **Eval dos prompts** (storyboard, antes de gerar): `tools/.venv/bin/python tools/lore_check.py prompts <cenas.json> --canal lotr-fr --video <id> --gravar-corrigido <cenas.lore.json>` → `LORE-PROMPTS.md`. Juiz = Claude Opus pela API (chave qa, grupo de teto qa), separado de quem escreveu. Entidade central sem ficha = **BLOQUEIO**: crie a ficha (WebSearch/WebFetch, fonte séria) e rode de novo. Use o cenas corrigido; repita até tudo "passa" (ou nota ≥ 8 com ajuste fino aplicado).
+3. **Geração** com o cenas aprovado (skill `imagens`).
+4. **Eval das imagens** (e2, antes da montagem): `tools/lore_check.py imagens <cenas.json> <pasta_imagens> --canal lotr-fr --video <id>` → `LORE-IMAGENS.md` (histórico no `.json`). **Refaz até 2×** com o `ajuste_prompt` (use `--so <ids>` só nas refeitas); na 3ª reprovação, **reenquadra** (plano aberto/silhueta que esconde o detalhe) ou `BLOQUEIO.md`.
+- Quem chama: o **e1** (storyboard) roda o passo 2 e cria as fichas que faltarem; o **e2** roda o passo 4 depois das imagens. O QA do vídeo confere que os dois relatórios existem e estão verdes.
+- Prompt bom = descreve o traço visível (o gerador não conhece o livro: "Orthanc" sozinho vira torre qualquer); diga também o que **não** é ("no flat square roof", "no white towers").
+- Custo de referência (amostras Radagast, 04/12/2026): ~US$ 0,08 por cena no eval de prompt e ~US$ 0,06 por imagem; num vídeo de ~85 imagens, rode o eval de prompt por lotes de cenas que nomeiam entidades (cenas genéricas de clima podem pular) e o de imagem em todas as que têm ficha.
+- Validação: `../pesquisa/relancamento-2026-12-04/amostras-radagast/v2/` (LEIA.md + comparativo.jpg).
+- **Próximo passo (não implementado):** checar o **texto do roteiro** (SCRIPT.md / blocos.json) contra as mesmas fichas (fato, nome FR, cronologia) antes da voz.
+
 ## Edição e texto na tela
 - Mapa esquemático em pergaminho, com rotas e marcadores (componente do 001).
 - Tipografia serifada (Cinzel/Cormorant); **legenda embaixo** e, na tela, no máximo palavras-chave (nome da cidade, Era, número estimado). Nunca a mesma frase em título grande e legenda ao mesmo tempo.
