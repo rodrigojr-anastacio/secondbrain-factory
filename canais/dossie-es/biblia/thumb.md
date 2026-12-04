@@ -98,3 +98,18 @@ Todo vídeo novo passa pela skill `embalagem` + crivo independente (`skills/emba
 ### Embalagem do 021 ODESSA/ratlines (02/12/2026, crivo r2; 3 padrões)
 - Mosaico do tema: foto/IA realista escura, suástica em 6 de 12, rosto de Hitler, cena de captura com pistolas/seta, "ARGENTINA" escrito em 6; **zero** objeto, documento, Cruz Vermelha ou graphic novel. A (controle `objeto-simbolo`): maleta de couro gasta com etiquetas **grandes** da Cruz Vermelha e celeste-branca + sello "APÁTRIDA"; B (`documento-evidencia`): **uma** página de passaporte argentino de 1944, escudo nacional dominante, sem janela de foto, "RED NAZI" cor papel direto na ardósia; C (`rosto-emocao`): **Perón** de uniforme branco (rosto famoso = ícone da Argentina; ref. Vogalizando 6,1×) + tira datilografada "«SOLDADOS»" (a palavra da carta do bispo).
 - O crivo r1 reprovou: **mapa do país pintado + explicador grande + nome em etiqueta** = a receita da nossa 019 A trocando só país e palavras (e o arco vermelho no Atlântico = 013 C e a thumb nº 1 do nicho); **líder famoso + palavra em sello vermelho** = 015 B/012 B e o mesmo tratamento do sello da A. Regra prática: com 3 thumbs, **3 tratamentos de texto** (sello / letras cor papel sobre ardósia / tira datilografada) e confira a **grade inteira** (001–020), não só os 6 últimos. **Hipótese** até CTR. [`videos/021-ratlines-odessa/EMBALAGEM.md`, `embalagem/crivo-r*.md`]
+
+## Resultados do "Testar e comparar" (prints do Rodrigo, 04/12/2026)
+Métrica do Studio = % do tempo de exibição (CTR × retenção). n = 6 testes, só 2 com vencedora → **anedótico**, não regra fechada.
+| vídeo | vencedora | % | perdedoras |
+|---|---|---|---|
+| 009 Gestapo | "GESTAPO: del sótano de Berlín a Sudamérica" + rua de La Paz grande + "LA PAZ 1983" | **57,8** (vencedora) | título longo "La policía secreta…" 17,1; "Cómo funcionaba…" 25,1 |
+| 008 Inquisición | "TODA la historia… en 14 minutos" + monge + "INQUISICIÓN 1478–1834" | **50,8** (vencedora) | "POR DENTRO / Así es como trabajaban" 27,4; "AMÉRICA / El lado oculto…" 21,8 |
+| 'Ndrangheta (em curso) | "'NDRANGHETA: la mafia italiana que superó a la Cosa Nostra" + mapa da Itália + "MAFIA ITALIANA" | 44,6 (parcial) | 28,9; 26,5 |
+| Siciliana, SS, Masones | sem vencedora (diferenças ≤ 10 p.p.) | – | – |
+Leitura (sugestivo):
+1. **Nome do tema escrito grande na thumb e nas primeiras palavras do título ganha.** As duas perdedoras mais fracas trocaram o nome do tema por palavra genérica ("POR DENTRO", "AMÉRICA").
+2. **Título vago sem o tema não ganhou nenhuma vez** ("Así es como trabajaban", "Un Secreto que Lleva 3 Siglos a la Venta").
+3. Entre títulos com o tema, o **mais curto e concreto** levou (Gestapo: 41 car. × 58–70).
+4. Na maioria dos testes as 3 opções empatam: variar a embalagem dentro do nosso estilo muda pouco; o tema pesa mais.
+Regra provisória: o nome do tema (ou "mafia + país") sempre grande na thumb **e** no começo do título nas 3 opções; nada de título-curiosidade sem o tema. Revisar quando houver ≥ 10 testes.
