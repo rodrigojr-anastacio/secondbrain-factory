@@ -22,5 +22,24 @@ Criadas em 04/12/2026 (vídeo Radagast); citações em inglês conferidas palavr
 | [narya](narya.md) | objeto | pedra vermelha ("red as fire"); dado por Círdan a Gandalf na chegada; **oculto** até o fim (não brilhando no dedo) |
 | [valinor](valinor.md) | lugar | Valmar dourada "of many bells", Tirion branca em Túna; Duas Árvores só até Ungoliant; não cidade estilo Gondor nem templo grego |
 | [ered-luin](ered-luin.md) | lugar | Montanhas Azuis, cortadas pelo golfo de Lhûn; "tall blue mountains" vistas do mar |
+| [aule](aule.md) | personagem | Vala ferreiro: sem aparência no texto (livre); fez os Anões em segredo num salão sob as montanhas; ergue o martelo chorando, não vilão |
+| [nains](nains.md) | povo | baixos, robustos, **barbados**; Sete Pais feitos por Aulë sob as montanhas; nada de gnomo de jardim nem de anão alto |
+| [ents](ents.md) | povo | ~14 pés humanóides, casca verde-cinza, barba musgosa, 7 dedos nos pés, olhos marrons com luz verde; nada de árvore-desenho com rosto infantil |
+| [thorondor](thorondor.md) | criatura | águia natural de **30 braças** de envergadura; sem grifo, sem sela; Rei das Águias da Primeira Era |
+| [fingon](fingon.md) | personagem | sobe **só** ao Thangorodrim, harpa, flecha; corta a mão de Maedhros acima do pulso; trança de ouro NÃO está no livro local |
+| [maedhros](maedhros.md) | personagem | preso pelo pulso **direito** em faixa de aço; sem a mão direita depois; espada na esquerda; cabelo ruivo NÃO confirmado |
+| [thangorodrim](thangorodrim.md) | lugar | **três picos** negros de cinza/escória com fumaça sobre Angband; não vulcão único, não Orodruin |
+| [angband](angband.md) | lugar | portão num túnel sob as Montanhas de Ferro, Hells of Iron; não castelo gótico ao ar livre nem Barad-dûr |
+| [beren](beren.md) | personagem | Homem, mão direita arrancada por Carcharoth (só sugerida); Silmaril na mão direita; não elfo, não armadura de placas |
+| [luthien](luthien.md) | personagem | cabelo **escuro**, vestido azul, manto com flores douradas; "dark robe" de cabelo contra o sono; não loira |
+| [huan](huan.md) | criatura | cão enorme de Valinor (Lúthien o monta); cor da pelagem NÃO dita (livre); não lobo sob Morgoth |
+| [bree](bree.md) | lugar | colina de Bree, casas de pedra a oeste, **fosso fundo + sebe + portão**; nada de muralha de cidade |
+| [nazgul](nazgul.md) | grupo | manto/capuz **pretos**, cavalo negro real, rosto invisível; coroa só no Rei-Bruxo (RotK V.6); nada de zumbi/olhos vermelhos |
+| [orodruin](orodruin.md) | lugar | cone cinza com fumaça, **estrada em espiral e porta do Sammath Naur**; não passarela sobre lava do filme |
+| [hobbits](hobbits.md) | povo | 2–4 pés, **pés peludos descalços**, sem barba; Frodo sem um dedo e Sam carregando-o no fim; Gwaihir os resgata |
+| [zirakzigil](zirakzigil.md) | lugar | pico de Celebdil: Torre de Durin, janela na neve, terraço acima das nuvens; Gandalf **nu** (ainda não de branco) quando Gwaihir o leva |
+| [morgoth](morgoth.md) | personagem | **só detecção**, nunca mostrar rosto; "dark Lord, tall and terrible", armadura negra, coroa de ferro, mãos negras; não diabo de chifres |
 
 **Faltando = BLOQUEIO:** se o `lore_check.py prompts` listar entidade "sem ficha", crie a ficha aqui (mesmo formato, fonte séria, sem citação inventada) antes de gerar a imagem.
+| [carcharoth](carcharoth.md) | criatura | lobo gigantesco no limiar de Angband; nunca mostrar a mordida/ferimento |
+| [silmarils](silmarils.md) | objeto | brilho estelar branco-dourado próprio (luz das Árvores); não gema colorida de joalheria |

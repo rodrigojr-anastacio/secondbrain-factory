@@ -1,0 +1,93 @@
+{
+ "cenas": "canais/lotr-fr/videos/002-radagast/cenas.json",
+ "canal": "lotr-fr",
+ "modelo": "claude-haiku-5-5",
+ "custo_usd": 0.0089,
+ "contagem": {
+  "passa": 3,
+  "corrigir": 1,
+  "bloqueio": 0,
+  "erro": 0
+ },
+ "sem_ficha": [],
+ "fichas_recomendadas": [
+  "Carcharoth"
+ ],
+ "resultado": [
+  {
+   "entidades": [
+    "radagast"
+   ],
+   "sem_ficha": [],
+   "nota": 9,
+   "veredito": "passa",
+   "falta_obrigatorio": [],
+   "induz_proibido": [],
+   "comentario": "O prompt descreve o obrigatório da ficha: Radagast como homem velho, de costas e encapuzado, em vestes castanho-terra, com aves, ervas e a borda de uma floresta antiga, sem close de rosto e sem elementos do filme. O único ponto a observar é o coelho, que aqui é só um animal da mata e não um trenó puxado por lapins, como proíbe a ficha. A cena não contradiz o livro e não cita Mirkwood, então não exige ficha extra.",
+   "prompt_corrigido": "Romantic 19th-century oil painting in the style of Thomas Cole and Albert Bierstadt, dim greenish twilight filtering under a dark canopy. Radagast the Brown, an old wizard in the shape of an aged man, seen small and from behind in hooded profile with his face not visible, wearing earthen-brown robes and a brown hood, a plain wooden staff in hand, a few small common songbirds around him. He stands at the edge of a vast ancient forest of huge gnarled oaks and beeches with twisted branches, dark leaves, ivy and lichen on the trunks, and mossy roots; a narrow elven path winds into the shadowed trees behind him, ferns and healing herbs at his feet, a hare and a deer half-hidden among the trunks. Dark squirrels in the branches, faint greenish light, no glowing trees, no bright sky. No close-up of any face, faces generic and indistinct. No text, no frame, no blood, no fantastical colors.",
+   "id": "I003",
+   "prompt": "Romantic 19th-century oil painting in the style of Thomas Cole and Albert Bierstadt, dim greenish twilight filtering under a dark canopy. Radagast the Brown, an old wizard in the shape of an aged man, seen small and from behind in hooded profile with his face not visible, wearing earthen-brown robes and a brown hood, a plain wooden staff in hand, a few small common songbirds around him. He stands at the edge of a vast ancient forest of huge gnarled oaks and beeches with twisted branches, dark leaves, ivy and lichen on the trunks, and mossy roots; a narrow elven path winds into the shadowed trees behind him, ferns and healing herbs at his feet, a hare and a deer half-hidden among the trunks. Dark squirrels in the branches, faint greenish light, no glowing trees, no bright sky. No close-up of any face, faces generic and indistinct. No text, no frame, no blood, no fantastical colors."
+  },
+  {
+   "entidades": [
+    "fingon",
+    "gwaihir",
+    "maedhros",
+    "manwe",
+    "thangorodrim",
+    "thorondor"
+   ],
+   "sem_ficha": [],
+   "nota": 9,
+   "veredito": "passa",
+   "falta_obrigatorio": [],
+   "induz_proibido": [],
+   "comentario": "Cena fiel às fichas: Fingon sozinho, de costas, com arco, flecha e harpa; Maedhros preso pelo pulso direito numa faixa de aço na face do precipício; Thorondor com envergadura de cerca de 30 braças, plumagem natural e sem sela; Thangorodrim com três picos de cinza e escória e fumaça escura. Gwaihir foi detectado pelo nome, mas não aparece na cena (a águia é Thorondor), por isso ficou fora das entidades; Manwë é só invocado, o que é correto.",
+   "prompt_corrigido": "Romantic 19th-century oil painting: Fingon seen from behind, a tall adult Noldor elf prince alone, long dark hair, dark-blue cloak, a small harp slung at his back, standing at the foot of a sheer black precipice on the lower northern slopes, on grey ash and cinder; he has just loosed an arrow that arcs up into the dark sky, and he lowers his bow while lifting one open hand toward the heavens in prayer to Manwë, Lord of the Breath of Arda. Beyond the ash plain rise the three immense black peaks of Thangorodrim, made of ash and slag, with thick dark smoke pouring from their tops across a dim, foul northern sky; on the nearest peak a sheer dark precipice face, and high on that cliff a tiny dark figure of Maedhros, the tall Noldor elf, hanging from the rock by his right wrist caught in a dark steel band, far away and small. High above, a colossal natural golden-brown eagle, Thorondor, King of Eagles, with enormous outstretched wings spanning about thirty fathoms (some fifty-five metres), many times larger than the elves, descends out of a break in the clouds with powerful talons gripping Fingon and bearing him up toward the cliff where Maedhros hangs; ordinary eagle plumage, matte feathers, not luminous, no saddle, no helmet, no reins, no fantastic colours. A soft, pale grey-gold light falls from the cloud break onto the ash plain only, leaving the eagle's feathers dark and natural, with no glow. Faces never seen in close-up; no text, no letters, no frame, no blood, no film or actor likeness",
+   "id": "I029",
+   "prompt": "Romantic 19th-century oil painting: Fingon seen from behind, a tall adult Noldor elf prince alone, long dark hair, dark-blue cloak, a small harp slung at his back, standing at the foot of a sheer black precipice on the lower northern slopes, on grey ash and cinder; he has just loosed an arrow that arcs up into the dark sky, and he lowers his bow while lifting one open hand toward the heavens in prayer to Manwë, Lord of the Breath of Arda. Beyond the ash plain rise the three immense black peaks of Thangorodrim, made of ash and slag, with thick dark smoke pouring from their tops across a dim, foul northern sky; on the nearest peak a sheer dark precipice face, and high on that cliff a tiny dark figure of Maedhros, the tall Noldor elf, hanging from the rock by his right wrist caught in a dark steel band, far away and small. High above, a colossal natural golden-brown eagle, Thorondor, King of Eagles, with enormous outstretched wings spanning about thirty fathoms (some fifty-five metres), many times larger than the elves, descends out of a break in the clouds with powerful talons gripping Fingon and bearing him up toward the cliff where Maedhros hangs; ordinary eagle plumage, matte feathers, not luminous, no saddle, no helmet, no reins, no fantastic colours. A soft, pale grey-gold light falls from the cloud break onto the ash plain only, leaving the eagle's feathers dark and natural, with no glow. Faces never seen in close-up; no text, no letters, no frame, no blood, no film or actor likeness"
+  },
+  {
+   "entidades": [
+    "angband",
+    "beren",
+    "luthien",
+    "thangorodrim"
+   ],
+   "sem_ficha": [
+    "Carcharoth (fundo)"
+   ],
+   "nota": 6,
+   "veredito": "corrigir",
+   "falta_obrigatorio": [
+    "Beren como homem mortal de aspecto cansado e marcado pelo sofrimento, sem orelhas élficas (a ficha pede isso e o prompt já descreve orelhas humanas)",
+    "Lúthien com o cabelo escuro 'as the shadows of twilight' e manto escuro, sem o vestido azul e as flores douradas do traje padrão, o que é aceitável só porque a cena é o disfarce ou a fuga sob o manto de sombra; o prompt deve dizer isso",
+    "Carcharoth visível como forma distante de lobo no limiar do portão (a ficha pede o 'threshold of Angband' com ele ao fundo)"
+   ],
+   "induz_proibido": [
+    "O prompt se contradiz: descreve uma forma enorme de lobo no portão e termina com 'No wolf or beast in the scene'; a negativa precisa sair, senão o gerador fica sem saber o que pintar",
+    "A fumaça e a cor do céu estão dentro do livre, mas a iluminação vermelha da soleira deve ficar baixa para não sugerir lava em erupção (proibida como cenário padrão)"
+   ],
+   "comentario": "Os três picos de cinza e escória com fumaça escura sobre o céu do norte, a planície devastada de Ard-galen e o portão num túnel sob as montanhas estão fiéis às fichas de Thangorodrim e Angband. O erro está na negativa final 'No wolf or beast in the scene', que anula a forma de lobo distante descrita antes; Carcharoth deve permanecer como silhueta distante, sem rosto nem detalhe de criatura, e a figura de Lúthien precisa de referência explícita ao manto de sombra.",
+   "prompt_corrigido": "Romantic 19th-century oil painting, night scene seen from far away: a vast desolate plain of scorched ash-grey earth and filth (Ard-galen) stretches before a colossal black iron gate set in a tunnel mouth at the foot of the Iron Mountains, the gate of Angband; three towering black peaks of piled ash and slag (Thangorodrim) rise above the gate, jagged and sheer, with a steep cliff face on their flank, thick dark foul smoke pouring from their summits against a darkened northern sky, no snow, no lava flow, faint dim red firelight glowing low from the gate threshold. In the foreground a weary adult mortal man, Beren, with dark brown hair, plain ragged hunter's clothes and a torn sleeve, lies fallen on the scorched ground, his right arm folded under his dark cloak with the hand out of frame, exhaustion in his posture, rounded human ears, no blood. Beside him kneels a slender elf-maiden, Lúthien, with long dark hair as dark as twilight shadows, wrapped in a heavy dark cloak like a shadow, seen from behind or in distant profile, her face not visible, no jewel held in her hands. Far in the gloom at the gate threshold, a huge dark wolf-shaped shape, small and distant, half-hidden in smoke, a silhouette only, no detail of face or fangs. No close-up of any face, faces generic, no armor, no weapons, no horns, no demon wings, no text, no letters, no frame, no blood, no film or actor likeness.",
+   "id": "I032",
+   "prompt": "Romantic 19th-century oil painting, night scene seen from far away: a vast desolate plain of scorched ash-grey earth and filth (Ard-galen) stretches before the colossal black iron gate set in a tunnel mouth at the foot of the Iron Mountains; three towering black peaks of piled ash and slag (Thangorodrim) rise above the gate, jagged and sheer, with a steep cliff face on their flank, thick dark foul smoke pouring from their summits against a darkened northern sky, faint red firelight glowing from the gate threshold. In the foreground a weary adult mortal man with dark brown hair, plain ragged hunter's clothes and a torn sleeve, lies fallen on the scorched ground, his right arm folded under his dark cloak with the hand out of frame, exhaustion in his posture, rounded human ears, no blood; beside him kneels a slender elf-maiden with long dark hair as dark as twilight shadows, wrapped in a heavy dark cloak, seen from behind or in distant profile, no jewel held in her hands. Far in the gloom at the gate threshold, a huge dark wolf-shaped shape, small and distant, half-hidden in smoke. No close-up of any face, faces generic, no armor, no weapons, no horns, no demon wings, no text, no letters, no frame, no blood, no film or actor likeness. No wolf or beast in the scene."
+  },
+  {
+   "entidades": [
+    "isengard",
+    "orthanc",
+    "saroumane"
+   ],
+   "sem_ficha": [],
+   "nota": 8,
+   "veredito": "passa",
+   "falta_obrigatorio": [],
+   "induz_proibido": [],
+   "comentario": "A cena acerta o essencial da ficha de Isengard (tigela sem verde, colunas de marmore, cobre e ferro com correntes, poços com vapor iluminados de vermelho e verde, muralha de rocha com um único arco no sul) e de Orthanc (quatro pilares fundidos, quatro chifres, plataforma estreita, porta alta no leste com 27 degraus, janelas como olhos). Saruman está corretamente em 3018, com o manto de muitas cores que muda de tom, anel e cajado simples, sem rosto de close. A multidão de homens rudes e o púlpito de pedra não estão no livro, mas a ficha deixa esse tipo de figurante como livre e não contradizem o texto; o prompt já evita rosto e o figurino de filme.",
+   "prompt_corrigido": "Saruman, a tall old wizard with an upright, commanding bearing, seen from behind and in slight profile, face mostly in shadow, only the edge of a long face with a high forehead suggested, white hair and white beard with a few strands of black showing near the ears and lips, wearing a great long cloak woven of all colours that shimmers and changes hue as he moves, flashes of red, blue, violet, green and gold, not a plain smooth white robe, a plain ring faintly glinting on one raised hand, a simple wooden staff in the other; he stands on a low block of dark stone speaking to a crowd of small, indistinct rough men in plain cloaks, their faces turned away from the viewer, inside the great circle of Isengard at dusk: a vast shallow bowl-shaped plain with no green at all, paved with dark stone slabs, long lines of pillars of marble, copper and iron joined by heavy chains, stone-domed pits breathing plumes of vapour, lit faintly from beneath with red and green light, behind them a towering circular ring-wall of black rock like sheer cliffs rising from the flank of the mountain, with a single great arch in the southern wall leading into a long dark tunnel, and in the far centre the tall isolated tower of Orthanc: a black, gleaming stone peak made of four great many-sided piers fused into one, with sharp faceted edges, the piers splitting near the summit into four sharp pointed horns, a narrow polished platform between the horns high above the plain, a great door high on the eastern side reached by a flight of twenty-seven broad stairs, many tall deep windows like little eyes; warm torchlight and eerie coloured vapour glow against deep shadow; no close-up of any face; romantic 19th-century oil painting in the manner of Claude Lorrain and Thomas Cole, no text, no letters, no frame, no blood, no film or actor likeness",
+   "id": "I037",
+   "prompt": "Saruman, a tall old wizard with an upright, commanding bearing, seen from behind and in slight profile, face mostly in shadow, only the edge of a long face with a high forehead suggested, white hair and white beard with a few strands of black showing near the ears and lips, wearing a great long cloak woven of all colours that shimmers and changes hue as he moves, flashes of red, blue, violet, green and gold, not a plain smooth white robe, a plain ring faintly glinting on one raised hand, a simple wooden staff in the other; he stands on a low block of dark stone speaking to a crowd of small, indistinct rough men in plain cloaks, their faces turned away from the viewer, inside the great circle of Isengard at dusk: a vast shallow bowl-shaped plain with no green at all, paved with dark stone slabs, long lines of pillars of marble, copper and iron joined by heavy chains, stone-domed pits breathing plumes of vapour, lit faintly from beneath with red and green light, behind them a towering circular ring-wall of black rock like sheer cliffs rising from the flank of the mountain, with a single great arch in the southern wall leading into a long dark tunnel, and in the far centre the tall isolated tower of Orthanc: a black, gleaming stone peak made of four great many-sided piers fused into one, with sharp faceted edges, the piers splitting near the summit into four sharp pointed horns, a narrow polished platform between the horns high above the plain, a great door high on the eastern side reached by a flight of twenty-seven broad stairs, many tall deep windows like little eyes; warm torchlight and eerie coloured vapour glow against deep shadow; no close-up of any face; romantic 19th-century oil painting in the manner of Claude Lorrain and Thomas Cole, no text, no letters, no frame, no blood, no film or actor likeness"
+  }
+ ]
+}

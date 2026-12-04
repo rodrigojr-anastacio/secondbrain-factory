@@ -137,6 +137,10 @@ CITACOES = {
             "La Fraternité de l'Anneau, II, 2, « Le Conseil d'Elrond » (trad. libre)"),
     "N48": ("« On m'a envoyé porter des nouvelles, pas des fardeaux. »",
             "La Fraternité de l'Anneau, II, 2, « Le Conseil d'Elrond » (trad. libre)"),
+    "N12": ("« Curumo fut obligé d'emmener Aiwendil pour plaire à Yavanna, l'épouse d'Aulë. »",
+            "Contes et légendes inachevés, « Les Istari », notes (trad. libre)"),
+    "N45": ("« Radagast le Dresseur d'oiseaux ! Radagast le Simple ! Radagast le Fou ! »",
+            "La Fraternité de l'Anneau, II, 2, « Le Conseil d'Elrond » (trad. libre)"),
 }
 
 PPM = 155  # bíblia v2, roteiro.md "Tamanho" (medir com a voz Fish escolhida)

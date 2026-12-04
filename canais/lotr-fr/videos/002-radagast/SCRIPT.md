@@ -37,6 +37,7 @@ Loops: **L1** abre N02 (~0:09) → fecha N62 (~10:40): Échoué, mais envers qui
 **N11** ✦ [~1:32] Car dans ces mêmes papiers, Tolkien a dressé une petite table. En face de chaque magicien, le nom d'un Vala. Gandalf : Manwë et Varda. Saroumane : Aulë, le forgeron. Les deux Mages Bleus : Oromë, le chasseur. Et Radagast : Yavanna, seule.
 
 **N12** [~1:49] Une autre note dit comment il est parti. Saroumane fut obligé de l'emmener, pour plaire à Yavanna.
+> CARTÃO: « Curumo fut obligé d'emmener Aiwendil pour plaire à Yavanna, l'épouse d'Aulë. » — *Contes et légendes inachevés, « Les Istari », notes (trad. libre)*
 
 **N13** [~1:56] Et ce qu'elle voulait, son fils le résume en une ligne : parmi les Istari, quelqu'un qui aime tout particulièrement les choses qu'elle a créées.
 
@@ -116,6 +117,7 @@ Loops: **L1** abre N02 (~0:09) → fecha N62 (~10:40): Échoué, mais envers qui
 **N44** [~7:09] Je le ferai, répond Radagast. Gandalf dira que Radagast ne voyait aucune raison de refuser. Et il repart aussitôt, comme si les Neuf étaient à ses trousses.
 
 **N45** ✦ [~7:19] Le message de Saroumane était un piège. À Orthanc, Gandalf se retrouve prisonnier au sommet de la tour. Et Saroumane ricane : Radagast le Simple ! Radagast le Fou !
+> CARTÃO: « Radagast le Dresseur d'oiseaux ! Radagast le Simple ! Radagast le Fou ! » — *La Fraternité de l'Anneau, II, 2, « Le Conseil d'Elrond » (trad. libre)*
 
 **N46** [~7:31] Pendant ce temps, exactement comme au Premier Âge, le mot passe de bête en oiseau. Les Aigles des Montagnes parcourent le pays. Ils voient les loups qui se rassemblent, les orques qui se massent, les Neuf qui vont et viennent. Ils apprennent même la fuite de Gollum.
 
