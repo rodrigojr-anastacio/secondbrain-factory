@@ -2,7 +2,15 @@
 
 Regra de canal: **prevalece** sobre `conhecimento/anti-padroes.md`.
 
-## Imagens
+## v2 (04/12/2026, aprovada pelo Rodrigo junto com a produção do 002-radagast)
+- **Imagens pelo Codex** (`tools/img_codex.py`, `visual.gerador: codex` no `canal.yaml`), sempre com o **portão de lore** (abaixo) antes e depois da geração.
+- **Tipos de plano** (o storyboard marca um por plano): `pintura` (Ken Burns lento, ~70%), `citacao` (cartão de citação em francês com obra/capítulo, efeito máquina de escrever, 6–8 s, música baixa, ~15%), `mapa` (**≤ 8 por vídeo**, sempre com **motion**: rota se desenhando, câmera viajando, marcador acendendo), `numero` (contador ou placar animado, ex.: HUD "LA MISSION"; um HUD por vez), `capitulo` (título de capítulo sobreposto).
+- **Atmosfera animada por cena, em camadas de código** (determinística, no Remotion, sobre a pintura): folhas caindo, névoa (rasteira, de vale, esverdeada), nuvens correndo, vapor/fumaça, pássaros cruzando, brilho/raio de luz, poeira na luz, halo da lua, chuva fina, brasas. O storyboard indica a camada de cada plano (ou "nenhuma"); referência de execução: `../pesquisa/relancamento-2026-12-04/teste-parallax/NOTAS.md` §4 e `remotion/src/Trecho.jsx` (**só a atmosfera; sem parallax**).
+- **Sem parallax 2.5D e sem vídeo de IA** (decisão de 04/12/2026).
+- **Ritmo:** hook com **10+ trocas/min** (9–10 planos em 20 s); corpo com **5–7 trocas/min**; ~85 planos num vídeo de 12 min.
+- **Rostos:** figuras pequenas, de costas ou de perfil encapuzado; nada de close de rosto (lição das amostras Radagast: o close tende a parecer ator).
+
+## Imagens (v1)
 - **Pinturas a óleo românticas** (estilo Thomas Cole, Bierstadt, Claude Lorrain), com Ken Burns e luz dramática. O Rodrigo gosta desse padrão. [estilo.md antigo; AJUSTES_V2.md 001]
 - **Fidelidade acima de tudo:** a cena que nomeia uma cidade mostra **aquela** cidade como Tolkien descreve (Minas Tirith: cidade branca de sete níveis encostada no Mindolluin, com o esporão de pedra; Gondolin: cidade branca num vale cercado de montanhas; Khazad-dûm: salões subterrâneos com colunas; Osgiliath: cidade sobre o Anduin, com pontes; Nargothrond: fortaleza escavada na rocha junto a um rio; Menegroth: cavernas-palácio na floresta). [AJUSTES_V2.md 001]
 - Fontes, em ordem: (1) ilustrações da Terra-média em estilo pictórico, com o artista creditado no canto e na descrição (autorizado pelo Rodrigo); (2) imagem gerada em pintura a óleo romântica do século XIX, creditada como "illustration générée". Pinturas genéricas de domínio público só em cenas de clima ou transição (mar, tempestade, ruínas sem identidade).

@@ -2,7 +2,12 @@
 
 Regra de canal: **prevalece** sobre `conhecimento/titulos.md`.
 
-## Fórmula
+## v2 (04/12/2026, aprovada pelo Rodrigo)
+- Família **"Qu'est devenu / Pourquoi / Qui étaient"** com **personagem conhecido** no título (o público francês conhece Radagast, Bombadil, Nazgûl pelos filmes ou pelo livro). Fonte: nossos 2 maiores são "Que s'est-il passé avec les orcs après…" (16 mil) e "Pourquoi Frodon a-t-il dû quitter…" (7,4 mil, 1.613 de busca, CTR 5,74%); D.C. Arthur 333 mil e 330 mil com "Pourquoi…" e "ce qui arrive après…" (`../pesquisa/relancamento-2026-12-04/ANALISE.md`).
+- Evitar tema sem vilão, sem Anel e sem mistério (lição do 001, "cidades": CTR 2,05%).
+- 3 títulos de padrões diferentes por vídeo (skill `embalagem`), sem palavras proibidas.
+
+## Fórmula (v1)
 - **Pergunta curiosa:** "Pourquoi…?", "Que s'est-il passé…?", "Quelles étaient…?". [canal.yaml]
 - A fórmula "L'HISTOIRE COMPLÈTE de X" (do `historia-ptbr`) **não foi testada** aqui; só com decisão do Rodrigo (ideia de 02/11 em `../backlog.md`).
 

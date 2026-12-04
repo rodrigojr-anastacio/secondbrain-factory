@@ -2,7 +2,12 @@
 
 Regra de canal: **prevalece** sobre `conhecimento/thumbnails/README.md`. Thumbs publicadas na galeria `conhecimento/thumbnails/lotr-fr-*.jpg`.
 
-## Padrão
+## v2 (04/12/2026, aprovada pelo Rodrigo)
+- **Figura ou objeto do mistério + até 2–3 palavras grandes** (não só lugar bonito); pintura a óleo romântica fiel ao livro, texto no código.
+- **Sem rosto de ator** e sem rosto em close (figura pequena, de costas, perfil encapuzado); a manada inteira do Radagast usa close do rosto do filme (mosaico de 04/12/2026, `../videos/002-radagast/embalagem/mosaico-radagast.jpg`): fugir disso é diferenciação.
+- **3 variantes de padrões visuais diferentes** no "Testar e comparar" (skill `embalagem`).
+
+## Padrão (v1)
 - A cidade/lugar nomeado tem de ser **aquele** lugar, fiel a Tolkien, em pintura a óleo romântica, com a **pergunta curta em letras grandes** (2 linhas, contraste alto). Texto no código.
 - Nada de texto pequeno em várias linhas; nada de pintura real que não representa o lugar.
 

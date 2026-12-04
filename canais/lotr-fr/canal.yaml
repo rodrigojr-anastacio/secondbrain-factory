@@ -5,14 +5,22 @@ idioma: fr
 nicho: lore de Tolkien (Terra-média)
 token: lotr-fr            # ~/.segredos/youtube/tokens/lotr-fr.json
 status: ativo
-formula:
-  titulo: pergunta curiosa ("Pourquoi…?", "Que s'est-il passé…?", "Quelles étaient…?")
-  duracao_min: 8
-  estrutura: hook com loop aberto, corpo cronológico, payoff no final, pergunta nos comentários
+formula:                  # bíblia v2 (04/12/2026): biblia/README.md
+  titulo: família "Qu'est devenu / Pourquoi / Qui étaient" com personagem conhecido
+  duracao_min: 12
+  estrutura: promessa em ≤ 15 s, mistério com 2–3 loops numerados, cartão de citação, pico no meio, payoff ~9–11 min, fecho aponta o próximo da série "Après l'Anneau"
 voz:
-  motor: kokoro           # trocar para fish quando o Rodrigo escolher a voz
+  motor: kokoro           # v2: Fish com voz nova; 3 amostras em videos/002-radagast/voz-amostras/VOZES.md, o Rodrigo escolhe (até lá, kokoro)
   voz: ff_siwis
   velocidade: 0.92
 cadencia: a definir
 referencias:
   - Darth Gandalf (@DarthGandalfYT), lore em inglês, roteiro forte com fan art
+visual:
+  # bíblia v2 (04/12/2026, aprovada pelo Rodrigo): imagens pelo Codex (ChatGPT Plus, US$ 0), sempre com o portão de
+  # lore (tools/lore_check.py prompts/imagens; biblia/visual.md). Estilo validado nas amostras Radagast
+  # (pesquisa/relancamento-2026-12-04/amostras-radagast/v2/).
+  gerador: codex
+  gerador_fallback: fal        # só falha pontual e com saldo (regra do img_codex.py)
+  tamanho: landscape_16_9      # img_codex salva 1536x864
+  estilo_prompt: "Epic 19th-century romantic oil painting in the style of Thomas Cole, Albert Bierstadt and Claude Lorrain, dramatic natural light, visible brushstrokes, rich earthy palette; no text, no letters, no frame, no border, no blood, no film or actor likeness"
