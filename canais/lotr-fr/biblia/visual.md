@@ -42,3 +42,13 @@ O canal segue o **livro** (Hobbit, SdA, Silmarillion, Contos Inacabados, Cartas)
 
 ## Não faça
 - Bonequinhos/cartoon (`historia-ptbr`) ou graphic novel em tinta (`dossie-es`) sem decisão do Rodrigo.
+
+## Cartões de citação em letra medieval (escolha do job, 04/12/2026; Rodrigo delegou)
+- Teste em still 1920×1080 e reduzido a 480 px (`videos/002-radagast/testes-fonte/`): IM Fell English, Uncial Antiqua, MedievalSharp, Almendra, IM Fell French Canon (todas OFL, Google Fonts).
+- **Escolha: MedievalSharp** no texto da citação (70–104 px, legível a 480 px), **IM Fell English itálico** na linha da obra/capítulo, ornamentos « » e moldura dourada. Motivo: Uncial Antiqua é a mais "manuscrito" mas confunde `t` com `c` ("resca", "bêces"), o que é ilegível em francês; IM Fell e Almendra leem bem, mas MedievalSharp é a que parece letra medieval sem sacrificar leitura. Fundo = pergaminho escuro; máquina de escrever até ~68% do cartão (mín. 36 quadros), obra aparece depois. Legenda some durante o cartão.
+- Código: `videos/002-radagast/src/Telas.jsx` (`Citacao`), fontes em `src/tema.jsx`.
+
+## Aprendizados de execução do 002 (04/12/2026)
+- Atmosfera em camadas de código (`Atmos.jsx`) e mapas com motion (rota se desenhando, marcadores que acendem, linhas de notícia, pontos que se espalham) deram certo e renderizam em ~9 min por 7 mil quadros no Runpod. Molde reaproveitável em `videos/002-radagast/src/`.
+- Codex recusa prompts com "dormindo/motionless" e algumas descrições de torre/águia: repetir ou suavizar a palavra resolve; 3 falhas seguidas param o lote (rode de novo). Thumb A precisou de 3 gerações para o broto verde aparecer (pedir "bright emerald-green leaves on the staff tip" e enquadrar o topo inteiro).
+- HUD "LA MISSION": só as linhas que a narração cobre (3 linhas: Saroumane, Mages Bleus, Radagast); linha vazia lê como dado faltando.

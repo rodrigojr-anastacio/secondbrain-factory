@@ -1,5 +1,29 @@
 [
- {"letra":"A","titulo":"La vraie mission de Radagast le Brun","padrao_titulo":"Le/La vrai(e) X de Y (revelação)","padrao_thumb":"objeto-simbolo","thumb_conceito":"close do cajado castanho de Radagast com um broto verde vivo e um pássaro pousado, floresta escura desfocada","thumb_texto":"CHOISI PAR ELLE"},
- {"letra":"B","titulo":"Pourquoi Tolkien dit que Radagast a échoué","padrao_titulo":"Pourquoi + autoridade (Tolkien dit que…)","padrao_thumb":"conflito-xvy","thumb_conceito":"Manwë (azul, águia) frente a Yavanna (verde, trigo), feixe de luz no meio, Radagast de costas embaixo (~1/5 da altura)","thumb_texto":"DEUX MAÎTRES"},
- {"letra":"C","titulo":"Radagast et les Aigles : le sauvetage de Gandalf expliqué","padrao_titulo":"X : … (enfin) expliqué","padrao_thumb":"cena-acao","thumb_conceito":"Grande Águia levando uma figura cinzenta do topo da torre negra de Orthanc, noite de lua cheia","thumb_texto":"PAS UN HASARD"}
+ {
+  "letra": "A",
+  "titulo": "La vraie mission de Radagast le Brun",
+  "padrao_titulo": "Le/La vrai(e) X de Y (revelação)",
+  "padrao_thumb": "objeto-simbolo",
+  "thumb_conceito": "close do cajado castanho de Radagast com um broto verde vivo e um pássaro pousado, floresta escura desfocada",
+  "thumb_texto": "CHOISI PAR ELLE",
+  "thumb_arquivo": "entrega/thumb-A.jpg"
+ },
+ {
+  "letra": "B",
+  "titulo": "Pourquoi Tolkien dit que Radagast a échoué",
+  "padrao_titulo": "Pourquoi + autoridade (Tolkien dit que…)",
+  "padrao_thumb": "conflito-xvy",
+  "thumb_conceito": "Manwë (azul, águia) frente a Yavanna (verde, trigo), feixe de luz no meio, Radagast de costas embaixo (~1/5 da altura)",
+  "thumb_texto": "DEUX MAÎTRES",
+  "thumb_arquivo": "entrega/thumb-B.jpg"
+ },
+ {
+  "letra": "C",
+  "titulo": "Radagast et les Aigles : le sauvetage de Gandalf expliqué",
+  "padrao_titulo": "X : … (enfin) expliqué",
+  "padrao_thumb": "cena-acao",
+  "thumb_conceito": "Grande Águia levando uma figura cinzenta do topo da torre negra de Orthanc, noite de lua cheia",
+  "thumb_texto": "PAS UN HASARD",
+  "thumb_arquivo": "entrega/thumb-C.jpg"
+ }
 ]

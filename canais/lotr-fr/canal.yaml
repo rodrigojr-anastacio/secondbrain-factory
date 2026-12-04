@@ -10,9 +10,10 @@ formula:                  # bíblia v2 (04/12/2026): biblia/README.md
   duracao_min: 12
   estrutura: promessa em ≤ 15 s, mistério com 2–3 loops numerados, cartão de citação, pico no meio, payoff ~9–11 min, fecho aponta o próximo da série "Après l'Anneau"
 voz:
-  motor: kokoro           # v2: Fish com voz nova; 3 amostras em videos/002-radagast/voz-amostras/VOZES.md, o Rodrigo escolhe (até lá, kokoro)
-  voz: ff_siwis
-  velocidade: 0.92
+  motor: fish             # v2 (04/12/2026, decisão do Rodrigo): « Clyde », drama-3, modo bloco (amostra voz-amostras/r2/voz-4.mp3)
+  voz: e93fc926cdcb4b0e983509743e07c726
+  modelo: drama-3
+  modo: bloco
 cadencia: a definir
 referencias:
   - Darth Gandalf (@DarthGandalfYT), lore em inglês, roteiro forte com fan art

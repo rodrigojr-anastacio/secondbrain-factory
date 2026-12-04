@@ -11,3 +11,5 @@ Critério de escolha das candidatas: biblioteca pública do Fish filtrada em fra
 
 - **Quem escolhe é o Rodrigo.** Depois: `canal.yaml` → `voz: {motor: fish, voz: <id>, modelo: drama-3, modo: bloco}` e medir o ppm real para o `PPM` do `roteiro.py`.
 - **Modelo cobrado:** o crédito do Fish não mudou na leitura logo após a geração (40,65124 antes e depois; o saldo atualiza com atraso). Conferir no painel que caíram ~US$ 0,07 no preço do drama-3, e não no do s2.1-pro (armadilha do header, `conhecimento/anti-padroes.md`).
+
+**Escolha do Rodrigo (04/12/2026): « Clyde » (`voz-4`, r2) → `canal.yaml`.**

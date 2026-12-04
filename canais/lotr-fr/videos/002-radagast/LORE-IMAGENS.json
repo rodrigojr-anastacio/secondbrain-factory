@@ -1,0 +1,3420 @@
+{
+ "pasta": "canais/lotr-fr/videos/002-radagast/imagens",
+ "modelo": "claude-haiku-5-5",
+ "custo_usd": 0.0053,
+ "contagem": {
+  "passa": 51,
+  "refaz": 2,
+  "faltando": 0,
+  "erro": 0
+ },
+ "resultado": [
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Pergaminho envelhecido sobre mesa escura",
+     "ok": true,
+     "obs": "Visível no centro, com bordas irregulares e tom envelhecido."
+    },
+    {
+     "item": "Vela acesa como iluminação",
+     "ok": true,
+     "obs": "Vela em castiçal de latão à esquerda, chama clara iluminando a cena."
+    },
+    {
+     "item": "Pena e caneta-tinteiro na mesa",
+     "ok": true,
+     "obs": "Pena marrom sobre o pergaminho e caneta-tinteiro à direita."
+    },
+    {
+     "item": "Sem texto legível",
+     "ok": true,
+     "obs": "Há linhas de escrita manuscrita, mas nenhuma letra legível."
+    },
+    {
+     "item": "Sem close-up de rosto",
+     "ok": true,
+     "obs": "Nenhum rosto aparece na imagem."
+    },
+    {
+     "item": "Sem sangue",
+     "ok": true,
+     "obs": "Nenhum sangue visível."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem segue o prompt: pergaminho, vela, pena e caneta-tinteiro sobre mesa escura, sem rostos, sem texto legível e sem elementos proibidos. O cenário de paisagem ao fundo e a cortina vermelha não contradizem a cena.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I001",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I001.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Mão idosa com manga de lã escura escrevendo na margem de um manuscrito datilografado sob lâmpada de mesa",
+     "ok": true,
+     "obs": "Mão idosa com manga escura de lã visível à direita, escrevendo com pena/caneta na margem de folha; lâmpada a óleo aquecida à esquerda."
+    },
+    {
+     "item": "Apenas a mão e a manga visíveis, sem rosto",
+     "ok": true,
+     "obs": "Somente a mão e a manga aparecem; nenhum rosto."
+    },
+    {
+     "item": "Sem letras legíveis",
+     "ok": true,
+     "obs": "O texto da página é apenas sugerido por linhas; a anotação na margem é um rabisco ilegível."
+    },
+    {
+     "item": "Sem sangue, sem texto, sem moldura",
+     "ok": true,
+     "obs": "Nenhum sangue ou texto legível; não há moldura visível."
+    },
+    {
+     "item": "Estilo de pintura a óleo romântica do século XIX",
+     "ok": true,
+     "obs": "Estilo de pintura paisagística romântica, intencional."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena corresponde ao prompt: mão idosa com manga escura escrevendo à luz de lâmpada, sem rosto e sem letras legíveis. Não há elementos proibidos visíveis.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I002",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I002.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Mago com forma de homem velho (como todos os Istari)",
+     "ok": false,
+     "obs": "Figura de costas e encapuzada; a idade não se lê na imagem, então a forma de homem velho não aparece de forma verificável."
+    },
+    {
+     "item": "Vestes castanho-terra (earthen brown)",
+     "ok": true,
+     "obs": "Manto e capuz em tons terrosos castanhos e musgo, bem visíveis no centro-esquerda da cena."
+    },
+    {
+     "item": "Associação com aves, ervas e mata",
+     "ok": true,
+     "obs": "Tentilhões ou pardais no cajado e no chão, um pisco no tronco à esquerda, saco com ervas e flores lilás e brancas aos pés."
+    },
+    {
+     "item": "Cenário de borda de floresta (Grand'Peur/Forêt Noire)",
+     "ok": true,
+     "obs": "Floresta de carvalhos e faias antigos com trilha, mais no interior da mata do que na borda, mas coerente com a descrição."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A entidade principal aparece como figura encapuzada em vestes castanho-terra com cajado, cercada de aves, lebre, cervo e esquilos, sem elementos de filme. O ponto fraco é a idade não legível e o manto esfarrapado, que se aproxima de aparência de mendigo, mas isso é discutível e não proibido claro.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I003",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I003.jpg",
+   "entidades": [
+    "radagast"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "refaz",
+   "nota": 5,
+   "checklist": [
+    {
+     "item": "Orthanc: pedra negra brilhante, faces facetadas (Orthanc obrigatório)",
+     "ok": true,
+     "obs": "A torre é escura e tem reflexo de brilho, em tom de pedra molhada."
+    },
+    {
+     "item": "Orthanc: quatro pilares fundidos e quatro chifres pontiagudos no topo",
+     "ok": false,
+     "obs": "O topo tem várias pontas finas que se afinam, com número visível de 3 a 4; não se distinguem quatro pilares fundidos nem quatro chifres claros. Lembra a coroa esguia de muitas garras."
+    },
+    {
+     "item": "Orthanc: plataforma estreita de pedra polida entre os chifres",
+     "ok": false,
+     "obs": "Não é visível neste enquadramento."
+    },
+    {
+     "item": "Orthanc: porta alta no lado leste com 27 degraus e balcão de grades",
+     "ok": false,
+     "obs": "Não aparece a porta alta. Há uma escada diagonal no flanco direito, mas sem porta nem balcão identificáveis."
+    },
+    {
+     "item": "Orthanc: muitas janelas altas e fundas",
+     "ok": true,
+     "obs": "Há pequenas aberturas, mas de pouco destaque."
+    },
+    {
+     "item": "Isengard: muralha circular de rocha negra com arco único no sul",
+     "ok": true,
+     "obs": "A muralha circular é clara e o arco central na parte da frente é visível."
+    },
+    {
+     "item": "Isengard: planície sem nada verde, estradas escuras, colunas com correntes",
+     "ok": true,
+     "obs": "Não há verde; há colunas claras ligadas por correntes e caminhos escuros até a torre."
+    },
+    {
+     "item": "Isengard: cúpulas sobre poços com fumaça colorida (vermelho, azul, verde)",
+     "ok": true,
+     "obs": "Cúpulas com fumaça vermelha, azul e esverdeada, sem fornalhas abertas."
+    },
+    {
+     "item": "Cena: noite de lua cheia com nuvens prateadas",
+     "ok": true,
+     "obs": "Lua cheia visível com nuvens de bordas claras."
+    },
+    {
+     "item": "Águia gigante natural com cavaleiro pequeno",
+     "ok": false,
+     "obs": "A ave é escura, com tons pouco dourados, e o cavaleiro mal se distingue. Não é possível confirmar a forma de águia-real nem o cavaleiro de chapéu."
+    },
+    {
+     "item": "Gandalf: chapéu azul alto e pontudo, capa cinza",
+     "ok": false,
+     "obs": "A figura é minúscula e não permite ver o chapéu azul nem a capa cinza."
+    }
+   ],
+   "proibido_visto": [
+    "Pináculo esguio com várias pontas no topo de Orthanc, em vez de quatro chifres de pilares fundidos"
+   ],
+   "motivo": "O traço que define Orthanc, o topo com quatro pilares fundidos em quatro chifres, não está claro: a torre termina em uma coroa esguia de várias pontas, que é o desenho proibido. A porta com escadaria e a plataforma também não aparecem.",
+   "ajuste_prompt": "Reescrever com ênfase em que o topo de Orthanc tenha exatamente quatro chifres de pedra separados e visíveis, com a torre formada por quatro pilares poligonais fundidos, sem pináculo esguio de várias garras; incluir a porta alta no lado leste no topo da escadaria de 27 degraus, e manter a águia de plumagem marrom e dourada, com cavaleiro pequeno de chapéu azul visível contra a lua.",
+   "proximo": "REENQUADRAR (plano aberto/silhueta) ou BLOQUEIO",
+   "id": "I004",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I004.jpg",
+   "entidades": [
+    "gandalf",
+    "gwaihir",
+    "isengard",
+    "orthanc"
+   ],
+   "reprovacoes": 4
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Águia de aparência natural (plumagem de águia-real, marrom/dourada, sem brilho)",
+     "ok": true,
+     "obs": "As três águias na imagem são escuras, com plumagem marrom-dourada e sem brilho próprio, como pede o reframe."
+    },
+    {
+     "item": "Águia gigantesca (tamanho muito maior que uma águia real)",
+     "ok": false,
+     "obs": "As águias são pequenas em relação à paisagem, como o reframe solicitou. Isso contradiz a escala gigantesca da ficha, mas a própria cena pede águias pequenas, então o desvio vem do prompt e não da pintura."
+    },
+    {
+     "item": "Proibido: cores fantasiosas, penas luminosas, mais de duas asas, traços de dragão ou grifo",
+     "ok": true,
+     "obs": "Nenhuma águia tem brilho, cor fantasiosa ou traço de grifo; cada uma tem duas asas."
+    },
+    {
+     "item": "Coerência com a cena: noite estrelada antes do amanhecer, sem rosto em close",
+     "ok": true,
+     "obs": "O céu superior tem estrelas e não há rosto em primeiro plano. Parte da paisagem inferior está iluminada por um brilho quente, o que enfraquece levemente o 'somente luz das estrelas'."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "As águias são naturais, pequenas e sem brilho, como o reframe pediu, e não há proibido claro. O desvio de escala em relação à ficha de Gwaihir vem da própria cena, que é primordial e não é o resgate de Orthanc.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I005",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I005.jpg",
+   "entidades": [
+    "gwaihir"
+   ],
+   "reprovacoes": 1
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Cena sem fichas de entidades: julgamento apenas de coerência com o livro e com o prompt",
+     "ok": true,
+     "obs": "Não há fichas canônicas; a cena é de objetos (livros, pergaminhos) sem personagens."
+    },
+    {
+     "item": "Livros de couro encadernados empilhados sobre a mesa",
+     "ok": true,
+     "obs": "Pilha de quatro volumes de couro à esquerda, coerente com o prompt."
+    },
+    {
+     "item": "Manuscritos amarelados soltos sobre a mesa",
+     "ok": true,
+     "obs": "Folhas amareladas e rasgadas no primeiro plano, à esquerda do pergaminho."
+    },
+    {
+     "item": "Mapa de pergaminho em branco desenrolado ao lado dos livros",
+     "ok": true,
+     "obs": "Grande pergaminho desenrolado no centro, sem letras legíveis; há também um rolo fechado."
+    },
+    {
+     "item": "Janela/amanhecer ao fundo",
+     "ok": true,
+     "obs": "Sol nascente sobre vale, rio e montanhas; a cena é de amanhecer."
+    },
+    {
+     "item": "Sem rosto em close-up, sem texto legível, sem sangue, sem traço de filme",
+     "ok": true,
+     "obs": "Nenhum rosto aparece; não há letras legíveis nem elementos de filme."
+    },
+    {
+     "item": "Elementos extras não pedidos (instrumento de latão, tinteiro, cortinas vermelhas, templo no penhasco)",
+     "ok": true,
+     "obs": "Acréscimos de cenário compatíveis com o estilo romântico; não contradizem o livro."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem atende ao prompt: livros de couro, manuscritos e mapa de pergaminho em branco na mesa ao amanhecer, sem rostos, sem texto e sem traços de filme. Os acréscimos decorativos não contradizem o cânone.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I006",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I006.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Haven de casas e cais de pedra cinzenta, sem mármore, colunatas ou torres brancas",
+     "ok": true,
+     "obs": "Casas baixas de pedra cinzenta e cais de pedra à esquerda; nenhuma coluna ou torre branca."
+    },
+    {
+     "item": "Navio branco com vela pálida atracado no cais, pronto para partir",
+     "ok": true,
+     "obs": "Navio branco com vela pálida atracado junto ao cais, voltado para o fiorde."
+    },
+    {
+     "item": "Fiorde estreito e cinzento entre montanhas escuras, mar aberto a oeste com faixa de luz prateada",
+     "ok": true,
+     "obs": "Fiorde com montanhas escuras dos dois lados e brilho do pôr do sol no horizonte à direita."
+    },
+    {
+     "item": "Crepúsculo de outono com névoa sobre a água",
+     "ok": true,
+     "obs": "Céu de crepúsculo, árvores em tons de outono e névoa entre as encostas e a água."
+    },
+    {
+     "item": "Velho de manto branco, cabelos brancos, de pé ao lado de cavalo cinzento, não montado",
+     "ok": true,
+     "obs": "Figura de manto branco ao lado de cavalo cinza, sem montaria; cabelos brancos não se distinguem bem na escala."
+    },
+    {
+     "item": "Anel com pedra vermelha visível na mão do velho",
+     "ok": false,
+     "obs": "Pequeno demais para ser visto; não há como confirmar o anel."
+    },
+    {
+     "item": "Elfo senhor muito alto, velho, de barba e cabelos longos grisalhos, em manto cinza simples",
+     "ok": false,
+     "obs": "Figuras de manto cinza no cais são pequenas e não permitem confirmar altura, barba ou cabelos grisalhos; a identificação é discutível."
+    },
+    {
+     "item": "Figuras pequenas e distantes, sem close de rosto, sem texto, sem sangue",
+     "ok": true,
+     "obs": "Todas as figuras são pequenas e sem rostos em destaque; sem texto ou sangue."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena segue o cânone: haven de pedra cinzenta, navio branco, velho de branco ao lado do cavalo cinza não montado e atmosfera de crepúsculo. O elfo senhor e o anel não se distinguem na escala da imagem, o que é um detalhe secundário, não contradição com o livro.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I007",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I007.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Mago com forma de homem velho (como todos os Istari)",
+     "ok": false,
+     "obs": "A figura de capuz está de costas e de perfil; a silhueta parece de homem adulto, mas a idade não se vê. Detalhe não decisivo, pois o rosto é proposital­mente oculto."
+    },
+    {
+     "item": "Vestes castanho-terra (earthen brown)",
+     "ok": true,
+     "obs": "Manto e capuz em tom castanho terroso, sem outra cor dominante."
+    },
+    {
+     "item": "Associação com aves e bichos, ervas, mata; borda de floresta",
+     "ok": true,
+     "obs": "Aves no cajado e no chão, cervos, raposa e lebres, um maço de ervas na cintura, floresta densa atrás."
+    },
+    {
+     "item": "Em cena de viagem, a cavalo (não a pé nem de trenó)",
+     "ok": true,
+     "obs": "Não é cena de viagem: o cavalo pasta ao lado, como pede o prompt. Nenhum trenó."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A figura castanha com cajado, ervas na cintura e aves ao redor reconhece Radagast sem elementos de filme (sem trenó, sem coelhos puxando nada, sem excremento ou ninho). A idade não é legível, mas isso não define a entidade nesta cena.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I008",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I008.jpg",
+   "entidades": [
+    "radagast"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Manwë: veste azul (manto e túnica azuis ao vento)",
+     "ok": true,
+     "obs": "Manto e vestes azul-safira dominam a figura, levados pelo vento, como pede a ficha."
+    },
+    {
+     "item": "Manwë: cetro de safira com brilho azul",
+     "ok": true,
+     "obs": "Cetro longo na mão direita, com a ponta em brilho azul visível."
+    },
+    {
+     "item": "Manwë: figura pequena e distante, de costas ou de perfil, sem close de rosto",
+     "ok": true,
+     "obs": "Figura vista de lado e de longe, sem rosto em destaque; olhos de fogo azul não aparecem, o que é aceitável pelo enquadramento."
+    },
+    {
+     "item": "Manwë: sem coroa dourada, armadura, elmo, espada ou raio",
+     "ok": true,
+     "obs": "Nenhum desses elementos aparece; a silhueta é serena."
+    },
+    {
+     "item": "Taniquetil: pico branco de neve eterna, acima das nuvens, à beira do mar",
+     "ok": true,
+     "obs": "Cume nevado sobre mar de nuvens, com cordilheira nevada descendo até a costa e o mar brilhando à esquerda."
+    },
+    {
+     "item": "Ilmarin: salões luminosos acima da neve, não templo grego com colunas",
+     "ok": true,
+     "obs": "Estrutura branca no alto à direita, sem colunas gregas; arcos e torres são mais góticos que simples, o que é discutível mas não contradiz o texto."
+    },
+    {
+     "item": "Águias/falcões como mensageiros, voando ao redor e até os salões",
+     "ok": true,
+     "obs": "Uma águia grande em primeiro plano à esquerda, com aparência natural, e aves menores ao redor, algumas perto dos salões."
+    },
+    {
+     "item": "Proibido: raio, trovão, pose de Zeus, céu ameaçador",
+     "ok": true,
+     "obs": "Céu com nuvens suaves e luz dourada; sem raio, sem pose de tempestade."
+    },
+    {
+     "item": "Proibido: Valmar dourada ou cidade branca genérica ao pé da montanha",
+     "ok": true,
+     "obs": "Não há cidade ao pé do monte; só os salões no cume."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A figura de Manwë, o cetro azul, o cume nevado acima das nuvens, os salões no alto e as águias estão todos presentes e coerentes com o livro, sem elementos proibidos. A única ressalva é que a arquitetura de Ilmarin lembra mais catedral gótica do que a forma simples e alta descrita, o que não reprova a cena.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I009",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I009.jpg",
+   "entidades": [
+    "gwaihir",
+    "manwe",
+    "taniquetil"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Gaveta de escrivaninha de madeira puxada para fora",
+     "ok": true,
+     "obs": "Gaveta aberta e saliente na parte frontal da escrivaninha de madeira escura, com puxador de metal visível."
+    },
+    {
+     "item": "Maços de papéis amarelados e envelhecidos amarrados com barbante",
+     "ok": true,
+     "obs": "Vários maços de folhas envelhecidas, amareladas, presos com cordão, bem visíveis dentro da gaveta."
+    },
+    {
+     "item": "Ambiente de estudo com penumbra",
+     "ok": true,
+     "obs": "Ambiente interior com contraste de luz; a luz dourada do pôr do sol entra pela janela, mas o primeiro plano permanece na sombra."
+    },
+    {
+     "item": "Sem letras legíveis nos papéis",
+     "ok": true,
+     "obs": "As folhas não mostram texto legível."
+    },
+    {
+     "item": "Nenhum rosto em close-up",
+     "ok": true,
+     "obs": "Não há figuras humanas na cena."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem atende ao prompt: gaveta de escrivaninha aberta com maços de papéis amarelados amarrados com barbante, sem letras legíveis e sem rostos. Não há elementos proibidos, e o estilo de pintura a óleo romântica é coerente.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I010",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I010.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 9,
+   "checklist": [
+    {
+     "item": "Livro novo, grosso, com capa escura de tecido sobre a mesa",
+     "ok": true,
+     "obs": "Livro aberto de capa escura e volume grosso visível em primeiro plano, sobre a mesa."
+    },
+    {
+     "item": "Pilha de manuscritos antigos ao lado",
+     "ok": true,
+     "obs": "Pilha de manuscritos amarrados e envelhecidos à esquerda do livro."
+    },
+    {
+     "item": "Lápis com marca na margem",
+     "ok": true,
+     "obs": "Lápis deitado na mesa no canto inferior e uma marca fina na página direita, próxima à margem."
+    },
+    {
+     "item": "Sem letras legíveis",
+     "ok": true,
+     "obs": "As páginas estão em branco, sem texto legível."
+    },
+    {
+     "item": "Sem close-up de rosto",
+     "ok": true,
+     "obs": "Nenhuma figura humana aparece."
+    },
+    {
+     "item": "Sem texto, moldura, sangue ou semelhança com ator de filme",
+     "ok": true,
+     "obs": "Não há texto nem moldura visíveis; nenhum elemento de sangue ou figura de filme."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem segue o prompt: livro novo de capa escura aberto sobre a mesa, pilha de manuscritos antigos e lápis com marca na margem, sem letras legíveis nem rostos. Não há contradição com a cena.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I011",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I011.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 9,
+   "checklist": [
+    {
+     "item": "Mulher alta, vestida de verde (verde como cor dominante)",
+     "ok": true,
+     "obs": "Figura de costas à esquerda, longa capa verde fluida que domina a figura central."
+    },
+    {
+     "item": "Ligação visível com plantas, terra, árvores, colheita",
+     "ok": true,
+     "obs": "Campo de trigo maduro, árvore antiga com musgo e raízes expostas, ervas e flores silvestres nos pés."
+    },
+    {
+     "item": "Circlet modesto ou coroa de espigas, sem coroa de flores de fada",
+     "ok": true,
+     "obs": "Aro discreto na cabeça, sem flores de fada aparentes."
+    },
+    {
+     "item": "Sol único no céu, sem Árvores luminosas",
+     "ok": true,
+     "obs": "Um sol alto no canto superior direito; nenhuma árvore prateada ou dourada luminosa."
+    },
+    {
+     "item": "Mago humilde ao longe, curvado, com cajado de madeira e pássaros",
+     "ok": true,
+     "obs": "Figura pequena no meio do campo, curvada, com cajado e pássaros voando ao redor; a barba curta não é visível pelo enquadramento, detalhe secundário."
+    },
+    {
+     "item": "Lebre e cervo na borda do campo",
+     "ok": true,
+     "obs": "Lebre à direita embaixo e cervo em pé ao lado das árvores."
+    },
+    {
+     "item": "Rosto não aparece em close (figuras de costas ou perfil baixo)",
+     "ok": true,
+     "obs": "Nenhum rosto em close; todas as figuras estão de costas ou de perfil reduzido."
+    },
+    {
+     "item": "Proibido: veste dominante branca/dourada, cornucópia, martelo, deusa grega",
+     "ok": true,
+     "obs": "Nada disso aparece; não há cornucópia, martelo nem túnica branca."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem atende à ficha de Yavanna: mulher alta de verde dominante em meio a trigo e árvores antigas, sol único e sem Árvores luminosas, com o mago curvado, lebre e cervo nas bordas. Não há elementos proibidos visíveis.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I012",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I012.jpg",
+   "entidades": [
+    "yavanna"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Radagast: vestes castanho-terra com capuz, visível de costas",
+     "ok": true,
+     "obs": "O figura à esquerda usa manto marrom-terra com capuz, de costas, como pede o prompt."
+    },
+    {
+     "item": "Radagast: associação com aves (cena de pássaro perto do ombro)",
+     "ok": true,
+     "obs": "Um pássaro pequeno voa perto do ombro esquerdo de Radagast."
+    },
+    {
+     "item": "Radagast: cajado de madeira simples",
+     "ok": true,
+     "obs": "Cajado reto de madeira visível na mão."
+    },
+    {
+     "item": "Saruman: vestes brancas e cabelo negro longo",
+     "ok": true,
+     "obs": "Figura à direita com túnica branca fluida e cabelo longo, escuro, caindo sobre os ombros, de costas."
+    },
+    {
+     "item": "Saruman: aparência de homem alto e velho",
+     "ok": false,
+     "obs": "De costas e pequena no quadro, a idade e a altura não se distinguem; a figura parece jovem demais para o velho que a ficha descreve, mas o detalhe é pequeno e não reprova."
+    },
+    {
+     "item": "Valmar: portões dourados, cúpulas prateadas e torres com sinos",
+     "ok": true,
+     "obs": "Ao centro-direita há cúpulas prateadas, torres altas e um portal dourado em arco."
+    },
+    {
+     "item": "Monte verde diante do portão oeste",
+     "ok": true,
+     "obs": "Um monte verde ocupa o primeiro plano da cidade, diante do portal."
+    },
+    {
+     "item": "Planície fértil com campos dourados de trigo e jardins",
+     "ok": true,
+     "obs": "Campos de trigo dourado, verdes e flores ocupam a planície abaixo do arco."
+    },
+    {
+     "item": "Muralha das Pelóri altas, escuras e com neve no topo",
+     "ok": true,
+     "obs": "Paredões rochosos escuros coroados de neve ao fundo."
+    },
+    {
+     "item": "Luz de dia com Sol e Lua pálida no céu",
+     "ok": true,
+     "obs": "Céu azul claro com a Lua pálida no canto superior direito."
+    },
+    {
+     "item": "Sem Duas Árvores e sem templo grego ou cidade escalonada",
+     "ok": true,
+     "obs": "Não há Árvores luminosas, colunatas gregas nem cidade em degraus brancos."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "Radagast e Saruman estão reconhecíveis pelas cores de vestes e pela ausência de elementos proibidos, e a paisagem de Valmar, planície e Pelóri está coerente com o canône. A única ressalva é a idade de Saruman, que não se distingue de costas.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I013",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I013.jpg",
+   "entidades": [
+    "radagast",
+    "saroumane",
+    "valinor"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Vestes castanho-terra (earthen brown), cor dominante do mago",
+     "ok": true,
+     "obs": "Manto e capuz em marrom-terra, de lã grosseira, ocupam a figura central e são a cor dominante da cena."
+    },
+    {
+     "item": "Forma de homem velho (como todos os Istari)",
+     "ok": false,
+     "obs": "O capuz esconde o rosto e o corpo ajoelhado é pequeno no enquadramento; não há como ler idade ou velhice na imagem."
+    },
+    {
+     "item": "Associação com aves e bichos, ervas, mata",
+     "ok": true,
+     "obs": "Pequenos pássaros pousados nos galhos à esquerda e à direita, um pássaro nas mãos do mago, carvalho, faias e mudas ao redor."
+    },
+    {
+     "item": "Cenário de borda de floresta ensolarada",
+     "ok": true,
+     "obs": "Clareira com musgo e mudas sob carvalho antigo, raios de luz dourada entre as folhas e vale aberto ao fundo."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A figura de manto e capuz castanho-terra, com cajado no chão e pássaros nas mãos e nos galhos, atende ao traço que define Radagast, e nada do proibido aparece (sem trenó, coelhos, ouriço, ninho ou rosto de ator). A idade do mago não se lê, pois o capuz oculta o rosto e o corpo, o que fica como ressalva menor.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I014",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I014.jpg",
+   "entidades": [
+    "radagast"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Mago com forma de homem velho (como todos os Istari)",
+     "ok": false,
+     "obs": "A figura está pequena e de costas, com capuz; não dá para confirmar a idade. Detalhe não decisivo nesta escala."
+    },
+    {
+     "item": "Vestes castanho-terra (\"earthen brown\")",
+     "ok": true,
+     "obs": "Manto e capuz em tom castanho-terra, visíveis no centro da cena."
+    },
+    {
+     "item": "Associação com aves e bichos, ervas, mata",
+     "ok": true,
+     "obs": "Pássaros voando e um pousado perto do ombro/capuz, cervo entre as samambaias, flores silvestres e floresta densa."
+    },
+    {
+     "item": "Cenário de borda de floresta",
+     "ok": true,
+     "obs": "Transição de prado aberto para carvalhos antigos e mata escura ao fundo."
+    },
+    {
+     "item": "Em cena de viagem: a cavalo",
+     "ok": true,
+     "obs": "A figura monta um cavalo castanho em passo lento."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A figura está a cavalo, com manto castanho-terra, cajado, pássaros e cervo ao redor, na borda de uma floresta de carvalhos. Não há nenhum elemento proibido (trenó, coelhos, ninho, rosto visível) e a luz do dia combina com a cena.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I015",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I015.jpg",
+   "entidades": [
+    "radagast"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Paisagem primordial de montanhas e florestas",
+     "ok": true,
+     "obs": "Montanhas nevadas ao fundo, floresta de coníferas e vale com rio e cachoeira, como pedido."
+    },
+    {
+     "item": "Iluminação apenas por luz estelar, sem sol nem lua",
+     "ok": true,
+     "obs": "O céu é todo de estrelas e a luz vem dele; não aparece sol nem lua."
+    },
+    {
+     "item": "Águias discretas em silhueta alta nas nuvens estreladas",
+     "ok": true,
+     "obs": "Duas silhuetas pequenas de aves aparecem no canto superior direito, entre as nuvens."
+    },
+    {
+     "item": "Nenhum close-up de rosto",
+     "ok": true,
+     "obs": "Não há figuras humanas ou rostos na cena."
+    },
+    {
+     "item": "Sem texto, letras, moldura ou sangue",
+     "ok": true,
+     "obs": "Não há texto, moldura nem elementos de sangue visíveis."
+    },
+    {
+     "item": "Estilo de pintura a óleo romântica do século XIX",
+     "ok": true,
+     "obs": "Pincelada, luz dramática e composição paisagística condizem com o estilo pedido."
+    },
+    {
+     "item": "Sem semelhança com atores ou desenho de filme",
+     "ok": true,
+     "obs": "Não há personagens reconhecíveis; a cena é uma paisagem genérica."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem segue o prompt: paisagem montanhosa e florestal iluminada só pelas estrelas, águias pequenas nas nuvens, sem rostos, texto ou sol e lua. Não há contradição com a cena descrita.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I016",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I016.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Sete anões em cena, sentados em nichos de pedra talhada",
+     "ok": true,
+     "obs": "Contei sete figuras em nichos arqueados, da esquerda para a direita, com aparência de estátuas semi-pétreas, como pede a cena."
+    },
+    {
+     "item": "Baixos, robustos e barbudos",
+     "ok": true,
+     "obs": "As figuras têm barbas longas e visíveis e corpos mais compactos que o artesão. A escala relativa ao artesão confirma a estatura baixa."
+    },
+    {
+     "item": "Ligados a pedra e metal (salão escavado, forja, pedra trabalhada)",
+     "ok": true,
+     "obs": "Salão de pedra com pilares e abóbada rochosa, forja incandescente à esquerda, bigorna, lingotes de cobre e blocos de pedra trabalhada."
+    },
+    {
+     "item": "Criação dos Sete Pais em salão subterrâneo com Aulë como autor",
+     "ok": true,
+     "obs": "Não há luz do dia e a iluminação vem só da forja e das brasas. O artesão de costas com martelo e avental pode ser lido como o criador, mas a imagem não o identifica explicitamente."
+    },
+    {
+     "item": "Sem gorro vermelho nem chapéu pontudo",
+     "ok": true,
+     "obs": "Nenhum anão usa chapéu; as vestes são simples e terrosas."
+    },
+    {
+     "item": "Sem traços de anão esguio, de jogo ou de conto de fadas",
+     "ok": true,
+     "obs": "As figuras são robustas e barbudas, sem traços de jogo ou de conto de fadas."
+    },
+    {
+     "item": "Ausência de luz solar e cena subterrânea",
+     "ok": true,
+     "obs": "Ambiente totalmente escuro, iluminado apenas por laranja de forja e brasas."
+    },
+    {
+     "item": "Rosto dos anões não em primeiro plano",
+     "ok": true,
+     "obs": "Os rostos aparecem em escala pequena, sem close-up. Detalhe secundário que a escala deixa só parcialmente visível."
+    },
+    {
+     "item": "Artesão de costas, sem elmo nem armadura, com martelo e bigorna",
+     "ok": true,
+     "obs": "Figura de costas com mangas arregaçadas, avental de couro, martelo na mão, bigorna, tenazes e lingotes ao redor. Cabelo longo solto, sem elmo."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena traz sete anões barbudos, baixos e robustos, em nichos de pedra, no salão subterrâneo da forja, sem proibidos visíveis. O artesão de costas com martelo e bigorna sustenta a leitura da criação por Aulë.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I017",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I017.jpg",
+   "entidades": [
+    "nains"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Veste dominante verde (cor da figura inteira)",
+     "ok": true,
+     "obs": "A capa longa e o vestido verde-escuro dominam a figura, de costas, no centro da cena."
+    },
+    {
+     "item": "Mulher alta",
+     "ok": false,
+     "obs": "A figura está pequena e distante; a estatura não é legível, só a silhueta de costas com a cabeça baixa."
+    },
+    {
+     "item": "Ligação visível com plantas e terra",
+     "ok": true,
+     "obs": "Ela está sobre musgo e gramíneas, com samambaias e raízes ao redor e árvores imensas ao fundo."
+    },
+    {
+     "item": "Sem Duas Árvores luminosas nem Sol/Lua na cena da Terceira Era",
+     "ok": true,
+     "obs": "Não há árvores douradas nem prateadas; o céu tem apenas estrelas, sem Sol nem Lua."
+    },
+    {
+     "item": "Cabeça baixa (preocupação)",
+     "ok": true,
+     "obs": "A cabeça aparece inclinada para baixo, de acordo com o prompt."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A figura de verde sobre musgo, entre árvores gigantes e sob céu estrelado, atende ao traço que define Yavanna e não mostra nenhum proibido. A estatura não é legível à distância, o que é um detalhe menor e não justifica refazer.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I018",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I018.jpg",
+   "entidades": [
+    "yavanna"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Tocos recém-cortados na borda de floresta antiga",
+     "ok": true,
+     "obs": "Vários tocos claros e lascados à direita e ao centro, com árvores antigas de tronco grosso ao fundo."
+    },
+    {
+     "item": "Machado de ferro cravado em um dos tocos",
+     "ok": true,
+     "obs": "Machado com lâmina metálica enterrada no toco da frente, à direita, com cabo de madeira visível."
+    },
+    {
+     "item": "Lascas de madeira no chão",
+     "ok": true,
+     "obs": "Lascas claras espalhadas pelo solo em primeiro plano."
+    },
+    {
+     "item": "Manhã cinzenta",
+     "ok": true,
+     "obs": "Céu nublado e acinzentado com brecha de luz dourada no horizonte; atmosfera de amanhecer."
+    },
+    {
+     "item": "Sem close-up de rosto",
+     "ok": true,
+     "obs": "Nenhuma figura humana ou rosto aparece na cena."
+    },
+    {
+     "item": "Sem texto, letras, moldura ou sangue",
+     "ok": true,
+     "obs": "Não há texto, moldura nem manchas de sangue visíveis."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena corresponde ao prompt: tocos frescos, machado cravado, lascas e clima de manhã cinzenta, sem figuras, texto ou sangue. Não há contradição com o livro e o estilo de pintura romântica está preservado.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I019",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I019.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Figura gigantesca humanóide, grossa, com cabeça alta e quase sem pescoço",
+     "ok": true,
+     "obs": "Três figuras humanóides de pé; a da esquerda tem cabeça alta e pouco pescoço. A escala em relação às árvores sugere gigantes, embora não se possa medir com precisão."
+    },
+    {
+     "item": "Pele/casca verde-cinza e marrom lisa nos braços",
+     "ok": false,
+     "obs": "O corpo aparece coberto por fios pendentes verde-musgo que lembram pelagem; a textura de casca lisa nos braços quase não se distingue."
+    },
+    {
+     "item": "Barba cinza musgosa/ramosa",
+     "ok": true,
+     "obs": "Barba cinza longa e desgrenhada visível na figura da esquerda e na do centro."
+    },
+    {
+     "item": "Pés grandes de sete dedos",
+     "ok": false,
+     "obs": "Os pés estão ocultos pela vegetação e pela névoa; não é possível verificar o número de dedos."
+    },
+    {
+     "item": "Em cena de floresta: seres altos caminhando entre árvores",
+     "ok": true,
+     "obs": "As figuras caminham entre árvores antigas, com névoa e luz filtrada pela copa, como pedido na cena."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "As três figuras são humanóides, gigantescas, com barba cinza e caminham entre árvores, sem rosto de desenho animado nem aparência de árvore enraizada. O traço de casca lisa está pouco legível, pois o corpo parece mais peludo que lenhoso, mas isso não define a entidade a ponto de reprovar a imagem.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I020",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I020.jpg",
+   "entidades": [
+    "ents"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Montanha nevada isolada como cume de Taniquetil",
+     "ok": true,
+     "obs": "O pico nevado domina o centro-direita da imagem, em meio a nuvens que se abrem ao redor."
+    },
+    {
+     "item": "Salão branco no cume, visível mas discreto",
+     "ok": false,
+     "obs": "A construção está no topo e é clara, mas tem colunas e frontão de templo grego, que se afasta dos salões brancos de Ilmarin. Discutível, não chega a contradizer o livro."
+    },
+    {
+     "item": "Crepúsculo / luz de fim de dia",
+     "ok": true,
+     "obs": "Céu alaranjado e rosado ao fundo, com sol baixo à esquerda, coerente com a cena."
+    },
+    {
+     "item": "Nenhum rosto em close",
+     "ok": true,
+     "obs": "Não há figuras humanas ou rostos na imagem."
+    },
+    {
+     "item": "Sem texto, letras, moldura, sangue ou semelhança com atores",
+     "ok": true,
+     "obs": "Nada disso aparece."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena está coerente com o livro: o salão branco no cume de uma montanha nevada em crepúsculo, sem figuras. O único desvio é a arquitetura de templo clássico no topo, que não define a entidade de forma errada o bastante para reprovar.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I021",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I021.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Duas formas aladas imensas e luminosas",
+     "ok": true,
+     "obs": "Duas figuras aladas grandes e luminosas aparecem no alto, sobre o mar de nuvens."
+    },
+    {
+     "item": "Uma azul e uma verde",
+     "ok": true,
+     "obs": "A da esquerda é azul e a da direita é verde, com brilho nítido em cada uma."
+    },
+    {
+     "item": "Voando lado a lado, como grandes pássaros",
+     "ok": true,
+     "obs": "As duas estão em voo paralelo, asas abertas, com formato de ave."
+    },
+    {
+     "item": "Céu estrelado sobre mar de nuvens",
+     "ok": true,
+     "obs": "Céu noturno cheio de estrelas e nuvens brancas e douradas embaixo, com nascer do sol no horizonte."
+    },
+    {
+     "item": "Sem close-up de rosto",
+     "ok": true,
+     "obs": "Não há rosto em primeiro plano; as cabeças são pequenas e distantes."
+    },
+    {
+     "item": "Sem texto, letras, moldura ou sangue",
+     "ok": true,
+     "obs": "Não há texto, moldura nem sangue visíveis."
+    },
+    {
+     "item": "Sem semelhança com ator ou desenho de filme",
+     "ok": true,
+     "obs": "As figuras são estilizadas e não lembram nenhum personagem de filme."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "Nenhuma ficha foi fornecida, então julguei só a coerência com a cena e o livro. A imagem segue o prompt, com duas criaturas aladas azul e verde voando juntas sobre um mar de nuvens, sem elementos proibidos visíveis.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I022",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I022.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Águias naturais, em bando, com duas asas e duas patas, sem garras de grifo nem corpo de leão",
+     "ok": true,
+     "obs": "Vê-se um bando de águias pequenas no céu, cada uma com duas asas abertas; não há membros extras nem corpo de leão visíveis."
+    },
+    {
+     "item": "Plumagem marrom e dourada, sem penas luminosas",
+     "ok": true,
+     "obs": "As aves têm tons marrom-dourados e não brilham."
+    },
+    {
+     "item": "Céu noturno estrelado, sem sol nem lua",
+     "ok": true,
+     "obs": "Céu azul-escuro cheio de estrelas, sem astro visível."
+    },
+    {
+     "item": "Cadeia de montanhas nevadas com pico central mais alto, acima das nuvens",
+     "ok": true,
+     "obs": "Um pico central branco e nevado domina a cordilheira, que se estende em faixa contínua sobre um mar de nuvens."
+    },
+    {
+     "item": "Mar escuro em primeiro plano, visto do leste",
+     "ok": true,
+     "obs": "Ondas escuras na parte inferior da tela."
+    },
+    {
+     "item": "Brilho prateado e dourado vindo de trás da cordilheira, a oeste, sem nascer do sol",
+     "ok": true,
+     "obs": "Há um brilho dourado no horizonte à esquerda, atrás dos picos, sem forma de sol nascente."
+    },
+    {
+     "item": "Passagem estreita cortando a cordilheira",
+     "ok": false,
+     "obs": "Não é possível distinguir a passagem; é detalhe secundário que a escala não deixa ver."
+    },
+    {
+     "item": "Sem cidade, templos ou colunas ao pé da montanha; sem rostos em close",
+     "ok": true,
+     "obs": "Não há construções nem rostos; o pé da montanha fica oculto pelas nuvens."
+    },
+    {
+     "item": "Sem texto, moldura ou sangue; sem semelhança com atores de filme",
+     "ok": true,
+     "obs": "Não há texto, moldura nem elementos de filme."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem atende à cena: águias naturais com duas asas, céu estrelado sem astro, pico central nevado acima das nuvens e brilho dourado a oeste sem sol nascente. A passagem estreita não aparece, mas é detalhe secundário e não reprova a imagem.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I023",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I023.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Montanha mais alta, pico branco de neve eterna, acima das nuvens",
+     "ok": true,
+     "obs": "Cumes nevados emergem de um mar de nuvens, e o pico com o palácio fica no ponto mais alto da composição."
+    },
+    {
+     "item": "Parte de uma cordilheira enorme à beira do mar",
+     "ok": true,
+     "obs": "Cadeia de picos se estende à direita até um mar visível no horizonte, com o sol poente sobre a água."
+    },
+    {
+     "item": "Salões de Ilmarin acima da neve",
+     "ok": true,
+     "obs": "Torres e arcos brancos e prateados estão sobre o cume nevado, como pedido."
+    },
+    {
+     "item": "Céu, vento e águias",
+     "ok": true,
+     "obs": "Há várias águias e aves voando em torno dos arcos e no céu; os plumas de neve soprada pelo vento quase não aparecem."
+    },
+    {
+     "item": "Proibido: cidade branca genérica ao pé da montanha",
+     "ok": true,
+     "obs": "Não há cidade no sopé; só o conjunto de salões sobre o cume."
+    },
+    {
+     "item": "Proibido: templo grego com colunas",
+     "ok": true,
+     "obs": "Não há colunas clássicas, mas os arcos pontiagudos e as torres têm feição quase gótica, o que se afasta do pedido de arquitetura aérea sem estilo de catedral."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem atende ao traço definidor: pico nevado de Taniquetil acima das nuvens, com os salões brancos de Ilmarin no cume, águias e mar ao fundo. A arquitetura gótica pontiaguda é um desvio de estilo, mas não viola nenhum item proibido da ficha.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I024",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I024.jpg",
+   "entidades": [
+    "taniquetil"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Águia de aparência natural, gigantesca (escala com o humano minúsculo ao lado)",
+     "ok": true,
+     "obs": "Águia de aspecto real, em perfil, muito maior que a silhueta humana ao lado da ninhada; a escala é legível."
+    },
+    {
+     "item": "Plumagem de águia-real (marrom/dourado), sem cores fantasiosas nem penas luminosas",
+     "ok": true,
+     "obs": "Plumagem marrom-dourada natural; a nuca clara não aparece bem, mas não há cor fantasiosa."
+    },
+    {
+     "item": "Sem sela, rédeas ou arreios",
+     "ok": true,
+     "obs": "Nenhum arreio visível."
+    },
+    {
+     "item": "Apenas duas asas e duas pernas com garras, sem traços de dragão ou grifo",
+     "ok": true,
+     "obs": "Uma asa dobrada e as duas pernas com garras aparecem; a cabeça está cortada no topo, então não dá para confirmar a anatomia completa, mas não há sinais de grifo ou dragão."
+    },
+    {
+     "item": "Ninho sobre a cornija, com a águia pousada nele",
+     "ok": true,
+     "obs": "Ninho de gravetos sobre a borda rochosa, bem representado."
+    },
+    {
+     "item": "Gandalf carregado ou no pináculo de Orthanc (resgate)",
+     "ok": true,
+     "obs": "Não se aplica: a cena é o ninho nas montanhas, sem resgate. A figura humana é pequena e sem identificação, sem traço de Gandalf de branco."
+    },
+    {
+     "item": "Resgate de Orthanc à noite com lua (proibido à luz do dia)",
+     "ok": true,
+     "obs": "Não se aplica: a cena é diurna, mas não é o resgate, então não contradiz o livro."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A águia é natural, gigantesca em relação ao humano e sem arreios, com plumagem de águia-real e sem traços proibidos. A única falha é secundária: as pedras laterais não estão tão minúsculas quanto o prompt pedia, o que não reprova a cena.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I025",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I025.jpg",
+   "entidades": [
+    "gwaihir"
+   ],
+   "reprovacoes": 1
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Águia de aparência natural, gigantesca (carrega um homem adulto nas garras ou nas costas)",
+     "ok": true,
+     "obs": "A ave tem aparência de águia-real e é claramente maior que os pinheiros e o penhasco. Não há passageiro, o que não é exigido nesta cena."
+    },
+    {
+     "item": "Duas asas e duas patas com garras, sem traços de dragão ou grifo",
+     "ok": true,
+     "obs": "Vê-se um par de asas e um par de patas com garras grandes e escuras. Não há traços de criatura híbrida."
+    },
+    {
+     "item": "Cores de águia-real (marrom e dourado), sem cores fantasiosas nem penas metálicas",
+     "ok": true,
+     "obs": "Plumagem marrom com reflexos dourados, em tons naturais e compatíveis com o estilo de pintura a óleo."
+    },
+    {
+     "item": "Sem sela, rédeas, arreios ou equipamento",
+     "ok": true,
+     "obs": "Não aparece nenhum arreio, sela ou rédea."
+    },
+    {
+     "item": "Cena coerente com o livro (sem resgate à luz do dia, sem Gandalf de branco)",
+     "ok": true,
+     "obs": "A cena é de um penhasco com nuvens e não contradiz o livro. Não há Gandalf nem resgate de Orthanc, e o cenário de pôr do sol não é proibido pela ficha."
+    },
+    {
+     "item": "Sem close-up de rosto",
+     "ok": true,
+     "obs": "A cabeça aparece de perfil e à distância, sem close-up."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A águia tem aparência de águia-real gigantesca, com duas asas e duas patas, sem sela, arreios ou traços de dragão ou grifo, e a cena não contradiz o livro. Não há passageiro, mas a cena não o exige.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I026",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I026.jpg",
+   "entidades": [
+    "gwaihir"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Três picos negros, altíssimos, de cinza/escória vulcânica, com fumaça densa e escura saindo dos topos",
+     "ok": true,
+     "obs": "Vêem-se três massas escuras e denteadas (esquerda, centro e direita); a da direita está cortada pela borda superior, e a fumaça sai de todas, mais densa na da esquerda e no centro."
+    },
+    {
+     "item": "Rochedo/precipício na face do pico mais próximo, com a figura pendurada, e planície devastada à frente",
+     "ok": true,
+     "obs": "O paredão escuro à direita e a planície cinzenta de poeira na frente estão presentes. A figura é uma silhueta minúscula; não dá para confirmar cabelo escuro nem o pulso direito preso, só que está suspensa na face."
+    },
+    {
+     "item": "Céu escurecido, 'dark and foul upon the northern sky'",
+     "ok": true,
+     "obs": "Céu tomado por fumaça marrom-escura com um brilho dourado ao fundo, em linha com a descrição."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem mostra os três picos negros de escória com fumaça escura, a planície devastada e o precipício com a figura, sem neve, vegetação, torres, vulcão cônico isolado ou lava em cenário. A figura é pequena demais para confirmar os detalhes de pulso e cabelo, mas isso é detalhe secundário.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I027",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I027.jpg",
+   "entidades": [
+    "thangorodrim"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Elfo Noldor adulto, guerreiro e príncipe, com harpa e arco com flecha; chega só",
+     "ok": true,
+     "obs": "Figura solitária de costas com harpa presa às costas, arco e aljava visíveis à esquerda; não há companheiros."
+    },
+    {
+     "item": "Três picos negros, altíssimos, de cinza/escória, com fumaça escura saindo dos topos",
+     "ok": true,
+     "obs": "Três picos escuros e dentados com colunas de fumaça densa saindo dos topos, contra céu escurecido."
+    },
+    {
+     "item": "Rochedo/precipício na face da montanha e planície devastada à frente",
+     "ok": true,
+     "obs": "Paredão escuro e vertical abaixo dos picos e planície cinza-árida estendendo-se à frente, sem vegetação."
+    },
+    {
+     "item": "Céu escurecido ao norte",
+     "ok": true,
+     "obs": "Nuvens escuras dominam o céu, com uma faixa dourada de luz apenas à esquerda."
+    },
+    {
+     "item": "Proibido: vulcão cônico único, neve, verde, torre/castelo no topo, lava vermelha, Olho de Sauron",
+     "ok": true,
+     "obs": "Nenhum desses elementos aparece; os picos são dentados, sem torre e sem rios de lava."
+    },
+    {
+     "item": "Proibido: Fingon como anão, humano, jovem imberbe, com armadura de placas ou gore",
+     "ok": true,
+     "obs": "A figura tem porte adulto, veste capa azul e não há armadura pesada nem sangue visível."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem atende ao cenário: Fingon solitário de costas com harpa e arco, três picos negros fumegantes, precipício e planície devastada sob céu escuro, sem elementos proibidos. A cena não contradiz o livro.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I028",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I028.jpg",
+   "entidades": [
+    "fingon",
+    "thangorodrim"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Thorondor: águia gigantesca de aparência natural, asas enormes, garras que carregam um elfo",
+     "ok": true,
+     "obs": "Águia dourada-marrom de plumagem fosca no alto à esquerda, asas abertas em grande envergadura, garras segurando a figura; sem sela, sem elmo e sem brilho."
+    },
+    {
+     "item": "Fingon: elfo adulto, sozinho, carregado pela águia rumo ao rochedo",
+     "ok": true,
+     "obs": "Figura pequena de capa azul-escura suspensa nas garras, braço estendido para o precipício; a escala impede confirmar traços de elfo."
+    },
+    {
+     "item": "Fingon com harpa e arco com flecha",
+     "ok": false,
+     "obs": "Não é possível ver harpa nas costas nem arco ou flecha; a figura é pequena demais para esses detalhes."
+    },
+    {
+     "item": "Thangorodrim: três picos negros de cinza e escória, com fumaça escura no topo",
+     "ok": true,
+     "obs": "Três massas escuras com fumaça saindo dos topos, sem lava nem brilho vermelho; o formato ainda lembra montanhas naturais, o que é discutível."
+    },
+    {
+     "item": "Rochedo/precipício na face onde Maedhros está pendurado",
+     "ok": true,
+     "obs": "Penhasco escuro e vertical na direita da imagem, com uma figura minúscula e pouco nítida na face."
+    },
+    {
+     "item": "Maedhros pendurado pelo pulso direito, alto e preso por faixa de aço",
+     "ok": false,
+     "obs": "A figura no penhasco é pequena e não permite ver o pulso, a faixa de aço nem a altura."
+    },
+    {
+     "item": "Céu escurecido, dia nublado sobre a planície de cinza",
+     "ok": true,
+     "obs": "Nuvens escuras com um feixe de luz pálida sobre a planície, sem brilho na águia."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A águia gigante e a figura carregada estão claras e sem traços proibidos, e os picos com fumaça sustentam a cena. Faltam harpa e arco, e Maedhros aparece apenas como detalhe minúsculo, o que a escala justifica.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I029",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I029.jpg",
+   "entidades": [
+    "fingon",
+    "gwaihir",
+    "maedhros",
+    "manwe",
+    "thangorodrim",
+    "thorondor"
+   ],
+   "reprovacoes": 2
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Thorondor: águia de aparência natural, gigantesca, asas enormes, garras poderosas",
+     "ok": true,
+     "obs": "Águia dourado-marrom de aparência natural, asas abertas dominando o quadro, garras estendidas para o elfo; sem sela nem arreios."
+    },
+    {
+     "item": "Fingon: elfo adulto, sozinho, com harpa",
+     "ok": true,
+     "obs": "Figura pequena de capa escura vista de costas, braço erguido para a ave, com um objeto semelhante a harpa ao lado do corpo; leitura parcial da harpa."
+    },
+    {
+     "item": "Fingon: arco com flecha",
+     "ok": false,
+     "obs": "Nenhum arco ou flecha se distingue na figura pequena; item secundário em escala reduzida."
+    },
+    {
+     "item": "Thorondor carrega/toma Fingon nas garras",
+     "ok": true,
+     "obs": "As garras se aproximam do elfo no rochedo, mas o ato de agarrá-lo não está explícito; sugere a cena."
+    },
+    {
+     "item": "Maedhros: pendurado do precipício pelo pulso direito",
+     "ok": false,
+     "obs": "Não se vê nenhuma figura presa na face do penhasco à direita; a escala de detalhe pequeno do prompt não deixa ver, e é entidade secundária."
+    },
+    {
+     "item": "Thangorodrim: picos negros, altíssimos, de escória, com fumaça escura no topo",
+     "ok": true,
+     "obs": "Picos escuros e recortados ao fundo, com fumaça saindo de um deles; a contagem de três picos não é nítida, mas o conjunto é reconhecível."
+    },
+    {
+     "item": "Planície devastada à frente, sem vegetação",
+     "ok": true,
+     "obs": "Planície plana de tons de poeira e cinza à esquerda, sem vegetação visível."
+    },
+    {
+     "item": "Céu escurecido do norte, fumaça",
+     "ok": true,
+     "obs": "Céu tempestuoso com luz de poente atravessando as nuvens."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A águia gigante de aparência natural e o elfo solitário com harpa, no rochedo, definem a cena corretamente, e os picos escuros com fumaça seguem a ficha do Thangorodrim sem neve, torre ou cone vulcânico. Faltam apenas detalhes pequenos (arco e a figura de Maedhros), que a escala não deixa ver.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I030",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I030.jpg",
+   "entidades": [
+    "fingon",
+    "gwaihir",
+    "maedhros",
+    "thangorodrim",
+    "thorondor"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Águia dourada de aparência natural, grande, com garras à frente",
+     "ok": true,
+     "obs": "Águia dourada-marrom em voo mergulhando, garras estendidas à frente, bem visível no canto superior esquerdo."
+    },
+    {
+     "item": "Envergadura maior que os portões",
+     "ok": true,
+     "obs": "As asas ocupam a parte superior esquerda e são bem maiores que o portão abaixo, embora a escala seja um pouco exagerada e a águia pareça estar mais perto da câmera."
+    },
+    {
+     "item": "Portão de ferro negro em boca de túnel aos pés das montanhas",
+     "ok": true,
+     "obs": "Portões de ferro escuros com rebites em arco dentro de paredão rochoso, com brasa avermelhada ao fundo."
+    },
+    {
+     "item": "Três picos negros de cinza e escória com fumaça densa",
+     "ok": false,
+     "obs": "Há vários picos com fumaça escura no alto, mas são mais de três e não se distinguem claramente como três picos principais."
+    },
+    {
+     "item": "Planície cinzenta devastada sem vegetação",
+     "ok": true,
+     "obs": "Chão de cinza e rocha árida sem vegetação visível."
+    },
+    {
+     "item": "Brasas e brilho fraco no túnel, sem rios de lava",
+     "ok": true,
+     "obs": "Brilho alaranjado no interior do túnel, sem rios de lava visíveis."
+    },
+    {
+     "item": "Sem neve, sem torres góticas, sem cone único, sem sela ou elmo na águia, sem figura nos portões",
+     "ok": true,
+     "obs": "Nenhum desses elementos aparece; a águia não tem sela nem arreio visível."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A águia dourada, o portão de ferro e a planície devastada estão corretos e sem elementos proibidos. O ponto fraco é a contagem de picos, que aparecem mais de três, mas o traço que define a cena (a águia e o portão) está claro.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I031",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I031.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Três picos negros, altíssimos, de cinza/escória, com fumaça densa e escura saindo dos topos",
+     "ok": true,
+     "obs": "Há três massas escuras no alto da imagem (esquerda, centro e direita), com fumaça saindo dos topos e se espalhando pelo céu. Os picos são mais largos e menos altos do que o texto sugere, mas o conjunto é reconhecível."
+    },
+    {
+     "item": "Rochedo/precipício na face e planície devastada à frente",
+     "ok": true,
+     "obs": "Há um paredão rochoso escuro na base e uma planície cinza de poeira sem vegetação estendendo-se até o primeiro plano."
+    },
+    {
+     "item": "Céu escurecido, 'dark and foul upon the northern sky'",
+     "ok": true,
+     "obs": "O céu está carregado de fumaça escura, com uma lua pálida apenas no canto superior esquerdo."
+    },
+    {
+     "item": "Portal de ferro escuro na face, brilhando em vermelho por dentro, envolto em fumaça",
+     "ok": true,
+     "obs": "O arco escuro na base do paredão brilha em vermelho-fogo e há fumaça ao redor, sem ornamentos dourados."
+    },
+    {
+     "item": "Figuras fugindo e lobo no limiar do portão",
+     "ok": true,
+     "obs": "Um casal pequeno aparece no plano inferior, com a mulher de vestido azul e flores douradas no manto. Uma silhueta escura e grande de lobo está na entrada do portão."
+    },
+    {
+     "item": "Proibido: vulcão cônico único, neve branca, torre ou castelo no topo, lava vermelha escorrendo em quantidade",
+     "ok": true,
+     "obs": "Não há neve, torre nem vulcão cônico isolado. Há brilho vermelho no portão e na fumaça, sem rios de lava descendo pelas encostas."
+    },
+    {
+     "item": "Proibido: Olho de Sauron ou Barad-dûr",
+     "ok": true,
+     "obs": "Nenhum elemento da Terceira Era aparece na cena."
+    },
+    {
+     "item": "Luz branco-dourada na mão fechada do homem",
+     "ok": false,
+     "obs": "Detalhe da cena que não se distingue na escala da imagem. As figuras são muito pequenas e a mão do homem não está visível."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem atende ao traço que define Thangorodrim: três massas negras e altas com fumaça escura nos topos, paredão, planície cinza e céu escurecido, sem neve, torre ou vulcão cônico. A luz na mão do homem não aparece, mas é detalhe de figura secundária pequena.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I032",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I032.jpg",
+   "entidades": [
+    "thangorodrim"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Cão enorme, de aparência de lobo/mastim, forte e veloz",
+     "ok": false,
+     "obs": "Está em silhueta sobre a pedra, com corpo longo e esguio de lobo ou galgo. Mas em relação ao cervo e às árvores não aparenta o porte colossal de um pônei, então a escala é discutível."
+    },
+    {
+     "item": "Cão de caça leal e alerta, cabeça erguida ao vento",
+     "ok": true,
+     "obs": "Está de perfil sobre a rocha, cabeça erguida e orelhas pontudas, em postura de vigia."
+    },
+    {
+     "item": "Nada de armadura, sela ou coleira",
+     "ok": true,
+     "obs": "Não há armadura, sela nem coleira visíveis."
+    },
+    {
+     "item": "Sem asas, olhos sobrenaturais ou brilho",
+     "ok": true,
+     "obs": "Não há asas nem brilho aparente; os olhos não aparecem em detalhe, o que é aceitável pelo enquadramento distante."
+    },
+    {
+     "item": "Cena: animais observando, aves em revoada, crepúsculo",
+     "ok": true,
+     "obs": "Raposa, cervo, dois corvos e aves em voo estão presentes, com luz de crepúsculo, como pedido."
+    },
+    {
+     "item": "Pelagem cinzenta/arenosa (Livre)",
+     "ok": true,
+     "obs": "Pelagem clara e arenosa, dentro do padrão seguro."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A figura central é um cão grande, esguio e de aparência de lobo, sem armadura, sela, coleira ou brilho sobrenatural, e a cena cumpre o pedido. A escala de 'colossal' não fica clara frente ao cervo, mas é um detalhe que não reprova a imagem.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I033",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I033.jpg",
+   "entidades": [
+    "huan"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Thorondor: águia gigantesca de aparência natural, plumagem marrom-dourada, duas asas e duas pernas",
+     "ok": true,
+     "obs": "Águia dourada-marrom de anatomia natural, com duas asas e duas patas com garras; sem sela, arreios ou penas luminosas."
+    },
+    {
+     "item": "Thorondor carrega dois elfos/figuras nas garras (resgate de Beren e Lúthien)",
+     "ok": true,
+     "obs": "As duas figuras pendem das garras da águia, uma de capa cinza e outra de vestido azul."
+    },
+    {
+     "item": "Lúthien: elfa de cabelos escuros, vestido azul e manto com flores douradas",
+     "ok": true,
+     "obs": "Cabelo escuro, vestido azul-celeste e manto com pequenos motivos dourados (lidos como estrelas ou flores); rosto virado, sem close."
+    },
+    {
+     "item": "Beren: homem mortal de capa esfarrapada, sem orelhas élficas",
+     "ok": true,
+     "obs": "Figura de capa cinza-escura e rasgada, sem traços élficos visíveis; o braço direito e a mão não são legíveis na imagem, o que é aceitável."
+    },
+    {
+     "item": "Thangorodrim: três picos negros de cinza/escória, fumaça escura no topo, precipício na face",
+     "ok": true,
+     "obs": "Três picos escuros com fumaça densa saindo dos topos, brilhos avermelhados na fumaça e paredão rochoso na face; sem lava escorrendo e sem neve."
+    },
+    {
+     "item": "Portão de Angband: abertura iluminada de vermelho por dentro, com silhuetas de orcs no limiar",
+     "ok": true,
+     "obs": "Portão escuro com luz avermelhada e pequenas silhuetas no limiar."
+    },
+    {
+     "item": "Lobo/Carcharoth em ostentação no limiar do portão",
+     "ok": false,
+     "obs": "A forma no portão é discutível: lembra mais um urso ou animal genérico do que um lobo de pé em fúria, e fica muito pequena para se ler com segurança."
+    },
+    {
+     "item": "Planície devastada cinza-cinza (Ard-galen) à frente",
+     "ok": true,
+     "obs": "Terreno escuro e sujo com neblina e pedras, compatível com a planície queimada."
+    },
+    {
+     "item": "Céu escuro e tempestuoso, cena de noite/crepúsculo",
+     "ok": true,
+     "obs": "Céu carregado com nuvens escuras e uma faixa de luz dourada no horizonte esquerdo."
+    },
+    {
+     "item": "Sem rostos em close, sem texto, sem sangue, sem aparência de filme",
+     "ok": true,
+     "obs": "Nenhum close de rosto, nenhum texto e nenhum sangue visível."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem respeita o essencial do cânone: águia natural que leva Beren e Lúthien, Lúthien de cabelos escuros e vestido azul com motivos dourados, e Thangorodrim com três picos fumegantes. A única dúvida é a figura no portão, que parece mais um urso do que um lobo, e as figuras estão maiores do que o prompt pedia.",
+   "ajuste_prompt": "Se for refazer, deixar mais explícito o lobo (Carcharoth) de pé no limiar do portão e reduzir o tamanho das duas figuras para reforçar a distância.",
+   "proximo": "ok",
+   "id": "I034",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I034.jpg",
+   "entidades": [
+    "beren",
+    "gwaihir",
+    "luthien",
+    "thangorodrim",
+    "thorondor"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Águia de aparência natural, gigantesca (porte para carregar um homem adulto)",
+     "ok": true,
+     "obs": "Plumagem de águia-real natural, sem brilho. A águia ocupa boa parte da borda rochosa e as garras são grandes em relação às pedras, o que sugere porte gigante."
+    },
+    {
+     "item": "Plumagem em tons de águia-real (marrom/dourado), sem cores fantasiosas",
+     "ok": true,
+     "obs": "Marrons e dourados, com pontas das asas escuras. Nenhuma cor fantasiosa ou penas luminosas."
+    },
+    {
+     "item": "Apenas duas asas, sem sela, rédeas ou arreios",
+     "ok": true,
+     "obs": "Vê-se uma asa aberta à direita e outra dobrada atrás do corpo. Não há sela, rédeas nem arreios."
+    },
+    {
+     "item": "Sem traços de dragão ou grifo",
+     "ok": true,
+     "obs": "Cabeça, bico e garras de águia, sem chifres nem traços de dragão ou grifo."
+    },
+    {
+     "item": "Cena de amanhecer, sem resgate de Orthanc à luz do dia",
+     "ok": true,
+     "obs": "Céu com luz rosada e dourada de alvorada, em montanhas nevadas. Não há Orthanc nem resgate nesta cena."
+    },
+    {
+     "item": "Escala: figura humana minúscula ao longe",
+     "ok": true,
+     "obs": "Há uma figura pequena no canto inferior esquerdo, bem distante. A cabeça da águia não fica na altura dos picos distantes, como pede o prompt, mas isso não reprova."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A águia é natural, de plumagem de águia-real, com duas asas e sem arreios ou traços de grifo, e a alvorada com montanhas nevadas condiz com a cena pedida. Os pontos de escala e a sugestão de porte gigante estão presentes, sem proibidos claros.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I035",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I035.jpg",
+   "entidades": [
+    "gwaihir"
+   ],
+   "reprovacoes": 1
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Borda de floresta densa com terras abertas do vale do Anduin ao longe (Rhosgobel, lado oeste)",
+     "ok": true,
+     "obs": "Mata escura atrás da casa e, à esquerda, vale aberto com rio e colinas ao fundo."
+    },
+    {
+     "item": "Casa vazia e quieta, sem Radagast e sem fumaça na chaminé",
+     "ok": true,
+     "obs": "Chaminé de pedra sem fumaça; postigos fechados; nenhuma figura."
+    },
+    {
+     "item": "Associação com aves e bichos",
+     "ok": true,
+     "obs": "Pequenos pássaros no cercado e no telhado, sem animais de estimação amontoados."
+    },
+    {
+     "item": "Casa simples de madeira, sem assinatura do filme (árvore atravessando o telhado)",
+     "ok": true,
+     "obs": "Telhado coberto de musgo sem árvore crescendo por ele; cabana rústica de tábuas."
+    },
+    {
+     "item": "Proibido: aranhas, bichos de estimação, torre ou fortaleza de mago",
+     "ok": true,
+     "obs": "Nenhum desses elementos aparece; a construção é modesta."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem segue a cena pedida: cabana vazia, sem fumaça e com postigos fechados, na borda de uma floresta densa com o vale do Anduin aberto ao fundo, e pássaros discretos. Não há elementos proibidos visíveis, como árvore no telhado, aranhas ou torre.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I036",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I036.jpg",
+   "entidades": [
+    "radagast",
+    "rhosgobel"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Muralha circular de rocha negra, alta como penhascos, saindo da montanha",
+     "ok": true,
+     "obs": "Anel de paredões escuros visível ao fundo, em arco, com a montanha à esquerda."
+    },
+    {
+     "item": "Um único portão: arco no lado sul com túnel",
+     "ok": true,
+     "obs": "Arco único à direita da muralha, com luz no interior; é o único portão visível."
+    },
+    {
+     "item": "Planície em tigela rasa, sem nada verde, com lajes escuras",
+     "ok": true,
+     "obs": "Chão escuro e molhado de lajes, sem vegetação."
+    },
+    {
+     "item": "Fileiras de colunas de mármore, cobre e ferro ligadas por correntes",
+     "ok": true,
+     "obs": "Colunas de mármore claro à esquerda e escuras/douradas ao longo do chão, unidas por correntes."
+    },
+    {
+     "item": "Poços com cúpulas de pedra e vapor, luz vermelha e verde por baixo",
+     "ok": true,
+     "obs": "Cúpulas baixas com vapor e brilho vermelho/verde nas bordas."
+    },
+    {
+     "item": "Orthanc no centro: pedra negra, faces facetadas",
+     "ok": true,
+     "obs": "Torre escura e brilhante no centro, com arestas vivas."
+    },
+    {
+     "item": "Topo em quatro chifres com plataforma entre eles",
+     "ok": false,
+     "obs": "Há pontas no topo, mas em escala pequena; a contagem de quatro e a fenda da plataforma não se distinguem com clareza."
+    },
+    {
+     "item": "Escadaria de 27 degraus até a porta leste",
+     "ok": true,
+     "obs": "Escadaria visível na base da torre, embora a contagem de degraus não seja legível e a porta não se veja bem."
+    },
+    {
+     "item": "Muitas janelas altas e fundas",
+     "ok": true,
+     "obs": "Janelas iluminadas em fileiras, como pequenos olhos."
+    },
+    {
+     "item": "Saruman pequeno no primeiro plano, de costas, em tons de muitas cores que mudam",
+     "ok": true,
+     "obs": "Figura à esquerda com manto arco-íris cintilante, de costas e em perfil, sobre pedra."
+    },
+    {
+     "item": "Crowd de homens pequenos em capas simples, rostos voltados para longe",
+     "ok": true,
+     "obs": "Multidão de costas, em capas simples."
+    },
+    {
+     "item": "Anel no dedo e cajado de madeira",
+     "ok": false,
+     "obs": "Não se distinguem o anel nem o cajado; o braço estendido aparece, mas os objetos não."
+    },
+    {
+     "item": "Crepúsculo, sem texto, sem rosto em close",
+     "ok": true,
+     "obs": "Céu de pôr do sol, sem texto e sem rostos em destaque."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena segue o livro: anel de muralha de rocha, colunas com correntes, poços com vapor, Orthanc central e Saruman de manto multicolorido diante da multidão. Ressalva: os quatro chifres e a fenda do topo estão pequenos demais para confirmar com segurança.",
+   "ajuste_prompt": "Para a próxima tentativa, reforçar o topo de Orthanc (quatro chifres separados com a fenda da plataforma entre eles, em tamanho maior no enquadramento) e tornar visível o cajado e o anel de Saruman.",
+   "proximo": "ok",
+   "id": "I037",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I037.jpg",
+   "entidades": [
+    "isengard",
+    "orthanc",
+    "saroumane"
+   ],
+   "reprovacoes": 3
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Mago com forma de homem velho, vestes castanho-terra",
+     "ok": false,
+     "obs": "A figura está pequena e encapuzada de costas, então a idade não aparece. A cor castanho-terra da capa e do capuz está clara."
+    },
+    {
+     "item": "Associação com aves e bichos",
+     "ok": true,
+     "obs": "Três aves voam ao redor do cavaleiro, uma delas perto da ponta do cajado."
+    },
+    {
+     "item": "Ervas e mata no cenário de borda de floresta",
+     "ok": false,
+     "obs": "Há árvores em grupos, flores silvestres e um carvalho à esquerda, mas a paisagem é sobretudo colinas abertas; a borda de floresta não é clara."
+    },
+    {
+     "item": "Em viagem, a cavalo",
+     "ok": true,
+     "obs": "O mago cavalga um cavalo castanho por uma estrada de terra."
+    },
+    {
+     "item": "Proibido: elementos de filme, cores dominantes erradas, outro mago de marrom, traidor",
+     "ok": true,
+     "obs": "Não aparece trenó, coelhos, ouriço, ninho na cabeça nem rosto de ator. A cor dominante não é branco, cinza nem azul."
+    },
+    {
+     "item": "Coerência com a cena: viagem solitária, estrada vazia, verão, colinas verdes",
+     "ok": true,
+     "obs": "Uma figura só, estrada vazia, colinas verdes e luz de dia de verão, como descrito."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "O traço que define Radagast está presente: figura encapuzada em capa castanho-terra, a cavalo, com aves ao redor e um cajado, numa estrada vazia de colinas verdes. Faltam apenas sinais claros de idade e de borda de floresta, detalhes de escala que a imagem não mostra com clareza.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I038",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I038.jpg",
+   "entidades": [
+    "radagast"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Colina de Bree dominando a vila, com casas de pedra na encosta voltadas para a luz",
+     "ok": true,
+     "obs": "Colina verde e arredondada ao fundo, com casas de pedra escalonadas na encosta e janelas iluminadas."
+    },
+    {
+     "item": "Sebe espessa com fosso fundo e grande portão onde a Estrada atravessa",
+     "ok": false,
+     "obs": "Há sebe e um portão de madeira com pilares de pedra sobre a estrada, mas o fosso fundo não se distingue na imagem."
+    },
+    {
+     "item": "Hobbits morando nas partes mais altas da colina (portas redondas)",
+     "ok": true,
+     "obs": "Duas portas redondas visíveis no alto da colina, à direita."
+    },
+    {
+     "item": "Terreno em volta: campos, bosque domesticado e povoados vizinhos",
+     "ok": true,
+     "obs": "Campos, sebes, bosques e telhados distantes à esquerda; Staddle, Combe e Archet não aparecem nomeadas, o que é aceitável."
+    },
+    {
+     "item": "Gandalf: chapéu azul alto e pontudo de aba larga",
+     "ok": true,
+     "obs": "Chapéu azul de aba larga visível na silhueta de costas."
+    },
+    {
+     "item": "Gandalf: capa longa cinza, cajado simples de madeira, botas pretas enormes, conduzindo cavalo cinza",
+     "ok": true,
+     "obs": "Capa cinza, cajado e botas escuras visíveis; ele caminha puxando um cavalo cinzento pela rédea."
+    },
+    {
+     "item": "Gandalf: cachecol prateado e barba branca sobre o ombro",
+     "ok": false,
+     "obs": "Cachecol e barba não se distinguem na silhueta de costas; detalhe pequeno, sem prejuízo ao traço principal."
+    },
+    {
+     "item": "Gandalf de costas, rosto não visível",
+     "ok": true,
+     "obs": "Figura vista de costas, sem rosto."
+    },
+    {
+     "item": "Figura sentada em barranco, em perfil, com capuz marrom e barba curta, com pássaros e cajado",
+     "ok": true,
+     "obs": "Figura sentada de capuz marrom e barba curta, tordo sobre o cajado e pássaros no barranco; cavalo pastando ao lado."
+    },
+    {
+     "item": "Sem torres, muralhas altas ou casas de enxaimel inglesas",
+     "ok": true,
+     "obs": "Casas de pedra com telhados de ardósia; nenhuma torre ou muralha alta."
+    },
+    {
+     "item": "Pessoas: Homens de Bree baixos e largos, cabelo castanho",
+     "ok": true,
+     "obs": "Nenhum Homem de Bree aparece em primeiro plano; nada a reprovar."
+    },
+    {
+     "item": "Hobbits em primeiro plano (Frodo e Sam no fim da guerra)",
+     "ok": true,
+     "obs": "Não se aplica a esta cena."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A colina de Bree, as casas de pedra na encosta, as portas redondas dos hobbits, o portão de madeira e as duas figuras de Gandalf e do mago sentado estão corretos, sem elementos proibidos. Faltam apenas detalhes pequenos (fosso, cachecol e barba de Gandalf), que a escala não permite ver.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I039",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I039.jpg",
+   "entidades": [
+    "bree",
+    "gandalf",
+    "hobbits"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Figura encapuzada em manto e capuz pretos",
+     "ok": true,
+     "obs": "Os cavaleiros aparecem envoltos em mantos longos e capuzes pretos que caem sobre os flancos dos cavalos."
+    },
+    {
+     "item": "Cavalo negro grande de verdade",
+     "ok": true,
+     "obs": "Os cavalos são negros, de porte natural e anatomia comum, com cascos respingando na água."
+    },
+    {
+     "item": "Rosto não se vê sob o capuz",
+     "ok": true,
+     "obs": "Os capuzes estão totalmente escuros, sem rosto, olhos ou brilho visíveis."
+    },
+    {
+     "item": "Nove cavaleiros em grupo",
+     "ok": true,
+     "obs": "Contam-se nove vultos, embora os da fila de trás fiquem parcialmente sobrepostos e a contagem seja aproximada."
+    },
+    {
+     "item": "Sem armas em destaque",
+     "ok": true,
+     "obs": "Não há espadas nem armas visíveis, o que é compatível com a cena descrita."
+    },
+    {
+     "item": "Proibido: coroa, joias ou olhos vermelhos",
+     "ok": true,
+     "obs": "Nenhuma coroa, joia ou brilho ocular aparece sobre os capuzes."
+    },
+    {
+     "item": "Proibido: armadura de placas com cornos",
+     "ok": true,
+     "obs": "Não há armadura de placas nem cornos visíveis."
+    },
+    {
+     "item": "Proibido: cavaleiros a pé ou bestas aladas",
+     "ok": true,
+     "obs": "Todos estão montados e não há bestas aladas na cena."
+    },
+    {
+     "item": "Proibido: mais de nove cavaleiros",
+     "ok": true,
+     "obs": "Não há mais de nove figuras na cena."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem mostra cerca de nove cavaleiros encapuzados em mantos pretos sobre cavalos negros reais, com capuzes sem rosto, sem coroa, sem armadura e sem bestas aladas, em cena noturna à margem de um rio, coerente com o prompt e com as fichas.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I040",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I040.jpg",
+   "entidades": [
+    "nazgul"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Mago com forma de homem velho (vestes castanho-terra)",
+     "ok": false,
+     "obs": "A figura está de costas e encapuzada, na escala pequena da cena; a idade não aparece, mas o manto castanho-terra está claro."
+    },
+    {
+     "item": "Associação com aves e bichos",
+     "ok": true,
+     "obs": "Pequenos pássaros voam em volta do cavaleiro, e uma nuvem de aves escuras sobe das copas à frente."
+    },
+    {
+     "item": "Cenário de borda de floresta",
+     "ok": true,
+     "obs": "Estrada de terra atravessa a campina em direção a uma floresta escura de árvores retorcidas com musgo e hera."
+    },
+    {
+     "item": "Em cena de viagem (TA 3018): a cavalo",
+     "ok": true,
+     "obs": "Cavaleiro em cavalo castanho galopando pela estrada, com poeira no chão."
+    },
+    {
+     "item": "Vestes de outra cor como dominante (proibido)",
+     "ok": true,
+     "obs": "Não há outra cor dominante nas vestes; o marrom predomina."
+    },
+    {
+     "item": "Elementos de filme (trenó, coelhos, ouriço, ninho no chapéu, rosto do ator)",
+     "ok": true,
+     "obs": "Nenhum elemento de filme visível; o rosto não aparece."
+    },
+    {
+     "item": "Coerência com a cena (dia/crepúsculo, sem rosto em close)",
+     "ok": true,
+     "obs": "Luz nublada e crepuscular, sem close de rosto, como pede o prompt."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena segue o livro: Radagast a cavalo, de manto castanho, com aves, indo para a borda de uma floresta sombria sob céu nublado. A idade e o cajado não aparecem porque a figura está de costas, detalhe secundário que a escala não deixa ver.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I041",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I041.jpg",
+   "entidades": [
+    "radagast"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Gandalf cinzento: chapéu alto e pontudo azul",
+     "ok": true,
+     "obs": "Chapéu alto e pontudo, de tom azul-acinzentado, visível na silhueta."
+    },
+    {
+     "item": "Gandalf cinzento: capa longa cinza e cajado",
+     "ok": true,
+     "obs": "Capa longa cinza esvoaçando e cajado na mão, de costas."
+    },
+    {
+     "item": "Gandalf cinzento: cachecol prateado e barba longa ao vento",
+     "ok": false,
+     "obs": "Barba ao vento aparece em parte; cachecol prateado não se distingue na escala da figura."
+    },
+    {
+     "item": "Gandalf: figura pequena e sozinha, rosto não visível",
+     "ok": true,
+     "obs": "Figura minúscula de costas, sozinha no platô, sem close-up de rosto."
+    },
+    {
+     "item": "Orthanc: pedra negra brilhante, como molhada, com arestas vivas",
+     "ok": true,
+     "obs": "Pedra negra com reflexos brilhantes e faces facetadas nítidas."
+    },
+    {
+     "item": "Orthanc: quatro pilares fundidos que se abrem em quatro chifres pontiagudos",
+     "ok": true,
+     "obs": "Quatro pontas em forma de lança no topo, lidas como chifres; a fusão dos pilares fica apenas sugerida."
+    },
+    {
+     "item": "Orthanc: plataforma estreita de pedra polida com sinais estranhos",
+     "ok": true,
+     "obs": "Plataforma com gravuras circulares e sinais no piso, entre os chifres."
+    },
+    {
+     "item": "Isengard: muralha circular de rocha negra alta como penhascos",
+     "ok": true,
+     "obs": "Paredes escuras de penhasco ao redor da planície."
+    },
+    {
+     "item": "Isengard: arco único na muralha sul",
+     "ok": true,
+     "obs": "Arco ao fundo na parede, sem outros portões visíveis."
+    },
+    {
+     "item": "Isengard: planície sem verde, estradas escuras",
+     "ok": true,
+     "obs": "Chão escuro e árido, sem árvores; estradas escuras convergem para a torre."
+    },
+    {
+     "item": "Isengard: pilares de mármore, cobre e ferro ligados por correntes",
+     "ok": true,
+     "obs": "Fileiras de pilares brancos (mármore) e marrom-avermelhados (cobre/ferro) unidos por correntes."
+    },
+    {
+     "item": "Isengard: cúpulas de pedra com vapor vermelho, azul e verde à noite",
+     "ok": true,
+     "obs": "Cúpulas com plumas de vapor vermelhas, azuis e verdes, com brilhos avermelhados por baixo."
+    },
+    {
+     "item": "Cena noturna com céu estrelado",
+     "ok": true,
+     "obs": "Céu noturno cheio de estrelas e lua."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem atende aos traços que definem a torre (quatro pilares em chifres pontiagudos, pedra negra molhada), a figura de Gandalf de costas com chapéu azul e capa cinza, e a planície de Isengard com muralha, arco, colunas com correntes e vapores coloridos à noite. Não há proibidos visíveis; o cachecol e o detalhe dos pilares fundidos ficam apenas sugeridos.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I042",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I042.jpg",
+   "entidades": [
+    "gandalf",
+    "isengard",
+    "orthanc"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Águia de aparência natural, gigantesca (Obrigatório, cena sem passageiro)",
+     "ok": true,
+     "obs": "As duas águias têm aparência de águia-real e são grandes em relação às montanhas e aos lobos; a escala de 'muito maior que um homem' é plausível, embora não haja um humano para medir."
+    },
+    {
+     "item": "Sem sela, rédeas ou arreios (Proibido)",
+     "ok": true,
+     "obs": "Nenhum arreio, sela ou correia visível nas duas águias."
+    },
+    {
+     "item": "Duas asas por águia, sem traços de dragão ou grifo (Proibido)",
+     "ok": true,
+     "obs": "Cada águia tem duas asas, bico curvo e cauda de águia; não há chifres, garras de leão ou traços de dragão."
+    },
+    {
+     "item": "Sem cores fantasiosas ou penas luminosas (Proibido)",
+     "ok": true,
+     "obs": "Plumagem marrom-dourada de águia-real, sem azul, branco-e-ouro ou brilho metálico."
+    },
+    {
+     "item": "Gandalf no topo de Orthanc, noite com lua (Obrigatório apenas no resgate)",
+     "ok": true,
+     "obs": "Não se aplica: a cena é um crepúsculo com águias sobre montanhas, sem Orthanc nem Gandalf."
+    },
+    {
+     "item": "Gwaihir, Landroval e Meneldor juntos no Morannon (Obrigatório apenas na batalha)",
+     "ok": true,
+     "obs": "Não se aplica: a cena não mostra a batalha; há apenas duas águias não identificadas, o que é coerente com o prompt."
+    },
+    {
+     "item": "Coerência com a cena: lobos, fogueiras de orcs ao longe, crepúsculo",
+     "ok": true,
+     "obs": "Lobos cinzentos nas rochas à esquerda, fogueiras e tendas pequenas no vale, céu de pôr do sol; corresponde ao prompt. Sem rosto em close-up nem texto."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "As duas águias são de aparência natural, gigantes, sem arreios e com duas asas cada, sem traços fantásticos. A cena (crepúsculo, lobos e fogueiras de orcs ao longe) corresponde ao prompt, e os itens de Orthanc e do Morannon não cabem neste enquadramento.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I043",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I043.jpg",
+   "entidades": [
+    "gwaihir"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Águia de aparência natural, gigantesca, plumagem marrom-dourada",
+     "ok": true,
+     "obs": "Águia dourada natural no canto superior esquerdo, sem sela, arreios ou brilho; só uma asa aparece, cortada pelo enquadramento."
+    },
+    {
+     "item": "Águia carrega homem adulto nas garras",
+     "ok": false,
+     "obs": "As garras estão abertas e vazias; nenhum passageiro aparece. A cena mostra a chegada, então é aceitável, mas o item não se vê."
+    },
+    {
+     "item": "Noite com lua, Gandalf no topo de Orthanc",
+     "ok": true,
+     "obs": "Céu noturno escuro com nuvens e luz difusa; Gandalf de pé na plataforma do topo. A lua cheia não aparece com clareza."
+    },
+    {
+     "item": "Gandalf de cinza, chapéu azul pontudo, barba branca, cajado, de costas ou perfil",
+     "ok": true,
+     "obs": "Figura pequena de costas, manto cinza, chapéu azul pontudo, cajado de madeira; sem rosto em close."
+    },
+    {
+     "item": "Orthanc: pedra negra, brilhante como molhada, faces facetadas",
+     "ok": true,
+     "obs": "Torre escura com reflexos úmidos e arestas vivas nas faces."
+    },
+    {
+     "item": "Quatro pilares fundidos e topo em quatro chifres pontiagudos",
+     "ok": true,
+     "obs": "Quatro chifres pontiagudos em torno da plataforma, visíveis à direita; a estrutura de pilares se distingue."
+    },
+    {
+     "item": "Plataforma estreita de pedra polida com sinais gravados",
+     "ok": true,
+     "obs": "Plataforma com padrões circulares gravados, entre os chifres."
+    },
+    {
+     "item": "Muitas janelas altas e fundas como olhos",
+     "ok": true,
+     "obs": "Janelas estreitas com luz âmbar espalhadas pelo corpo da torre."
+    },
+    {
+     "item": "Muralha circular de rocha negra ao redor de Isengard",
+     "ok": true,
+     "obs": "Muralha escura de rocha visível à esquerda e ao fundo, com aspecto de penhasco."
+    },
+    {
+     "item": "Planície em tigela com fileiras de colunas e poços com cúpulas de pedra",
+     "ok": true,
+     "obs": "Fileiras de colunas altas e poços cupulados com brasas vermelhas e verdes por baixo."
+    },
+    {
+     "item": "Fumaça e vapor iluminados por baixo (vermelho/verde)",
+     "ok": true,
+     "obs": "Colunas de fumaça com brilho vermelho e verde saindo das fendas."
+    },
+    {
+     "item": "Nenhuma árvore verde dentro do anel",
+     "ok": true,
+     "obs": "Planície sem vegetação verde, apenas pedra escura."
+    },
+    {
+     "item": "Lobos e orcs dentro de Isengard",
+     "ok": true,
+     "obs": "Item livre; não aparecem, sem contradição com o livro."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "Torre de Orthanc, mago de cinza com chapéu azul, planície com colunas, poços e fumaça, e muralha de rocha estão corretos e sem proibidos. A águia é natural e sem arreios, mas não se vê carregando ninguém e a lua não é clara, pontos que não reprovam a cena.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I044",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I044.jpg",
+   "entidades": [
+    "gwaihir",
+    "isengard",
+    "orthanc"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Águia de aparência natural, gigantesca, carregando um homem adulto nas garras",
+     "ok": true,
+     "obs": "Águia dourada-marrom com duas asas e duas patas com garras, carregando uma figura pequena pelas garras; a escala é de grande ave."
+    },
+    {
+     "item": "Noite com lua no resgate de Orthanc",
+     "ok": true,
+     "obs": "Céu noturno escuro com lua cheia no canto superior direito e nuvens prateadas."
+    },
+    {
+     "item": "Orthanc: pedra negra, brilhante como molhada, faces facetadas",
+     "ok": true,
+     "obs": "Torre escura e lustrosa com faces angulosas, bem alinhada ao cânone."
+    },
+    {
+     "item": "Quatro pilares fundidos que se abrem em chifres pontiagudos no topo",
+     "ok": true,
+     "obs": "Quatro pontas no topo, com a plataforma central visível entre elas."
+    },
+    {
+     "item": "Muralha circular de rocha negra, alta como penhascos, com um único arco no sul",
+     "ok": true,
+     "obs": "Anel de penhascos escuros; o arco de portão aparece na parte direita da muralha."
+    },
+    {
+     "item": "Isengard 3018–3019: nada verde dentro, estradas escuras, colunas ligadas por correntes",
+     "ok": true,
+     "obs": "Planície sem vegetação, estradas escuras, fileiras de pilares unidos por correntes."
+    },
+    {
+     "item": "Vapor e fumaça saindo de respiradouros, iluminados por vermelho e verde",
+     "ok": true,
+     "obs": "Plumas de vapor com brilho vermelho e verde-venenoso saindo do chão."
+    },
+    {
+     "item": "Gandalf visto de longe, de costas, com chapéu azul pontudo",
+     "ok": true,
+     "obs": "Chapéu azul pontudo visível; a figura está de costas e sem rosto aparente."
+    },
+    {
+     "item": "Gandalf de branco no resgate de Orthanc (proibido: ainda era o Cinzento)",
+     "ok": false,
+     "obs": "A capa aparece muito clara, quase branca, quando o prompt pedia cinza; discutível, mas não é claramente branca."
+    },
+    {
+     "item": "Águia sem sela, rédeas ou arreios; sem penas metálicas nem mais de duas asas",
+     "ok": true,
+     "obs": "Sem arreios visíveis; duas asas só, sem traços de dragão ou grifo."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena reúne a águia natural, a torre de quatro pilares com chifres, o anel de rocha com portão sul e a Isengard árida com correntes e vapores, tudo fiel ao livro. O único desvio é a capa do passageiro, que parece clara demais para o cinza pedido, mas não chega a ser proibido claramente.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I045",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I045.jpg",
+   "entidades": [
+    "gwaihir",
+    "isengard",
+    "orthanc"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "refaz",
+   "nota": 6,
+   "checklist": [
+    {
+     "item": "Orthanc: pedra negra, brilhante, faces facetadas, quatro pilares que se abrem em quatro chifres no topo",
+     "ok": true,
+     "obs": "Torre central escura com quatro pontas no topo, bem visível, dentro do enquadramento."
+    },
+    {
+     "item": "Porta alta no lado leste com escadaria de degraus largos e janela com balcão de grades acima",
+     "ok": true,
+     "obs": "Porta com escadaria na base da torre e janela com grade acima, visíveis mas pequenas."
+    },
+    {
+     "item": "Muralha circular de rocha negra com um único portão no sul",
+     "ok": true,
+     "obs": "Anel de muralha escura com arco de entrada na parte frontal (sul), sem outros portões visíveis."
+    },
+    {
+     "item": "Planície interna sem vegetação verde, estradas escuras, colunas de mármore/cobre/ferro com correntes e cúpulas dos poços",
+     "ok": true,
+     "obs": "Colunas com correntes, cúpulas de pedra e nada verde dentro da muralha."
+    },
+    {
+     "item": "Vapores coloridos (vermelho/azul/verde) saindo dos poços à noite",
+     "ok": true,
+     "obs": "Fumaças com tons avermelhados e esverdeados, iluminadas por baixo."
+    },
+    {
+     "item": "Gandalf no topo, de cinza, com chapéu azul pontudo",
+     "ok": false,
+     "obs": "Figura minúscula sobre o pináculo, mas o chapéu não aparece em azul vivo; a silhueta é clara e a cor do chapéu é indiscernível."
+    },
+    {
+     "item": "Águia gigante de plumagem dourado-marrom, voando em direção ao topo",
+     "ok": true,
+     "obs": "Águia de plumagem dourada no alto da imagem, cortada pela borda superior, mas identificável como grande ave em voo."
+    },
+    {
+     "item": "Cena noturna com lua",
+     "ok": true,
+     "obs": "Lua visível no canto superior direito e céu noturno."
+    },
+    {
+     "item": "Proibido: traços de filme, Barad-dûr, fornalhas a céu aberto no lugar da torre, torre quebrada",
+     "ok": true,
+     "obs": "Nenhum proibido claro identificado."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A torre, a muralha, o portão sul, as colunas com correntes e a águia estão corretos, mas o Gandalf é tão pequeno que seu chapéu azul, traço que define a figura, não é discernível. A cena também perde nitidez no topo.",
+   "ajuste_prompt": "Aproximar o enquadramento o suficiente para que a figura de Gandalf no pináculo ocupe mais pixels, com o chapéu pontudo azul vivo destacado contra o céu, e manter a águia inteira dentro do quadro, sem cortar as asas na borda superior.",
+   "proximo": "REENQUADRAR (plano aberto/silhueta) ou BLOQUEIO",
+   "id": "I046",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I046.jpg",
+   "entidades": [
+    "gandalf",
+    "gwaihir",
+    "isengard",
+    "orthanc"
+   ],
+   "reprovacoes": 4
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Dois Magos Azuis (os Ithryn Luin) como figuras de costas, sem rosto em close-up",
+     "ok": true,
+     "obs": "Duas figuras de costas, sem rosto visível, em plano aberto, como pede a cena."
+    },
+    {
+     "item": "Vestes azul-mar (sea-blue), não azul-elétrico",
+     "ok": true,
+     "obs": "Mantos em verde-azulado/turquesa empoeirado, tom próximo de mar; mais esverdeado do que azul-mar puro, mas sem azul-elétrico."
+    },
+    {
+     "item": "Forma de homens idosos, com corpos reais",
+     "ok": true,
+     "obs": "Não dá para verificar a idade pela silhueta de costas; nada contradiz."
+    },
+    {
+     "item": "Sem armadura, cetro cristalino, tatuagem ou visual de filme/série",
+     "ok": true,
+     "obs": "Vestes simples com capuz pontudo e cajados de madeira; nenhum elemento de adaptação audiovisual."
+    },
+    {
+     "item": "Cena de deserto, dois magos caminhando para leste, sombras longas",
+     "ok": true,
+     "obs": "Deserto ao amanhecer/entardecer com sol baixo à direita, sombras longas no chão rochoso; a direção é compatível com leste."
+    },
+    {
+     "item": "Sem exibição de poder majestoso",
+     "ok": true,
+     "obs": "Nenhum raio, aura ou símbolo de poder visível."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena de dois Magos Azuis caminhando de costas por um deserto ao amanhecer segue o prompt e não contradiz o cânone. A cor dos mantos é aceitável como sea-blue, e não há elementos proibidos visíveis.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I047",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I047.jpg",
+   "entidades": [
+    "istari"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Águia de aparência natural, gigantesca, carregando um homem nas garras",
+     "ok": true,
+     "obs": "A águia tem anatomia de águia-real, duas asas e duas patas com garras, e é bem maior que o homem preso nelas."
+    },
+    {
+     "item": "Pico alto coberto de neve e gelo, com nuvens embaixo e sol forte em cima",
+     "ok": true,
+     "obs": "O pico nevado está à esquerda, o mar de nuvens ocupa a parte inferior e o sol brilha alto num céu claro."
+    },
+    {
+     "item": "Torre de Durin esculpida na rocha, em ruínas",
+     "ok": true,
+     "obs": "Restam duas colunas quebradas de pedra clara, lidas como torre em ruína; a janela na neve não aparece."
+    },
+    {
+     "item": "Escada obstruída por pedra queimada e quebrada",
+     "ok": false,
+     "obs": "Há uma escada de pedra subindo a encosta, mas ela parece quase intacta e não aparece claramente obstruída por escombros."
+    },
+    {
+     "item": "Fumaça, vapor e chuva de gelo",
+     "ok": true,
+     "obs": "Há vapor e fumaça subindo do cume e lascas de gelo caindo sob a águia."
+    },
+    {
+     "item": "Gandalf nu, sem chapéu nem manto, com trapo cinzento",
+     "ok": true,
+     "obs": "O homem está pequeno, magro, sem chapéu, com cabelo e barba brancos ao vento e apenas um trapo cinzento."
+    },
+    {
+     "item": "Racha no flanco da montanha",
+     "ok": false,
+     "obs": "Há uma fenda sugerida na encosta à esquerda, mas não está claramente marcada como a cicatriz da queda."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A águia natural, o homem nu e leve carregado nas garras, o pico nevado sobre as nuvens e o sol alto estão claros e sem proibidos. Faltam detalhes secundários como a janela, a escada obstruída e a cicatriz no flanco, que a escala não deixa ver bem.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I048",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I048.jpg",
+   "entidades": [
+    "gwaihir",
+    "zirakzigil"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Hobbits pequenos, de altura de criança, corpos redondos e magros",
+     "ok": true,
+     "obs": "Duas figuras pequenas e roliças deitadas na colina, em escala muito menor que as águias e a montanha."
+    },
+    {
+     "item": "Pés descalços e grandes, cobertos de pelo castanho encaracolado",
+     "ok": true,
+     "obs": "Os pés nus aparecem na parte inferior das figuras, com pelo escuro visível."
+    },
+    {
+     "item": "Sem barba e sem rosto visível",
+     "ok": true,
+     "obs": "Os rostos não aparecem, o que é coerente com o enquadramento distante."
+    },
+    {
+     "item": "Mãos dadas e um dos hobbits com a mão ferida (dedo perdido)",
+     "ok": false,
+     "obs": "As figuras estão de mãos dadas, mas o curativo e o dedo faltando não se distinguem na escala da imagem; detalhe pequeno, passa com ressalva."
+    },
+    {
+     "item": "Roupas rasgadas, sujas de cinza, sem sapatos",
+     "ok": true,
+     "obs": "Roupas escuras e esfarrapadas, com aspecto de sujeira de cinza."
+    },
+    {
+     "item": "Orodruin: cone vulcânico alto e largo sobre planície de cinza",
+     "ok": true,
+     "obs": "Cone amplo e escuro ao centro, sobre terreno de cinza."
+    },
+    {
+     "item": "Topo envolto em fumaça e nuvem",
+     "ok": true,
+     "obs": "O cume aparece coberto de fumaça densa."
+    },
+    {
+     "item": "Rios de lava saindo de fendas nos flancos",
+     "ok": true,
+     "obs": "Duas ou três correntes de lava descem pelos flancos do cone."
+    },
+    {
+     "item": "Estrada em espiral subindo até uma porta escura no alto",
+     "ok": true,
+     "obs": "Há uma estrada em zigue-zague subindo o cone até uma pequena porta escura perto do topo."
+    },
+    {
+     "item": "Sem ponte de pedra sobre lava, sem neve, sem vegetação",
+     "ok": true,
+     "obs": "Nenhuma ponte, neve ou vegetação aparece."
+    },
+    {
+     "item": "Três Grandes Águias de anatomia natural, dois pares de asas no máximo, sem sela",
+     "ok": true,
+     "obs": "Três águias douradas e marrons, com garras e bico de águia-real, sem arreios nem traços de grifo ou dragão."
+    },
+    {
+     "item": "Águias enormes em relação aos hobbits, voando em direção às figuras",
+     "ok": true,
+     "obs": "As águias estão no alto, em mergulho, bem maiores que as figuras no chão."
+    },
+    {
+     "item": "Cena sem texto, sem cores fantasiosas e sem traços de filme",
+     "ok": true,
+     "obs": "Paleta de vermelho-fogo e cinza, sem texto e sem semelhança com atores."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem reúne os traços que definem a cena: dois hobbits pequenos e descalços de mãos dadas, o Orodruin com estrada em espiral, porta escura e lava nos flancos, e três águias douradas de anatomia natural. Não há ponte de lava, neve ou traços de fantasia; o único ponto não visível é o curativo na mão, que é detalhe secundário.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I049",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I049.jpg",
+   "entidades": [
+    "gwaihir",
+    "hobbits",
+    "orodruin"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Borda de floresta densa, lado oeste, com terras abertas e vale do rio por perto",
+     "ok": true,
+     "obs": "Floresta de árvores nuas e pinheiros fica atrás e à direita da casa; à esquerda abrem-se campos nevados descendo até um vale com rio largo."
+    },
+    {
+     "item": "Casa vazia, sem Radagast e sem sinais de ocupação",
+     "ok": true,
+     "obs": "Não há figura humana; a porta e as janelas parecem fechadas, não sai fumaça e não há pegadas visíveis na neve."
+    },
+    {
+     "item": "Sem árvore atravessando o telhado e sem torre ou fortaleza",
+     "ok": true,
+     "obs": "O telhado de palha está intacto e a construção é uma cabana baixa de madeira com chaminé de pedra."
+    },
+    {
+     "item": "Associação com aves e cercado de ervas/jardim",
+     "ok": true,
+     "obs": "Três pássaros pousados na cerca de varas, como pedido no prompt; a horta aparece soterrada pela neve."
+    },
+    {
+     "item": "Vestes castanho-terra e forma de mago (Radagast)",
+     "ok": true,
+     "obs": "Item não aplicável: a cena pede a casa vazia, e o mago não aparece na imagem."
+    },
+    {
+     "item": "Proibido do filme (árvore no telhado, musgo interior, animais de estimação, aranhas, trenó, rosto de ator)",
+     "ok": true,
+     "obs": "Nenhum desses elementos aparece na imagem."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena reúne a cabana isolada na borda da floresta, o vale do rio ao fundo, a neve intacta e os três pássaros na cerca, em linha com o cânone e o prompt. Não há proibido visível nem contradição com o livro.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I050",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I050.jpg",
+   "entidades": [
+    "radagast",
+    "rhosgobel"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Mago com forma de homem velho (como todos os Istari)",
+     "ok": false,
+     "obs": "Figura pequena e de costas; a silhueta é de homem, mas a idade não se distingue na escala da cena."
+    },
+    {
+     "item": "Vestes castanho-terra",
+     "ok": true,
+     "obs": "O manto e o capuz são marrom-terra e dominam a figura, como pede a ficha."
+    },
+    {
+     "item": "Associação com aves e bichos",
+     "ok": true,
+     "obs": "Vários pássaros voam ao redor do cavaleiro, à esquerda e acima dele."
+    },
+    {
+     "item": "Ervas e mata na borda de floresta",
+     "ok": true,
+     "obs": "Árvores altas de outono nas bordas, gramíneas e ervas floridas ao longo da trilha."
+    },
+    {
+     "item": "Em cena de viagem, a cavalo",
+     "ok": true,
+     "obs": "Montado em cavalo castanho, avançando por uma trilha estreita."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A figura central está a cavalo, com manto castanho-terra, cajado, pássaros ao redor e floresta de outono, sem elementos de filme visíveis. A única ressalva é que a idade de homem velho não se lê na escala pequena e de costas, o que é detalhe e não reprova.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I051",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I051.jpg",
+   "entidades": [
+    "radagast"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Caminho estreito e verde serpenteando pela floresta",
+     "ok": true,
+     "obs": "Trilha de terra e grama à esquerda, bem visível, serpenteando entre troncos."
+    },
+    {
+     "item": "Floresta muito antiga e escura",
+     "ok": false,
+     "obs": "Árvores antigas e de troncos grossos aparecem, mas a luz é dourada e quente, não escura; a atmosfera é mais luminosa que sombria."
+    },
+    {
+     "item": "Rio lento com salgueiros e nenúfares amarelos",
+     "ok": true,
+     "obs": "Rio calmo com salgueiros-chorões à direita e nenúfares com flores amarelas no primeiro plano."
+    },
+    {
+     "item": "Luz suave de fim de tarde",
+     "ok": true,
+     "obs": "Pôr do sol dourado e rosado no horizonte, com nuvens iluminadas."
+    },
+    {
+     "item": "Nenhum rosto em primeiro plano",
+     "ok": true,
+     "obs": "Não há figuras nem rostos."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A cena é fiel ao prompt e ao espírito do livro, com trilha, rio, salgueiros e nenúfares amarelos bem representados, sem figuras ou elementos proibidos. A única divergência é a luz dourada, mais clara do que a floresta muito antiga e escura pedida, mas isso é detalhe de atmosfera e não reprova.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I052",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I052.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 7,
+   "checklist": [
+    {
+     "item": "Anel dourado liso, simples, sobre musgo verde à beira da trilha do rio",
+     "ok": true,
+     "obs": "Visível no centro-direita, sobre musgo verde, junto à trilha de terra; é o traço principal e está claro."
+    },
+    {
+     "item": "Folhas de salgueiro ao redor do anel",
+     "ok": true,
+     "obs": "Há folhas longas e estreitas no primeiro plano, em volta do anel, e ramos de salgueiro pendendo do alto."
+    },
+    {
+     "item": "Nenhum close-up de rosto",
+     "ok": true,
+     "obs": "Não há figuras humanas nem rostos na imagem."
+    },
+    {
+     "item": "Sem texto, letras, moldura ou sangue",
+     "ok": true,
+     "obs": "Não há texto, moldura nem sangue visíveis."
+    }
+   ],
+   "proibido_visto": [
+    "Templo de estilo clássico grego no alto da colina, elemento que não pertence à arquitetura da Terra-média"
+   ],
+   "motivo": "O anel, o musgo, as folhas de salgueiro e a trilha junto ao rio estão corretos e claros, e a cena segue o prompt. O templo clássico no alto da colina é um anacronismo visual que não aparece no prompt e destoa do mundo de Tolkien, mas está em segundo plano e não compromete o traço principal da cena.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "I053",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/imagens/I053.jpg",
+   "entidades": [],
+   "reprovacoes": 0
+  }
+ ],
+ "historico": {
+  "I001": [
+   {
+    "rodada": 1,
+    "arquivo": "I001.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A imagem segue o prompt: pergaminho, vela, pena e caneta-tinteiro sobre mesa escura, sem rostos, sem texto legível e sem elementos proibidos. O cenário de paisagem ao fundo e a cortina vermelha não contradizem a cena.",
+    "quando": "2026-12-04T19:19:45"
+   }
+  ],
+  "I002": [
+   {
+    "rodada": 1,
+    "arquivo": "I002.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena corresponde ao prompt: mão idosa com manga escura escrevendo à luz de lâmpada, sem rosto e sem letras legíveis. Não há elementos proibidos visíveis.",
+    "quando": "2026-12-04T19:19:48"
+   }
+  ],
+  "I003": [
+   {
+    "rodada": 1,
+    "arquivo": "I003.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A entidade principal aparece como figura encapuzada em vestes castanho-terra com cajado, cercada de aves, lebre, cervo e esquilos, sem elementos de filme. O ponto fraco é a idade não legível e o manto esfarrapado, que se aproxima de aparência de mendigo, mas isso é discutível e não proibido claro.",
+    "quando": "2026-12-04T19:19:56"
+   }
+  ],
+  "I004": [
+   {
+    "rodada": 1,
+    "arquivo": "I004.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A torre central da planície aparece como segunda torre escura, e a Orthanc da direita está deslocada para a borda do anel, contrariando o cânone de torre única no centro. Além disso, só três dos quatro chifres são visíveis, e o traço que define Orthanc não está claro.",
+    "quando": "2026-12-04T19:20:12"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "I004.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A torre não mostra com clareza os quatro chifres (aparecem três pontas), que é o traço que define Orthanc, e a figura de Gandalf é pequena demais para confirmar o chapéu azul e o cajado. A águia e o restante da planície de Isengard estão corretos.",
+    "quando": "2026-12-04T19:38:07"
+   },
+   {
+    "rodada": 3,
+    "arquivo": "I004.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A torre, o anel e a planície estão corretos, mas a figura principal (Gandalf, com chapéu azul e capa cinzenta) não é legível e a águia está cortada na borda, distante do topo, sem escala clara em relação ao cavaleiro. Como quem está presente é o traço que define a cena, a imagem deve ser refeita.",
+    "quando": "2026-12-04T19:43:35"
+   },
+   {
+    "rodada": 4,
+    "arquivo": "I004.jpg",
+    "veredito": "refaz",
+    "nota": 5,
+    "motivo": "O traço que define Orthanc, o topo com quatro pilares fundidos em quatro chifres, não está claro: a torre termina em uma coroa esguia de várias pontas, que é o desenho proibido. A porta com escadaria e a plataforma também não aparecem.",
+    "quando": "2026-12-04T19:46:03"
+   }
+  ],
+  "I005": [
+   {
+    "rodada": 1,
+    "arquivo": "I005.jpg",
+    "veredito": "refaz",
+    "nota": 4,
+    "motivo": "A cena primordial não é o Gwaihir da Terceira Era: a ficha dele não cobre presenças espirituais de Manwë. Ainda assim, a imagem mostra águias azuis e verdes com penas luminosas, o que contradiz o traço que a ficha de águias exige (aparência natural), e o prompt pedia exatamente esse brilho colorido.",
+    "quando": "2026-12-04T19:20:24"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "I005.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "As águias são naturais, pequenas e sem brilho, como o reframe pediu, e não há proibido claro. O desvio de escala em relação à ficha de Gwaihir vem da própria cena, que é primordial e não é o resgate de Orthanc.",
+    "quando": "2026-12-04T19:38:16"
+   }
+  ],
+  "I006": [
+   {
+    "rodada": 1,
+    "arquivo": "I006.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A imagem atende ao prompt: livros de couro, manuscritos e mapa de pergaminho em branco na mesa ao amanhecer, sem rostos, sem texto e sem traços de filme. Os acréscimos decorativos não contradizem o cânone.",
+    "quando": "2026-12-04T19:20:28"
+   }
+  ],
+  "I007": [
+   {
+    "rodada": 1,
+    "arquivo": "I007.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A cena segue o cânone: haven de pedra cinzenta, navio branco, velho de branco ao lado do cavalo cinza não montado e atmosfera de crepúsculo. O elfo senhor e o anel não se distinguem na escala da imagem, o que é um detalhe secundário, não contradição com o livro.",
+    "quando": "2026-12-04T19:20:39"
+   }
+  ],
+  "I008": [
+   {
+    "rodada": 1,
+    "arquivo": "I008.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A figura castanha com cajado, ervas na cintura e aves ao redor reconhece Radagast sem elementos de filme (sem trenó, sem coelhos puxando nada, sem excremento ou ninho). A idade não é legível, mas isso não define a entidade nesta cena.",
+    "quando": "2026-12-04T19:20:46"
+   }
+  ],
+  "I009": [
+   {
+    "rodada": 1,
+    "arquivo": "I009.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A figura de Manwë, o cetro azul, o cume nevado acima das nuvens, os salões no alto e as águias estão todos presentes e coerentes com o livro, sem elementos proibidos. A única ressalva é que a arquitetura de Ilmarin lembra mais catedral gótica do que a forma simples e alta descrita, o que não reprova a cena.",
+    "quando": "2026-12-04T19:20:55"
+   }
+  ],
+  "I010": [
+   {
+    "rodada": 1,
+    "arquivo": "I010.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem atende ao prompt: gaveta de escrivaninha aberta com maços de papéis amarelados amarrados com barbante, sem letras legíveis e sem rostos. Não há elementos proibidos, e o estilo de pintura a óleo romântica é coerente.",
+    "quando": "2026-12-04T19:20:58"
+   }
+  ],
+  "I011": [
+   {
+    "rodada": 1,
+    "arquivo": "I011.jpg",
+    "veredito": "passa",
+    "nota": 9,
+    "motivo": "A imagem segue o prompt: livro novo de capa escura aberto sobre a mesa, pilha de manuscritos antigos e lápis com marca na margem, sem letras legíveis nem rostos. Não há contradição com a cena.",
+    "quando": "2026-12-04T19:21:02"
+   }
+  ],
+  "I012": [
+   {
+    "rodada": 1,
+    "arquivo": "I012.jpg",
+    "veredito": "passa",
+    "nota": 9,
+    "motivo": "A imagem atende à ficha de Yavanna: mulher alta de verde dominante em meio a trigo e árvores antigas, sol único e sem Árvores luminosas, com o mago curvado, lebre e cervo nas bordas. Não há elementos proibidos visíveis.",
+    "quando": "2026-12-04T19:21:09"
+   }
+  ],
+  "I013": [
+   {
+    "rodada": 1,
+    "arquivo": "I013.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "Radagast e Saruman estão reconhecíveis pelas cores de vestes e pela ausência de elementos proibidos, e a paisagem de Valmar, planície e Pelóri está coerente com o canône. A única ressalva é a idade de Saruman, que não se distingue de costas.",
+    "quando": "2026-12-04T19:21:18"
+   }
+  ],
+  "I014": [
+   {
+    "rodada": 1,
+    "arquivo": "I014.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A figura de manto e capuz castanho-terra, com cajado no chão e pássaros nas mãos e nos galhos, atende ao traço que define Radagast, e nada do proibido aparece (sem trenó, coelhos, ouriço, ninho ou rosto de ator). A idade do mago não se lê, pois o capuz oculta o rosto e o corpo, o que fica como ressalva menor.",
+    "quando": "2026-12-04T19:21:26"
+   }
+  ],
+  "I015": [
+   {
+    "rodada": 1,
+    "arquivo": "I015.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A figura está a cavalo, com manto castanho-terra, cajado, pássaros e cervo ao redor, na borda de uma floresta de carvalhos. Não há nenhum elemento proibido (trenó, coelhos, ninho, rosto visível) e a luz do dia combina com a cena.",
+    "quando": "2026-12-04T19:21:33"
+   }
+  ],
+  "I016": [
+   {
+    "rodada": 1,
+    "arquivo": "I016.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem segue o prompt: paisagem montanhosa e florestal iluminada só pelas estrelas, águias pequenas nas nuvens, sem rostos, texto ou sol e lua. Não há contradição com a cena descrita.",
+    "quando": "2026-12-04T19:21:39"
+   }
+  ],
+  "I017": [
+   {
+    "rodada": 1,
+    "arquivo": "I017.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena traz sete anões barbudos, baixos e robustos, em nichos de pedra, no salão subterrâneo da forja, sem proibidos visíveis. O artesão de costas com martelo e bigorna sustenta a leitura da criação por Aulë.",
+    "quando": "2026-12-04T19:21:49"
+   }
+  ],
+  "I018": [
+   {
+    "rodada": 1,
+    "arquivo": "I018.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A figura de verde sobre musgo, entre árvores gigantes e sob céu estrelado, atende ao traço que define Yavanna e não mostra nenhum proibido. A estatura não é legível à distância, o que é um detalhe menor e não justifica refazer.",
+    "quando": "2026-12-04T19:21:54"
+   }
+  ],
+  "I019": [
+   {
+    "rodada": 1,
+    "arquivo": "I019.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena corresponde ao prompt: tocos frescos, machado cravado, lascas e clima de manhã cinzenta, sem figuras, texto ou sangue. Não há contradição com o livro e o estilo de pintura romântica está preservado.",
+    "quando": "2026-12-04T19:22:00"
+   }
+  ],
+  "I020": [
+   {
+    "rodada": 1,
+    "arquivo": "I020.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "As três figuras são humanóides, gigantescas, com barba cinza e caminham entre árvores, sem rosto de desenho animado nem aparência de árvore enraizada. O traço de casca lisa está pouco legível, pois o corpo parece mais peludo que lenhoso, mas isso não define a entidade a ponto de reprovar a imagem.",
+    "quando": "2026-12-04T19:22:09"
+   }
+  ],
+  "I021": [
+   {
+    "rodada": 1,
+    "arquivo": "I021.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A cena está coerente com o livro: o salão branco no cume de uma montanha nevada em crepúsculo, sem figuras. O único desvio é a arquitetura de templo clássico no topo, que não define a entidade de forma errada o bastante para reprovar.",
+    "quando": "2026-12-04T19:22:16"
+   }
+  ],
+  "I022": [
+   {
+    "rodada": 1,
+    "arquivo": "I022.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "Nenhuma ficha foi fornecida, então julguei só a coerência com a cena e o livro. A imagem segue o prompt, com duas criaturas aladas azul e verde voando juntas sobre um mar de nuvens, sem elementos proibidos visíveis.",
+    "quando": "2026-12-04T19:22:22"
+   }
+  ],
+  "I023": [
+   {
+    "rodada": 1,
+    "arquivo": "I023.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem atende à cena: águias naturais com duas asas, céu estrelado sem astro, pico central nevado acima das nuvens e brilho dourado a oeste sem sol nascente. A passagem estreita não aparece, mas é detalhe secundário e não reprova a imagem.",
+    "quando": "2026-12-04T19:22:29"
+   }
+  ],
+  "I024": [
+   {
+    "rodada": 1,
+    "arquivo": "I024.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem atende ao traço definidor: pico nevado de Taniquetil acima das nuvens, com os salões brancos de Ilmarin no cume, águias e mar ao fundo. A arquitetura gótica pontiaguda é um desvio de estilo, mas não viola nenhum item proibido da ficha.",
+    "quando": "2026-12-04T19:22:37"
+   }
+  ],
+  "I025": [
+   {
+    "rodada": 1,
+    "arquivo": "I025.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A cena depende de uma águia gigantesca, e a imagem a mostra com porte comum, sem referência de escala que prove o tamanho. O restante (plumagem, ausência de arreios, cenário) está correto.",
+    "quando": "2026-12-04T19:22:46"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "I025.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A águia é natural, gigantesca em relação ao humano e sem arreios, com plumagem de águia-real e sem traços proibidos. A única falha é secundária: as pedras laterais não estão tão minúsculas quanto o prompt pedia, o que não reprova a cena.",
+    "quando": "2026-12-04T19:38:24"
+   }
+  ],
+  "I026": [
+   {
+    "rodada": 1,
+    "arquivo": "I026.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A águia tem aparência de águia-real gigantesca, com duas asas e duas patas, sem sela, arreios ou traços de dragão ou grifo, e a cena não contradiz o livro. Não há passageiro, mas a cena não o exige.",
+    "quando": "2026-12-04T19:22:53"
+   }
+  ],
+  "I027": [
+   {
+    "rodada": 1,
+    "arquivo": "I027.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem mostra os três picos negros de escória com fumaça escura, a planície devastada e o precipício com a figura, sem neve, vegetação, torres, vulcão cônico isolado ou lava em cenário. A figura é pequena demais para confirmar os detalhes de pulso e cabelo, mas isso é detalhe secundário.",
+    "quando": "2026-12-04T19:23:01"
+   }
+  ],
+  "I028": [
+   {
+    "rodada": 1,
+    "arquivo": "I028.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem atende ao cenário: Fingon solitário de costas com harpa e arco, três picos negros fumegantes, precipício e planície devastada sob céu escuro, sem elementos proibidos. A cena não contradiz o livro.",
+    "quando": "2026-12-04T19:23:09"
+   }
+  ],
+  "I029": [
+   {
+    "rodada": 1,
+    "arquivo": "I029.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "Fingon, a águia que o carrega e Maedhros pendurado estão corretos, mas o Thangorodrim não mostra de forma clara seus três picos e o pico central lê-se como vulcão de lava, o que contraria a ficha.",
+    "quando": "2026-12-04T19:23:20"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "I029.jpg",
+    "veredito": "refaz",
+    "nota": 4,
+    "motivo": "A imagem não mostra Thorondor, que é o elemento central do resgate descrito na cena, e os três picos do Thangorodrim não ficam claros. Não há proibidos visíveis, mas a ausência da águia contradiz a cena.",
+    "quando": "2026-12-04T19:38:33"
+   },
+   {
+    "rodada": 3,
+    "arquivo": "I029.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A águia gigante e a figura carregada estão claras e sem traços proibidos, e os picos com fumaça sustentam a cena. Faltam harpa e arco, e Maedhros aparece apenas como detalhe minúsculo, o que a escala justifica.",
+    "quando": "2026-12-04T19:43:46"
+   }
+  ],
+  "I030": [
+   {
+    "rodada": 1,
+    "arquivo": "I030.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A águia gigante de aparência natural e o elfo solitário com harpa, no rochedo, definem a cena corretamente, e os picos escuros com fumaça seguem a ficha do Thangorodrim sem neve, torre ou cone vulcânico. Faltam apenas detalhes pequenos (arco e a figura de Maedhros), que a escala não deixa ver.",
+    "quando": "2026-12-04T19:23:30"
+   }
+  ],
+  "I031": [
+   {
+    "rodada": 1,
+    "arquivo": "I031.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A águia dourada, o portão de ferro e a planície devastada estão corretos e sem elementos proibidos. O ponto fraco é a contagem de picos, que aparecem mais de três, mas o traço que define a cena (a águia e o portão) está claro.",
+    "quando": "2026-12-04T19:23:35"
+   }
+  ],
+  "I032": [
+   {
+    "rodada": 1,
+    "arquivo": "I032.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A imagem atende ao traço que define Thangorodrim: três massas negras e altas com fumaça escura nos topos, paredão, planície cinza e céu escurecido, sem neve, torre ou vulcão cônico. A luz na mão do homem não aparece, mas é detalhe de figura secundária pequena.",
+    "quando": "2026-12-04T19:23:44"
+   }
+  ],
+  "I033": [
+   {
+    "rodada": 1,
+    "arquivo": "I033.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A figura central é um cão grande, esguio e de aparência de lobo, sem armadura, sela, coleira ou brilho sobrenatural, e a cena cumpre o pedido. A escala de 'colossal' não fica clara frente ao cervo, mas é um detalhe que não reprova a imagem.",
+    "quando": "2026-12-04T19:23:52"
+   }
+  ],
+  "I034": [
+   {
+    "rodada": 1,
+    "arquivo": "I034.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A imagem respeita o essencial do cânone: águia natural que leva Beren e Lúthien, Lúthien de cabelos escuros e vestido azul com motivos dourados, e Thangorodrim com três picos fumegantes. A única dúvida é a figura no portão, que parece mais um urso do que um lobo, e as figuras estão maiores do que o prompt pedia.",
+    "quando": "2026-12-04T19:24:02"
+   }
+  ],
+  "I035": [
+   {
+    "rodada": 1,
+    "arquivo": "I035.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A ave é natural, com cores e anatomia corretas, e não há traços proibidos. O traço que define Gwaihir é o porte gigantesco capaz de carregar um homem, e a imagem não o transmite: a águia parece do tamanho de uma águia real sobre a rocha.",
+    "quando": "2026-12-04T19:24:10"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "I035.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A águia é natural, de plumagem de águia-real, com duas asas e sem arreios ou traços de grifo, e a alvorada com montanhas nevadas condiz com a cena pedida. Os pontos de escala e a sugestão de porte gigante estão presentes, sem proibidos claros.",
+    "quando": "2026-12-04T19:38:42"
+   }
+  ],
+  "I036": [
+   {
+    "rodada": 1,
+    "arquivo": "I036.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem segue a cena pedida: cabana vazia, sem fumaça e com postigos fechados, na borda de uma floresta densa com o vale do Anduin aberto ao fundo, e pássaros discretos. Não há elementos proibidos visíveis, como árvore no telhado, aranhas ou torre.",
+    "quando": "2026-12-04T19:24:17"
+   }
+  ],
+  "I037": [
+   {
+    "rodada": 1,
+    "arquivo": "I037.jpg",
+    "veredito": "refaz",
+    "nota": 5,
+    "motivo": "A torre de Orthanc, que define a cena, aparece como um pináculo único afilado e não como quatro pilares fundidos que se abrem em quatro chifres. O restante do cenário e o Saruman estão bem atendidos.",
+    "quando": "2026-12-04T19:24:29"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "I037.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A cena e os personagens batem com o livro, mas o topo de Orthanc está cortado pelo enquadramento e não se vê a divisão em quatro chifres com a plataforma entre eles, que é o traço que define a torre e que o próprio prompt exigia. A torre precisa ficar inteira no quadro, com o topo visível.",
+    "quando": "2026-12-04T19:38:53"
+   },
+   {
+    "rodada": 3,
+    "arquivo": "I037.jpg",
+    "veredito": "refaz",
+    "nota": 5,
+    "motivo": "O traço que define Orthanc, o topo dividido em quatro chifres com a plataforma entre eles, não aparece: o cume é cortado pela borda superior e a torre parece um pináculo de ponta única, contrariando o prompt, que pedia a torre inteira no enquadramento. O restante da cena (muralha, pilares com correntes, cúpulas com vapor, Saruman de manto colorido, multidão de costas) está coerente com o livro.",
+    "quando": "2026-12-04T19:43:58"
+   },
+   {
+    "rodada": 4,
+    "arquivo": "I037.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A cena segue o livro: anel de muralha de rocha, colunas com correntes, poços com vapor, Orthanc central e Saruman de manto multicolorido diante da multidão. Ressalva: os quatro chifres e a fenda do topo estão pequenos demais para confirmar com segurança.",
+    "quando": "2026-12-04T19:46:15"
+   }
+  ],
+  "I038": [
+   {
+    "rodada": 1,
+    "arquivo": "I038.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "O traço que define Radagast está presente: figura encapuzada em capa castanho-terra, a cavalo, com aves ao redor e um cajado, numa estrada vazia de colinas verdes. Faltam apenas sinais claros de idade e de borda de floresta, detalhes de escala que a imagem não mostra com clareza.",
+    "quando": "2026-12-04T19:24:35"
+   }
+  ],
+  "I039": [
+   {
+    "rodada": 1,
+    "arquivo": "I039.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A colina de Bree, as casas de pedra na encosta, as portas redondas dos hobbits, o portão de madeira e as duas figuras de Gandalf e do mago sentado estão corretos, sem elementos proibidos. Faltam apenas detalhes pequenos (fosso, cachecol e barba de Gandalf), que a escala não permite ver.",
+    "quando": "2026-12-04T19:24:47"
+   }
+  ],
+  "I040": [
+   {
+    "rodada": 1,
+    "arquivo": "I040.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem mostra cerca de nove cavaleiros encapuzados em mantos pretos sobre cavalos negros reais, com capuzes sem rosto, sem coroa, sem armadura e sem bestas aladas, em cena noturna à margem de um rio, coerente com o prompt e com as fichas.",
+    "quando": "2026-12-04T19:24:53"
+   }
+  ],
+  "I041": [
+   {
+    "rodada": 1,
+    "arquivo": "I041.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena segue o livro: Radagast a cavalo, de manto castanho, com aves, indo para a borda de uma floresta sombria sob céu nublado. A idade e o cajado não aparecem porque a figura está de costas, detalhe secundário que a escala não deixa ver.",
+    "quando": "2026-12-04T19:25:00"
+   }
+  ],
+  "I042": [
+   {
+    "rodada": 1,
+    "arquivo": "I042.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem atende aos traços que definem a torre (quatro pilares em chifres pontiagudos, pedra negra molhada), a figura de Gandalf de costas com chapéu azul e capa cinza, e a planície de Isengard com muralha, arco, colunas com correntes e vapores coloridos à noite. Não há proibidos visíveis; o cachecol e o detalhe dos pilares fundidos ficam apenas sugeridos.",
+    "quando": "2026-12-04T19:25:10"
+   }
+  ],
+  "I043": [
+   {
+    "rodada": 1,
+    "arquivo": "I043.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "As duas águias são de aparência natural, gigantes, sem arreios e com duas asas cada, sem traços fantásticos. A cena (crepúsculo, lobos e fogueiras de orcs ao longe) corresponde ao prompt, e os itens de Orthanc e do Morannon não cabem neste enquadramento.",
+    "quando": "2026-12-04T19:25:19"
+   }
+  ],
+  "I044": [
+   {
+    "rodada": 1,
+    "arquivo": "I044.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "Torre de Orthanc, mago de cinza com chapéu azul, planície com colunas, poços e fumaça, e muralha de rocha estão corretos e sem proibidos. A águia é natural e sem arreios, mas não se vê carregando ninguém e a lua não é clara, pontos que não reprovam a cena.",
+    "quando": "2026-12-04T19:25:31"
+   }
+  ],
+  "I045": [
+   {
+    "rodada": 1,
+    "arquivo": "I045.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena reúne a águia natural, a torre de quatro pilares com chifres, o anel de rocha com portão sul e a Isengard árida com correntes e vapores, tudo fiel ao livro. O único desvio é a capa do passageiro, que parece clara demais para o cinza pedido, mas não chega a ser proibido claramente.",
+    "quando": "2026-12-04T19:25:40"
+   }
+  ],
+  "I046": [
+   {
+    "rodada": 1,
+    "arquivo": "I046.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A cena segue o cânone de Isengard e Orthanc, mas a figura de Gandalf no topo não mostra o chapéu azul que define o Cinzento, aparecendo pálida, e a plataforma com sinais e o balcão de grades não são legíveis. Como o traço principal de Gandalf não está claro, a imagem deve ser refeita.",
+    "quando": "2026-12-04T19:25:54"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "I046.jpg",
+    "veredito": "refaz",
+    "nota": 3,
+    "motivo": "A cena pede Gandalf de chapéu azul e a grande águia no pináculo sob lua, e nenhum dos dois aparece; o topo da torre sai do enquadramento. O cenário de Isengard e de Orthanc (muralha, pilares, cúpulas com vapor colorido, porta com escadaria e balcão) está correto, mas o traço que define a cena falta.",
+    "quando": "2026-12-04T19:39:05"
+   },
+   {
+    "rodada": 3,
+    "arquivo": "I046.jpg",
+    "veredito": "refaz",
+    "nota": 3,
+    "motivo": "A imagem mostra bem o cenário de Isengard e o desenho da torre, mas corta o topo de Orthanc e não traz Gandalf nem a águia, que definem a cena. Além disso, a luz não é de lua.",
+    "quando": "2026-12-04T19:44:08"
+   },
+   {
+    "rodada": 4,
+    "arquivo": "I046.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A torre, a muralha, o portão sul, as colunas com correntes e a águia estão corretos, mas o Gandalf é tão pequeno que seu chapéu azul, traço que define a figura, não é discernível. A cena também perde nitidez no topo.",
+    "quando": "2026-12-04T19:46:24"
+   }
+  ],
+  "I047": [
+   {
+    "rodada": 1,
+    "arquivo": "I047.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "A cena de dois Magos Azuis caminhando de costas por um deserto ao amanhecer segue o prompt e não contradiz o cânone. A cor dos mantos é aceitável como sea-blue, e não há elementos proibidos visíveis.",
+    "quando": "2026-12-04T19:26:01"
+   }
+  ],
+  "I048": [
+   {
+    "rodada": 1,
+    "arquivo": "I048.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A águia natural, o homem nu e leve carregado nas garras, o pico nevado sobre as nuvens e o sol alto estão claros e sem proibidos. Faltam detalhes secundários como a janela, a escada obstruída e a cicatriz no flanco, que a escala não deixa ver bem.",
+    "quando": "2026-12-04T19:26:11"
+   }
+  ],
+  "I049": [
+   {
+    "rodada": 1,
+    "arquivo": "I049.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem reúne os traços que definem a cena: dois hobbits pequenos e descalços de mãos dadas, o Orodruin com estrada em espiral, porta escura e lava nos flancos, e três águias douradas de anatomia natural. Não há ponte de lava, neve ou traços de fantasia; o único ponto não visível é o curativo na mão, que é detalhe secundário.",
+    "quando": "2026-12-04T19:26:21"
+   }
+  ],
+  "I050": [
+   {
+    "rodada": 1,
+    "arquivo": "I050.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena reúne a cabana isolada na borda da floresta, o vale do rio ao fundo, a neve intacta e os três pássaros na cerca, em linha com o cânone e o prompt. Não há proibido visível nem contradição com o livro.",
+    "quando": "2026-12-04T19:26:27"
+   }
+  ],
+  "I051": [
+   {
+    "rodada": 1,
+    "arquivo": "I051.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A figura central está a cavalo, com manto castanho-terra, cajado, pássaros ao redor e floresta de outono, sem elementos de filme visíveis. A única ressalva é que a idade de homem velho não se lê na escala pequena e de costas, o que é detalhe e não reprova.",
+    "quando": "2026-12-04T19:26:33"
+   }
+  ],
+  "I052": [
+   {
+    "rodada": 1,
+    "arquivo": "I052.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A cena é fiel ao prompt e ao espírito do livro, com trilha, rio, salgueiros e nenúfares amarelos bem representados, sem figuras ou elementos proibidos. A única divergência é a luz dourada, mais clara do que a floresta muito antiga e escura pedida, mas isso é detalhe de atmosfera e não reprova.",
+    "quando": "2026-12-04T19:26:36"
+   }
+  ],
+  "I053": [
+   {
+    "rodada": 1,
+    "arquivo": "I053.jpg",
+    "veredito": "passa",
+    "nota": 7,
+    "motivo": "O anel, o musgo, as folhas de salgueiro e a trilha junto ao rio estão corretos e claros, e a cena segue o prompt. O templo clássico no alto da colina é um anacronismo visual que não aparece no prompt e destoa do mundo de Tolkien, mas está em segundo plano e não compromete o traço principal da cena.",
+    "quando": "2026-12-04T19:26:44"
+   }
+  ]
+ }
+}

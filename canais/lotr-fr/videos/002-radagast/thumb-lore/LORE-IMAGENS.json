@@ -1,0 +1,256 @@
+{
+ "pasta": "canais/lotr-fr/videos/002-radagast/thumb-var",
+ "modelo": "claude-haiku-5-5",
+ "custo_usd": 0.0008,
+ "contagem": {
+  "passa": 3,
+  "refaz": 0,
+  "faltando": 0,
+  "erro": 0
+ },
+ "resultado": [
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Cajado de madeira castanha simples, sem adornos",
+     "ok": true,
+     "obs": "Vara de madeira marrom-clara, lisa e sem ornamentos, como pede o prompt."
+    },
+    {
+     "item": "Mão em manga marrom-terra, sem rosto",
+     "ok": true,
+     "obs": "Mão idosa segura o cajado, com manga de tom terroso; o rosto não aparece."
+    },
+    {
+     "item": "Topo do cajado com folhagem verde viva e broto visível",
+     "ok": true,
+     "obs": "Copa de folhas verde-esmeralda brilhantes no alto, com broto claro, é o ponto mais saturado da imagem."
+    },
+    {
+     "item": "Tordo-pisco (pisco-de-peito-ruivo) pousado logo abaixo das folhas",
+     "ok": true,
+     "obs": "Pássaro pequeno com peito alaranjado pousado no galho, logo abaixo da folhagem."
+    },
+    {
+     "item": "Raio de luz dourada incidindo sobre o topo",
+     "ok": true,
+     "obs": "Feixes dourados vindos do alto à direita iluminam a copa."
+    },
+    {
+     "item": "Área florestal escura e vazia à esquerda para texto",
+     "ok": true,
+     "obs": "Lado esquerdo em verde-escuro e sem elementos marcantes, adequado para texto."
+    },
+    {
+     "item": "Espaço vazio acima do topo do cajado, sem cortar a copa",
+     "ok": false,
+     "obs": "As folhas do topo encostam na borda superior do quadro, então a copa não fica totalmente dentro do enquadramento com margem livre acima."
+    },
+    {
+     "item": "Sem texto, letras, moldura ou sangue",
+     "ok": true,
+     "obs": "Não há letras, moldura nem sangue visíveis."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "Nenhuma ficha foi fornecida e não há contradição com o livro: cajado vivo com folhagem, pássaro comum, luz dourada e mão sem rosto estão presentes. A única falha é de composição (a copa encosta na borda superior), que não altera o cânone.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "thumb-A",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/thumb-var/thumb-A.jpg",
+   "entidades": [],
+   "reprovacoes": 2
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Manwë: veste azul",
+     "ok": true,
+     "obs": "Manto azul-profundo com padrão dourado estrelado, dominante na figura à esquerda."
+    },
+    {
+     "item": "Manwë: cetro de safira",
+     "ok": true,
+     "obs": "Cetro azul com cabeça de gema azul visível na mão direita."
+    },
+    {
+     "item": "Manwë: olhos de fogo azul",
+     "ok": false,
+     "obs": "Rosto em perfil e pequeno no enquadramento; os olhos não se distinguem como fogo azul."
+    },
+    {
+     "item": "Manwë: águia como mensageira",
+     "ok": true,
+     "obs": "Águia pousada no braço esquerdo, com plumagem natural."
+    },
+    {
+     "item": "Manwë: neve eterna e altura",
+     "ok": true,
+     "obs": "Cordilheira nevada atrás, em plano elevado."
+    },
+    {
+     "item": "Yavanna: mulher alta vestida de verde",
+     "ok": true,
+     "obs": "Veste verde dominante, figura alta à direita."
+    },
+    {
+     "item": "Yavanna: ligação com plantas e colheita",
+     "ok": true,
+     "obs": "Espigas de trigo e folhagem nos braços, flores no cabelo, floresta dourada atrás."
+    },
+    {
+     "item": "Yavanna: sem Duas Árvores luminosas nem Sol/Lua de Valinor",
+     "ok": true,
+     "obs": "Não há Duas Árvores luminosas; a luz é um feixe dourado vertical, sem leitura de Valinor."
+    },
+    {
+     "item": "Radagast: vestes castanho-terra",
+     "ok": true,
+     "obs": "Manto castanho-terra, visto de costas."
+    },
+    {
+     "item": "Radagast: aves e associação com a natureza",
+     "ok": true,
+     "obs": "Coruja e pássaro azul nos ombros, cajado, chapéu pontudo."
+    },
+    {
+     "item": "Radagast: tamanho cerca de um quinto da altura",
+     "ok": false,
+     "obs": "Ocupa cerca de um terço da altura da imagem, maior que o indicado no prompt; é entidade secundária."
+    },
+    {
+     "item": "Proibido: elementos de filme (coelhos, trenó, excremento, ouriço)",
+     "ok": true,
+     "obs": "Nada disso aparece."
+    },
+    {
+     "item": "Proibido: raio, armadura, elmo, espada",
+     "ok": true,
+     "obs": "Nenhuma arma ou armadura; postura serena."
+    },
+    {
+     "item": "Cena: sem textos, sem sangue, sem rostos em close",
+     "ok": true,
+     "obs": "Sem texto nem moldura; rostos pequenos e distantes."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "Manwë (manto azul, cetro de safira, águia, neve) e Yavanna (alta, de verde, com espigas e folhagem) estão claramente reconhecíveis, sem elementos proibidos. Radagast aparece de costas com manto castanho-terra e aves, mas ocupa mais que o tamanho pedido no prompt.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "thumb-B",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/thumb-var/thumb-B.jpg",
+   "entidades": [
+    "manwe",
+    "radagast",
+    "yavanna"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Orthanc: pedra negra, brilhante e facetada, com quatro pilares que se abrem em chifres pontiagudos no topo",
+     "ok": true,
+     "obs": "À esquerda, a torre negra e facetada tem múltiplas pontas no topo, em número compatível com os quatro chifres; o topo está cortado pela borda."
+    },
+    {
+     "item": "Eagle natural, gigantesca, de duas asas, em voo com as asas abertas",
+     "ok": true,
+     "obs": "Águia dourado-marrom de duas asas, em voo, com envergadura que domina o céu; aparência natural, sem sela ou arreios."
+    },
+    {
+     "item": "Gandalf carregado nas garras, visto de costas, com capa cinza e chapéu azul pontudo",
+     "ok": true,
+     "obs": "A figura de capa cinza e chapéu azul pontudo está presa nas garras, visto de costas, como pede a ficha."
+    },
+    {
+     "item": "Noite com lua cheia atrás da águia",
+     "ok": true,
+     "obs": "Lua cheia e céu azul-noturno ao fundo, atrás da águia."
+    },
+    {
+     "item": "Isengard com fumaça e fornalhas sob a torre",
+     "ok": true,
+     "obs": "Fumaça e brasas alaranjadas no vale, com construções e chaminés junto a um recinto murado."
+    },
+    {
+     "item": "Muralha circular de rocha negra e planície em forma de tigela, sem vegetação verde",
+     "ok": false,
+     "obs": "O recinto murado aparece, mas a muralha tem aparência de alvenaria, não de penhascos de rocha negra; a planície interna não se distingue como tigela. Detalhe secundário de cenário."
+    },
+    {
+     "item": "Sem coisas proibidas: sem sela, sem penas luminosas, sem cores fantasiosas na águia",
+     "ok": true,
+     "obs": "Penas douradas com reflexos, sem brilho próprio; nenhuma sela ou arreio visível."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A torre de Orthanc, a águia gigantesca de duas asas carregando Gandalf de capa cinza e chapéu azul, e a lua cheia estão claros e fiéis ao livro. A muralha de Isengard parece alvenaria e não rocha, mas isso é detalhe de cenário secundário.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "thumb-C",
+   "arquivo": "canais/lotr-fr/videos/002-radagast/thumb-var/thumb-C.jpg",
+   "entidades": [
+    "gwaihir",
+    "isengard",
+    "orthanc"
+   ],
+   "reprovacoes": 0
+  }
+ ],
+ "historico": {
+  "thumb-A": [
+   {
+    "rodada": 1,
+    "arquivo": "thumb-A.jpg",
+    "veredito": "refaz",
+    "nota": 5,
+    "motivo": "O broto verde com folhas novas, traço central da cena e o que a distingue, não aparece; o cajado é apenas um galho com musgo. A composição, o pisco e a manga estão corretos, mas a ausência do broto contradiz o prompt.",
+    "quando": "2026-12-04T20:02:52"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "thumb-A.jpg",
+    "veredito": "refaz",
+    "nota": 4,
+    "motivo": "O broto verde com três folhas na ponta do cajado, que define a cena, não aparece; a ponta é um toco marrom. Sem ele a imagem não representa a cena descrita.",
+    "quando": "2026-12-04T20:04:15"
+   },
+   {
+    "rodada": 3,
+    "arquivo": "thumb-A.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "Nenhuma ficha foi fornecida e não há contradição com o livro: cajado vivo com folhagem, pássaro comum, luz dourada e mão sem rosto estão presentes. A única falha é de composição (a copa encosta na borda superior), que não altera o cânone.",
+    "quando": "2026-12-04T20:05:19"
+   }
+  ],
+  "thumb-B": [
+   {
+    "rodada": 1,
+    "arquivo": "thumb-B.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "Manwë (manto azul, cetro de safira, águia, neve) e Yavanna (alta, de verde, com espigas e folhagem) estão claramente reconhecíveis, sem elementos proibidos. Radagast aparece de costas com manto castanho-terra e aves, mas ocupa mais que o tamanho pedido no prompt.",
+    "quando": "2026-12-04T20:03:01"
+   }
+  ],
+  "thumb-C": [
+   {
+    "rodada": 1,
+    "arquivo": "thumb-C.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A torre de Orthanc, a águia gigantesca de duas asas carregando Gandalf de capa cinza e chapéu azul, e a lua cheia estão claros e fiéis ao livro. A muralha de Isengard parece alvenaria e não rocha, mas isso é detalhe de cenário secundário.",
+    "quando": "2026-12-04T20:03:11"
+   }
+  ]
+ }
+}

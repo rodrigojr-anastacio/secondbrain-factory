@@ -143,7 +143,7 @@ CITACOES = {
             "La Fraternité de l'Anneau, II, 2, « Le Conseil d'Elrond » (trad. libre)"),
 }
 
-PPM = 155  # bíblia v2, roteiro.md "Tamanho" (medir com a voz Fish escolhida)
+PPM = 156  # medido com a voz Fish Clyde (drama-3, bloco), pausas incluídas: 1830 palavras em 11:42 de voz (164,9 ppm só fala; 04/12/2026, build.py)
 
 
 def limpo(t):
