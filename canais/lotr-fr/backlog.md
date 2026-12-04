@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | 000 | Sam e a viagem ao Oeste (piloto de 1 min) | arquivado | 2026-10-31 | — |
 | 001 | Quelles étaient les plus grandes villes de la Terre du Milieu ? | publicado | 2026-11-02 | 87BdomKxa-M |
+| 002 | La vraie mission de Radagast le Brun (série « Après l'Anneau », 1/…) | em_producao (e1 pronta 04/12/2026; e2 = voz, imagens, render) | 2026-12-04 | — |
 
 ## Ideias
 - A história completa de Númenor em N minutos (fórmula "história completa", vinda do garimpo)
