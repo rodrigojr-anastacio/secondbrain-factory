@@ -1,0 +1,44 @@
+videos analisados (>=5min, desde 2025): 1853
+GERAL n 1853 media 73488 mediana 23457 %>100k 20
+pergunta (? / Why/What/Pourquoi/Que/Qu')           n=546 media=   80326 mediana=   20874 %>100k=22
+explained/expliqué                                 n=222 media=   83698 mediana=   24276 %>100k=25
+complete/entire/full history/lore complet          n=109 media=  113747 mediana=   43133 %>100k=30
+verdade/real/hidden/never told                     n=120 media=   75693 mediana=   19569 %>100k=18
+lista/número                                       n=229 media=   82186 mediana=   28542 %>100k=21
+superlativo (most/plus/deadliest/strongest/mächtig) n= 89 media=   87697 mediana=   22571 %>100k=16
+after/depois/fate/what became                      n= 80 media=   79255 mediana=   25336 %>100k=21
+sleep/dormir/ambience                              n= 83 media=   36334 mediana=    9002 %>100k=8
+sauron/morgoth (vilão)                             n=260 media=   75889 mediana=   24566 %>100k=19
+
+TEMAS entre outliers >=100k (n=363) vs todos
+Sauron                                 todos n=203 mediana=   24594 | outliers>=100k: 38
+Morgoth/Melkor                         todos n= 68 mediana=   27576 | outliers>=100k: 14
+Gandalf/Istari/wizards                 todos n=174 mediana=   14399 | outliers>=100k: 28
+Nazgûl/Witch-king                      todos n= 61 mediana=   29756 | outliers>=100k: 15
+Balrog                                 todos n= 57 mediana=   19753 | outliers>=100k: 13
+Númenor                                todos n= 23 mediana=    7311 | outliers>=100k: 2
+Elfes/Galadriel/Elrond                 todos n=113 mediana=   24205 | outliers>=100k: 16
+Anneaux/One Ring                       todos n=360 mediana=   14074 | outliers>=100k: 51
+Silmarillion/Primeiro Era/Wrath        todos n= 87 mediana=   28282 | outliers>=100k: 17
+Orques/criaturas/dragões               todos n=100 mediana=   23608 | outliers>=100k: 15
+Depois do Anel/fate                    todos n= 49 mediana=   25417 | outliers>=100k: 13
+Aragorn/Gondor/Rohan                   todos n= 95 mediana=   12233 | outliers>=100k: 13
+Anões/Moria                            todos n= 60 mediana=   13917 | outliers>=100k: 9
+Cidades/lugares                        todos n= 28 mediana=   42850 | outliers>=100k: 9
+
+SATURAÇÃO (ytsearch40, flat; views dos resultados)
+tema | FR n,>100k,>1M,mediana,canais distintos | EN idem
+anneaux | n=40 >100k=11 >1M=1 med=73224 canais=21 | n=38 >100k=32 >1M=14 med=396607 canais=21
+apres | n=14 >100k=1 >1M=0 med=2494 canais=12 | n=40 >100k=23 >1M=9 med=198821 canais=24
+balrog | n=38 >100k=19 >1M=6 med=122887 canais=25 | n=37 >100k=24 >1M=10 med=250260 canais=19
+cites | n=35 >100k=9 >1M=1 med=26705 canais=32 | n=40 >100k=20 >1M=8 med=95872 canais=24
+elfes | n=36 >100k=9 >1M=1 med=46197 canais=31 | n=40 >100k=32 >1M=10 med=483416 canais=16
+gandalf | n=36 >100k=22 >1M=5 med=153317 canais=25 | n=37 >100k=26 >1M=9 med=454936 canais=24
+gondolin | n=38 >100k=17 >1M=2 med=55251 canais=26 | n=37 >100k=20 >1M=7 med=193332 canais=24
+morgoth | n=39 >100k=20 >1M=10 med=106487 canais=29 | n=40 >100k=29 >1M=12 med=453294 canais=19
+nazgul | n=40 >100k=26 >1M=9 med=299067 canais=24 | n=40 >100k=29 >1M=14 med=582114 canais=19
+numenor | n=40 >100k=11 >1M=1 med=22813 canais=31 | n=40 >100k=20 >1M=6 med=101804 canais=24
+orques | n=39 >100k=11 >1M=0 med=21755 canais=19 | n=40 >100k=20 >1M=6 med=109805 canais=22
+saruman | n=40 >100k=18 >1M=3 med=75414 canais=27 | n=38 >100k=27 >1M=10 med=372279 canais=19
+sauron | n=39 >100k=0 >1M=0 med=0 canais=1 | n=38 >100k=31 >1M=15 med=474832 canais=20
+silmarillion | n=39 >100k=10 >1M=2 med=23177 canais=23 | n=39 >100k=22 >1M=10 med=197617 canais=27
