@@ -1,0 +1,925 @@
+{
+ "_doc": "Etapa 1: plano por bloco (tempos estimados). A etapa 2 converte em cues.json amarrado ao Whisper.",
+ "duracao_est_s": 690.8,
+ "blocos": [
+  {
+   "id": "b01",
+   "cap": "RONDONÓPOLIS (MT) · 31 AGO 2026",
+   "t_est": 0.4,
+   "dur_est": 13.9,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Abre na FOTO de chão do calor (Rondonópolis, ou plano B a esplanada de Brasília ao sol), push-in 3 s; na palavra 'Brasília', corte seco para a FOTO de Brasília 30/08 (Catedral e Museu, pedestre protegendo os olhos); no fim, a câmera sobe e vira o satélite claro do Centro-Oeste.",
+   "camadas": [
+    "cartão RONDONÓPOLIS (MT) · 31 AGO 2026",
+    "na palavra 'quarenta e dois': termômetro animado 42,3 °C",
+    "cartão BRASÍLIA · 30 AGO 2026"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/rondonopolis-calor-ago2026.jpg",
+     "gatilho": "Rondonópolis",
+     "formato": "tela cheia 3 s, push-in"
+    },
+    {
+     "arquivo": "dl/abr2/pzzb5237.jpg",
+     "gatilho": "Brasília",
+     "formato": "tela cheia 3 s (mesma da Thumb A)"
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "cap": "SÃO PAULO · SET 2026",
+   "t_est": 14.3,
+   "dur_est": 13.3,
+   "estilo": "A",
+   "transicao": "corte seco com 0,5 s sem trilha + som de chuva",
+   "plano": "FOTO Ibirapuera 09/09 (silhuetas de guarda-chuva na passarela), push-in lento; na palavra 'recorde', inserto da foto de trânsito sob chuva (10/09); régua de chuva sobe.",
+   "camadas": [
+    "cartão SÃO PAULO · SET 2026",
+    "régua animada SET/1983 243 MM → SET/2026 254 MM EM 14 DIAS",
+    "chip MAIS CHUVOSO DESDE 1943"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/abr/_int8789.jpg",
+     "gatilho": "São Paulo",
+     "formato": "tela cheia 4 s"
+    },
+    {
+     "arquivo": "dl/abr/_int8926.jpg",
+     "gatilho": "recorde",
+     "formato": "inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "cap": "O MAPA",
+   "t_est": 27.7,
+   "dur_est": 15.4,
+   "estilo": "G",
+   "transicao": "voo: a câmera sobe da cidade até o Centro-Sul inteiro (whoosh)",
+   "plano": "ASSINATURA 1 (estreia): bloco 3D do Centro-Sul (Blue Marble claro + relevo); o campo de Tmax set–nov/2026 se pinta: vermelho ao norte, azul ao sul; a LINHA branca se desenha de oeste para leste; pinos BRASÍLIA · GOIÂNIA · PALMAS acendem do lado quente e SÃO PAULO do lado azul.",
+   "camadas": [
+    "pinos BRASÍLIA · GOIÂNIA · PALMAS (vermelho) × SÃO PAULO (azul)",
+    "na palavra 'linha': a linha branca pulsa",
+    "na palavra 'você': dois chips CENTRO-OESTE / SÃO PAULO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/cpc/tmax-son2026.npz",
+     "gatilho": "linha",
+     "formato": "campo Tmax"
+    },
+    {
+     "arquivo": "dl/abr/_int9067.jpg",
+     "gatilho": "guarda-chuva",
+     "formato": "inserto 1,5 s"
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "cap": "O MAPA",
+   "t_est": 43.1,
+   "dur_est": 19.4,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Câmera gira devagar sobre o bloco, do lado quente para o lado da chuva, mantendo a linha visível.",
+   "camadas": [
+    "pergunta: POR QUE O CALOR DO SUPER EL NIÑO PAROU ANTES DE SÃO PAULO?",
+    "subtítulo: E NO VERÃO?",
+    "na palavra '1983': dois cartões fantasma VERÃO 1983 × VERÃO 2024 aparecem 1 s e somem (o loop)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b05",
+   "cap": "O MAPA",
+   "t_est": 62.5,
+   "dur_est": 14.2,
+   "estilo": "doc",
+   "transicao": "o mapa encolhe para o canto",
+   "plano": "ASSINATURA 4 (estreia rápida): duas colunas lado a lado em papel claro — VERÃO 1983 (azul, poucos pontos) × VERÃO 2024 (laranja, muitos pontos), 1 ponto = 1 dia de calor fora do comum (média das 7 capitais); régua tracejada NORMAL ≈ 9–10.",
+   "camadas": [
+    "colunas 1983: 3,6 DIAS · 2024: 31,6 DIAS",
+    "rótulos CHUVOSO / SECO",
+    "régua NORMAL ≈ 9–10"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/era5/era5-cidades.json",
+     "gatilho": "1983",
+     "formato": "dias por verão"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "cap": "1 · A LINHA",
+   "t_est": 76.7,
+   "dur_est": 12.0,
+   "estilo": "G",
+   "transicao": "volta ao mapa",
+   "plano": "ASSINATURA 1 inteira: o campo Tmax set–nov/2026 em tela cheia sobre o bloco; legenda simples (vermelho mais quente / azul mais fresco, sem números de escala).",
+   "camadas": [
+    "aba 1 · A LINHA",
+    "selo MÁXIMA MEDIDA · SET–NOV 2026 × NORMAL · NOAA",
+    "legenda MAIS QUENTE / MAIS FRESCO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/cpc/tmax-son2026.npz",
+     "gatilho": "mapa",
+     "formato": "campo"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "cap": "1 · A LINHA",
+   "t_est": 88.7,
+   "dur_est": 13.0,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Zoom em sequência nos pinos: Goiânia e Palmas (fichas vermelhas), depois a cidade de São Paulo e Campo Grande (fichas azuis).",
+   "camadas": [
+    "ficha GOIÂNIA +1,3 °C",
+    "ficha PALMAS +2,5 °C",
+    "ficha SÃO PAULO (CAPITAL) −0,7 °C",
+    "ficha CAMPO GRANDE −1,6 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/cpc/tmax-son2026.json",
+     "gatilho": "Goiânia",
+     "formato": "valores"
+    },
+    {
+     "arquivo": "dl/fotos/goiania-calor-2026.jpg",
+     "gatilho": "Goiânia",
+     "formato": "inserto 1,5 s"
+    },
+    {
+     "arquivo": "dl/abr/_int8789.jpg",
+     "gatilho": "São Paulo",
+     "formato": "inserto 1,5 s, outro recorte"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "cap": "1 · A LINHA",
+   "t_est": 101.7,
+   "dur_est": 17.8,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "A LINHA branca percorre o mapa acompanhando a fala (MT → divisa MS/GO → interior paulista); o noroeste de SP pisca em vermelho; a capital em azul; no fim, a camada de novembro sozinho cruza o mapa 2 s (SP fica levemente vermelho) e volta à estação.",
+   "camadas": [
+    "rótulo A LINHA",
+    "chips NOROESTE DE SP: LADO QUENTE · CAPITAL: LADO FRESCO",
+    "na palavra 'novembro': selo SÓ NOVEMBRO: SP +0,3 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/cpc/tmax-nov2026.npz",
+     "gatilho": "novembro",
+     "formato": "camada 2 s"
+    },
+    {
+     "arquivo": "dl/abr/_int8926.jpg",
+     "gatilho": "capital",
+     "formato": "inserto 1,5 s"
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "cap": "1 · A LINHA",
+   "t_est": 119.6,
+   "dur_est": 15.8,
+   "estilo": "A",
+   "transicao": "voo longo para oeste por cima dos Andes (sem corte)",
+   "plano": "ASSINATURA 3: o globo gira até o Pacífico; a faixa Niño 3.4 se desenha em linha branca e pulsa em brasa (OISST do dia); volta ao Centro-Sul no fim.",
+   "camadas": [
+    "termômetro grande +3,7 °C · 03 DEZ 2026",
+    "régua LIMITE DO EL NIÑO: +0,5 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/oisst-010.json",
+     "gatilho": "três vírgula sessenta e oito",
+     "formato": "valor do dia"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "cap": "2 · A FAIXA DE CHUVA",
+   "t_est": 135.3,
+   "dur_est": 17.5,
+   "estilo": "G",
+   "transicao": "volta ao bloco do Centro-Sul",
+   "plano": "ASSINATURA 2 (estreia): a camada IMERG set–nov/2026 se pinta em gradiente azul sobre o bloco; na palavra 'faixa', o contorno da faixa se desenha (PR–MS–SP–sul de GO/MG) e a câmera a percorre de sudoeste para nordeste.",
+   "camadas": [
+    "aba 2 · A FAIXA DE CHUVA",
+    "selo CHUVA ACIMA DA MÉDIA · SET–NOV 2026 · NASA",
+    "rótulo A FAIXA DE CHUVA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/goes/20263361500-7200.jpg",
+     "gatilho": "satélite",
+     "formato": "satélite real 2 s: nuvens sobre o Centro-Sul (GOES-19, 02/12)"
+    },
+    {
+     "arquivo": "dados/nasa/imerg-SE-CO-set-nov-anomalia-camada.png",
+     "gatilho": "chuva",
+     "formato": "camada (recolorida em azul, como a Thumb B)"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "cap": "2 · A FAIXA DE CHUVA",
+   "t_est": 152.8,
+   "dur_est": 12.7,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Zoom no sudoeste do PR (azul mais escuro) com o número; depois a câmera sobe para o norte da faixa, onde o mapa fica quase vazio.",
+   "camadas": [
+    "ficha +200 A +600 MM",
+    "ficha SUDOESTE DO PR: 1.150 MM EM 3 MESES",
+    "rótulo AO NORTE: PERTO DA MÉDIA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-SE-CO-set-nov.json",
+     "gatilho": "Paraná",
+     "formato": "valores"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "cap": "2 · A FAIXA DE CHUVA",
+   "t_est": 165.5,
+   "dur_est": 22.7,
+   "estilo": "A",
+   "transicao": "a câmera sobe até ver o continente",
+   "plano": "Seta larga branca de vento em altitude curvando sobre o sul do continente (camada desenhada em código, simples); a sequência real do GOES-19 (26/11–05/12) roda em 3 s com as nuvens das frentes entrando pelo sul e desacelerando no Centro-Sul; a faixa IMERG reaparece por baixo como o 'rastro'.",
+   "camadas": [
+    "rótulo VENTO A ~12 KM DE ALTURA",
+    "rótulo FRENTES LENTAS NO CENTRO-SUL",
+    "na palavra 'rastro': a faixa azul acende"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/goes/2026330..339",
+     "gatilho": "frentes",
+     "formato": "satélite real 3 s (time-lapse)"
+    },
+    {
+     "arquivo": "dados/nasa/imerg-SE-CO-set-nov-anomalia-camada.png",
+     "gatilho": "rastro",
+     "formato": "camada"
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "cap": "2 · A FAIXA DE CHUVA",
+   "t_est": 188.2,
+   "dur_est": 12.7,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "As duas assinaturas juntas: faixa azul (IMERG) e campo vermelho (CPC) no mesmo bloco; a LINHA do calor corre na borda norte da faixa; ícones simples nuvem (embaixo) × sol (em cima); na palavra 'card', miniatura do 008.",
+   "camadas": [
+    "ícones NUVEM E CHUVA × CÉU ABERTO",
+    "card do vídeo 008 (o Pacífico)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/cpc/tmax-son2026.npz",
+     "gatilho": "sol",
+     "formato": "campo"
+    },
+    {
+     "arquivo": "dl/abr/_int9067.jpg",
+     "gatilho": "nuvem",
+     "formato": "inserto 1,5 s"
+    },
+    {
+     "arquivo": "dl/abr2/pzzb5391.jpg",
+     "gatilho": "sol",
+     "formato": "inserto 1,5 s"
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "cap": "2 · A FAIXA DE CHUVA",
+   "t_est": 200.8,
+   "dur_est": 10.6,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Relevo editorial navy; calendário de 4 estações com INVERNO e PRIMAVERA em destaque e VERÃO tracejado.",
+   "camadas": [
+    "calendário INVERNO · PRIMAVERA: MAIS FORTE · VERÃO: VARIA",
+    "selo INMET"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b15",
+   "cap": "3 · 2023 × 2026",
+   "t_est": 211.4,
+   "dur_est": 13.0,
+   "estilo": "G",
+   "transicao": "corte com flash branco curto",
+   "plano": "ASSINATURA 1 em 2023: o mesmo bloco, o campo Tmax set–nov/2023 — quase tudo vermelho, inclusive SP; a linha branca desce para o sul do mapa.",
+   "camadas": [
+    "aba 3 · 2023 × 2026",
+    "selo SET–NOV 2023",
+    "fichas SÃO PAULO +3,3 °C · CUIABÁ +4,0 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/cpc/tmax-son2023.npz",
+     "gatilho": "2023",
+     "formato": "campo"
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "cap": "3 · 2023 × 2026",
+   "t_est": 224.5,
+   "dur_est": 17.2,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "FOTO de São Paulo na onda de calor de 13/11/2023 (ou céu de calor de 2023 do Commons), push-in; termômetro sobe a 37,7; depois tela dividida 2023 | 2026 com a ficha de SP nos dois lados.",
+   "camadas": [
+    "cartão SÃO PAULO · 13 NOV 2023",
+    "termômetro 37,7 °C · 2ª MAIOR DESDE 1943",
+    "tela dividida SP +3,3 °C | −0,7 °C → 4 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/sp-calor-nov2023.jpg",
+     "gatilho": "trinta e sete",
+     "formato": "tela cheia 3 s"
+    },
+    {
+     "arquivo": "dl/fotos-candidatas/c1-C_u_de_Coronel_Fabriciano_MG_durant.jpg",
+     "gatilho": "trinta e sete",
+     "formato": "plano B: céu de calor 2023"
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "cap": "3 · 2023 × 2026",
+   "t_est": 241.6,
+   "dur_est": 19.9,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Tela dividida: 2023 à esquerda (faixa de chuva sobre o RS, Porto Alegre pino), 2026 à direita (faixa sobre SP); barras de chuva % do normal nos pinos.",
+   "camadas": [
+    "barras 2023: PORTO ALEGRE 199% · SÃO PAULO 106%",
+    "barras 2026: SÃO PAULO 202% · PORTO ALEGRE 110%"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/era5/cidades-chuva.json",
+     "gatilho": "Porto Alegre",
+     "formato": "chuva %"
+    },
+    {
+     "arquivo": "dl/fotos/porto-alegre-chuva-2023.jpg",
+     "gatilho": "Porto Alegre",
+     "formato": "inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "cap": "3 · 2023 × 2026",
+   "t_est": 261.5,
+   "dur_est": 13.7,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "A faixa de 2023 desliza no mapa até a posição de 2026 (morph), com régua de distância 850 KM entre Porto Alegre e São Paulo; depois o pino de Goiânia 2023 acende em vermelho forte.",
+   "camadas": [
+    "régua ~850 KM",
+    "ficha GOIÂNIA 2023: 51% DA CHUVA · +3,1 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/era5/cidades-chuva.json",
+     "gatilho": "Goiânia",
+     "formato": "valores"
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "cap": "3 · 2023 × 2026",
+   "t_est": 275.2,
+   "dur_est": 12.7,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Três mini-mapas lado a lado (2015 · 2023 · 2026), cada um com a linha branca; a linha muda de lugar e o desenho é o mesmo.",
+   "camadas": [
+    "mini-mapas 2015 · 2023 · 2026",
+    "fichas 2015: CAMPO GRANDE −0,9 · GOIÂNIA +3,1 · BH +3,3",
+    "selo TRÊS EL NIÑOS, A MESMA LINHA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/cpc/tmax-son2015.npz",
+     "gatilho": "2015",
+     "formato": "campo"
+    },
+    {
+     "arquivo": "dados/cpc/tmax-son2023.npz",
+     "gatilho": "2015",
+     "formato": "campo"
+    },
+    {
+     "arquivo": "dados/cpc/tmax-son2026.npz",
+     "gatilho": "2015",
+     "formato": "campo"
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "cap": "3 · 2023 × 2026",
+   "t_est": 287.9,
+   "dur_est": 10.6,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "CTA ponte: o mapa 2026 com a linha volta grande; botão de inscrever 2 s; os pinos das cidades acendem em fila (os dois lados).",
+   "camadas": [
+    "botão INSCREVER-SE (2 s)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b21",
+   "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+   "t_est": 298.5,
+   "dur_est": 18.5,
+   "estilo": "A",
+   "transicao": "a câmera mergulha na faixa, em São Paulo",
+   "plano": "FOTO de pedestres com guarda-chuva em SP (10/09); depois três fichas em sequência sobre o mapa da capital (set, out, nov).",
+   "camadas": [
+    "aba 4 · DE QUE LADO VOCÊ ESTÁ",
+    "fichas SET: MAIS CHUVOSO DESDE 1943 · OUT: 2º DA SÉRIE DA PREFEITURA · NOV: 3º DESDE 1961",
+    "ficha SET–NOV: 202% DA CHUVA NORMAL"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/abr/_int9067.jpg",
+     "gatilho": "São Paulo",
+     "formato": "tela cheia 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b22",
+   "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+   "t_est": 317.0,
+   "dur_est": 18.9,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Pino de SP com guarda-chuva (ícone) × ventilador riscado; câmera desliza para o Rio: ficha de chuva e de máxima; selo de novembro.",
+   "camadas": [
+    "ficha RIO: 168% DA CHUVA · MÁXIMA PERTO DO NORMAL",
+    "selo NOV: RIO +1,2 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/rio-chuva-2026.jpg",
+     "gatilho": "Rio",
+     "formato": "inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+   "t_est": 335.9,
+   "dur_est": 22.3,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Câmera no meio da faixa (MS); ficha de Campo Grande; depois o satélite GOES-19 real de 03/12 e 04/12 com a frente fria cobrindo MS/MT/GO; FOTO de Campo Grande na chuva de dezembro (plano B: só o GOES).",
+   "camadas": [
+    "ficha CAMPO GRANDE −1,6 °C · 158% DA CHUVA",
+    "cartão FRENTE FRIA · 03–04 DEZ 2026",
+    "ficha CAMPO GRANDE 04/12: MÁX. 27 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/goes/20263371500-7200.jpg",
+     "gatilho": "frente",
+     "formato": "satélite real 3 s"
+    },
+    {
+     "arquivo": "dl/goes/20263381500-1800.jpg",
+     "gatilho": "frente",
+     "formato": "satélite real 2 s"
+    },
+    {
+     "arquivo": "dl/fotos/campo-grande-chuva-dez2026.jpg",
+     "gatilho": "Campo Grande",
+     "formato": "inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+   "t_est": 358.2,
+   "dur_est": 17.2,
+   "estilo": "G",
+   "transicao": "a câmera sobe para o norte da linha",
+   "plano": "O campo vermelho cresce; pinos de Goiânia e Brasília; FOTO de Goiânia/Brasília ao sol; no fim, mapa do alerta vermelho de onda de calor (fim de set) em contorno vermelho e pino de Cuiabá com 41 °C previstos.",
+   "camadas": [
+    "fichas GOIÂNIA +1,3 · BRASÍLIA +0,7",
+    "cartão ALERTA VERMELHO · 26–30 SET 2026 · INMET",
+    "ficha CUIABÁ: 41 °C PREVISTOS"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/goiania-calor-2026.jpg",
+     "gatilho": "Goiânia",
+     "formato": "inserto 2 s"
+    },
+    {
+     "arquivo": "dl/abr2/pzzb5391.jpg",
+     "gatilho": "Brasília",
+     "formato": "inserto 2 s, outro recorte"
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+   "t_est": 375.4,
+   "dur_est": 21.3,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Zoom em BH, exatamente na borda azul × vermelho das duas camadas; duas fichas ao mesmo tempo (chuva e máxima); FOTO de temporal em BH; no fim, ícones alternando chuva/sol.",
+   "camadas": [
+    "ficha BH: 187% DA CHUVA",
+    "ficha BH: +0,9 °C · NOV +2,2",
+    "rótulo NA BORDA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/bh-temporal-2026.jpg",
+     "gatilho": "temporal",
+     "formato": "inserto 2 s"
+    },
+    {
+     "arquivo": "dados/era5/cidades-chuva.json",
+     "gatilho": "Belo Horizonte",
+     "formato": "valores"
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+   "t_est": 396.7,
+   "dur_est": 19.9,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Câmera sobe até Palmas (vermelho mais forte); ficha; depois desce a Cuiabá, quase em cima da linha branca; selo de novembro; FOTO de Palmas/Cuiabá ao sol.",
+   "camadas": [
+    "ficha PALMAS +2,5 °C",
+    "ficha CUIABÁ +0,3 · NOV +2,0",
+    "rótulo QUASE EM CIMA DA LINHA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/palmas-calor.jpg",
+     "gatilho": "Palmas",
+     "formato": "inserto 2 s"
+    },
+    {
+     "arquivo": "dl/fotos/cuiaba-calor-set2026.jpg",
+     "gatilho": "Cuiabá",
+     "formato": "inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+   "t_est": 416.6,
+   "dur_est": 6.5,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Câmera alta sobre o bloco inteiro, linha e faixa visíveis; meia volta lenta.",
+   "camadas": [
+    "pergunta O VERÃO VAI REPETIR A PRIMAVERA?"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b28",
+   "cap": "5 · 44 VERÕES",
+   "t_est": 423.0,
+   "dur_est": 24.4,
+   "estilo": "doc",
+   "transicao": "corte para papel claro",
+   "plano": "ASSINATURA 4: grade de 44 colunas finas (verões 1982–2025) × 7 capitais; cada dia de calor fora do comum é um ponto; régua NORMAL ≈ 9–10.",
+   "camadas": [
+    "aba 5 · 44 VERÕES",
+    "selo ERA5 · COPERNICUS · 7 CAPITAIS",
+    "régua NORMAL ≈ 9–10 DIAS"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/era5/era5-cidades.json",
+     "gatilho": "verões",
+     "formato": "dias por verão"
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "cap": "5 · 44 VERÕES",
+   "t_est": 447.4,
+   "dur_est": 11.6,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Os 4 verões de El Niño forte (1983, 1998, 2016, 2024) acendem em laranja na grade; contador 18 × 8,6; depois fichas por capital.",
+   "camadas": [
+    "contador 18 DIAS × 8,6 → 2×",
+    "fichas CUIABÁ 28,5 · GOIÂNIA 19,8 · SÃO PAULO 15,2"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/era5/era5-cidades.json",
+     "gatilho": "dobro",
+     "formato": "médias"
+    }
+   ]
+  },
+  {
+   "id": "b30",
+   "cap": "5 · 44 VERÕES",
+   "t_est": 459.1,
+   "dur_est": 24.4,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "A coluna de 2024 cresce sozinha até o topo (a mais alta da série); fichas por capital; barras de chuva abaixo de 100%.",
+   "camadas": [
+    "selo 2024: RECORDE DA SÉRIE · 31,6 DIAS",
+    "fichas CUIABÁ 57 · CAMPO GRANDE 49 · SÃO PAULO 29",
+    "barras CHUVA SP 77% · CG 46%"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/era5/era5-cidades.json",
+     "gatilho": "2024",
+     "formato": "dias"
+    },
+    {
+     "arquivo": "dl/fotos-candidatas/c1-C_u_de_Coronel_Fabriciano_MG_durant.jpg",
+     "gatilho": "seco",
+     "formato": "inserto 2 s: céu de calor"
+    }
+   ]
+  },
+  {
+   "id": "b31",
+   "cap": "5 · 44 VERÕES",
+   "t_est": 483.5,
+   "dur_est": 22.0,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "FOTO da enchente de 1983 no Sul (rua alagada de longe); depois volta à grade: a coluna de 1983 quase vazia; Campo Grande com zero.",
+   "camadas": [
+    "cartão SUL · 1983",
+    "selo 1983: 3,6 DIAS · CAMPO GRANDE 0",
+    "rótulo UM DOS 3 VERÕES MAIS FRESCOS DA SÉRIE"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/enchente-1983-sul.jpg",
+     "gatilho": "Sul",
+     "formato": "foto 3 s"
+    },
+    {
+     "arquivo": "dados/era5/era5-cidades.json",
+     "gatilho": "1983",
+     "formato": "dias"
+    }
+   ]
+  },
+  {
+   "id": "b32",
+   "cap": "5 · 44 VERÕES",
+   "t_est": 505.4,
+   "dur_est": 18.5,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Gráfico de dispersão simples: cada verão de El Niño forte como ponto (chuva % no eixo x, dias de calor no y); 1983 no canto chuvoso/fresco, 2024 no canto seco/quente.",
+   "camadas": [
+    "fichas 1983: BH 158% · SP 129% DA CHUVA",
+    "rótulos COM CHUVA: POUCO CALOR · SECO: MUITO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/era5/cidades-chuva.json",
+     "gatilho": "chuva",
+     "formato": "chuva DJF"
+    }
+   ]
+  },
+  {
+   "id": "b33",
+   "cap": "5 · 44 VERÕES",
+   "t_est": 524.0,
+   "dur_est": 13.7,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "FOTO da represa do Cantareira seca em 2014; ficha; depois a coluna de 2014 acende em cinza na grade (sem El Niño).",
+   "camadas": [
+    "cartão CANTAREIRA · 2014",
+    "ficha SÃO PAULO 2014: 36 DIAS · SEM EL NIÑO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/cantareira-2014.jpg",
+     "gatilho": "2014",
+     "formato": "foto 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b34",
+   "cap": "6 · O VERÃO QUE COMEÇA",
+   "t_est": 537.7,
+   "dur_est": 15.1,
+   "estilo": "doc",
+   "transicao": "corte",
+   "plano": "Página real do Painel El Niño nº 6 (documento público, recorte da previsão) em papel; medidor de probabilidade 79%.",
+   "camadas": [
+    "aba 6 · O VERÃO QUE COMEÇA",
+    "medidor 79% EL NIÑO MUITO FORTE ATÉ FEV · PAINEL EL NIÑO Nº 6"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/docs/painel-el-nino-6.pdf",
+     "gatilho": "Painel",
+     "formato": "documento 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b35",
+   "cap": "6 · O VERÃO QUE COMEÇA",
+   "t_est": 552.8,
+   "dur_est": 19.6,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Mapa de previsão simples (código, a partir do texto oficial): Sul/Sudeste em azul tracejado (chuva normal a acima) e o país em laranja translúcido (temperatura acima); a faixa de chuva reaparece sobre o Centro-Sul.",
+   "camadas": [
+    "legenda CHUVA NORMAL A ACIMA (SUL/SUDESTE)",
+    "legenda TEMPERATURA ACIMA DA MÉDIA (MAIOR PARTE DO PAÍS)",
+    "selo PREVISÃO DEZ–FEV · CPTEC/INMET"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/goes/20263391500-1800.jpg",
+     "gatilho": "faixa",
+     "formato": "satélite real 2 s: GOES-19 05/12, nuvens no Centro-Sul"
+    }
+   ]
+  },
+  {
+   "id": "b36",
+   "cap": "6 · O VERÃO QUE COMEÇA",
+   "t_est": 572.3,
+   "dur_est": 19.2,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Cartão de citação do artigo (Grimm 2003, Journal of Climate) com o nome e a UFPR; ilustração simples de duas setas: PRIMAVERA CHUVOSA → JANEIRO MAIS SECO (e vice-versa).",
+   "camadas": [
+    "cartão ALICE GRIMM · UFPR · J. CLIMATE 2003",
+    "setas PRIMAVERA → JANEIRO",
+    "selo TENDÊNCIA, NÃO REGRA"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b37",
+   "cap": "A RESPOSTA",
+   "t_est": 591.5,
+   "dur_est": 23.4,
+   "estilo": "G",
+   "transicao": "a câmera volta ao bloco inteiro",
+   "plano": "As duas assinaturas juntas uma última vez: faixa azul sobre SP, campo vermelho ao norte, linha branca na borda; flash para 2023 (faixa no RS) e volta.",
+   "camadas": [
+    "aba A RESPOSTA",
+    "fichas 2026: FAIXA SOBRE SP · 2023: FAIXA NO RS · SP +3,3 °C"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-SE-CO-set-nov-anomalia-camada.png",
+     "gatilho": "faixa",
+     "formato": "camada"
+    },
+    {
+     "arquivo": "dados/cpc/tmax-son2026.npz",
+     "gatilho": "norte",
+     "formato": "campo"
+    },
+    {
+     "arquivo": "dl/abr/_int8789.jpg",
+     "gatilho": "chuva",
+     "formato": "inserto 1,5 s, outro recorte"
+    }
+   ]
+  },
+  {
+   "id": "b38",
+   "cap": "A RESPOSTA",
+   "t_est": 614.9,
+   "dur_est": 23.0,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "ASSINATURA 4 resolvendo o loop: os cartões VERÃO 1983 × VERÃO 2024 do b04 voltam; o pino de Cuiabá vai para o lado de 2024; depois Goiânia, com as três fichas de primavera.",
+   "camadas": [
+    "ficha CUIABÁ: 3× OS DIAS DE CALOR → LADO 2024",
+    "ficha GOIÂNIA: +3,1 (2015) · +2,3 (2023) · +1,3 (2026) → LADO QUENTE"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/era5/era5-cidades.json",
+     "gatilho": "Cuiabá",
+     "formato": "médias"
+    },
+    {
+     "arquivo": "dl/fotos/cuiaba-calor-set2026.jpg",
+     "gatilho": "Cuiabá",
+     "formato": "inserto 1,5 s"
+    }
+   ]
+  },
+  {
+   "id": "b39",
+   "cap": "A RESPOSTA",
+   "t_est": 637.9,
+   "dur_est": 25.8,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "O pino de São Paulo fica no meio, entre os dois cartões, oscilando; duas setas condicionais: SE A FAIXA FICA → 1983; SE A FAIXA SE DESFAZ EM JANEIRO → 2024.",
+   "camadas": [
+    "setas SE A FAIXA FICA → 1983 · SE SE DESFAZ → 2024",
+    "selo TENDÊNCIA, NÃO CERTEZA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/abr/_int9067.jpg",
+     "gatilho": "São Paulo",
+     "formato": "inserto 1,5 s, outro recorte"
+    }
+   ]
+  },
+  {
+   "id": "b40",
+   "cap": "A RESPOSTA",
+   "t_est": 663.7,
+   "dur_est": 27.2,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Fecho útil sobre o mapa com a linha: do lado quente, ícones de água e relógio; debaixo da faixa, ícone de SMS 40199; 'manda este vídeo' com os pinos dos dois lados acendendo.",
+   "camadas": [
+    "ficha LADO QUENTE: ÁGUA · HORAS MAIS FRESCAS · AVISOS DO INMET",
+    "ficha DEBAIXO DA FAIXA: CEP POR SMS PARA 40199",
+    "tela final com o vídeo 008"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/abr2/pzzb5391.jpg",
+     "gatilho": "lado quente",
+     "formato": "reuso 2 s"
+    },
+    {
+     "arquivo": "dl/abr/_int8789.jpg",
+     "gatilho": "faixa",
+     "formato": "reuso 2 s com outro recorte"
+    }
+   ]
+  }
+ ]
+}
