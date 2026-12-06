@@ -1,0 +1,402 @@
+[
+ {
+  "id": "b01",
+  "cap": "RONDONÓPOLIS (MT) · 31 AGO 2026",
+  "marcha": 1,
+  "fala": "Rondonópolis, Mato Grosso, trinta e um de agosto de dois mil e vinte e seis. O termômetro marca quarenta e dois vírgula três graus. No mesmo fim de semana, Brasília tem as duas tardes mais quentes do ano. E a primavera nem tinha começado.",
+  "fala_tts": "[serious] Rondonópolis, Mato Grosso, trinta e um de agosto de dois mil e vinte e seis. O termômetro marca quarenta e dois vírgula três graus. No mesmo fim de semana, Brasília tem as duas tardes mais quentes do ano. E a primavera nem tinha começado.",
+  "tela": "Rondonópolis, Mato Grosso, 31 de agosto de 2026. O termômetro marca 42,3 °C. | No mesmo fim de semana, Brasília tem as duas tardes mais quentes do ano. | E a primavera nem tinha começado.",
+  "fonte": "F9 (42,3 °C Rondonópolis 31/08, INMET via Climatempo); F9b (Brasília, INMET: 33,0 °C em 30/08 e 33,6 °C em 31/08, as tardes mais quentes do ano até então); foto Agência Brasil 30/08 — Thumb A",
+  "ideia": true
+ },
+ {
+  "id": "b02",
+  "cap": "SÃO PAULO · SET 2026",
+  "marcha": 1,
+  "fala": "Duas semanas depois, em São Paulo, a chuva de catorze dias já tinha passado o recorde de setembro, que era de mil novecentos e oitenta e três. O mês fechou como o setembro mais chuvoso desde mil novecentos e quarenta e três.",
+  "fala_tts": "Duas semanas depois, em São Paulo, a chuva de catorze dias já tinha passado o recorde de setembro, que era de mil novecentos e oitenta e três. O mês fechou como o setembro mais chuvoso desde mil novecentos e quarenta e três.",
+  "tela": "Duas semanas depois, em São Paulo, a chuva de 14 dias já tinha passado o recorde de setembro, que era de 1983. | O mês fechou como o setembro mais chuvoso desde 1943.",
+  "fonte": "F1 (INMET: 253,8 mm em 14 dias > 243,1 mm de set/1983; Climatempo/INMET: mais chuvoso desde 1943); foto Agência Brasil 09/09",
+  "ideia": false
+ },
+ {
+  "id": "b03",
+  "cap": "O MAPA",
+  "marcha": 1,
+  "fala": "Era para o El Niño mais forte em décadas esquentar o Sudeste. Em São Paulo, o calor da estação não veio. Ficou do outro lado de uma linha, em Brasília, Goiânia e Palmas. Se você mora no Centro-Oeste, sentiu na pele. Se mora em São Paulo, abriu o guarda-chuva.",
+  "fala_tts": "Era para o El Niño mais forte em décadas esquentar o Sudeste. Em São Paulo, o calor da estação não veio. Ficou do outro lado de uma linha, em Brasília, Goiânia e Palmas. Se você mora no Centro-Oeste, sentiu na pele. Se mora em São Paulo, abriu o guarda-chuva.",
+  "tela": "Era para o El Niño mais forte em décadas esquentar o Sudeste. | Em São Paulo, o calor da estação não veio. Ficou do outro lado de uma linha, em Brasília, Goiânia e Palmas. | Se você mora no Centro-Oeste, sentiu na pele. Se mora em São Paulo, abriu o guarda-chuva.",
+  "fonte": "frase-âncora (EMBALAGEM, sem 'frio'); P1 (CPC) — 'você' < 0:30",
+  "ideia": false
+ },
+ {
+  "id": "b04",
+  "cap": "O MAPA",
+  "marcha": 1,
+  "fala": "Então por que o calor do Super El Niño parou antes de São Paulo? E de que lado essa linha fica no verão? A resposta está no mapa. E, no fim, eu mostro para qual verão os números apontam, o de mil novecentos e oitenta e três ou o de dois mil e vinte e quatro, em São Paulo, Goiânia e Cuiabá.",
+  "fala_tts": "[curious] Então por que o calor do Super El Niño parou antes de São Paulo? E de que lado essa linha fica no verão? A resposta está no mapa. E, no fim, eu mostro para qual verão os números apontam, o de mil novecentos e oitenta e três ou o de dois mil e vinte e quatro, em São Paulo, Goiânia e Cuiabá.",
+  "tela": "Então por que o calor do Super El Niño parou antes de São Paulo? E de que lado essa linha fica no verão? | A resposta está no mapa. | E, no fim, eu mostro para qual verão os números apontam, o de 1983 ou o de 2024, em São Paulo, Goiânia e Cuiabá.",
+  "fonte": "pergunta do T1 + loop adiado (pago nos b37–b38)",
+  "ideia": false
+ },
+ {
+  "id": "b05",
+  "cap": "O MAPA",
+  "marcha": 1,
+  "fala": "Os dois foram verões de El Niño forte, e opostos. O de mil novecentos e oitenta e três, chuvoso, com menos da metade dos dias de calor de um verão comum. O de dois mil e vinte e quatro, seco, com mais de três vezes.",
+  "fala_tts": "Os dois foram verões de El Niño forte, e opostos. O de mil novecentos e oitenta e três, chuvoso, com menos da metade dos dias de calor de um verão comum. O de dois mil e vinte e quatro, seco, com mais de três vezes.",
+  "tela": "Os dois foram verões de El Niño forte, e opostos. | O de 1983, chuvoso, com menos da metade dos dias de calor de um verão comum. O de 2024, seco, com mais de três vezes.",
+  "fonte": "P4 (ERA5, 7 capitais: 1982/83 = 3,6 dias; 2023/24 = 31,6; normal ≈ 9,5) — paga T3 cedo (< 1:00)",
+  "ideia": false
+ },
+ {
+  "id": "b06",
+  "cap": "1 · A LINHA",
+  "marcha": 2,
+  "fala": "A primeira peça é este mapa: a temperatura máxima medida de setembro a novembro, comparada com o normal. Dado das estações, da NOA, calculado por nós. Vermelho é mais quente. Azul, mais fresco.",
+  "fala_tts": "[serious] A primeira peça é este mapa: a temperatura máxima medida de setembro a novembro, comparada com o normal. Dado das estações, da NOA, calculado por nós. Vermelho é mais quente. Azul, mais fresco.",
+  "tela": "A primeira peça é este mapa: a temperatura máxima medida de setembro a novembro, comparada com o normal. | Dado das estações, da NOAA, calculado por nós. Vermelho é mais quente. Azul, mais fresco.",
+  "fonte": "P1 (NOAA CPC Global Unified Temperature, anomalia Tmax set–nov/2026 × 1991–2020)",
+  "ideia": true
+ },
+ {
+  "id": "b07",
+  "cap": "1 · A LINHA",
+  "marcha": 2,
+  "fala": "Goiânia ficou um vírgula três graus acima do normal. Palmas, dois vírgula cinco. Na cidade de São Paulo, a máxima média ficou zero vírgula sete graus abaixo do normal. Em Campo Grande, um vírgula seis abaixo.",
+  "fala_tts": "Goiânia ficou um vírgula três graus acima do normal. Palmas, dois vírgula cinco. Na cidade de São Paulo, a máxima média ficou zero vírgula sete graus abaixo do normal. Em Campo Grande, um vírgula seis abaixo.",
+  "tela": "Goiânia ficou 1,3 °C acima do normal. Palmas, 2,5. | Na cidade de São Paulo, a máxima média ficou 0,7 °C abaixo do normal. Em Campo Grande, 1,6 abaixo.",
+  "fonte": "P1 (Goiânia +1,3; Palmas +2,5; BH +0,9; SP capital −0,7; Campo Grande −1,6) — paga T1/Thumb A",
+  "ideia": false
+ },
+ {
+  "id": "b08",
+  "cap": "1 · A LINHA",
+  "marcha": 2,
+  "fala": "Entre os dois lados há uma linha. Ela desce do Mato Grosso, segue a divisa de Mato Grosso do Sul com Goiás e corta o interior paulista. O noroeste de São Paulo ficou do lado quente. A capital, do lado fresco. Novembro teve dias quentes lá, a estação inteira, não.",
+  "fala_tts": "Entre os dois lados há uma linha. Ela desce do Mato Grosso, segue a divisa de Mato Grosso do Sul com Goiás e corta o interior paulista. O noroeste de São Paulo ficou do lado quente. A capital, do lado fresco. Novembro teve dias quentes lá, a estação inteira, não.",
+  "tela": "Entre os dois lados há uma linha. Ela desce do Mato Grosso, segue a divisa de Mato Grosso do Sul com Goiás e corta o interior paulista. | O noroeste de São Paulo ficou do lado quente. A capital, do lado fresco. Novembro teve dias quentes lá, a estação inteira, não.",
+  "fonte": "P1 (mapa dados/cpc/tmax-son2026-check.png; nov/2026 SP +0,3); F3 (calor a partir da 2ª semana de nov)",
+  "ideia": false
+ },
+ {
+  "id": "b09",
+  "cap": "1 · A LINHA",
+  "marcha": 2,
+  "fala": "E por trás desse mapa está o termômetro do Pacífico. No dia três de dezembro, a faixa do oceano que mede o El Niño estava três vírgula sessenta e oito graus acima do normal, segundo a NOA. O El Niño começa com meio grau.",
+  "fala_tts": "E por trás desse mapa está o termômetro do Pacífico. No dia três de dezembro, a faixa do oceano que mede o El Niño estava três vírgula sessenta e oito graus acima do normal, segundo a NOA. O El Niño começa com meio grau.",
+  "tela": "E por trás desse mapa está o termômetro do Pacífico. | No dia 3 de dezembro, a faixa do oceano que mede o El Niño estava 3,68 °C acima do normal, segundo a NOAA. | O El Niño começa com meio grau.",
+  "fonte": "P5 (Niño 3.4 OISST 03/12/2026 = +3,68) — assinatura da temporada",
+  "ideia": false
+ },
+ {
+  "id": "b10",
+  "cap": "2 · A FAIXA DE CHUVA",
+  "marcha": 2,
+  "fala": "A segunda peça é a chuva, medida pelo satélite da NÁSA de setembro a novembro. Azul é chuva acima da média. Repare: é uma faixa de chuva. Do Paraná e do Mato Grosso do Sul, ela passa por São Paulo e chega ao sul de Goiás e de Minas.",
+  "fala_tts": "[serious] A segunda peça é a chuva, medida pelo satélite da NÁSA de setembro a novembro. Azul é chuva acima da média. Repare: é uma faixa de chuva. Do Paraná e do Mato Grosso do Sul, ela passa por São Paulo e chega ao sul de Goiás e de Minas.",
+  "tela": "A segunda peça é a chuva, medida pelo satélite da NASA de setembro a novembro. | Azul é chuva acima da média. Repare: é uma faixa de chuva. | Do Paraná e do Mato Grosso do Sul, ela passa por São Paulo e chega ao sul de Goiás e de Minas.",
+  "fonte": "P3 (GPM IMERG V07, anomalia set–nov/2026 × 2001–2020) — paga T2/Thumb B",
+  "ideia": true
+ },
+ {
+  "id": "b11",
+  "cap": "2 · A FAIXA DE CHUVA",
+  "marcha": 2,
+  "fala": "Em boa parte dela, choveu de duzentos a seiscentos milímetros acima do normal. No sudoeste do Paraná, mil cento e cinquenta milímetros em três meses. Ao norte da faixa, a chuva ficou perto da média.",
+  "fala_tts": "Em boa parte dela, choveu de duzentos a seiscentos milímetros acima do normal. No sudoeste do Paraná, mil cento e cinquenta milímetros em três meses. Ao norte da faixa, a chuva ficou perto da média.",
+  "tela": "Em boa parte dela, choveu de 200 a 600 mm acima do normal. No sudoeste do Paraná, 1.150 mm em três meses. | Ao norte da faixa, a chuva ficou perto da média.",
+  "fonte": "P3 (máx. 1.150 mm em −26,05/−52,65; +200 a +600 mm; seco só N/W de MT)",
+  "ideia": false
+ },
+ {
+  "id": "b12",
+  "cap": "2 · A FAIXA DE CHUVA",
+  "marcha": 2,
+  "fala": "Por que uma faixa? Com o Pacífico quente, a corrente de vento que passa a uns doze quilômetros de altura fica mais forte sobre o sul do continente. Ela guia as frentes frias e as deixa lentas no Centro-Sul. O desenho que o satélite da NÁSA mediu é o rastro delas: a chuva se acumulou onde as frentes demoraram a passar, mês após mês.",
+  "fala_tts": "Por que uma faixa? Com o Pacífico quente, a corrente de vento que passa a uns doze quilômetros de altura fica mais forte sobre o sul do continente. Ela guia as frentes frias e as deixa lentas no Centro-Sul. O desenho que o satélite da NÁSA mediu é o rastro delas: a chuva se acumulou onde as frentes demoraram a passar, mês após mês.",
+  "tela": "Por que uma faixa? Com o Pacífico quente, a corrente de vento que passa a uns 12 km de altura fica mais forte sobre o sul do continente. | Ela guia as frentes frias e as deixa lentas no Centro-Sul. | O desenho que o satélite da NASA mediu é o rastro delas: a chuva se acumulou onde as frentes demoraram a passar, mês após mês.",
+  "fonte": "F7 (Grimm, Barros & Doyle 2000; Kousky et al. 1984: jato subtropical reforçado → frentes semiestacionárias) + P3 (a faixa medida como rastro) — palavras nossas; crivo-ângulo r1: amarrado ao dado",
+  "ideia": false
+ },
+ {
+  "id": "b13",
+  "cap": "2 · A FAIXA DE CHUVA",
+  "marcha": 2,
+  "fala": "Debaixo da faixa, nuvem e chuva seguram a temperatura. Fora dela, céu aberto e sol, dia após dia. Como o Pacífico chegou a esse ponto está no vídeo do Pacífico aqui do canal, no card.",
+  "fala_tts": "Debaixo da faixa, nuvem e chuva seguram a temperatura. Fora dela, céu aberto e sol, dia após dia. Como o Pacífico chegou a esse ponto está no vídeo do Pacífico aqui do canal, no card.",
+  "tela": "Debaixo da faixa, nuvem e chuva seguram a temperatura. Fora dela, céu aberto e sol, dia após dia. | Como o Pacífico chegou a esse ponto está no vídeo do Pacífico aqui do canal, no card.",
+  "fonte": "consequência (P1 × P3) + callback ao 008 (1BDzrSF9Xic)",
+  "ideia": false
+ },
+ {
+  "id": "b14",
+  "cap": "2 · A FAIXA DE CHUVA",
+  "marcha": 2,
+  "fala": "Esse efeito é mais forte no inverno e na primavera. No verão, segundo o INMÉT, a influência do El Niño no Sudeste varia mais de um episódio para outro.",
+  "fala_tts": "Esse efeito é mais forte no inverno e na primavera. No verão, segundo o INMÉT, a influência do El Niño no Sudeste varia mais de um episódio para outro.",
+  "tela": "Esse efeito é mais forte no inverno e na primavera. No verão, segundo o INMET, a influência do El Niño no Sudeste varia mais de um episódio para outro.",
+  "fonte": "F5 (INMET), F7 (mais forte no inverno–primavera) — obrigação do EMBALAGEM",
+  "ideia": false
+ },
+ {
+  "id": "b15",
+  "cap": "3 · 2023 × 2026",
+  "marcha": 2,
+  "fala": "A terceira peça é o mesmo mapa da temperatura, na mesma estação, em dois mil e vinte e três, o El Niño anterior. São Paulo ficou três vírgula três graus acima do normal. Cuiabá, quatro graus.",
+  "fala_tts": "[serious] A terceira peça é o mesmo mapa da temperatura, na mesma estação, em dois mil e vinte e três, o El Niño anterior. São Paulo ficou três vírgula três graus acima do normal. Cuiabá, quatro graus.",
+  "tela": "A terceira peça é o mesmo mapa da temperatura, na mesma estação, em 2023, o El Niño anterior. | São Paulo ficou 3,3 °C acima do normal. Cuiabá, 4 graus.",
+  "fonte": "P2 (CPC set–nov/2023: SP +3,3; Cuiabá +4,0; Campo Grande +2,3)",
+  "ideia": true
+ },
+ {
+  "id": "b16",
+  "cap": "3 · 2023 × 2026",
+  "marcha": 2,
+  "fala": "Em treze de novembro de dois mil e vinte e três, a capital chegou a trinta e sete vírgula sete graus, a segunda maior marca da cidade desde mil novecentos e quarenta e três. Mesmo fenômeno, mesma estação, e quatro graus de diferença nas máximas de São Paulo.",
+  "fala_tts": "Em treze de novembro de dois mil e vinte e três, a capital chegou a trinta e sete vírgula sete graus, a segunda maior marca da cidade desde mil novecentos e quarenta e três. Mesmo fenômeno, mesma estação, e quatro graus de diferença nas máximas de São Paulo.",
+  "tela": "Em 13 de novembro de 2023, a capital chegou a 37,7 °C, a segunda maior marca da cidade desde 1943. | Mesmo fenômeno, mesma estação, e 4 graus de diferença nas máximas de São Paulo.",
+  "fonte": "F8 (INMET 37,7 °C em 13/11/2023); P1 × P2 (+3,3 − (−0,7) = 4,0)",
+  "ideia": false
+ },
+ {
+  "id": "b17",
+  "cap": "3 · 2023 × 2026",
+  "marcha": 2,
+  "fala": "A diferença está em onde a faixa de chuva parou. Na primavera de dois mil e vinte e três, Porto Alegre recebeu o dobro da chuva normal, e São Paulo, a chuva de sempre. Em dois mil e vinte e seis, foi o contrário: São Paulo recebeu o dobro, e Porto Alegre ficou perto do normal.",
+  "fala_tts": "A diferença está em onde a faixa de chuva parou. Na primavera de dois mil e vinte e três, Porto Alegre recebeu o dobro da chuva normal, e São Paulo, a chuva de sempre. Em dois mil e vinte e seis, foi o contrário: São Paulo recebeu o dobro, e Porto Alegre ficou perto do normal.",
+  "tela": "A diferença está em onde a faixa de chuva parou. | Na primavera de 2023, Porto Alegre recebeu o dobro da chuva normal, e São Paulo, a chuva de sempre. | Em 2026, foi o contrário: São Paulo recebeu o dobro, e Porto Alegre ficou perto do normal.",
+  "fonte": "P4 (ERA5 chuva set–nov: 2023 PoA 199%, SP 106%; 2026 SP 202%, PoA 110%)",
+  "ideia": false
+ },
+ {
+  "id": "b18",
+  "cap": "3 · 2023 × 2026",
+  "marcha": 2,
+  "fala": "De um El Niño para o outro, a faixa andou uns oitocentos e cinquenta quilômetros para o norte. Em dois mil e vinte e três, Goiânia recebeu metade da chuva normal e teve as máximas três graus acima.",
+  "fala_tts": "De um El Niño para o outro, a faixa andou uns oitocentos e cinquenta quilômetros para o norte. Em dois mil e vinte e três, Goiânia recebeu metade da chuva normal e teve as máximas três graus acima.",
+  "tela": "De um El Niño para o outro, a faixa andou uns 850 km para o norte. | Em 2023, Goiânia recebeu metade da chuva normal e teve as máximas 3 graus acima.",
+  "fonte": "P4 (Porto Alegre–São Paulo ≈ 850 km; ERA5 2023 Goiânia 51% / +3,1)",
+  "ideia": false
+ },
+ {
+  "id": "b19",
+  "cap": "3 · 2023 × 2026",
+  "marcha": 2,
+  "fala": "Em dois mil e quinze, o desenho apareceu de novo: Campo Grande abaixo do normal, Goiânia e Belo Horizonte mais de três graus acima. Três El Niños, a mesma linha. Muda só onde ela passa.",
+  "fala_tts": "Em dois mil e quinze, o desenho apareceu de novo: Campo Grande abaixo do normal, Goiânia e Belo Horizonte mais de três graus acima. Três El Niños, a mesma linha. Muda só onde ela passa.",
+  "tela": "Em 2015, o desenho apareceu de novo: Campo Grande abaixo do normal, Goiânia e Belo Horizonte mais de 3 graus acima. | Três El Niños, a mesma linha. Muda só onde ela passa.",
+  "fonte": "P2 (CPC set–nov/2015: Campo Grande −0,9; Goiânia +3,1; BH +3,3)",
+  "ideia": false
+ },
+ {
+  "id": "b20",
+  "cap": "3 · 2023 × 2026",
+  "marcha": 2,
+  "fala": "Se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo. Porque agora a gente vai de cidade em cidade, dos dois lados da linha.",
+  "fala_tts": "Se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo. Porque agora a gente vai de cidade em cidade, dos dois lados da linha.",
+  "tela": "Se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo. | Porque agora a gente vai de cidade em cidade, dos dois lados da linha.",
+  "fonte": "CTA ponte (~4:00)",
+  "ideia": false
+ },
+ {
+  "id": "b21",
+  "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+  "marcha": 2,
+  "fala": "Comece por baixo da faixa. São Paulo teve o setembro mais chuvoso desde mil novecentos e quarenta e três, o segundo outubro mais chuvoso da série da prefeitura e o terceiro novembro mais chuvoso desde mil novecentos e sessenta e um. Na soma dos três meses, quase o dobro da chuva normal.",
+  "fala_tts": "[serious] Comece por baixo da faixa. São Paulo teve o setembro mais chuvoso desde mil novecentos e quarenta e três, o segundo outubro mais chuvoso da série da prefeitura e o terceiro novembro mais chuvoso desde mil novecentos e sessenta e um. Na soma dos três meses, quase o dobro da chuva normal.",
+  "tela": "Comece por baixo da faixa. | São Paulo teve o setembro mais chuvoso desde 1943, o segundo outubro mais chuvoso da série da prefeitura e o terceiro novembro mais chuvoso desde 1961. | Na soma dos três meses, quase o dobro da chuva normal.",
+  "fonte": "F1 (set), F2 (CGE out 220,3 mm, 2º desde 1995), F3 (INMET nov, 3º desde 1961); P4 (ERA5 202%)",
+  "ideia": true
+ },
+ {
+  "id": "b22",
+  "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+  "marcha": 2,
+  "fala": "Se você mora em São Paulo, a primavera do El Niño mais forte em décadas foi de guarda-chuva, não de ventilador. O Rio ficou parecido: sessenta e oito por cento a mais de chuva e a máxima perto do normal. Mas em novembro o calor apareceu por lá, um vírgula dois grau acima.",
+  "fala_tts": "Se você mora em São Paulo, a primavera do El Niño mais forte em décadas foi de guarda-chuva, não de ventilador. O Rio ficou parecido: sessenta e oito por cento a mais de chuva e a máxima perto do normal. Mas em novembro o calor apareceu por lá, um vírgula dois grau acima.",
+  "tela": "Se você mora em São Paulo, a primavera do El Niño mais forte em décadas foi de guarda-chuva, não de ventilador. | O Rio ficou parecido: 68% a mais de chuva e a máxima perto do normal. | Mas em novembro o calor apareceu por lá, 1,2 grau acima.",
+  "fonte": "P4 (ERA5 Rio 168%), P1 (CPC Rio −0,2 na estação; nov +1,2)",
+  "ideia": false
+ },
+ {
+  "id": "b23",
+  "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+  "marcha": 2,
+  "fala": "No meio da faixa, Campo Grande teve a primavera mais fresca entre as capitais que medimos: um vírgula seis graus abaixo do normal, com cinquenta e oito por cento a mais de chuva. E no começo de dezembro, uma frente fria levou temporais até Mato Grosso e Goiás. No dia quatro, a máxima de Campo Grande não passou de vinte e sete graus.",
+  "fala_tts": "No meio da faixa, Campo Grande teve a primavera mais fresca entre as capitais que medimos: um vírgula seis graus abaixo do normal, com cinquenta e oito por cento a mais de chuva. E no começo de dezembro, uma frente fria levou temporais até Mato Grosso e Goiás. No dia quatro, a máxima de Campo Grande não passou de vinte e sete graus.",
+  "tela": "No meio da faixa, Campo Grande teve a primavera mais fresca entre as capitais que medimos: 1,6 °C abaixo do normal, com 58% a mais de chuva. | E no começo de dezembro, uma frente fria levou temporais até Mato Grosso e Goiás. No dia 4, a máxima de Campo Grande não passou de 27 graus.",
+  "fonte": "P1 (CPC Campo Grande −1,6), P4 (ERA5 CG 158%, Curitiba 169%), F10 (frente de 03–04/12, CG ≤ 27 °C)",
+  "ideia": false
+ },
+ {
+  "id": "b24",
+  "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+  "marcha": 2,
+  "fala": "Agora suba no mapa, para o lado quente. Goiânia, um vírgula três grau acima nas máximas da primavera. Brasília, zero vírgula sete. E no fim de setembro, o INMÉT pôs o Centro-Oeste em alerta vermelho de onda de calor, com previsão de quarenta e um  graus em Cuiabá.",
+  "fala_tts": "[serious] Agora suba no mapa, para o lado quente. Goiânia, um vírgula três grau acima nas máximas da primavera. Brasília, zero vírgula sete. E no fim de setembro, o INMÉT pôs o Centro-Oeste em alerta vermelho de onda de calor, com previsão de quarenta e um  graus em Cuiabá.",
+  "tela": "Agora suba no mapa, para o lado quente. | Goiânia, 1,3 grau acima nas máximas da primavera. Brasília, 0,7. | E no fim de setembro, o INMET pôs o Centro-Oeste em alerta vermelho de onda de calor, com previsão de 41 °C em Cuiabá.",
+  "fonte": "P1 (Goiânia +1,3; Brasília +0,7), F9 (alerta vermelho 26–30/09; 41 °C previstos em Cuiabá)",
+  "ideia": true
+ },
+ {
+  "id": "b25",
+  "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+  "marcha": 2,
+  "fala": "Belo Horizonte mostra o limite da regra. A cidade ficou na borda da faixa: recebeu oitenta e sete por cento a mais de chuva e, mesmo assim, a máxima da primavera ficou quase um grau acima do normal. Em novembro, dois vírgula dois acima. Na borda, cabem as duas coisas na mesma estação: temporal numa semana, sol forte na outra.",
+  "fala_tts": "Belo Horizonte mostra o limite da regra. A cidade ficou na borda da faixa: recebeu oitenta e sete por cento a mais de chuva e, mesmo assim, a máxima da primavera ficou quase um grau acima do normal. Em novembro, dois vírgula dois acima. Na borda, cabem as duas coisas na mesma estação: temporal numa semana, sol forte na outra.",
+  "tela": "Belo Horizonte mostra o limite da regra. | A cidade ficou na borda da faixa: recebeu 87% a mais de chuva e, mesmo assim, a máxima da primavera ficou quase 1 grau acima do normal. Em novembro, 2,2 acima. | Na borda, cabem as duas coisas na mesma estação: temporal numa semana, sol forte na outra.",
+  "fonte": "P4 (ERA5 BH 187%), P1 (CPC BH +0,9; nov +2,2) — exceção dita em voz alta (lição 007)",
+  "ideia": false
+ },
+ {
+  "id": "b26",
+  "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+  "marcha": 2,
+  "fala": "Mais ao norte, Palmas teve a primavera mais quente entre as capitais que medimos: dois vírgula cinco graus acima do normal. Cuiabá fica quase em cima da linha. Na estação, só zero vírgula três acima, mas novembro esquentou: dois graus acima. Se você mora em Palmas ou em Cuiabá, está do lado onde o sol manda.",
+  "fala_tts": "Mais ao norte, Palmas teve a primavera mais quente entre as capitais que medimos: dois vírgula cinco graus acima do normal. Cuiabá fica quase em cima da linha. Na estação, só zero vírgula três acima, mas novembro esquentou: dois graus acima. Se você mora em Palmas ou em Cuiabá, está do lado onde o sol manda.",
+  "tela": "Mais ao norte, Palmas teve a primavera mais quente entre as capitais que medimos: 2,5 °C acima do normal. | Cuiabá fica quase em cima da linha. Na estação, só 0,3 acima, mas novembro esquentou: 2 graus acima. | Se você mora em Palmas ou em Cuiabá, está do lado onde o sol manda.",
+  "fonte": "P1 (CPC Palmas +2,5; Cuiabá +0,3; nov +2,0)",
+  "ideia": false
+ },
+ {
+  "id": "b27",
+  "cap": "4 · DE QUE LADO VOCÊ ESTÁ",
+  "marcha": 2,
+  "fala": "E aí vem a pergunta de quem mora dos dois lados: o verão vai repetir a primavera?",
+  "fala_tts": "[curious] E aí vem a pergunta de quem mora dos dois lados: o verão vai repetir a primavera?",
+  "tela": "E aí vem a pergunta de quem mora dos dois lados: o verão vai repetir a primavera?",
+  "fonte": "transição (abre o cap. 5 na mesma frase)",
+  "ideia": false
+ },
+ {
+  "id": "b28",
+  "cap": "5 · 44 VERÕES",
+  "marcha": 2,
+  "fala": "Para responder, a gente olhou para trás: quarenta e quatro verões, do de mil novecentos e oitenta e dois ao de dois mil e vinte e cinco, em sete capitais, com a reanálise do Copernicus, o serviço europeu de clima. Contamos os dias de calor fora do comum, com a máxima entre os dez por cento mais quentes de cada lugar. Num verão comum, são uns nove ou dez.",
+  "fala_tts": "[serious] Para responder, a gente olhou para trás: quarenta e quatro verões, do de mil novecentos e oitenta e dois ao de dois mil e vinte e cinco, em sete capitais, com a reanálise do Copernicus, o serviço europeu de clima. Contamos os dias de calor fora do comum, com a máxima entre os dez por cento mais quentes de cada lugar. Num verão comum, são uns nove ou dez.",
+  "tela": "Para responder, a gente olhou para trás: 44 verões, do de 1982 ao de 2025, em sete capitais, com a reanálise do Copernicus, o serviço europeu de clima. | Contamos os dias de calor fora do comum, com a máxima entre os 10% mais quentes de cada lugar. Num verão comum, são uns 9 ou 10.",
+  "fonte": "P4 (ERA5 via Open-Meteo; Tmax dez–fev ≥ p90 local 1991–2020; normal 9,1–10,0)",
+  "ideia": true
+ },
+ {
+  "id": "b29",
+  "cap": "5 · 44 VERÕES",
+  "marcha": 2,
+  "fala": "Nos quatro verões de El Niño forte da série, a média foi de dezoito dias. O dobro. Em Cuiabá, vinte e oito e meio. Em Goiânia, quase vinte. Em São Paulo, quinze.",
+  "fala_tts": "Nos quatro verões de El Niño forte da série, a média foi de dezoito dias. O dobro. Em Cuiabá, vinte e oito e meio. Em Goiânia, quase vinte. Em São Paulo, quinze.",
+  "tela": "Nos quatro verões de El Niño forte da série, a média foi de 18 dias. O dobro. | Em Cuiabá, 28 e meio. Em Goiânia, quase 20. Em São Paulo, 15.",
+  "fonte": "P4 (média das 7: 18,0 × 8,6; Cuiabá 28,5; Goiânia 19,8; SP 15,2) — paga T3/Thumb C ('2×')",
+  "ideia": false
+ },
+ {
+  "id": "b30",
+  "cap": "5 · 44 VERÕES",
+  "marcha": 2,
+  "fala": "Só que a média esconde dois extremos. O verão de dois mil e vinte e quatro foi o com mais dias de calor da série: trinta e um e meio, em média, nas sete capitais. Cuiabá teve cinquenta e sete. Campo Grande, quarenta e nove. São Paulo, vinte e nove. E choveu pouco. São Paulo teve setenta e sete por cento da chuva normal. Campo Grande, menos da metade.",
+  "fala_tts": "Só que a média esconde dois extremos. O verão de dois mil e vinte e quatro foi o com mais dias de calor da série: trinta e um e meio, em média, nas sete capitais. Cuiabá teve cinquenta e sete. Campo Grande, quarenta e nove. São Paulo, vinte e nove. E choveu pouco. São Paulo teve setenta e sete por cento da chuva normal. Campo Grande, menos da metade.",
+  "tela": "Só que a média esconde dois extremos. | O verão de 2024 foi o com mais dias de calor da série: 31 e meio, em média, nas sete capitais. Cuiabá teve 57. Campo Grande, 49. São Paulo, 29. | E choveu pouco. São Paulo teve 77% da chuva normal. Campo Grande, menos da metade.",
+  "fonte": "P4 (2023/24 = 31,6, máximo da série; Cuiabá 57; CG 49; SP 29; chuva SP 77%, CG 46%)",
+  "ideia": false
+ },
+ {
+  "id": "b31",
+  "cap": "5 · 44 VERÕES",
+  "marcha": 2,
+  "fala": "Agora o de mil novecentos e oitenta e três, o verão do El Niño que encheu os rios do Sul do país. No Sudeste e no Centro-Oeste, foi o contrário de uma onda de calor: três dias e meio de calor fora do comum, em média. Campo Grande não teve nenhum. Nas máximas, foi um dos três verões mais frescos da série.",
+  "fala_tts": "[curious] Agora o de mil novecentos e oitenta e três, o verão do El Niño que encheu os rios do Sul do país. No Sudeste e no Centro-Oeste, foi o contrário de uma onda de calor: três dias e meio de calor fora do comum, em média. Campo Grande não teve nenhum. Nas máximas, foi um dos três verões mais frescos da série.",
+  "tela": "Agora o de 1983, o verão do El Niño que encheu os rios do Sul do país. | No Sudeste e no Centro-Oeste, foi o contrário de uma onda de calor: 3 dias e meio de calor fora do comum, em média. Campo Grande não teve nenhum. | Nas máximas, foi um dos três verões mais frescos da série.",
+  "fonte": "P4 (1982/83 = 3,6 dias; CG 0; anomalia média −0,99 °C = 2º mais fresco dos 44)",
+  "ideia": false
+ },
+ {
+  "id": "b32",
+  "cap": "5 · 44 VERÕES",
+  "marcha": 2,
+  "fala": "Por que justo aquele verão foi tão fresco? Porque a chuva não saiu de cima: em Belo Horizonte, cinquenta e oito por cento a mais que o normal. Em São Paulo, vinte e nove por cento. Na série, o verão de El Niño com chuva teve pouco calor. O seco teve muito.",
+  "fala_tts": "Por que justo aquele verão foi tão fresco? Porque a chuva não saiu de cima: em Belo Horizonte, cinquenta e oito por cento a mais que o normal. Em São Paulo, vinte e nove por cento. Na série, o verão de El Niño com chuva teve pouco calor. O seco teve muito.",
+  "tela": "Por que justo aquele verão foi tão fresco? Porque a chuva não saiu de cima: em Belo Horizonte, 58% a mais que o normal. Em São Paulo, 29%. | Na série, o verão de El Niño com chuva teve pouco calor. O seco teve muito.",
+  "fonte": "P4 (chuva DJF 1982/83: BH 158%, Goiânia 150%, SP 129%) — paga o loop menor",
+  "ideia": false
+ },
+ {
+  "id": "b33",
+  "cap": "5 · 44 VERÕES",
+  "marcha": 2,
+  "fala": "E calor forte também aparece sem El Niño. O verão de dois mil e catorze, de seca no Sudeste, teve trinta e seis dias de calor em São Paulo. O El Niño muda as chances. Não decide sozinho.",
+  "fala_tts": "E calor forte também aparece sem El Niño. O verão de dois mil e catorze, de seca no Sudeste, teve trinta e seis dias de calor em São Paulo. O El Niño muda as chances. Não decide sozinho.",
+  "tela": "E calor forte também aparece sem El Niño. | O verão de 2014, de seca no Sudeste, teve 36 dias de calor em São Paulo. | O El Niño muda as chances. Não decide sozinho.",
+  "fonte": "P4 (SP DJF 2014 = 36 dias), F5 (não se atribui um evento só ao El Niño)",
+  "ideia": false
+ },
+ {
+  "id": "b34",
+  "cap": "6 · O VERÃO QUE COMEÇA",
+  "marcha": 2,
+  "fala": "E o verão que começa agora? A previsão oficial está no Painel El Niño, feito pelo INMÉT, pelo INPÊ e por outros órgãos federais. Ele dá setenta e nove por cento de chance de o El Niño seguir muito forte até fevereiro.",
+  "fala_tts": "[serious] E o verão que começa agora? A previsão oficial está no Painel El Niño, feito pelo INMÉT, pelo INPÊ e por outros órgãos federais. Ele dá setenta e nove por cento de chance de o El Niño seguir muito forte até fevereiro.",
+  "tela": "E o verão que começa agora? | A previsão oficial está no Painel El Niño, feito pelo INMET, pelo INPE e por outros órgãos federais. | Ele dá 79% de chance de o El Niño seguir muito forte até fevereiro.",
+  "fonte": "F4 (Painel El Niño nº 6, nov/2026: 79% muito forte, 19% forte)",
+  "ideia": true
+ },
+ {
+  "id": "b35",
+  "cap": "6 · O VERÃO QUE COMEÇA",
+  "marcha": 2,
+  "fala": "Para o Sudeste e o Sul, a previsão é de chuva entre a normal e acima da média. Para a temperatura, alta chance de ficar acima da média em grande parte do país. Ou seja: a previsão põe a faixa de chuva de novo sobre o Centro-Sul, com calor acima do normal em volta dela.",
+  "fala_tts": "Para o Sudeste e o Sul, a previsão é de chuva entre a normal e acima da média. Para a temperatura, alta chance de ficar acima da média em grande parte do país. Ou seja: a previsão põe a faixa de chuva de novo sobre o Centro-Sul, com calor acima do normal em volta dela.",
+  "tela": "Para o Sudeste e o Sul, a previsão é de chuva entre a normal e acima da média. | Para a temperatura, alta chance de ficar acima da média em grande parte do país. | Ou seja: a previsão põe a faixa de chuva de novo sobre o Centro-Sul, com calor acima do normal em volta dela.",
+  "fonte": "F4 (CPTEC/INMET/Funceme dez–fev: chuva normal a acima no Sul/Sudeste; temperatura acima em grande parte do país)",
+  "ideia": false
+ },
+ {
+  "id": "b36",
+  "cap": "6 · O VERÃO QUE COMEÇA",
+  "marcha": 2,
+  "fala": "Tem mais uma pista, e ela puxa para o outro lado. A pesquisadora Alice Grimm, da Universidade Federal do Paraná, mostrou que, em anos de El Niño, a chuva da primavera no centro-leste do Brasil tende a se inverter em janeiro. Primavera chuvosa costuma virar janeiro mais seco, e vice-versa. É tendência, não regra.",
+  "fala_tts": "Tem mais uma pista, e ela puxa para o outro lado. A pesquisadora Alice Grimm, da Universidade Federal do Paraná, mostrou que, em anos de El Niño, a chuva da primavera no centro-leste do Brasil tende a se inverter em janeiro. Primavera chuvosa costuma virar janeiro mais seco, e vice-versa. É tendência, não regra.",
+  "tela": "Tem mais uma pista, e ela puxa para o outro lado. | A pesquisadora Alice Grimm, da Universidade Federal do Paraná, mostrou que, em anos de El Niño, a chuva da primavera no centro-leste do Brasil tende a se inverter em janeiro. | Primavera chuvosa costuma virar janeiro mais seco, e vice-versa. É tendência, não regra.",
+  "fonte": "F6 (Grimm 2003, J. Climate 16: inversão primavera → janeiro, retroalimentação solo–atmosfera)",
+  "ideia": false
+ },
+ {
+  "id": "b37",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "Então, por que o calor do Super El Niño parou antes de São Paulo? Porque nesta primavera a faixa de chuva parou em cima da cidade. Debaixo dela, nuvem e chuva recorde. Ao norte, sol e máximas acima do normal. Em dois mil e vinte e três, a mesma faixa ficou no Rio Grande do Sul, e São Paulo teve três vírgula três graus a mais.",
+  "fala_tts": "[serious] Então, por que o calor do Super El Niño parou antes de São Paulo? Porque nesta primavera a faixa de chuva parou em cima da cidade. Debaixo dela, nuvem e chuva recorde. Ao norte, sol e máximas acima do normal. Em dois mil e vinte e três, a mesma faixa ficou no Rio Grande do Sul, e São Paulo teve três vírgula três graus a mais.",
+  "tela": "Então, por que o calor do Super El Niño parou antes de São Paulo? | Porque nesta primavera a faixa de chuva parou em cima da cidade. Debaixo dela, nuvem e chuva recorde. Ao norte, sol e máximas acima do normal. | Em 2023, a mesma faixa ficou no Rio Grande do Sul, e São Paulo teve 3,3 graus a mais.",
+  "fonte": "P1, P3, P2, P4 — síntese pelos números do próprio vídeo",
+  "ideia": true
+ },
+ {
+  "id": "b38",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "E para qual dos dois verões os números apontam? Para Cuiabá, o lado de dois mil e vinte e quatro. Nos verões de El Niño forte, a cidade teve três vezes os dias de calor de um verão comum, e ficou fora da faixa de chuva. Para Goiânia, também o lado quente: ficou acima do normal nas três primaveras de El Niño forte que medimos.",
+  "fala_tts": "E para qual dos dois verões os números apontam? Para Cuiabá, o lado de dois mil e vinte e quatro. Nos verões de El Niño forte, a cidade teve três vezes os dias de calor de um verão comum, e ficou fora da faixa de chuva. Para Goiânia, também o lado quente: ficou acima do normal nas três primaveras de El Niño forte que medimos.",
+  "tela": "E para qual dos dois verões os números apontam? | Para Cuiabá, o lado de 2024. Nos verões de El Niño forte, a cidade teve três vezes os dias de calor de um verão comum, e ficou fora da faixa de chuva. | Para Goiânia, também o lado quente: ficou acima do normal nas três primaveras de El Niño forte que medimos.",
+  "fonte": "P4 (Cuiabá 28,5 × 8,4 = 3,4×), P1/P2 (Goiânia +1,3 em 2026, +2,3 em 2023, +3,1 em 2015) — pagamento do loop do b04",
+  "ideia": false
+ },
+ {
+  "id": "b39",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "Para São Paulo, depende da faixa. Se ela continuar em cima da cidade, como indica a previsão oficial de chuva, o verão fica mais perto do de mil novecentos e oitenta e três, com menos calor que a média dos El Niños. Se ela se desfizer em janeiro, como a pesquisa da UFPR mostra que pode acontecer, o lado de dois mil e vinte e quatro volta ao jogo. É tendência, não certeza.",
+  "fala_tts": "Para São Paulo, depende da faixa. Se ela continuar em cima da cidade, como indica a previsão oficial de chuva, o verão fica mais perto do de mil novecentos e oitenta e três, com menos calor que a média dos El Niños. Se ela se desfizer em janeiro, como a pesquisa da UFPR mostra que pode acontecer, o lado de dois mil e vinte e quatro volta ao jogo. É tendência, não certeza.",
+  "tela": "Para São Paulo, depende da faixa. | Se ela continuar em cima da cidade, como indica a previsão oficial de chuva, o verão fica mais perto do de 1983, com menos calor que a média dos El Niños. | Se ela se desfizer em janeiro, como a pesquisa da UFPR mostra que pode acontecer, o lado de 2024 volta ao jogo. É tendência, não certeza.",
+  "fonte": "F4, F6, P4 — pagamento do loop (São Paulo), com probabilidade",
+  "ideia": false
+ },
+ {
+  "id": "b40",
+  "cap": "A RESPOSTA",
+  "marcha": 2,
+  "fala": "Para o verão, uma dica de cada lado da linha. Do lado quente, em Cuiabá, Palmas ou Goiânia: água por perto, atividade ao ar livre nas horas mais frescas e atenção aos avisos do INMÉT. Debaixo da faixa, a atenção é com temporal e alagamento: mande o seu cép por ésse-ême-ésse para o quatro, zero, um, nove, nove e receba os alertas da Defesa Civil. E manda este vídeo para quem mora do outro lado da linha.",
+  "fala_tts": "Para o verão, uma dica de cada lado da linha. Do lado quente, em Cuiabá, Palmas ou Goiânia: água por perto, atividade ao ar livre nas horas mais frescas e atenção aos avisos do INMÉT. Debaixo da faixa, a atenção é com temporal e alagamento: mande o seu cép por ésse-ême-ésse para o quatro, zero, um, nove, nove e receba os alertas da Defesa Civil. E manda este vídeo para quem mora do outro lado da linha.",
+  "tela": "Para o verão, uma dica de cada lado da linha. Do lado quente, em Cuiabá, Palmas ou Goiânia: água por perto, atividade ao ar livre nas horas mais frescas e atenção aos avisos do INMET. | Debaixo da faixa, a atenção é com temporal e alagamento: mande o seu CEP por SMS para o 40199 e receba os alertas da Defesa Civil. | E manda este vídeo para quem mora do outro lado da linha.",
+  "fonte": "fecho útil (INMET; Defesa Civil 40199)",
+  "ideia": false
+ }
+]

@@ -20,7 +20,7 @@ As 3 regras que mais pesam aqui:
 - `watch.py` não rodou (as transcrições da manada cobrem hook e estrutura; pendência menor).
 
 ## Ângulo (resumo; completo em `ANGULO.md`)
-**A linha do calor.** O Super El Niño não esquenta o Sudeste por igual: ele empurra uma faixa de chuva para o Centro-Sul, e **de que lado dessa faixa você mora** decide se a sua estação é de calor ou de chuva. Em 2026 a faixa parou em cima de São Paulo (primavera fria e encharcada) e o calor ficou do outro lado (Goiás, Brasília, Tocantins, Minas). Em 2023 ela ficou no Rio Grande do Sul e São Paulo ferveu. A série de 46 verões mostra os dois finais possíveis do verão: **1982/83** (chuva, metade dos dias quentes) e **2023/24** (seco, 3× os dias quentes). Média dos El Niños fortes: **o dobro de dias de calor**.
+**A linha do calor.** O Super El Niño não esquenta o Sudeste por igual: ele empurra uma faixa de chuva para o Centro-Sul, e **de que lado dessa faixa você mora** decide se a sua estação é de calor ou de chuva. Em 2026 a faixa parou em cima de São Paulo (primavera fria e encharcada) e o calor ficou do outro lado (Goiás, Brasília, Tocantins, Minas). Em 2023 ela ficou no Rio Grande do Sul e São Paulo ferveu. A série de 44 verões mostra os dois finais possíveis do verão: **1982/83** (chuva, metade dos dias quentes) e **2023/24** (seco, 3× os dias quentes). Média dos El Niños fortes: **o dobro de dias de calor**.
 
 ## Fontes principais e fatos fortes (próprios; URLs e números em `pesquisa/FATOS.md`)
 1. **NOAA CPC (cálculo nosso):** máxima de set–nov/2026: SP −0,7 °C, Campo Grande −1,6; Goiânia +1,3, BH +0,9, Palmas +2,5. Em 2023: SP **+3,3**.
