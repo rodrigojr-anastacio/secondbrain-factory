@@ -1,0 +1,858 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/dossie-es/videos/022-cinco-familias/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.1923,
+ "contagem": {
+  "bloqueante": 1,
+  "alto": 2,
+  "medio": 17,
+  "baixo": 21
+ },
+ "bloqueante": true,
+ "problemas": [
+  {
+   "quadro": "Q01",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa uniforme no topo (7%, RGB 54,70,84), mas visualmente é só o céu escuro da ilustração, com nuvens que se estendem até a borda, sem emenda ou listra. Provável falso positivo. Registro só pela dúvida entre estilo e defeito.",
+   "t": 1.0,
+   "arquivo": "30.png"
+  },
+  {
+   "quadro": "Q04",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A sobreposição (crossfade) entre a mesa com dinheiro, contrato e caneta e a obra com guindastes deixa a cena confusa, com as camadas bem misturadas. Se for só um frame de transição, não é defeito. Se for a cena fixa, a legibilidade é fraca. Na dúvida, registro. O texto do contrato está em borrões ilegíveis, que são aceitáveis.",
+   "t": 31.0,
+   "arquivo": "930.png"
+  },
+  {
+   "quadro": "Q09",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Os carros no canto inferior esquerdo parecem de modelo posterior ao da época provável da narrativa. É uma dúvida de época, não um defeito claro.",
+   "t": 81.0,
+   "arquivo": "2430.png"
+  },
+  {
+   "quadro": "Q10",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A torre do relógio parece um marco real de Boston, o que pode ser um lugar real onde se esperava um fictício. Os arranha-céus modernos de vidro e concreto também podem destoar da época. Confirmar contra o roteiro.",
+   "t": 91.0,
+   "arquivo": "2730.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O mural de cortiça tem cartões totalmente em branco, sem texto, e a caixa de arquivo à direita tem uma etiqueta vazia. Não há texto inventado. Se a narração falar de nomes ou fotos no mural, o quadro ficará vazio, e um rótulo deveria ser colocado pelo código.",
+   "t": 101.0,
+   "arquivo": "3030.png"
+  },
+  {
+   "quadro": "Q14",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "A arquitetura europeia e o calçamento de pedra sugerem um lugar diferente dos EUA dos outros quadros. Pode ser uma cena intencional de outro país, mas vale conferir com o roteiro.",
+   "t": 131.0,
+   "arquivo": "3930.png"
+  },
+  {
+   "quadro": "Q16",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A plaquinha 'JOHN MITCHELL' no canto inferior esquerdo está parcialmente sobreposta à beirada da mesa e a um objeto escuro. Está legível e é uma etiqueta do código, mas fica muito rente à borda esquerda. A placa de nome da mesa, no centro, está lisa e sem texto, o que é correto.",
+   "t": 151.0,
+   "arquivo": "4530.png"
+  },
+  {
+   "quadro": "Q19",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "A parte de trás de um shopping/loja com caçambas modernas de lixo sobre rodas, com cara de estacionamento atual. Pode destoar da época dos anos 50-60 usada no canal. Só é problema se o roteiro pedir época anterior.",
+   "t": 181.0,
+   "arquivo": "5430.png"
+  },
+  {
+   "quadro": "Q21",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "O carro visto pela janela traseira tem aparência de sedã dos anos 80 (faróis retangulares). Pode destoar da época do canal. Registro como dúvida entre estilo e defeito.",
+   "t": 201.0,
+   "arquivo": "6030.png"
+  },
+  {
+   "quadro": "Q22",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "O carro preto parece um sedã de luxo dos anos 80 (grade tipo BMW/Jaguar, faróis duplos, rodas BBS), o que destoa se o trecho for ambientado nos anos 50-70. Não dá para confirmar a época só pelo quadro. Há também um emblema ou ornamento de capô e uma placa em branco na frente, sem texto legível.",
+   "t": 211.0,
+   "arquivo": "6330.png"
+  },
+  {
+   "quadro": "Q25",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo (EXPEDIENTE 4 / LA ACUSACIÓN) e o carimbo CLASIFICADO cobrem o rosto do agente da direita e parte do rosto do homem algemado. Há dúvida se é estilo: o texto está legível, mas a placa é semitransparente e deixa as figuras aparecerem por trás, o que atrapalha um pouco a leitura.",
+   "t": 241.0,
+   "arquivo": "7230.png"
+  },
+  {
+   "quadro": "Q26",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Há um painel/tela vazio e liso no alto, sem texto. Não é defeito grave. O estilo é de IA, mas não há texto inventado visível.",
+   "t": 251.0,
+   "arquivo": "7530.png"
+  },
+  {
+   "quadro": "Q30",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A etiqueta «DONNIE BRASCO» está no canto inferior esquerdo e cobre parte da cadeira e da jaqueta. Ela tem aspas angulares e está legível. O nome oficial é 'Donnie Brasco', então a grafia confere. Só a margem apertada na borda merece atenção.",
+   "t": 291.0,
+   "arquivo": "8730.png"
+  },
+  {
+   "quadro": "Q32",
+   "categoria": "texto_inventado",
+   "severidade": "alto",
+   "descricao": "As capas das revistas 'Expedientes Secretos' têm texto miúdo ilegível e inventado pela IA: subtítulos, 'HISTORIAS REALES DE ESPIONAJE QUE NO ESTÁN EN EL CANAL' parcialmente coberto, e caixas de texto minúsculas nas capas #1 e #3. Parte do título da capa #2 é cortada pela capa vizinha.",
+   "t": 311.0,
+   "arquivo": "9330.png"
+  },
+  {
+   "quadro": "Q32",
+   "categoria": "tela_preta",
+   "severidade": "medio",
+   "descricao": "O fundo é quase preto (RGB ~14,13,12) com vinheta, e as capas ocupam só o centro. Pode ser vinheta intencional num quadro de encerramento/CTA, mas se não for transição vale conferir. Sinais automáticos de faixas escuras nas quatro bordas.",
+   "t": 311.0,
+   "arquivo": "9330.png"
+  },
+  {
+   "quadro": "Q33",
+   "categoria": "fundo/faixa",
+   "severidade": "bloqueante",
+   "descricao": "Faixa marrom chapada (RGB 44,32,23) ocupa cerca de 13% da base do quadro, abaixo da parede azul-ardósia. Parece uma mesa, mas corta o fundo de forma abrupta e não combina com ele. Pode ser estilo intencional de mesa/prateleira; se não for, é defeito.",
+   "t": 321.0,
+   "arquivo": "9630.png"
+  },
+  {
+   "quadro": "Q33",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O carimbo \"DE REGALO\" cobre boa parte do segundo pôster e a figura central. Parece intencional, mas tapa o conteúdo. O pôster da esquerda tem o rótulo \"PÓSTER\", e os outros dois itens não têm rótulo.",
+   "t": 321.0,
+   "arquivo": "9630.png"
+  },
+  {
+   "quadro": "Q35",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A placa \"JOSEPH BONANNO\" no canto inferior esquerdo cobre parcialmente um objeto (cinzeiro ou xícara) na mesa. É pequeno, mas o rótulo fica colado à borda.",
+   "t": 341.0,
+   "arquivo": "10230.png"
+  },
+  {
+   "quadro": "Q40",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "A placa \"LUGAR Y FECHA\" mostra só a letra \"M\" no campo do local. Provavelmente é uma animação de digitação em andamento (não é defeito nesse caso). Se o quadro for estático, o texto está incompleto.",
+   "t": 391.0,
+   "arquivo": "11730.png"
+  },
+  {
+   "quadro": "Q45",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo ('EXPEDIENTE 7 / LOS CIEN AÑOS') cobre quase todos os personagens da cena. O carimbo 'CLASIFICADO' cobre a cabeça de uma figura no canto superior direito da placa. Provavelmente é o título intencional do capítulo, mas é preciso confirmar se a cobertura e a sobreposição do carimbo são desejadas.",
+   "t": 441.0,
+   "arquivo": "13230.png"
+  },
+  {
+   "quadro": "Q45",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O quadro vazio na parede (acima, à direita) e o texto 'Nº 022' dependem do contexto. Se o número do episódio não corresponder ao vídeo, é um valor errado. Dúvida de conteúdo, não de estilo.",
+   "t": 441.0,
+   "arquivo": "13230.png"
+  },
+  {
+   "quadro": "Q46",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Fachada de tribunal com colunas coríntias sem placa nem inscrição. Está coerente com a época, mas o canto inferior esquerdo tem uma árvore cortada pela borda e figuras pequenas cortadas na base. Aceitável como enquadramento; registrado só por precaução.",
+   "t": 451.0,
+   "arquivo": "13530.png"
+  },
+  {
+   "quadro": "Q51",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O botão 'SUSCRÍBETE' com sino, no canto superior direito, tem o texto miúdo 'DOSSIER EN MINUTOS' sobreposto à borda inferior do cartão. A legibilidade é fraca e o texto parece cortado ou encavalado. Pode ser um CTA intencional do canal; a dúvida é só o acabamento do micro-texto.",
+   "t": 501.0,
+   "arquivo": "15030.png"
+  },
+  {
+   "quadro": "Q51",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "As Torres Gêmeas aparecem no skyline de Manhattan. Pode ser anacronismo se a cena for anterior a 1970, mas o contexto do vídeo não permite confirmar a época.",
+   "t": 501.0,
+   "arquivo": "15030.png"
+  },
+  {
+   "quadro": "Q56",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "A legenda do nome (lower third) no canto inferior esquerdo mostra só 'P' com a placa vazia. Provavelmente é o início da animação de digitação, então não é defeito se o nome completo aparecer depois.",
+   "t": 551.0,
+   "arquivo": "16530.png"
+  },
+  {
+   "quadro": "Q58",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Os dois agentes trazem distintivos dourados no peito do paletó, e há uma placa vazia na parede ao fundo. A cena parece de época, e o distintivo não tem insígnia legível.",
+   "t": 571.0,
+   "arquivo": "17130.png"
+  },
+  {
+   "quadro": "Q59",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Fachada repetitiva de janelas idênticas, com faixa vermelha chapada no topo e sem profundidade. Parece textura/padrão gerado, não cena. Na dúvida entre estilo e defeito, registrado como médio.",
+   "t": 581.0,
+   "arquivo": "17430.png"
+  },
+  {
+   "quadro": "Q60",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "Os carros estacionados no fundo à direita parecem sedãs dos anos 80 ou 90, o que destoa da época dos irmãos Gambino em ternos dos anos 50 e 60.",
+   "t": 591.0,
+   "arquivo": "17730.png"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A fatura sobre a mesa tem linhas de texto borradas em vez de letras legíveis, o que evita texto falso. Fica um pouco estranho, mas aceitável.",
+   "t": 601.0,
+   "arquivo": "18030.png"
+  },
+  {
+   "quadro": "Q62",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Os carros à direita parecem modelos dos anos 80. Na dúvida sobre a época da cena, fica como médio.",
+   "t": 611.0,
+   "arquivo": "18330.png"
+  },
+  {
+   "quadro": "Q64",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Os caminhões de carga e as roupas parecem dos anos 80 ou 90. A época real do trecho é incerta, então registrado como dúvida.",
+   "t": 631.0,
+   "arquivo": "18930.png"
+  },
+  {
+   "quadro": "Q66",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo ('EXPEDIENTE 10 / EL PESCADO') cobre boa parte da cena, e o carimbo 'CLASIFICADO' invade a borda superior direita da placa. O carimbo parece intencional, mas está colado na borda; confirmar se a sobreposição é desejada.",
+   "t": 651.0,
+   "arquivo": "19530.png"
+  },
+  {
+   "quadro": "Q67",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Caminhão com cabine arredondada e carroceria com lona à direita, de época incerta, e dinheiro em notas legíveis como dólar. Provavelmente aceitável para a época; só um aviso.",
+   "t": 661.0,
+   "arquivo": "19830.png"
+  },
+  {
+   "quadro": "Q69",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Cartão/documento em branco com um retângulo cinza vazio, parecendo uma ID sem foto nem texto. Parece intencional (texto vai no código), mas se não houver overlay o quadro fica com cara de placeholder.",
+   "t": 681.0,
+   "arquivo": "20430.png"
+  },
+  {
+   "quadro": "Q71",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Jornais com caixas cinza chapadas no lugar de fotos e títulos em branco, e as pranchetas do fundo sem conteúdo. Evita texto inventado, mas pode parecer placeholder se não houver overlay.",
+   "t": 701.0,
+   "arquivo": "21030.png"
+  },
+  {
+   "quadro": "Q72",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Empilhadeira moderna com cabine e gaiola de proteção, num cenário de armazém dos anos 50/60. As empilhadeiras já existiam, mas o modelo parece posterior à época do dossiê. Dúvida entre estilo e defeito.",
+   "t": 711.0,
+   "arquivo": "21330.png"
+  },
+  {
+   "quadro": "Q73",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A placa de capítulo cobre parte da lixeira e do contêiner ao fundo. É a composição normal da placa e a leitura está boa, então fica só como observação.",
+   "t": 721.0,
+   "arquivo": "21630.png"
+  },
+  {
+   "quadro": "Q75",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "O caminhão de lixo tem cabine e design modernos, dos anos 90/2000, e destoa da época dos anos 50-70 do resto do vídeo. Na dúvida entre estilo e defeito, ficou como médio, pois o contexto da cena não está claro.",
+   "t": 741.0,
+   "arquivo": "22230.png"
+  },
+  {
+   "quadro": "Q77",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Crossfade com várias camadas sobrepostas (gravador de fita, homem de óculos, bobinas). Parece transição entre cenas e não é defeito, mas há leve dúvida se a sobreposição está presa na troca. Confira se o quadro não é um estado final.",
+   "t": 761.0,
+   "arquivo": "22830.png"
+  },
+  {
+   "quadro": "Q82",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "No canto superior direito aparece um semáforo cortado pela borda e um pequeno retângulo claro colado na margem direita (x~950, y~25). É detalhe discreto e pode ser só enquadramento.",
+   "t": 811.0,
+   "arquivo": "24330.png"
+  },
+  {
+   "quadro": "Q83",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Manhattan à noite com as Torres Gêmeas e o Empire State, de cima. Se a cena for pré-2001 está correta. Se o trecho for pós-11/9 ou atual, as torres seriam anacrônicas. Confirmar pelo contexto da narração. Também há uma ponte na margem direita e prédios que parecem inventados na geografia, com Midtown e Downtown muito misturados.",
+   "t": 821.0,
+   "arquivo": "24630.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 1.0,
+   "nome": "30.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 7% do quadro, cor RGB(54,70,84)"
+   ]
+  },
+  {
+   "id": "Q02",
+   "t": 11.0,
+   "nome": "330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 21.0,
+   "nome": "630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 31.0,
+   "nome": "930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 41.0,
+   "nome": "1230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 51.0,
+   "nome": "1530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 61.0,
+   "nome": "1830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 71.0,
+   "nome": "2130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 81.0,
+   "nome": "2430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 91.0,
+   "nome": "2730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 101.0,
+   "nome": "3030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q12",
+   "t": 111.0,
+   "nome": "3330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 121.0,
+   "nome": "3630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 131.0,
+   "nome": "3930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 141.0,
+   "nome": "4230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 151.0,
+   "nome": "4530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 161.0,
+   "nome": "4830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q18",
+   "t": 171.0,
+   "nome": "5130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q19",
+   "t": 181.0,
+   "nome": "5430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 191.0,
+   "nome": "5730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 201.0,
+   "nome": "6030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 211.0,
+   "nome": "6330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 221.0,
+   "nome": "6630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 231.0,
+   "nome": "6930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q25",
+   "t": 241.0,
+   "nome": "7230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 251.0,
+   "nome": "7530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 261.0,
+   "nome": "7830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q28",
+   "t": 271.0,
+   "nome": "8130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 281.0,
+   "nome": "8430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q30",
+   "t": 291.0,
+   "nome": "8730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 301.0,
+   "nome": "9030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q32",
+   "t": 311.0,
+   "nome": "9330.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 21% do quadro, cor RGB(19,17,15)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda esquerda: 19% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda direita: 19% do quadro, cor RGB(14,13,12)"
+   ]
+  },
+  {
+   "id": "Q33",
+   "t": 321.0,
+   "nome": "9630.png",
+   "sinais": [
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(44,32,23)"
+   ]
+  },
+  {
+   "id": "Q34",
+   "t": 331.0,
+   "nome": "9930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 341.0,
+   "nome": "10230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 351.0,
+   "nome": "10530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 361.0,
+   "nome": "10830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 371.0,
+   "nome": "11130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 381.0,
+   "nome": "11430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 391.0,
+   "nome": "11730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 401.0,
+   "nome": "12030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 411.0,
+   "nome": "12330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q43",
+   "t": 421.0,
+   "nome": "12630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 431.0,
+   "nome": "12930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q45",
+   "t": 441.0,
+   "nome": "13230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q46",
+   "t": 451.0,
+   "nome": "13530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 461.0,
+   "nome": "13830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q48",
+   "t": 471.0,
+   "nome": "14130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q49",
+   "t": 481.0,
+   "nome": "14430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q50",
+   "t": 491.0,
+   "nome": "14730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q51",
+   "t": 501.0,
+   "nome": "15030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q52",
+   "t": 511.0,
+   "nome": "15330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q53",
+   "t": 521.0,
+   "nome": "15630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q54",
+   "t": 531.0,
+   "nome": "15930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 541.0,
+   "nome": "16230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 551.0,
+   "nome": "16530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 561.0,
+   "nome": "16830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 571.0,
+   "nome": "17130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q59",
+   "t": 581.0,
+   "nome": "17430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q60",
+   "t": 591.0,
+   "nome": "17730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 601.0,
+   "nome": "18030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q62",
+   "t": 611.0,
+   "nome": "18330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 621.0,
+   "nome": "18630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q64",
+   "t": 631.0,
+   "nome": "18930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q65",
+   "t": 641.0,
+   "nome": "19230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q66",
+   "t": 651.0,
+   "nome": "19530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q67",
+   "t": 661.0,
+   "nome": "19830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q68",
+   "t": 671.0,
+   "nome": "20130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q69",
+   "t": 681.0,
+   "nome": "20430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q70",
+   "t": 691.0,
+   "nome": "20730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 701.0,
+   "nome": "21030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q72",
+   "t": 711.0,
+   "nome": "21330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q73",
+   "t": 721.0,
+   "nome": "21630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q74",
+   "t": 731.0,
+   "nome": "21930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q75",
+   "t": 741.0,
+   "nome": "22230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q76",
+   "t": 751.0,
+   "nome": "22530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q77",
+   "t": 761.0,
+   "nome": "22830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q78",
+   "t": 771.0,
+   "nome": "23130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q79",
+   "t": 781.0,
+   "nome": "23430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q80",
+   "t": 791.0,
+   "nome": "23730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q81",
+   "t": 801.0,
+   "nome": "24030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q82",
+   "t": 811.0,
+   "nome": "24330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 821.0,
+   "nome": "24630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q84",
+   "t": 831.0,
+   "nome": "24930.png",
+   "sinais": []
+  }
+ ]
+}
