@@ -1,0 +1,432 @@
+{
+ "pasta": "canais/dossie-es/videos/022-cinco-familias",
+ "roteiro": "canais/dossie-es/videos/022-cinco-familias/blocos.json",
+ "idioma": "es",
+ "blocos": 62,
+ "nota": 8.0,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [
+  4,
+  20,
+  23,
+  42
+ ],
+ "referencias": [
+  {
+   "cobertura": 0.0967741935483871,
+   "ordem": 0.8333333333333334,
+   "ngramas": 0.008695652173913044,
+   "sim_media": 0.17417016402040778,
+   "gemeos": 6,
+   "blocos": 62,
+   "posicoes": [
+    [
+     4,
+     70
+    ],
+    [
+     8,
+     175
+    ],
+    [
+     11,
+     157
+    ],
+    [
+     20,
+     166
+    ],
+    [
+     34,
+     173
+    ],
+    [
+     35,
+     176
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 20,
+     "cos": 0.38,
+     "nosso": "La Acusación. Nueva York, finales de febrero de mil novecientos ochenta y cinco. Ralph Scopo, el hombre de la cinta, es arrestado. No está solo: la fiscalía federal de Rudolph Giuliani acusa a nueve hombres.",
+     "ref": "9. La Comisión en juicio. En febrero de 1985, la oficina de Manhattan del fiscal federal Rudolph Giuliani hace algo sin precedentes. Usando RICO, acusa"
+    },
+    {
+     "bloco": 8,
+     "cos": 0.35,
+     "nosso": "Según la acusación, Anthony Salerno, de la familia Genovese, tiene una parte oculta en dos proveedoras: S&A Concrete y Transit-Mix.",
+     "ref": "acusados. El 13 de enero de 1987, los jefes de las familias Genovese, Lucchese y Colombo, Anthony Salerno, Anthony Corallo y Carmine Persico, son condenados cada uno"
+    },
+    {
+     "bloco": 35,
+     "cos": 0.33,
+     "nosso": "El trece de enero de mil novecientos ochenta y siete, el juez Owen dicta las penas. Salerno, Corallo, Langella, el jefe de los Colombo Carmine Persico y otros tres: cien años de cárcel cada uno. Entre ellos, Ralph Scopo, el hombre de la cinta.",
+     "ref": "Colombo, Anthony Salerno, Anthony Corallo y Carmine Persico, son condenados cada uno a 100 años de prisión. Más tarde se descubre que Castellano era solo un testaferro. El verdadero"
+    },
+    {
+     "bloco": 34,
+     "cos": 0.33,
+     "nosso": "Los Cien Años. Nueva York, diecinueve de noviembre de mil novecientos ochenta y seis. Tras seis días de deliberación, el jurado declara culpables a los ocho acusados que quedan en el juicio.",
+     "ref": "baja de su Lincoln en East 46th Street. El juicio de la Comisión sigue adelante sin él. El 19 de noviembre de 1986, el jurado declara culpables a los ocho acusados."
+    },
+    {
+     "bloco": 4,
+     "cos": 0.33,
+     "nosso": "Esta es TODA la historia de las Cinco Familias de Nueva York. Y del impuesto que le cobraron a una ciudad entera.",
+     "ref": "organizado. Se llama la Comisión y reúne a los jefes de las cinco familias de Nueva York junto con líderes de otras ciudades. Esas familias pasan a ser conocidas como las familias Gambino,"
+    },
+    {
+     "bloco": 11,
+     "cos": 0.32,
+     "nosso": "El arma legal ya existía. Diez años antes, el Congreso había aprobado la RICO, escrita por Robert Blakey, abogado de un comité del Senado. Si una organización comete delitos en serie, se puede juzgar a la organización. No solo al que dispara. También al que ma",
+     "ref": "Crimen Organizado. En ella, redactada por el abogado G. Robert Blakey, figura la Ley de Organizaciones Corruptas e Influenciadas por el Racketeering, RICO. Ahora, los fiscales pueden acusar"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-3iSo73JX9j8.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3008,
+   "nota": 8.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.04838709677419355,
+   "ordem": 0.6666666666666666,
+   "ngramas": 0.002173913043478261,
+   "sim_media": 0.15849355687133895,
+   "gemeos": 3,
+   "blocos": 62,
+   "posicoes": [
+    [
+     30,
+     88
+    ],
+    [
+     42,
+     96
+    ],
+    [
+     49,
+     44
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 30,
+     "cos": 0.34,
+     "nosso": "La Admisión. Manhattan, septiembre de mil novecientos ochenta y seis. Empieza el juicio de la Comisión. Paul Castellano ya no está: lo asesinaron en diciembre de mil novecientos ochenta y cinco frente a un restaurante de Manhattan.",
+     "ref": "una sonrisa perfecta. El 16 de diciembre de 1985, su jefe, Paul Castellano, baja de su auto frente a un restaurante de carnes de Manhattan. Pistoleros con gabardinas"
+    },
+    {
+     "bloco": 42,
+     "cos": 0.32,
+     "nosso": "Entre los nueve acusados del juicio está Peter Gotti, hermano de John Gotti, el jefe de los Gambino, que en mil novecientos noventa y dos sería condenado a cadena perpetua.",
+     "ref": "escucha las grabaciones, toma una decisión que sorprende al mundo criminal. Accede a testificar. En 1992, John Gotti es condenado a cadena perpetua sin libertad"
+    },
+    {
+     "bloco": 49,
+     "cos": 0.3,
+     "nosso": "El Pescado. Mercado de Fulton, en el sur de Manhattan. Cada madrugada llegan camiones con toneladas de pescado. Según los fiscales, la familia Genovese cobra por descargar, por estacionar y hasta por dejar trabajar.",
+     "ref": "descargar. El Mercado de Pescado de Fulton, donde cada camión pagaba una tarifa, el distrito de la confección, la construcción, la recolección de basura, los sindicatos, el juego, los préstamos usureros."
+    }
+   ],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-Pv4bLBb03fg.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 1554,
+   "nota": 3.6,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.04838709677419355,
+   "ordem": 0.3333333333333333,
+   "ngramas": 0.004347826086956522,
+   "sim_media": 0.16583335492807003,
+   "gemeos": 3,
+   "blocos": 62,
+   "posicoes": [
+    [
+     23,
+     473
+    ],
+    [
+     26,
+     434
+    ],
+    [
+     44,
+     338
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 23,
+     "cos": 0.33,
+     "nosso": "La mesa tenía cinco sillas. En mil novecientos ochenta y cinco, una ya estaba vacía. Según el periodista Anthony DeStefano, la Comisión había echado a los Bonanno: un agente del FBI, Joseph Pistone, había vivido seis años entre ellos como Donnie Brasco.",
+     "ref": "Brasco porque fue exactamente en esa familia Bonanno donde el agente encubierto del FBI Joseph Pistone se infiltró durante 6 años. Cuando su mentor murió en 1991, Masino"
+    },
+    {
+     "bloco": 44,
+     "cos": 0.32,
+     "nosso": "La Ropa. Distrito de la confección, Manhattan, finales de los años ochenta. Cada prenda viaja en camión. Y según la fiscalía, los camiones los controlan dos hermanos: Thomas y Joseph Gambino.",
+     "ref": "video. Un jefe que gobernó más de 15 años, amasó una fortuna en el distrito de la confección de Manhattan, el famoso Garmen District, donde cada camión, cada sindicato y cada fábrica"
+    },
+    {
+     "bloco": 26,
+     "cos": 0.3,
+     "nosso": "Viene por un testigo de ochenta años: Joseph Bonanno, antiguo jefe de su familia. En mil novecientos ochenta y tres publicó sus memorias, Un hombre de honor, donde describe las reuniones de la Comisión.",
+     "ref": "última transgresión, la más imperdonable para su mundo. Escribió un libro, Un hombre de honor, sus memorias, publicadas en 1983, donde describía con nostalgia y todo lujo de detalles la estructura de las cinco"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-RsUNi5Xhmkg.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 8899,
+   "nota": 3.4,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.03225806451612903,
+   "ordem": 0.0,
+   "ngramas": 0.004347826086956522,
+   "sim_media": 0.14638445492346389,
+   "gemeos": 2,
+   "blocos": 62,
+   "posicoes": [
+    [
+     42,
+     191
+    ],
+    [
+     61,
+     5
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 42,
+     "cos": 0.36,
+     "nosso": "Entre los nueve acusados del juicio está Peter Gotti, hermano de John Gotti, el jefe de los Gambino, que en mil novecientos noventa y dos sería condenado a cadena perpetua.",
+     "ref": "York. En 1992, John Gotti, el jefe de los Gambino que había salido en libertad en juicios anteriores, por fin es condenado cuando su propio subjefe declara contra él. En enero"
+    },
+    {
+     "bloco": 61,
+     "cos": 0.34,
+     "nosso": "La Comisión sobrevivió a décadas de guerras entre sus jefes. No sobrevivió a sus propias cuentas.",
+     "ref": "Sicilia apoderarse de Nueva York y sobrevivir a todas las guerras libradas contra ella? Esta es la historia completa de la Mafia. **Los limones** La historia empieza con una fruta. En la década"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-EQaNals3Czw.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3537,
+   "nota": 2.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.03225806451612903,
+   "ordem": 0.0,
+   "ngramas": 0.0010869565217391304,
+   "sim_media": 0.14505843910653923,
+   "gemeos": 2,
+   "blocos": 62,
+   "posicoes": [
+    [
+     20,
+     137
+    ],
+    [
+     42,
+     146
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 20,
+     "cos": 0.39,
+     "nosso": "La Acusación. Nueva York, finales de febrero de mil novecientos ochenta y cinco. Ralph Scopo, el hombre de la cinta, es arrestado. No está solo: la fiscalía federal de Rudolph Giuliani acusa a nueve hombres.",
+     "ref": "ley RICO dio a los fiscales la misma arma. El fiscal federal de Nueva York, Rudy Giuliani, la usó para acusar a 9 líderes mafiosos en febrero"
+    },
+    {
+     "bloco": 42,
+     "cos": 0.33,
+     "nosso": "Entre los nueve acusados del juicio está Peter Gotti, hermano de John Gotti, el jefe de los Gambino, que en mil novecientos noventa y dos sería condenado a cadena perpetua.",
+     "ref": "testigo del Estado. El 2 de abril de 1992, Gotti fue condenado por asesinato y extorsión organizada y sentenciado a cadena perpetua. Murió tras las rejas el 10"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-iDcInc6Ncjc.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2545,
+   "nota": 1.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.016129032258064516,
+   "ordem": 0.0,
+   "ngramas": 0.008695652173913044,
+   "sim_media": 0.15503752683263558,
+   "gemeos": 1,
+   "blocos": 62,
+   "posicoes": [
+    [
+     23,
+     108
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 23,
+     "cos": 0.31,
+     "nosso": "La mesa tenía cinco sillas. En mil novecientos ochenta y cinco, una ya estaba vacía. Según el periodista Anthony DeStefano, la Comisión había echado a los Bonanno: un agente del FBI, Joseph Pistone, había vivido seis años entre ellos como Donnie Brasco.",
+     "ref": "agente del Departamento Federal de Investigación llamado Joseph Pistone se infiltró en esta familia bajo el nombre de Donnie Brasco. Estuvo dentro durante 6"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-uLms3r1-KvI.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 5457,
+   "nota": 1.6,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.016129032258064516,
+   "ordem": 0.0,
+   "ngramas": 0.004347826086956522,
+   "sim_media": 0.13571915536478268,
+   "gemeos": 1,
+   "blocos": 62,
+   "posicoes": [
+    [
+     4,
+     7
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 4,
+     "cos": 0.33,
+     "nosso": "Esta es TODA la historia de las Cinco Familias de Nueva York. Y del impuesto que le cobraron a una ciudad entera.",
+     "ref": "jefe ahora? Bueno, se acordó que 5 familias de la ciudad de Nueva York tomarían el control, cada una con su propio jefe. Lo que sigue son décadas de sangre"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-f3UOtY647GU.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3340,
+   "nota": 1.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.016129032258064516,
+   "ordem": 0.0,
+   "ngramas": 0.002173913043478261,
+   "sim_media": 0.13487867986478827,
+   "gemeos": 1,
+   "blocos": 62,
+   "posicoes": [
+    [
+     42,
+     163
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 42,
+     "cos": 0.33,
+     "nosso": "Entre los nueve acusados del juicio está Peter Gotti, hermano de John Gotti, el jefe de los Gambino, que en mil novecientos noventa y dos sería condenado a cadena perpetua.",
+     "ref": "librarse de largas condenas un caso de alto perfil de 1992 fue el de john gotti y frank lo cascio sentenciados a cadena perpetua gracias a la información suministrada"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-nz9qFhy9MnA.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3616,
+   "nota": 1.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.016129032258064516,
+   "ordem": 0.0,
+   "ngramas": 0.002173913043478261,
+   "sim_media": 0.12694335141773594,
+   "gemeos": 1,
+   "blocos": 62,
+   "posicoes": [
+    [
+     4,
+     33
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 4,
+     "cos": 0.34,
+     "nosso": "Esta es TODA la historia de las Cinco Familias de Nueva York. Y del impuesto que le cobraron a una ciudad entera.",
+     "ref": "Nostra en Estados Unidos. Así que, en cuanto a que las 5 Familias estaban todas en Nueva York, controlaban todo el estado de Nueva York. No era solo la ciudad de Nueva York."
+    }
+   ],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-xGLoylT4hzQ.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2193,
+   "nota": 1.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.003260869565217391,
+   "sim_media": 0.09928921097605715,
+   "gemeos": 0,
+   "blocos": 62,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-QhTjI9PjqPI.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1059,
+   "nota": 0.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.004347826086956522,
+   "sim_media": 0.12597451093359535,
+   "gemeos": 0,
+   "blocos": 62,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-rAsa7xpX1j0.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 4609,
+   "nota": 0.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.0,
+   "gemeos": 0,
+   "blocos": 62,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/022-cinco-familias/ref/manada-puLueWwQklA.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 0,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
