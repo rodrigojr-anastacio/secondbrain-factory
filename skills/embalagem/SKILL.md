@@ -1,6 +1,6 @@
 ---
 name: embalagem
-description: Use em todo vídeo NOVO da fábrica do YouTube logo depois da pesquisa-referencia e ANTES do roteiro - pesquisa real no YouTube (top vídeos do tema em ~12 meses, padrões de título e thumb, colisões com clones, mosaico das thumbs), propõe 3 pares título+thumb (T1/T2/T3 e Thumb A/B/C: 3 padrões de título e 3 padrões VISUAIS de thumb diferentes, cada um com evidência) + a promessa que o roteiro tem de pagar, grava EMBALAGEM.md e passa pelo crivo independente (CRIVO.md, até 3 rodadas; reprovado = BLOQUEIO.md). Decisão do Rodrigo de 14/11/2026; 3 conceitos de thumb diferentes desde 16/11/2026.
+description: Use em todo vídeo NOVO da fábrica do YouTube logo depois da pesquisa-referencia e ANTES do roteiro - pesquisa real no YouTube (top vídeos do tema em ~12 meses, padrões de título e thumb, colisões com clones, mosaico das thumbs), propõe 3 pares título+thumb (T1/T2/T3 e Thumb A/B/C: 3 padrões de título e 3 padrões VISUAIS de thumb diferentes, cada um com evidência) + a promessa que o roteiro tem de pagar, grava EMBALAGEM.md e passa pelo crivo independente (CRIVO.md, até 3 rodadas; na r3 com ≥ 2 pares aprovados segue com eles; menos que isso = BLOQUEIO.md). Decisão do Rodrigo de 14/11/2026; 3 conceitos de thumb diferentes desde 16/11/2026.
 ---
 
 # embalagem: tema + BRIEF.md → EMBALAGEM.md (+ crivo → CRIVO.md)
@@ -55,7 +55,8 @@ Modelo: **opus** (etapa 1 do lote). O crivo roda num **Task separado** (revisor 
 7. **Crivo:** dispare um **Task separado, em primeiro plano**, com o prompt de [`CRIVO.md`](CRIVO.md) (preenchendo caminhos e rodada). Não passe o seu raciocínio nem diga o que você acha: só os arquivos. Ele grava `$V/embalagem/crivo-r<n>.md` e a cópia da última rodada em `$V/CRIVO.md`.
    - **APROVADO** (T1, T2, T3 e Thumbs A, B, C aprovados, e os 3 conceitos diferentes entre si) → registre os pares no banco (`tools/.venv/bin/python tools/rotinas/embalagem_variantes.py registrar --video <id> --json $V/embalagem/variantes.json`; ele recusa 2 thumbs do mesmo padrão) e siga para o roteiro.
    - **Reprovado** → reescreva **só** os elementos reprovados atendendo à "Correção pedida" (ou troque de padrão com evidência nova), marque `[MANTIDO]` / `[REESCRITO: motivo r<n> → o que mudou]`, grave a nova versão no mesmo `EMBALAGEM.md` (a anterior vai para `embalagem/EMBALAGEM-r<n>.md`) e dispare um revisor **novo** (outro Task). **Máximo 3 rodadas.**
-   - Reprovou na 3ª: grave `$V/BLOQUEIO.md` (o que reprovou em cada rodada e por quê; o que faltaria: evidência, ângulo, tema fraco) e **pare a etapa** (nada de roteiro com embalagem fraca). Na fila, o e2 não roda sem `ETAPA1-PRONTA.md`.
+   - **Reprovou na 3ª com ≥ 2 pares aprovados (regra do Rodrigo, 07/12/2026): não trave.** Siga com os pares aprovados (A/B ou A/C…), registre no `EMBALAGEM.md` a exceção ("2 pares; par X reprovado na r3: motivo") e continue a etapa; thumbs, pacote e Testar e comparar usam só esses pares.
+   - Reprovou na 3ª com 0 ou 1 par aprovado: grave `$V/BLOQUEIO.md` (o que reprovou em cada rodada e por quê; o que faltaria: evidência, ângulo, tema fraco) e **pare a etapa** (nada de roteiro com embalagem fraca). Na fila, o e2 não roda sem `ETAPA1-PRONTA.md`.
 8. **Status e commit:** `git add $V/EMBALAGEM.md $V/CRIVO.md $V/embalagem/*.md $V/embalagem/*.csv $V/embalagem/*.json $V/embalagem/busca` (mosaico/thumbs são jpg: ficam fora do git, sem problema) e `git commit -m "<canal>/<NNN>: embalagem aprovada no crivo r<n> (T1 …; thumbs <eixoA>/<eixoB>/<eixoC>)"`.
 
 ## Modelo do `EMBALAGEM.md`
@@ -130,7 +131,7 @@ Rodada r<n>: <veredito> (CRIVO.md)
 - Recalcule os ×med com as medianas do dia (o revisor confere e aponta).
 
 ## Critérios de pronto (avaliar)
-- `CRIVO.md` com **APROVADO** (6 de 6 + diferenciação entre as thumbs) em ≤ 3 rodadas, ou `BLOQUEIO.md` e etapa parada.
+- `CRIVO.md` com **APROVADO** (6 de 6 + diferenciação entre as thumbs) em ≤ 3 rodadas, ou ≥ 2 pares aprovados na r3 (segue com eles), ou `BLOQUEIO.md` e etapa parada.
 - 3 thumbs de 3 padrões do vocabulário (composição, elemento dominante e tipo de texto distintos), registradas em `youtube.embalagem_variantes`.
 - T1, T2 e T3 de padrões diferentes, ≤ 100 caracteres (e o teto da bíblia), sem palavras proibidas (`conhecimento/politicas-youtube.md`), sem entregar a resposta; "em N minutos" só se a bíblia mantiver (o N é provisório até a duração real).
 - Cada elemento com ≥ 2 referências reais medidas (views e data de hoje, acima da mediana real do canal delas).
