@@ -6,7 +6,7 @@ Fora da 1ª leva: remédios (YMYL) e bebê (pesado demais para "nada apelativo")
 
 <!-- backlog-vivo:inicio (gerado por tools/rotinas/backlog.py; não edite à mão) -->
 
-## Backlog vivo (03/12/2026 09:41)
+## Backlog vivo (07/12/2026 09:43)
 
 Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); esta seção é espelho, gerada por `tools/rotinas/backlog.py md`. Reordenação seg/qui depois do garimpo (rotina `backlog`); a produção noturna (`tools/rotinas/noturna.py`) produz 1 vídeo por canal nas noites de sáb, dom, seg e ter (20:00), pegando o 1º item agendado; a data abaixo é a **noite de produção**; quem escolhe o dia de ir ao ar é o Rodrigo (a fábrica só sugere a janela). Nota = (demanda × encaixe × urgência)^(1/3). Item em produção ou além é congelado.
 
@@ -14,20 +14,20 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 
 | noite | pode ir ao ar | tema | status |
 |---|---|---|---|
-| sáb 05/12 | dom ou seg | — (vaga) | |
-| dom 06/12 | seg ou qua | — (vaga) | |
 | seg 07/12 | qua ou sex | — (vaga) | |
 | ter 08/12 | sex ou sáb | — (vaga) | |
 | sáb 12/12 | dom ou seg | — (vaga) | |
 | dom 13/12 | seg ou qua | — (vaga) | |
 | seg 14/12 | qua ou sex | — (vaga) | |
 | ter 15/12 | sex ou sáb | — (vaga) | |
+| sáb 19/12 | dom ou seg | — (vaga) | |
+| dom 20/12 | seg ou qua | — (vaga) | |
+| seg 21/12 | qua ou sex | — (vaga) | |
 
 ### Temas (ordem da fila)
 
 | id | tema | nota (D·E·U) | status | noite (ao ar) | janela do tema | evidência principal |
 |---|---|---|---|---|---|---|
-| 74 | Vintage Candy (1900–1970) | 8.0 (9·8·7) | em_producao | - | perene | Steve Talks Food (candy): 6,0 mi views |
 | 75 | Drinks (Radithor, refrigerantes com bromo, energéticos) | 7.7 (8·8·7) | proposto | - | perene | Crunchy History (energy drinks): 550 mil views |
 | 76 | Chemistry Sets & Science Kits (Gilbert U-238) | 7.6 (7·9·7) | proposto | - | perene | Crunchy History (toys): 166 mil views |
 | 77 | Kitchen Gadgets | 7.0 (7·8·6) | proposto | - | perene | Crunchy History (household): 167 mil views |
