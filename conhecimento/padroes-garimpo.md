@@ -78,3 +78,13 @@
 - Thumb antes/depois com contador ("DAY 1 / DAY 365", "LV. 0 / LV. 999"): Would You Have Lived?, mediana 5,2 mil; o pico é 931 mil e 8 dos 13 vídeos têm menos de 6 mil.
 - Hook com aposta ou quiz e loop aberto ("hold on to your answers"), Humanss, 1,55 mi: n=1, hipótese.
 - Fonte: `pesquisa/tendencias/2026-12-03-batch.md`.
+
+## 2026-12-07 — 23 vídeos
+- "What If You Were Born as X? | Franquia": 1 canal, 9 vídeos, mediana de 63 mil a 1,58 mi, máximo 6,8 mi.
+- Thumb split-screen "AGE 0" + rótulo dramático: 12 de 13 thumbs de Born in Lore, todas com mais de 63 mil views.
+- "Live X's Entire Life in N Minutes": 1 canal, 2 vídeos, mediana 362 mil.
+- Hook em spoiler em rajada + pergunta aberta: 1 vídeo transcrito (Ghost), 6,8 mi.
+- Kit "Breaking News/NASA LIVE/CNN": 1 canal, 6 vídeos, 4 com menos de 400 views (alta variância).
+- Canal de 8 a 40 dias pode passar de 700 mil views por vídeo: Abismo Cósmico (8 d, 5.250 inscritos, 722 mil) e Born in Lore (40 d, 71 mil, 6,8 mi).
+- Curtas de IA com ferramenta/concurso no título: 3,1 mi vs 3.904 views no mesmo canal; não modelável.
+- Fonte: `pesquisa/tendencias/2026-12-07-batch.md`.
