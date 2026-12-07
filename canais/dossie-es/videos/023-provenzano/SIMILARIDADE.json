@@ -1,0 +1,699 @@
+{
+ "pasta": "../canais/dossie-es/videos/023-provenzano",
+ "roteiro": "../canais/dossie-es/videos/023-provenzano/blocos.json",
+ "idioma": "es",
+ "blocos": 67,
+ "nota": 13.9,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [
+  5,
+  6,
+  12,
+  29,
+  31,
+  36,
+  38,
+  43,
+  46,
+  49,
+  57
+ ],
+ "referencias": [
+  {
+   "cobertura": 0.14925373134328357,
+   "ordem": 0.8,
+   "ngramas": 0.03372243839169909,
+   "sim_media": 0.2015793441607867,
+   "gemeos": 10,
+   "blocos": 67,
+   "posicoes": [
+    [
+     3,
+     19
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     19,
+     19
+    ],
+    [
+     21,
+     37
+    ],
+    [
+     23,
+     35
+    ],
+    [
+     26,
+     65
+    ],
+    [
+     29,
+     68
+    ],
+    [
+     38,
+     78
+    ],
+    [
+     49,
+     128
+    ],
+    [
+     57,
+     148
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 57,
+     "cos": 0.48,
+     "nosso": "Había pasado diez años en aislamiento. Murió en julio de dos mil dieciséis, en un hospital de Milán, a los ochenta y tres años.",
+     "ref": "dos mil dieciséis, en un hospital de Milán, todavía preso. Tenía ochenta y tres años y acumulaba veinte cadenas"
+    },
+    {
+     "bloco": 19,
+     "cos": 0.44,
+     "nosso": "Falta uno de los nombres de esa guerra: Bernardo Provenzano, prófugo desde una orden de captura de septiembre de mil novecientos sesenta y tres, por el asesinato de tres hombres de Navarra.",
+     "ref": "errores de cálculo de la mafia. En mil novecientos sesenta y tres, la justicia ordena su captura por un asesinato. Provenzano desaparece."
+    },
+    {
+     "bloco": 3,
+     "cos": 0.38,
+     "nosso": "En ese pueblo, la mafia sabía hacer desaparecer a la gente. En mil novecientos sesenta y tres, un joven de allí se hizo desaparecer a sí mismo.",
+     "ref": "errores de cálculo de la mafia. En mil novecientos sesenta y tres, la justicia ordena su captura por un asesinato. Provenzano desaparece."
+    },
+    {
+     "bloco": 29,
+     "cos": 0.38,
+     "nosso": "La casa está cerca de Mezzojuso, a unos cuarenta kilómetros de Palermo. El treinta y uno de octubre de mil novecientos noventa y cinco, allí debe reunirse con Provenzano un mafioso de Caltanissetta, Luigi Ilardo. Ilardo es informante del coronel Michele Riccio",
+     "ref": "mil novecientos noventa y cinco. Un mafioso que trabajaba en secreto como informante de un coronel de los carabineros avisa que va a reunirse con Provenzano"
+    },
+    {
+     "bloco": 23,
+     "cos": 0.36,
+     "nosso": "La del quince de enero de mil novecientos noventa y tres, cuando los carabineros detuvieron en Palermo a Totò Riina, condenado después como máximo responsable de la guerra de los años ochenta y de los atentados contra los jueces Falcone y Borsellino.",
+     "ref": "Dos atentados matan a los jueces Giovanni Falcone y Paolo Borsellino. El país entero se levanta. Y en enero de mil"
+    },
+    {
+     "bloco": 26,
+     "cos": 0.35,
+     "nosso": "Con Riina preso, el que manda es un hombre al que casi nadie ha visto en treinta años. Y en mil novecientos noventa y cinco, alguien está a punto de verlo.",
+     "ref": "perfecto. Casi. Tenía un punto débil que nadie podía eliminar: alguien tenía que cargar el papel. Y una vez, ese punto"
+    },
+    {
+     "bloco": 49,
+     "cos": 0.34,
+     "nosso": "El escondite es una casita de pastor en la Montagna dei Cavalli, en el campo de Corleone. La policía entró el once de abril, un día después de las elecciones generales.",
+     "ref": "llamado Montagna dei Cavalli. A pocos kilómetros del pueblo donde nació Provenzano. Ovejas, un establo, una casita"
+    },
+    {
+     "bloco": 21,
+     "cos": 0.32,
+     "nosso": "Y durante más de veinte años, quien hará ruido es otro hombre de Liggio: Totò Riina.",
+     "ref": "mil novecientos noventa y tres, después de más de veinte años prófugo, cae Totò Riina. El trono queda vacío."
+    },
+    {
+     "bloco": 5,
+     "cos": 0.31,
+     "nosso": "Esta es TODA la historia de Bernardo Provenzano, el jefe de la mafia siciliana que nadie vio.",
+     "ref": "pagó parte de una operación. Sin saber a quién estaba operando. Esta es la historia de Bernardo Provenzano. El Tractor. Corleone, Sicilia. Un pueblo"
+    },
+    {
+     "bloco": 38,
+     "cos": 0.31,
+     "nosso": "Pero en dos mil tres, un hombre con su nombre, un documento falso y un formulario europeo de la autoridad sanitaria de Palermo pasó por clínicas de Marsella y fue operado de la próstata.",
+     "ref": "Dos mil tres. Provenzano tiene setenta años y está enfermo. Necesita una operación de próstata. Pero el hombre más buscado"
+    }
+   ],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-A1Wdgf91NX4.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1777,
+   "nota": 13.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.1044776119402985,
+   "ordem": 0.5714285714285714,
+   "ngramas": 0.010376134889753566,
+   "sim_media": 0.18806940545968096,
+   "gemeos": 7,
+   "blocos": 67,
+   "posicoes": [
+    [
+     4,
+     210
+    ],
+    [
+     27,
+     148
+    ],
+    [
+     29,
+     143
+    ],
+    [
+     31,
+     149
+    ],
+    [
+     49,
+     188
+    ],
+    [
+     50,
+     4
+    ],
+    [
+     57,
+     229
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 29,
+     "cos": 0.55,
+     "nosso": "La casa está cerca de Mezzojuso, a unos cuarenta kilómetros de Palermo. El treinta y uno de octubre de mil novecientos noventa y cinco, allí debe reunirse con Provenzano un mafioso de Caltanissetta, Luigi Ilardo. Ilardo es informante del coronel Michele Riccio",
+     "ref": "coronel Michele Riccio. Ilardo cuenta que debe reunirse con Provenzano el 31 de octubre en una casa de campo"
+    },
+    {
+     "bloco": 31,
+     "cos": 0.43,
+     "nosso": "El general Mario Mori y Obinu fueron juzgados por favorecer al prófugo, y absueltos en todas las instancias. Y Provenzano seguía escribiendo.",
+     "ref": "oficiales del ROS, el general Mario Mori y el coronel Mauro Obinu, acusándolos de haber favorecido la fuga de Provenzano"
+    },
+    {
+     "bloco": 49,
+     "cos": 0.41,
+     "nosso": "El escondite es una casita de pastor en la Montagna dei Cavalli, en el campo de Corleone. La policía entró el once de abril, un día después de las elecciones generales.",
+     "ref": "contrada Montagna dei Cavalli, en los campos de Corleone. Los investigadores se apostan a poca distancia y esconden una cámara"
+    },
+    {
+     "bloco": 50,
+     "cos": 0.39,
+     "nosso": "Dentro estaba él, con setenta y tres años. Bernardo Provenzano, a pocos kilómetros de casa.",
+     "ref": "Bernardo Provenzano. Volverá a mostrarse solo el 11 de abril de 2006, en una casa de campo a pocos kilómetros del pueblo"
+    },
+    {
+     "bloco": 57,
+     "cos": 0.38,
+     "nosso": "Había pasado diez años en aislamiento. Murió en julio de dos mil dieciséis, en un hospital de Milán, a los ochenta y tres años.",
+     "ref": "Bernardo Provenzano Murió en 2016 en un hospital de Milán, a los 83 años, en régimen de cárcel dura. Había pasado más tiempo"
+    },
+    {
+     "bloco": 4,
+     "cos": 0.35,
+     "nosso": "Cuarenta y tres años después lo encontraron a pocos kilómetros de casa.",
+     "ref": "encontrado en un búnker en el extranjero ni en un país lejano. Es encontrado a pocos kilómetros del lugar donde nació, en la tierra donde todo había empezado, una"
+    },
+    {
+     "bloco": 27,
+     "cos": 0.34,
+     "nosso": "El Establo. Palermo, cinco de marzo de dos mil dos. Ante el fiscal Nino Di Matteo, el coronel de carabineros Mauro Obinu explica por qué nadie entró en una casa rural siete años antes.",
+     "ref": "Fiscalía de Palermo lleva ante un tribunal a dos oficiales del ROS, el general Mario Mori y el coronel Mauro"
+    }
+   ],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-uAjJmiphYNs.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 2631,
+   "nota": 8.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.1044776119402985,
+   "ordem": 0.7142857142857143,
+   "ngramas": 0.0038910505836575876,
+   "sim_media": 0.2045329278047008,
+   "gemeos": 7,
+   "blocos": 67,
+   "posicoes": [
+    [
+     5,
+     44
+    ],
+    [
+     31,
+     110
+    ],
+    [
+     40,
+     152
+    ],
+    [
+     46,
+     34
+    ],
+    [
+     57,
+     530
+    ],
+    [
+     61,
+     507
+    ],
+    [
+     67,
+     588
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 46,
+     "cos": 0.51,
+     "nosso": "Si te está gustando este expediente, suscríbete. Así nos ayudas a seguir investigando y contando historias como esta.",
+     "ref": "seguir, si te interesan estas historias contadas con el expediente delante, suscríbete a Historia de la Mafia, así no te pierdes el próximo caso."
+    },
+    {
+     "bloco": 61,
+     "cos": 0.46,
+     "nosso": "Dos años después llega otra condena: el Tribunal Europeo de Derechos Humanos condena a Italia en un solo punto. La última renovación de su aislamiento no evaluó su estado mental.",
+     "ref": "Tribunal Europeo de Derechos Humanos, ese régimen se le renovó siete veces. La última el 23 de marzo de 2016. También llegaron"
+    },
+    {
+     "bloco": 31,
+     "cos": 0.43,
+     "nosso": "El general Mario Mori y Obinu fueron juzgados por favorecer al prófugo, y absueltos en todas las instancias. Y Provenzano seguía escribiendo.",
+     "ref": "Mori pudo intervenir y no lo autorizó. Esa es su versión. Mori y el coronel Mauro Obinu fueron acusados de favorecer al prófugo."
+    },
+    {
+     "bloco": 57,
+     "cos": 0.37,
+     "nosso": "Había pasado diez años en aislamiento. Murió en julio de dos mil dieciséis, en un hospital de Milán, a los ochenta y tres años.",
+     "ref": "11 de julio de 2016. Murió dos días después, el miércoles 13 de julio de 2016 en ese hospital a los 83 años."
+    },
+    {
+     "bloco": 40,
+     "cos": 0.36,
+     "nosso": "Según los investigadores, el hijo del panadero, Salvatore Troia, formaba parte de la red que protegía al prófugo. Lo detienen en enero de dos mil cinco, en una gran operación contra esa red, y los registros de teléfonos reconstruyen el viaje.",
+     "ref": "1000 policías y carabineros hacen registros esa noche contra la red de Bernardo Provenzano. Es una sola operación"
+    },
+    {
+     "bloco": 5,
+     "cos": 0.33,
+     "nosso": "Esta es TODA la historia de Bernardo Provenzano, el jefe de la mafia siciliana que nadie vio.",
+     "ref": "historia, en Palermo tampoco lo sabe nadie. Los policías y los fiscales que llevan años buscando a Bernardo Provenzano no tienen"
+    },
+    {
+     "bloco": 67,
+     "cos": 0.32,
+     "nosso": "Y tú, ¿cómo crees que un hombre pudo esconderse cuarenta y tres años a pocos kilómetros de casa? Déjalo en los comentarios.",
+     "ref": "investigadores o las cosas que Provenzano no podía dejar de necesitar? Déjalo en los comentarios."
+    }
+   ],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-0xJZmkXTNA0.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 6751,
+   "nota": 7.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.07462686567164178,
+   "ordem": 0.8,
+   "ngramas": 0.00648508430609598,
+   "sim_media": 0.18758605648706853,
+   "gemeos": 5,
+   "blocos": 67,
+   "posicoes": [
+    [
+     5,
+     22
+    ],
+    [
+     36,
+     31
+    ],
+    [
+     43,
+     255
+    ],
+    [
+     57,
+     353
+    ],
+    [
+     62,
+     155
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 43,
+     "cos": 0.39,
+     "nosso": "Uno lo escribe Matteo Messina Denaro, jefe de la mafia de Trapani, desde el oeste de la isla. Se disculpa: no puede cumplir un encargo.",
+     "ref": "asunto\". Otro conjunto de notas reveló la comunicación con Matteo Messina Denaro, un jefe más joven del oeste de Sicilia. Messina"
+    },
+    {
+     "bloco": 57,
+     "cos": 0.37,
+     "nosso": "Había pasado diez años en aislamiento. Murió en julio de dos mil dieciséis, en un hospital de Milán, a los ochenta y tres años.",
+     "ref": "julio de 2016. Hospital San Paolo, Milán. Bernardo Provenzano murió a los 83 años por complicaciones del cáncer"
+    },
+    {
+     "bloco": 5,
+     "cos": 0.33,
+     "nosso": "Esta es TODA la historia de Bernardo Provenzano, el jefe de la mafia siciliana que nadie vio.",
+     "ref": "Bernardo Provenzano. Il fantasma di Corleone, el fantasma de Corleone, el hombre más buscado de Italia, el jefe de jefes de la mafia siciliana,"
+    },
+    {
+     "bloco": 36,
+     "cos": 0.33,
+     "nosso": "Para eso necesitará algo más que papeles doblados: el nombre de otro hombre.",
+     "ref": "conocía su nombre. Es la historia de un imperio dirigido con papeles doblados y versículos bíblicos, de la violencia convertida en silencio, del poder"
+    },
+    {
+     "bloco": 62,
+     "cos": 0.31,
+     "nosso": "Sus cenizas, para entonces, ya estaban en Corleone.",
+     "ref": "viejos jefes estaban muertos o exiliados. Las familias de Palermo estaban destrozadas. Riina y Provenzano controlaban Cosa"
+    }
+   ],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-C-wwQ9sOvOM.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 5285,
+   "nota": 6.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.07462686567164178,
+   "ordem": 0.4,
+   "ngramas": 0.010376134889753566,
+   "sim_media": 0.17663618821723884,
+   "gemeos": 5,
+   "blocos": 67,
+   "posicoes": [
+    [
+     6,
+     46
+    ],
+    [
+     12,
+     39
+    ],
+    [
+     41,
+     358
+    ],
+    [
+     43,
+     355
+    ],
+    [
+     57,
+     331
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 6,
+     "cos": 0.45,
+     "nosso": "El Informe. Corleone, finales de mil novecientos cuarenta y nueve. El capitán de carabineros Carlo Alberto dalla Chiesa envía a la fiscalía de Palermo su informe sobre Rizzotto.",
+     "ref": "arrestado por los carabineros dirigidos por el capitán Carlo Alberto dalla Chiesa. A pesar de aquel arresto, Provenzano eludió la condena"
+    },
+    {
+     "bloco": 12,
+     "cos": 0.34,
+     "nosso": "El Médico. Corleone, años cincuenta. El hospital del pueblo lo dirige el doctor Michele Navarra. Según los historiadores de la mafia, también es el jefe de la mafia de Corleone.",
+     "ref": "Corleone contra el viejo Michele Navarra, médico y jefe tradicional que dominaba la familia local. El 2 de agosto"
+    },
+    {
+     "bloco": 57,
+     "cos": 0.31,
+     "nosso": "Había pasado diez años en aislamiento. Murió en julio de dos mil dieciséis, en un hospital de Milán, a los ochenta y tres años.",
+     "ref": "Bernardo Provenzano murió el 13 de julio de 2016, a los 83 años. Durante su internamiento hospitalario, simbólicamente, cerró"
+    },
+    {
+     "bloco": 41,
+     "cos": 0.31,
+     "nosso": "Un año antes, al jefe le había llegado un papel de Trapani.",
+     "ref": "permaneció en la sombra durante mucho tiempo, gestionando sus intereses en la zona de Trapani, pero sin asumir por completo el papel de jefe de jefes."
+    },
+    {
+     "bloco": 43,
+     "cos": 0.31,
+     "nosso": "Uno lo escribe Matteo Messina Denaro, jefe de la mafia de Trapani, desde el oeste de la isla. Se disculpa: no puede cumplir un encargo.",
+     "ref": "Messina Denaro en Trapani como posibles herederos de la cúpula. En realidad, Lo Piccolo fue arrestado ya en 2007, mientras que Matteo Messina"
+    }
+   ],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-JhJcv5lFijE.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 4223,
+   "nota": 5.7,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.07462686567164178,
+   "ordem": 0.4,
+   "ngramas": 0.00648508430609598,
+   "sim_media": 0.17389174043440142,
+   "gemeos": 5,
+   "blocos": 67,
+   "posicoes": [
+    [
+     5,
+     117
+    ],
+    [
+     29,
+     64
+    ],
+    [
+     36,
+     40
+    ],
+    [
+     38,
+     95
+    ],
+    [
+     46,
+     35
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 29,
+     "cos": 0.49,
+     "nosso": "La casa está cerca de Mezzojuso, a unos cuarenta kilómetros de Palermo. El treinta y uno de octubre de mil novecientos noventa y cinco, allí debe reunirse con Provenzano un mafioso de Caltanissetta, Luigi Ilardo. Ilardo es informante del coronel Michele Riccio",
+     "ref": "1995, en una granja cerca de Mezzojuso, un infiltrado, Luigi Ilardo, debe reunirse con Provenzano. Ha avisado a un coronel"
+    },
+    {
+     "bloco": 46,
+     "cos": 0.46,
+     "nosso": "Si te está gustando este expediente, suscríbete. Así nos ayudas a seguir investigando y contando historias como esta.",
+     "ref": "buscando al joven de la foto. Si estas historias les gustan, dejen un me gusta, suscríbanse y activen la campanita: eso nos ayuda enormemente. 2.ª"
+    },
+    {
+     "bloco": 36,
+     "cos": 0.37,
+     "nosso": "Para eso necesitará algo más que papeles doblados: el nombre de otro hombre.",
+     "ref": "pequeños papeles, doblados y vueltos a doblar. En Sicilia se llaman «pizzini». Él mismo los escribe, a máquina. Los nombres se sustituyen por cifras,"
+    },
+    {
+     "bloco": 38,
+     "cos": 0.37,
+     "nosso": "Pero en dos mil tres, un hombre con su nombre, un documento falso y un formulario europeo de la autoridad sanitaria de Palermo pasó por clínicas de Marsella y fue operado de la próstata.",
+     "ref": "otoño. Varias estancias. 3 operaciones: 2 de próstata, 1 de brazo. Y documentos falsos fabricados en una"
+    },
+    {
+     "bloco": 5,
+     "cos": 0.35,
+     "nosso": "Esta es TODA la historia de Bernardo Provenzano, el jefe de la mafia siciliana que nadie vio.",
+     "ref": "exacta todavía no se conoce. El jefe de la mafia siciliana vivía como un pastor. Bernardo Provenzano muere en prisión, en Milán,"
+    }
+   ],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-0dFXHMn2s9g.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 1307,
+   "nota": 5.4,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.04477611940298507,
+   "ordem": 0.6666666666666666,
+   "ngramas": 0.00648508430609598,
+   "sim_media": 0.1563878085785638,
+   "gemeos": 3,
+   "blocos": 67,
+   "posicoes": [
+    [
+     6,
+     201
+    ],
+    [
+     16,
+     237
+    ],
+    [
+     57,
+     10
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 6,
+     "cos": 0.37,
+     "nosso": "El Informe. Corleone, finales de mil novecientos cuarenta y nueve. El capitán de carabineros Carlo Alberto dalla Chiesa envía a la fiscalía de Palermo su informe sobre Rizzotto.",
+     "ref": "detuvo ahí. El general Carlo Alberto dalla Chiesa, enviado a Sicilia para romper el control de la mafia sobre la isla,"
+    },
+    {
+     "bloco": 16,
+     "cos": 0.33,
+     "nosso": "Esa guerra terminará en un tribunal. Lejos de Corleone.",
+     "ref": "vez más asediada. Pero incluso con el arresto de Provenzano, la historia de Cosa Nostra estaba lejos de terminar. Su vida y las décadas de terror"
+    },
+    {
+     "bloco": 57,
+     "cos": 0.32,
+     "nosso": "Había pasado diez años en aislamiento. Murió en julio de dos mil dieciséis, en un hospital de Milán, a los ochenta y tres años.",
+     "ref": "83 años, en el Hospital San Paolo de Milán. Su fallecimiento, en julio de 2016, señaló el fin de una era para la mafia"
+    }
+   ],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-sX90gA6SIkM.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 4470,
+   "nota": 3.7,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.04477611940298507,
+   "ordem": 0.6666666666666666,
+   "ngramas": 0.0,
+   "sim_media": 0.15837061992087534,
+   "gemeos": 3,
+   "blocos": 67,
+   "posicoes": [
+    [
+     5,
+     215
+    ],
+    [
+     12,
+     22
+    ],
+    [
+     57,
+     203
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 5,
+     "cos": 0.57,
+     "nosso": "Esta es TODA la historia de Bernardo Provenzano, el jefe de la mafia siciliana que nadie vio.",
+     "ref": "dominó Sicilia. Y Bernardo Provenzano, el hombre que nadie vio durante 43 años, se convirtió en un fantasma de la historia"
+    },
+    {
+     "bloco": 57,
+     "cos": 0.48,
+     "nosso": "Había pasado diez años en aislamiento. Murió en julio de dos mil dieciséis, en un hospital de Milán, a los ochenta y tres años.",
+     "ref": "julio del año 2016, después de pasar 10 años en prisión, Bernardo Provenzano murió en un hospital penitenciario en Milán."
+    },
+    {
+     "bloco": 12,
+     "cos": 0.33,
+     "nosso": "El Médico. Corleone, años cincuenta. El hospital del pueblo lo dirige el doctor Michele Navarra. Según los historiadores de la mafia, también es el jefe de la mafia de Corleone.",
+     "ref": "unió a la mafia de Corleone, trabajando como sicario para el entonces jefe Michele Navarra. Navarra era un mafioso ambicioso, pero también imprudente. En 1958"
+    }
+   ],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-YZUHHS_cDRM.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2379,
+   "nota": 3.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.014925373134328358,
+   "ordem": 0.0,
+   "ngramas": 0.0012970168612191958,
+   "sim_media": 0.15170962832978713,
+   "gemeos": 1,
+   "blocos": 67,
+   "posicoes": [
+    [
+     5,
+     1656
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 5,
+     "cos": 0.33,
+     "nosso": "Esta es TODA la historia de Bernardo Provenzano, el jefe de la mafia siciliana que nadie vio.",
+     "ref": "último gran jefe histórico. Después de la caída de Bernardo Provenzano, no hubo vacío de poder en el sentido clásico y violento."
+    }
+   ],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-QuF8uKQyAoA.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 18709,
+   "nota": 0.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0012970168612191958,
+   "sim_media": 0.1546130582060203,
+   "gemeos": 0,
+   "blocos": 67,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-5WkOltTQvrI.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2584,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0012970168612191958,
+   "sim_media": 0.1550235698887416,
+   "gemeos": 0,
+   "blocos": 67,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-7Wxd8QdlLeY.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 4699,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.13799649556781884,
+   "gemeos": 0,
+   "blocos": 67,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/dossie-es/videos/023-provenzano/ref/manada-VvVar0x8XtE.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2123,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}

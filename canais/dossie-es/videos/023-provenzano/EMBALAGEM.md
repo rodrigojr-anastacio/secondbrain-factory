@@ -1,4 +1,4 @@
-# Embalagem dossie-es/023-provenzano · versão r3 · 06/12/2026 (r1/r2 em `EMBALAGEM-r1.md`, `EMBALAGEM-r2.md`)
+# Embalagem dossie-es/023-provenzano · versão r3 · 06/12/2026 · **FINAL: 2 pares (A e C); par B reprovado na r3 (thumb B)** (r1/r2 em `EMBALAGEM-r1.md`, `EMBALAGEM-r2.md`)
 Tema: Bernardo Provenzano y los corleoneses (jefe de la mafia siciliana) · idioma es (neutro, tú) · duração-alvo 13–14 min (BRIEF) · cota gasta: ~230 unidades (videos.list/channels.list/playlistItems; **search.list: 0**) · buscas yt-dlp via WARP: 12 consultas es (`embalagem/busca/*.jsonl`) · 296 vídeos, 143 na janela ≤ 400 d, 115 medianas reais (`refs.csv`, `medianas.json`) · mosaicos olhados: `embalagem/mosaico.jpg` (12 do nicho es/it por ×med) e `embalagem/mosaico-extra.jpg` (números/documentos/rostos), versões `-320`.
 Ângulo (`ANGULO.md`): **"En Corleone, la mafia sabía hacer desaparecer a la gente. Su jefe lo aplicó a sí mismo."**
 
@@ -92,4 +92,6 @@ Por que são 3 thumbs diferentes (entre si e da grade do canal): A = objetos peq
 ## Crivo
 Rodada r1: REPROVADO 0/3 (thumbs A, B, C; frase-âncora) → `embalagem/crivo-r1.md`, versão em `EMBALAGEM-r1.md`.
 Rodada r2: REPROVADO 1/3 (A aprovado; thumbs B e C) → `embalagem/crivo-r2.md`, versão em `EMBALAGEM-r2.md`.
-Rodada r3: (pendente)
+Rodada r3: REPROVADO 2/3 (A e C aprovados; Thumb B reprovada: não é documento, lê como folha em branco a 320×180 e, com o T2, sugere que a máfia eliminou o próprio chefe) → `embalagem/crivo-r3.md` (= `CRIVO.md`); bloqueio original em `embalagem/BLOQUEIO-r3.md`.
+
+**Decisão final (07/12/2026, regra do Rodrigo em `skills/embalagem/SKILL.md`: na r3 com ≥ 2 pares aprovados, segue com eles): 2 pares; par B reprovado na r3 (thumb B).** Seguem só o **par A** (T1 + Thumb A `objeto-simbolo`) e o **par C** (T3 + Thumb C `rosto-emocao`). A Thumb B não é refeita; o T2 sai do Testar e comparar. `embalagem/variantes.json` ficou só com A e C. Etapa 2: 2 thumbs (A e C), pacote e Testar e comparar com 2 pares.

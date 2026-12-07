@@ -44,3 +44,6 @@ Ressalva para a skill `thumbnail` (não reprova): o branco tem de ler como **apa
 
 ## Veredito: REPROVADO (2 de 3) — rodada 3 de 3
 - Par B: Thumb B (vazio no quadro de procurados) não é documento, lê como folha em branco a 320×180 e, com o T2, sugere que a máfia eliminou o próprio chefe; refazer como documento real do ângulo em close (ex.: mandado de 10/09/1963 sem foto), pago no 1º minuto.
+
+## Decisão pós-r3 (07/12/2026)
+Regra do Rodrigo (07/12, `skills/embalagem/SKILL.md`): na r3 com ≥ 2 pares aprovados, o vídeo segue com eles. **APROVADO com 2 pares: A e C.** Par B fora (thumb B reprovada na r3). Bloqueio original em `embalagem/BLOQUEIO-r3.md`.
