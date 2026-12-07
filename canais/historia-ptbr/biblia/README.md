@@ -39,3 +39,6 @@ WHERE v.canal_slug = 'historia-ptbr' AND v.biblia_versao IS NOT NULL
 GROUP BY 1 ORDER BY 1;
 ```
 O arquivo `.sql` tem ainda a visão vídeo a vídeo (views e % assistido no último snapshot e no dia 7). Ponto de partida em 07/11/2026 (4 dias no ar): Egito 91 views / 41,1% assistido; Índia 59 / 25,8%.
+
+## Garimpo 2026-12-07 — Hipótese: "What If You Were Born as X?" com bonecos redondos
+Born in Lore (40 d, 16,05 mi, 9 de 13 vídeos > 500 mil) usa bonecos de cabeça redonda + 2ª pessoa + vida inteira por capítulos numerados; thumb dividida bebê com raiva × personagem realista, 2 blocos de texto curtos; hook em escada de 4 choques. Original é IP de games; para nós, só figuras históricas. Sem dado próprio: testar 1 vídeo antes de virar regra. Fonte: `pesquisa/tendencias/2026-12-07-analise.md`.
