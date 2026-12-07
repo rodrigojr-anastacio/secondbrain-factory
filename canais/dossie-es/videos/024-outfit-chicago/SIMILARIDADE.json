@@ -1,0 +1,373 @@
+{
+ "pasta": "canais/dossie-es/videos/024-outfit-chicago",
+ "roteiro": "canais/dossie-es/videos/024-outfit-chicago/blocos.json",
+ "idioma": "es",
+ "blocos": 64,
+ "nota": 2.0,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [
+  8
+ ],
+ "referencias": [
+  {
+   "cobertura": 0.03125,
+   "ordem": 0.0,
+   "ngramas": 0.00408997955010225,
+   "sim_media": 0.14512328366448762,
+   "gemeos": 2,
+   "blocos": 64,
+   "posicoes": [
+    [
+     57,
+     175
+    ],
+    [
+     58,
+     163
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 58,
+     "cos": 0.35,
+     "nosso": "Nace de un hijo que grabó en secreto a su padre en la cárcel, Frank Calabrese, y de un tío, Nick Calabrese, al que delató el ADN de un guante. Nick cuenta lo de Spilotro.",
+     "ref": "Frank Calabrese Sr., era un miembro poderoso del Outfit de Chicago. El hijo accedió a cooperar con las autoridades federales. Mientras estaba encarcelado junto a su padre, grabó en secreto"
+    },
+    {
+     "bloco": 57,
+     "cos": 0.32,
+     "nosso": "En abril de dos mil cinco, la fiscalía federal presenta otro papel: una acusación contra catorce hombres por dieciocho asesinatos, con el Outfit tratado como una empresa criminal. La llaman Operación Secretos de Familia.",
+     "ref": "Ahora, hombres con conocimiento directo de sus operaciones estaban aportando pruebas en su contra. En abril de 2005, los fiscales federales anunciaron una acusación formal"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-t4wcmo46lmI.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3057,
+   "nota": 2.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.015625,
+   "ordem": 0.0,
+   "ngramas": 0.003067484662576687,
+   "sim_media": 0.14615772842600144,
+   "gemeos": 1,
+   "blocos": 64,
+   "posicoes": [
+    [
+     8,
+     164
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 8,
+     "cos": 0.4,
+     "nosso": "Capone dura seis años. En mil novecientos treinta y uno lo condenan a once años de prisión por no pagar impuestos, y no vuelve a dirigir nada.",
+     "ref": "duras por evasión de impuestos de la época: once años de prisión. Además, una multa de cincuenta mil dólares y los impuestos atrasados. Capone tenía treinta"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-3S6qWYWTpNU.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3024,
+   "nota": 1.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.015625,
+   "ordem": 0.0,
+   "ngramas": 0.002044989775051125,
+   "sim_media": 0.06846606537325015,
+   "gemeos": 1,
+   "blocos": 64,
+   "posicoes": [
+    [
+     40,
+     9
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 40,
+     "cos": 0.34,
+     "nosso": "Si te está gustando este expediente, suscríbete. Así nos ayudas a seguir investigando y contando historias como esta.",
+     "ref": "Nueva York. Esa es la siguiente historia. Algunas historias permanecen enterradas durante décadas. Nosotros seguimos excavando. Dale me gusta y suscríbete para ser el primero"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-C_HzoqE9KTw.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 181,
+   "nota": 1.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.015625,
+   "ordem": 0.0,
+   "ngramas": 0.002044989775051125,
+   "sim_media": 0.11284591588937679,
+   "gemeos": 1,
+   "blocos": 64,
+   "posicoes": [
+    [
+     5,
+     49
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 5,
+     "cos": 0.34,
+     "nosso": "El Funeral. Chicago, mayo de mil novecientos veinte. Entierran a Big Jim Colosimo, rey de los burdeles del sur de la ciudad, asesinado días antes en su café.",
+     "ref": "Chicago para que trabajara con él y conociera a su jefe James Big Jim colosimo Este era el rey del vicio de Chicago poseía los mejores y peores burdeles de los 1 que había en el barrio"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-L3ruWHue12o.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2575,
+   "nota": 1.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.015625,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.13133499584464936,
+   "gemeos": 1,
+   "blocos": 64,
+   "posicoes": [
+    [
+     8,
+     66
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 8,
+     "cos": 0.31,
+     "nosso": "Capone dura seis años. En mil novecientos treinta y uno lo condenan a once años de prisión por no pagar impuestos, y no vuelve a dirigir nada.",
+     "ref": "Valentín vuelve a la opinión pública contra Capone, y en 1931 lo envían a prisión, no por asesinato, sino por no pagar impuestos. Esa fue la verdadera lección de la prohibición. Enseñó"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-EQaNals3Czw.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3537,
+   "nota": 0.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.015625,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12009968895647967,
+   "gemeos": 1,
+   "blocos": 64,
+   "posicoes": [
+    [
+     64,
+     17
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 64,
+     "cos": 0.31,
+     "nosso": "Y tú, ¿crees que en Chicago alguien todavía lleva esa cuenta? Déjalo en los comentarios. Y cómo nació la mafia en Sicilia, en nuestro expediente de la Cosa Nostra.",
+     "ref": "mafia siciliana a menudo los mafiosos de eeuu se refieren a ella como cosa nostra que significa lo nuestro comenzó como un brazo de la mafia siciliana pero gradualmente fue evolucionando hasta transformarse"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-nz9qFhy9MnA.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 3616,
+   "nota": 0.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.003067484662576687,
+   "sim_media": 0.13185404908010406,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-3iSo73JX9j8.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3008,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.002044989775051125,
+   "sim_media": 0.10950667449575961,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-_ChAxAgEfRU.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1301,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0010224948875255625,
+   "sim_media": 0.12317448829011504,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-D0LsnT2Iz48.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 4769,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0010224948875255625,
+   "sim_media": 0.12425910030484033,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-iDcInc6Ncjc.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2545,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.07733356815911371,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-6A5M79Klw3Q.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 994,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12549361179469115,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-OhjnzcwXkjk.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 5606,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12294039143698426,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-PxgTvR-1OEE.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 3205,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.08481596981567383,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-QhTjI9PjqPI.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1059,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.0924154003101121,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-ZDNecdmojiI.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 1737,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.13435565549364353,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-_6A5i9MTpns.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 5733,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.09637430193714436,
+   "gemeos": 0,
+   "blocos": 64,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/024-outfit-chicago/ref/manada-axd6KWtytr8.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 807,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
