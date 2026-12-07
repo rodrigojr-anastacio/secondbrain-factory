@@ -1,0 +1,9 @@
+# QA · dossie-es/024 El Outfit de Chicago (id 79) · 06/12/2026
+- **Render:** 1920×1080 30 fps, 14:00,9 (840,9 s), 25.228 quadros (= esperado), H.264 + AAC; −15,2 LUFS, LRA 3,5, pico −3,4 dBFS; 0 telas pretas ≥ 0,2 s; 15 cortes por detecção no 1º minuto (planos de 3 s no início, 19,4 cortes/min no vídeo; detecção subestima por causa dos fades); Runpod 14 blocos, 0 refeitos, SSIM mín. 0,993.
+- **Voz:** 64 blocos, Whisper média 96,6% (11 blocos < 93%, todos grafia de nome próprio: Schenck, Browne/Bioff, Kefauver, Humphreys, Accardo, Giancana, Aiuppa/Cerone, Glick, Spilotro; nenhuma tag falada). N036 ("Giancana ya no manda") 88,9% depois de regerar: **ouvir**.
+- **Detector de cópia (6b):** 2/100. **Crivo de ângulo (6c):** r2 APROVADO. **Crivo da embalagem:** r3 APROVADO. Roteiro não mudou na etapa 2.
+- **Promessa paga (`legendas.srt`):** hook 0:17, frase-âncora 0:22,5–0:32,2.
+- **CTA da HQ:** 4:50–5:06 (34,5%); **CTA de inscrição** 8:30,0 (60,6%), 204 s da HQ, botão visível: `inscricao.py qa` APROVADO.
+- **Thumbs:** A (objeto-simbolo: estojo de violino com a Thompson de fichas, carimbo "MAFIA DE CHICAGO" na tampa), B (cena-acao: mãos com envelope, letreiro HOLLYWOOD composto nas 9 placas, "SIN CAPONE" no céu), C (documento-evidencia: ficha de Capone, placa "CHICAGO 1931") = os conceitos do `EMBALAGEM.md`; as 3 diferentes. Títulos A/B/C = T1/T2/T3 (N = 14).
+- **Pré-QA visual:** 105 quadros, 0 bloqueante, 5 "alto" = falsos positivos: Q51 "SAN" é plaquinha animada de nome; Q30 bandeira cortada; Q90/91/94 (12:00–12:30) são o Chicago de hoje (N060–N062, 2025), carros modernos corretos.
+- **Pendências para o Rodrigo:** ouvir nomes próprios e N036; ficha de 1931 na placa da Thumb C é atribuição de HistoryNet (não confirmada no arquivo original); texto do aviso de Lombardo parafraseado.

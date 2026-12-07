@@ -1,0 +1,5 @@
+# ETAPA 2 · dossie-es 024 El Outfit de Chicago (id 79) · 06/12/2026
+Voz Fish s2.1-pro (64 blocos, ~US$ 0,18; respellings em `tools/gera_blocos_voz.py` → `blocos-voz.json`; 1 frase regerada: N036), 202 imagens (199 cenas + 3 bases de thumb): 201 Codex + 1 Gemini (I113, US$ 0,047), 0 suspeitas no `checa_imagens.py` (cota 5 h 52%, semana 21% no fim); build 14:01 (272 planos, 12 cartões, 30 rótulos, CTA HQ 4:50 a 34,5%, CTA de inscrição 8:30 a 60,6%); pré-QA (105 stills, US$ 0,25); render Runpod (14 blocos, 0 refeitos, SSIM mín. 0,993, US$ 0,044); QA; 3 thumbs; pacote e `entrega/` (sem Drive).
+- **Promessa paga:** hook 0:17 ("Su organización seguía cobrando"), frase-âncora 0:22,5–0:32,2 (`legendas.srt`: "Esta es TODA la historia del Outfit de Chicago… llegó a Hollywood, a la CIA y a Las Vegas").
+- Trocados do 022: placa "DOSSIER · EL OUTFIT DE CHICAGO · Nº 024", `labels.jsx` sem mapas, `Thumbnail.jsx` reescrito (A/B/C); glossário de voz novo.
+- Custos: voz ~0,18 + imagem 0,05 + pré-QA 0,25 + render 0,04 ≈ US$ 0,52; teto 12.
