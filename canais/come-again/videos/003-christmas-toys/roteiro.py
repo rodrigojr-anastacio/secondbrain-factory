@@ -18,12 +18,12 @@ import re
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-PPM = 170                 # Ethan: A/B de 08/12 deu 178 ppm com velocidade 0.93; alvo 165–175 (biblia/voz.md)
+PPM = 170                 # Verity s2.1-pro (decisão 08/12): 0.93 deu 173 ppm no 002; alvo 165–175 (biblia/voz.md)
 PAUSA_FRASE = 0.14        # tts_fish.py --pausa-frase 0.14 (padrão do 002)
 PAUSA_IDEIA = 0.35        # s extra antes de bloco IDEIA (build.py)
 
 TITULOS = {"A": "The Most Controversial Christmas Toys Ever Made",
-           "B": "Christmas Toy Scandals and What Changed After",
+           "B": "(par B reprovado no crivo r3: sem T2)",
            "C": "10 Christmas Toys That Went Horribly Wrong"}
 PROMESSA = ("Ten Christmas toys Americans really bought, from a 1950 science kit with real uranium to beads recalled seven "
             "weeks before Christmas 2007: the scandal each one caused, and what changed after each one (sometimes nothing), "
@@ -47,14 +47,14 @@ uranium ore.""", ideia=True, item=1, nome="U-238 ATOMIC ENERGY LAB")
 bloco("G2", """It was called the U-238 Atomic Energy Lab, and it came from Alfred Carlton Gilbert, the New Haven toy maker who
 had already sold America the Erector Set.""", item=1)
 bloco("G3", """Inside were radioactive sources, a cloud chamber where you could watch particles streak by like tiny shooting
-stars, and a viewer that let you see flashes of radiation in the dark. The box called it the closest man had come to
+stars, and a viewer that let you see flashes of radiation in the dark. The ads called it the closest man had come to
 watching the atom.""", ideia=True, item=1)
 bloco("G4", """And the strangest thing in the box wasn't the uranium. It was a booklet from the federal government, called
-Prospecting for Uranium, because Washington actually wanted people out hunting for the stuff.""", ideia=True, item=1)
+Prospecting for Uranium, and it came with the kit as standard equipment.""", ideia=True, item=1)
 bloco("G5", """The manual did have one warning. Don't open the ore jars, because the rocks tend to flake and crumble, and you'd
 risk spreading radioactive ore around your laboratory. The laboratory, of course, being a kid's bedroom.""", item=1)
-bloco("G6", """So how many families bought one? Not many. It cost forty-nine dollars and fifty cents, which in 1950 was a lot of
-Christmas, and fewer than five thousand ever sold.""", item=1)
+bloco("G6", """So how many families bought one? Hardly any. Gilbert himself later blamed the high price and the sophistication of
+the thing, which is a polite way of saying parents looked at it and said no.""", item=1)
 bloco("G7", """What changed after? Nothing. No law and no recall, just a kit that disappeared from the catalog after 1951,
 because parents wouldn't pay for it.""", ideia=True, item=1)
 bloco("G8", """Hold on to that government booklet, though. Washington shows up in one more box on this list, and that time, it
@@ -77,7 +77,7 @@ called a near riot, and the manager summed it up in three words: it got ugly."""
 bloco("K6", """In Milwaukee, two radio hosts joked that the dolls would be dropped from a bomber over the ballpark, and people
 actually showed up in the freezing cold, holding baseball gloves and credit cards.""", ideia=True, item=2)
 bloco("K7", """So what changed? In Nassau County, New York, the consumer affairs commissioner, James Picken, accused Coleco of false
-advertising for selling a doll on TV that nobody could buy, and Coleco pulled its TV ads, at least for a while.""",
+advertising for selling a doll on TV that nobody could buy. And Coleco suspended its TV ads, at least for a while.""",
       ideia=True, item=2)
 bloco("K8", """No law came out of it. Just a toy company told to please stop advertising its toy.""", item=2)
 
@@ -121,27 +121,29 @@ there. In his words: they rushed us.""", item=4)
 bloco("E5", """He was trampled and sent to the hospital. The Elmos, for the record, were completely unharmed.""", item=4)
 bloco("E6", """Within days, classified ads were asking up to almost thirty times the store price, for a doll that just laughed.""",
       ideia=True, item=4)
-bloco("E7", """So what changed? Officially, nothing. No recall, no fine, no law, because the toy itself was never the problem.
-Tyco just chartered planes to fly more Elmos in from Asia, and cut back its TV ads. As Tyco's preschool president, Neil
-Friedman, put it: no one plans a shortage.""", ideia=True, item=4)
+bloco("E7", """The fix? Officially, there wasn't one. No recall, no fine, no law, because the toy itself was never the problem.""",
+      ideia=True, item=4)
+bloco("E7b", """Tyco just chartered planes to fly more Elmos in from Asia, and cut back its TV ads. As Tyco's preschool president,
+Neil Friedman, put it: no one plans a shortage.""", item=4)
 
 bloco("P4", """But while Elmo only hurt the people who wanted him, the next doll went after the kids who got her.""")
 
 # ───────────── 5 · SNACKTIME CABBAGE PATCH KIDS, 1996 (callback do item 2) ─────────────
 bloco("S1", """Remember the doll from the riot? Years later, the same Cabbage Patch line came back for Christmas 1996 with
 a new trick: Snacktime Kids, the dolls that ate.""", ideia=True, item=5, nome="SNACKTIME KIDS")
-bloco("S2", """You fed them plastic carrots and French fries, and motorized jaws pulled the food in. Adorable, right? Except
-nothing told the motor to stop, so the jaws couldn't tell a French fry from a kid's hair.""", item=5)
-bloco("S3", """By the end of December, the Consumer Product Safety Commission had thirty-five reports of hair or fingers caught
+bloco("S2", """You fed them plastic carrots and French fries, and motorized jaws pulled the food in. The only off switch? Take off
+the doll's little backpack. Which is hard to do while it's chewing on your hair.""", item=5)
+bloco("S3", """By the end of December, the Consumer Product Safety Commission had a stack of reports of hair or fingers caught
 in those jaws, on a doll Mattel had been shipping since August.""", ideia=True, item=5)
 bloco("S4", """On New Year's Eve, the agency and Mattel announced warning labels. Six days later, Mattel pulled the doll from
-every store in the country, and offered forty dollars back for each one. By then, about half a million were already sold, which made it a
-little late for that Christmas morning.""", item=5)
+every store in the country, and offered forty dollars back for each one.""", item=5)
+bloco("S4a", """A Mattel spokesman called it "just making it official." For that Christmas morning, it was a little late.""",
+      item=5)
 bloco("S4b", """The release that ended it even opened with a brag: more than eighty million Cabbage Patch dolls had been
 adopted since 1983.""", item=5)
 bloco("S5", """The agency's chairman, Ann Brown, said the incidents could be upsetting to children and adults. Which is a very
 official way to describe a doll eating your hair.""", item=5)
-bloco("S6", """So what changed? The doll was gone within a week, and no new safety rule came after it. The official release even
+bloco("S6", """And the rule that came after? There wasn't one. The doll was gone within a week. The official release even
 said that neither Mattel's testing nor the government's had found a serious safety hazard.""", ideia=True, item=5)
 
 bloco("P5", """And if a doll that eats hair sounds creepy, the next toy spooked the National Security Agency.""")
@@ -156,7 +158,7 @@ bloco("F3", """When the story broke in January, the man selling Furby, Roger Shi
 absolutely no ability to do any recording whatsoever.""", ideia=True, item=6)
 bloco("F4", """And he was right. Furby didn't learn a thing. It just unlocked more of the English it already had, on a schedule,
 so the code-breakers had been outsmarted by a stuffed owl's sales pitch.""", item=6)
-bloco("F5", """So what changed? Nothing new. The NSA never wrote a Furby rule. It just applied the recorder ban it already had,
+bloco("F5", """The fix? Nothing new. The NSA never wrote a Furby rule. It just applied the recorder ban it already had,
 to an owl.""", ideia=True, item=6)
 
 bloco("P6", """At least a Furby couldn't hurt anybody. The next big present could start a fire in your garage, and the company
@@ -171,8 +173,8 @@ overheat, melt or short out, sometimes while the car was just parked or charging
 bloco("W3", """The recall counted about a hundred and fifty fires, some in homes and garages, and some cars that wouldn't stop
 when the kid let go of the pedal.""", ideia=True, item=7)
 bloco("W4", """Then the government looked at what the company had known. Starting in 1995, Fisher-Price had heard about a hundred
-and sixteen fires, and hadn't reported them the way the law requires. The first written report reached the government only in 1997,
-after the agency asked for it. Three years too late.""", ideia=True, item=7)
+and sixteen fires, and hadn't reported them the way the law requires.""", ideia=True, item=7)
+bloco("W4b", """The first written report reached the government only after the agency asked for it.""", item=7)
 bloco("W5", """Ann Brown, still running the safety commission, put it this way: Fisher-Price knew about hundreds of problems with
 Power Wheels, yet did nothing for years.""", item=7)
 bloco("W6", """So what changed? In 2001, the company agreed to a one point one million dollar civil penalty, the largest the
@@ -191,8 +193,9 @@ China, a cheaper cousin went in instead: one, four-butanediol.""", item=8)
 bloco("A3", """The difference is what that one does inside a body. Swallowed, it turns into G H B, the sedative often called a
 knockout drug, so a child who ate the beads could pass out, or slip into a coma.""", ideia=True, item=8)
 bloco("A4", """In the U.S., a toddler swallowed several dozen beads and fell into a coma, then recovered. Another child spent five
-days in the hospital. On November 7th, 2007, about four point two million kits were recalled, weeks after the company first heard about
-sick kids, which is too late by any calendar.""", item=8)
+days in the hospital. """, item=8)
+bloco("A4b", """On November 7th, 2007, about four point two million kits were recalled, weeks after the company first heard about
+sick kids.""", item=8)
 bloco("A5", """Seven weeks before Christmas. Right when they were supposed to be going under the tree.""", item=8)
 bloco("A6", """Days later, a safety commission official named Richard O'Brien went to the factory in Shenzhen. According to a
 diplomatic cable, the customer had asked for beads that stuck better, and the factory found a cheaper way to do it.""",
@@ -212,8 +215,9 @@ bloco("M2", """One magnet is no big deal. But two or more, swallowed, can find e
 pinch them, twist them or tear right through.""", item=9)
 bloco("M3", """That's how a twenty-month-old boy near Seattle died, on Thanksgiving Day 2005.""", ideia=True, item=9)
 bloco("M4", """In March 2006, the importer, Rose Art, offered to replace millions of sets. Its first explanation, according to the
-government's later account, was unusually abusive play by older siblings. And by the time it first reported the problem, it already had more
-than a thousand consumer complaints. Too late, again.""", item=9)
+government's later account, was unusually abusive play by older siblings.""", item=9)
+bloco("M4b", """And by the time it first reported the problem to the government, it already had more than a thousand consumer
+complaints.""", item=9)
 bloco("M5", """By April 2007, the recall had grown past four million, with twenty-seven children hurt inside, and the agency's
 acting chairman, Nancy Nord, said it was deeply concerned about small, powerful magnets.""", ideia=True, item=9)
 bloco("M5b", """At a Senate hearing that summer, Senator Dick Durbin compared the injury to a gunshot wound to the stomach.""",
@@ -243,11 +247,12 @@ allowed in toy paint to ninety parts per million, and made independent lab testi
 that magnet limit included.""", ideia=True, item=10)
 bloco("L7", """Remember Gilbert's booklet from the government, sitting in the uranium kit? This time, Washington's paperwork goes
 behind every box: a test from an accredited lab.""", item=10)
-bloco("L8", """So every toy made for kids under your tree this year had to pass one. It only took fifty-eight Christmases.""",
+bloco("L8", """So the toys made for kids under your tree this year have to pass one. It only took fifty-eight Christmases.""",
       item=10)
 
 # ───────────── FECHO (≤ 20 s): lição + CTA falado para o 002 ─────────────
-bloco("FC1", """Almost every fix on this list showed up after the toy was already wrapped.""", ideia=True)
+bloco("FC1", """Almost every fix on this list showed up after the toy was already wrapped. The naughtiest name on the list? The
+rulebook, for showing up late.""", ideia=True)
 bloco("FC2", """And if you think toys were bad, vintage candy was worse. One of them came with a real copper penny baked inside.
 That one's right here.""")
 
@@ -294,7 +299,7 @@ def main():
          f"**Promessa:** {PROMESSA}", "",
          f"**Títulos:** T1 {TITULOS['A']} / T2 {TITULOS['B']} / T3 {TITULOS['C']}", "",
          f"**{npal} palavras · ~{int(total // 60)}:{int(total % 60):02d} estimado** a {PPM} ppm + {PAUSA_FRASE} s por frase "
-         f"(Hipótese; a etapa 2 mede com a voz Ethan). Blocos > 45 palavras: {longos or 'nenhum'}.", "",
+         f"(Hipótese; a etapa 2 mede com a voz Verity). Blocos > 45 palavras: {longos or 'nenhum'}.", "",
          "| item | início est. | palavras | duração est. |", "|---|---|---|---|"]
     for k, (n, d, ini) in itens.items():
         L.append(f"| {k} | {int(ini // 60)}:{int(ini % 60):02d} | {n} | {d:.0f} s |")

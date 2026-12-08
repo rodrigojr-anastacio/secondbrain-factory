@@ -4,7 +4,7 @@
 **Tema:** brinquedos de Natal vendidos de verdade nos EUA, de 1950 a 2007, que viraram escândalo (tumulto, recall, proibição, multa) e **o que mudou depois de cada um** — às vezes uma lei, às vezes nada.
 **Título (aprovado pelo Rodrigo em 08/12/2026):** *The Most Controversial Christmas Toys Ever Sold* (fórmula 4 de `biblia/titulo.md`, em teste). Thumb A = conceito "naughty list." da proposta (`pesquisa/come-again-palavras-chave-2026-12-08/PROPOSTAS.md` §1). T2/T3 e Thumbs B/C saem do `EMBALAGEM.md` com crivo.
 **Janela:** Natal; tem de ficar pronto até 09/12 07:00 (etapa 2 inclusa). Depois de ~18/12 perde a janela.
-**Duração-alvo:** 15–17 min · **2.500–2.750 palavras** · **10 itens de 80–100 s** (estrutura do 002, `REGRAS-002` §1; a bíblia diz 8–9 itens de ~1,7 min: com a voz Ethan a ~170 ppm, 10 × ~250 palavras cabe na mesma faixa de 15–18 min) · voz **Ethan** (desde o 003, `biblia/voz.md`), WPM-alvo 165–175.
+**Duração-alvo:** 15–17 min · **2.500–2.750 palavras** · **10 itens de 80–100 s** (estrutura do 002, `REGRAS-002` §1; a bíblia diz 8–9 itens de ~1,7 min: com a voz a ~170 ppm, 10 × ~250 palavras cabe na mesma faixa de 15–18 min) · voz **Verity s2.1-pro** (decisão do Rodrigo de 08/12/2026, `biblia/voz.md`; mesmos parâmetros do 002, `--velocidade 0.93` ≈ 173 ppm), WPM-alvo 165–175.
 **Teto de custo:** **US$ 4** (`canal.yaml`): Fish ~US$ 0,30 + Runpod ~US$ 0,10–0,80 + Codex US$ 0. **Etapa 1 = US$ 0.**
 
 ## Regras que mais pesam (bíblia)

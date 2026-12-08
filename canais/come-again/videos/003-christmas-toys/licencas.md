@@ -167,3 +167,25 @@ Rascunho gerado por `tools/relatorios_midia.py` em 08/12/2026 (licenças conferi
 | `foto_gilbert_kit_wwii.png` | 1-gilbert | World War II Museum - Atomic Energy Lab toy.jpg (2400×2057) | Daniel Hartwig | CC BY 2.0 | Photo: Daniel Hartwig, CC BY 2.0 | https://commons.wikimedia.org/wiki/File:World_War_II_Museum_-_Atomic_Energy_Lab_toy.jpg |
 
 Fotos CC BY-SA 4.0 exigem crédito + link da licença na descrição (share-alike vale para a foto, não para o vídeo inteiro; uso como está, sem obra derivada além do recorte/zoom). A foto `foto_nsa_hq.png` é obra da NSA (PD).
+
+## Medição prevista pelo storyboard (08/12/2026, tempos estimados; a etapa 2 remede com o Whisper)
+
+Duração estimada 15.9 min · 351 planos · **terceiros 101.3 s = 10.6%** (teto 15–20%; maior trecho 2.95 s, ≤ 5 s) · liberado 159.5 s · documentos 69.2 s · fotos de arquivo 15.7 s.
+Clipes usados 112 de 120 (sobram, sem uso: rv_gilbert_10.mp4, rv_gilbert_11.mp4, rv_gilbert_12.mp4, rv_gilbert_13.mp4, rv_gilbert_14.mp4, rv_gilbert_16.mp4, rv_gilbert_23.mp4, rv_natal_15.mp4). Nenhum clipe repetido; rv_cpk83_3 e rv_mag_2 aparecem em 2 trechos não sobrepostos (hook + item); rv_gilbert_6 é o callback (L7).
+
+| dono do terceiro | segundos em tela |
+|---|---|
+| Source: local TV news, Dec. 1983 | 16.7 |
+| Source: WTOL 11, 1996 | 13.8 |
+| Source: The National WWII Museum | 11.7 |
+| Source: Power Wheels TV ad, 1992 | 9.0 |
+| Source: Aqua Dots TV ad, 2007 | 8.5 |
+| Source: RoseArt TV ad, 2005 | 7.8 |
+| Source: Tyco TV ad, 1996 | 6.9 |
+| Source: Mattel TV ad, 1996 | 6.6 |
+| Source: Tiger Electronics TV ad, 1998 | 5.9 |
+| Source: KFMB News 8 San Diego, 1999 | 5.3 |
+| Source: Coleco TV ad, 1983 | 4.8 |
+| Source: Power Wheels TV ad, 1999 | 4.3 |
+
+Alertas que continuam valendo na etapa 2: Content ID provável em WTOL (Elmo), KFMB (Furby, Power Wheels) e telejornal de 1983 (Cabbage Patch); marca d'água Retropolis em rv_cpk83_7, rv_cpk83_8 e no comercial do Snacktime (cortar/cobrir); rv_furby_2 e comerciais com rosto de criança: conferir quadro e recortar com `foco`; 'A Is for Atom' sem o letreiro final da GE; rv_mag_4/5 mostram ímãs esféricos da CPSC 2021 (rótulo diz 'SMALL MAGNETS', não Magnetix); fotos CC BY/BY-SA com crédito em tela + link da licença na descrição.

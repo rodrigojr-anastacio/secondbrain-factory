@@ -1,0 +1,7082 @@
+{
+ "stats": {
+  "duracao_est_s": 957.0,
+  "planos": 351,
+  "trocas_por_min": 22.0,
+  "trocas_minuto_0": 34,
+  "planos_10s_iniciais_item": {
+   "1": 5,
+   "2": 5,
+   "3": 4,
+   "4": 4,
+   "5": 4,
+   "6": 4,
+   "7": 4,
+   "8": 4,
+   "9": 4,
+   "10": 4
+  },
+  "assets_distintos": 347,
+  "assets_distintos_min": 21.8,
+  "callbacks": 1,
+  "pct_planos_midia_cheia": 85.2,
+  "pct_tempo_com_midia": 89.0,
+  "molduras_por_item": {
+   "2": 1,
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1
+  },
+  "stills_codex_cartoon": 121,
+  "objetos_codex": 42,
+  "stills_codex_foto": 48,
+  "reserva_codex": 5,
+  "docs_pendentes": {
+   "doc_cpsc_1979_battlestar_cap.png": "CPSC release #79-001 (11/01/1979)",
+   "doc_fr_1979_smallparts_cap.png": "44 FR 34892 (13/06/1979), regra de peças pequenas (16 CFR 1501)",
+   "doc_cpsc_1996_snacktime_cap.png": "Aviso conjunto CPSC + Mattel de 31/12/1996 (etiquetas de alerta)",
+   "doc_fr_2001_powerwheels_cap.png": "66 FR 32328 (14/06/2001), acordo da multa de US$ 1,1 mi",
+   "doc_fr_2011_spinmaster_cap.png": "76 FR 68167 (03/11/2011), multa de US$ 1,3 mi da Spin Master"
+  },
+  "segundos_por_fonte": {
+   "terceiro": 101.3,
+   "liberado": 159.5,
+   "Remotion": 111.4,
+   "Codex+Remotion": 499.8,
+   "foto-arquivo": 15.7,
+   "documento": 69.2
+  },
+  "terceiros_s": 101.3,
+  "terceiros_pct": 10.6,
+  "maior_terceiro_s": 2.95,
+  "clipes_usados": 112,
+  "clipes_nao_usados": [
+   "rv_gilbert_10.mp4",
+   "rv_gilbert_11.mp4",
+   "rv_gilbert_12.mp4",
+   "rv_gilbert_13.mp4",
+   "rv_gilbert_14.mp4",
+   "rv_gilbert_16.mp4",
+   "rv_gilbert_23.mp4",
+   "rv_natal_15.mp4"
+  ],
+  "planos_acima_4s": [],
+  "planos_abaixo_0_9s": [],
+  "avisos": []
+ },
+ "planos": [
+  {
+   "id": "H1-1",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 0.0,
+   "dur": 1.64,
+   "fonte": "terceiro",
+   "rotulos": [
+    {
+     "txt": "REAL URANIUM",
+     "x": 0.66,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_gilbert_1.mp4",
+    "cred": "Source: The National WWII Museum",
+    "moldura": true,
+    "clip_dur": 1.64
+   }
+  },
+  {
+   "id": "H1-2",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 1.64,
+   "dur": 1.09,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_15.mp4",
+    "cred": "Source: Universal Newsreel, 1946 (public domain)",
+    "clip_dur": 1.09
+   }
+  },
+  {
+   "id": "H1-3",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 2.73,
+   "dur": 1.46,
+   "fonte": "liberado",
+   "rotulos": [
+    {
+     "txt": "KNOCKOUT DRUG",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_aqua_3.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 1.46
+   }
+  },
+  {
+   "id": "H1-4",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 4.19,
+   "dur": 1.09,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpk83_3.mp4",
+    "cred": "Source: local TV news, Dec. 1983",
+    "moldura": true,
+    "clip_dur": 1.09
+   }
+  },
+  {
+   "id": "H1-5",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 5.28,
+   "dur": 0.91,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_pw_2.mp4",
+    "cred": "Source: Power Wheels TV ad, 1992",
+    "moldura": true,
+    "clip_dur": 0.91
+   }
+  },
+  {
+   "id": "H1-6",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 6.19,
+   "dur": 0.91,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_mag_2.mp4",
+    "cred": "Source: RoseArt TV ad, 2005",
+    "moldura": true,
+    "clip_dur": 0.91
+   }
+  },
+  {
+   "id": "H1-7",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 7.1,
+   "dur": 1.27,
+   "fonte": "liberado",
+   "rotulos": [
+    {
+     "txt": "NAUGHTY LIST",
+     "x": 0.64,
+     "y": 0.74,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_natal_1.mp4",
+    "cred": "Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC)",
+    "clip_dur": 1.27
+   }
+  },
+  {
+   "id": "H1-8",
+   "bloco": "H1",
+   "item": null,
+   "tipo": "TituloVideo",
+   "ini": 8.38,
+   "dur": 1.82,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "THE MOST CONTROVERSIAL CHRISTMAS TOYS EVER MADE",
+    "fita": true
+   }
+  },
+  {
+   "id": "G1-1",
+   "bloco": "G1",
+   "item": 1,
+   "tipo": "CartaoItem",
+   "ini": 10.2,
+   "dur": 2.2,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "U-238 ATOMIC ENERGY LAB",
+    "anos": "1950–1951",
+    "selo": "REAL URANIUM",
+    "fundo": "C01.png",
+    "img": "O01.png"
+   }
+  },
+  {
+   "id": "G1-2",
+   "bloco": "G1",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 12.4,
+   "dur": 2.0,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_11.mp4",
+    "cred": "Source: Universal Newsreel, 1945 (public domain)",
+    "clip_dur": 2.0
+   }
+  },
+  {
+   "id": "G1-3",
+   "bloco": "G1",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 14.4,
+   "dur": 2.0,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_13.mp4",
+    "cred": "Source: Universal Newsreel, 1945 (public domain)",
+    "clip_dur": 2.0
+   }
+  },
+  {
+   "id": "G1-4",
+   "bloco": "G1",
+   "item": 1,
+   "tipo": "StillParallax",
+   "ini": 16.4,
+   "dur": 2.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F01.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "G1-5",
+   "bloco": "G1",
+   "item": 1,
+   "tipo": "Datilo",
+   "ini": 18.4,
+   "dur": 2.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "CHRISTMAS, 1950."
+    ],
+    "fundo": "C02.png"
+   }
+  },
+  {
+   "id": "G1-6",
+   "bloco": "G1",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 20.4,
+   "dur": 2.0,
+   "fonte": "liberado",
+   "rotulos": [
+    {
+     "txt": "GEIGER COUNTER",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_gilbert_27.mp4",
+    "cred": "Source: United World Films, 1960 (public domain)",
+    "clip_dur": 2.0
+   }
+  },
+  {
+   "id": "G1-7",
+   "bloco": "G1",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 22.4,
+   "dur": 2.0,
+   "fonte": "terceiro",
+   "rotulos": [
+    {
+     "txt": "4 JARS OF ORE",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_gilbert_5.mp4",
+    "cred": "Source: The National WWII Museum",
+    "moldura": true,
+    "clip_dur": 2.0
+   }
+  },
+  {
+   "id": "G1-8",
+   "bloco": "G1",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 24.4,
+   "dur": 2.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O02.png",
+    "fundo": "C03.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "G2-1",
+   "bloco": "G2",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 26.4,
+   "dur": 2.0,
+   "fonte": "foto-arquivo",
+   "rotulos": [
+    {
+     "txt": "U-238 ATOMIC ENERGY LAB",
+     "x": 0.55,
+     "y": 0.22,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "foto_gilbert_kit_pd.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Photo: Tiia Monto (public domain)"
+   }
+  },
+  {
+   "id": "G2-2",
+   "bloco": "G2",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 28.4,
+   "dur": 2.0,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_2.mp4",
+    "cred": "Source: The National WWII Museum",
+    "moldura": true,
+    "clip_dur": 2.0
+   }
+  },
+  {
+   "id": "G2-3",
+   "bloco": "G2",
+   "item": 1,
+   "tipo": "Datilo",
+   "ini": 30.4,
+   "dur": 2.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "ALFRED CARLTON GILBERT",
+     "NEW HAVEN, CONN."
+    ],
+    "fundo": "C04.png"
+   }
+  },
+  {
+   "id": "G2-4",
+   "bloco": "G2",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 32.4,
+   "dur": 2.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "THE ERECTOR SET GUY",
+     "x": 0.6,
+     "y": 0.74,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O03.png",
+    "fundo": "C05.png",
+    "anim": "balancar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "G2-5",
+   "bloco": "G2",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 34.4,
+   "dur": 2.0,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_3.mp4",
+    "cred": "Source: The National WWII Museum",
+    "moldura": true,
+    "clip_dur": 2.0
+   }
+  },
+  {
+   "id": "G3-1",
+   "bloco": "G3",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 36.4,
+   "dur": 1.78,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_4.mp4",
+    "cred": "Source: The National WWII Museum",
+    "moldura": true,
+    "clip_dur": 1.78
+   }
+  },
+  {
+   "id": "G3-2",
+   "bloco": "G3",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 38.18,
+   "dur": 1.78,
+   "fonte": "foto-arquivo",
+   "rotulos": [
+    {
+     "txt": "RADIOACTIVE SOURCES",
+     "x": 0.6,
+     "y": 0.24,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "foto_gilbert_kit_open.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Photo: Brstein, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "G3-3",
+   "bloco": "G3",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 39.96,
+   "dur": 1.78,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CLOUD CHAMBER",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C06.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "G3-4",
+   "bloco": "G3",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 41.74,
+   "dur": 1.78,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_7.mp4",
+    "cred": "Source: 'A Is for Atom', 1953 (public domain)",
+    "clip_dur": 1.78
+   }
+  },
+  {
+   "id": "G3-5",
+   "bloco": "G3",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 43.52,
+   "dur": 1.78,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_20.mp4",
+    "cred": "Source: U.S. Atomic Energy Commission, 1949 (public domain)",
+    "clip_dur": 1.78
+   }
+  },
+  {
+   "id": "G3-6",
+   "bloco": "G3",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 45.3,
+   "dur": 1.78,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C07.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "G3-7",
+   "bloco": "G3",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 47.08,
+   "dur": 1.78,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_17.mp4",
+    "cred": "Source: U.S. Atomic Energy Commission, 1949 (public domain)",
+    "clip_dur": 1.78
+   }
+  },
+  {
+   "id": "G3-8",
+   "bloco": "G3",
+   "item": 1,
+   "tipo": "Datilo",
+   "ini": 48.86,
+   "dur": 1.96,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“THE CLOSEST MAN",
+     "HAS COME TO",
+     "WATCHING THE ATOM”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "G3-9",
+   "bloco": "G3",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 50.82,
+   "dur": 1.78,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_8.mp4",
+    "cred": "Source: 'A Is for Atom', 1953 (public domain)",
+    "clip_dur": 1.78
+   }
+  },
+  {
+   "id": "G4-1",
+   "bloco": "G4",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 52.6,
+   "dur": 2.32,
+   "fonte": "terceiro",
+   "rotulos": [
+    {
+     "txt": "PROSPECTING FOR URANIUM",
+     "x": 0.55,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_gilbert_6.mp4",
+    "inicio": 0,
+    "cred": "Source: The National WWII Museum",
+    "moldura": true,
+    "clip_dur": 2.32
+   }
+  },
+  {
+   "id": "G4-2",
+   "bloco": "G4",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 54.92,
+   "dur": 2.32,
+   "fonte": "foto-arquivo",
+   "rotulos": [],
+   "props": {
+    "img": "foto_gilbert_kit_wwii.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Photo: Daniel Hartwig, CC BY 2.0"
+   }
+  },
+  {
+   "id": "G4-3",
+   "bloco": "G4",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 57.24,
+   "dur": 2.32,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_21.mp4",
+    "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
+    "clip_dur": 2.32
+   }
+  },
+  {
+   "id": "G4-4",
+   "bloco": "G4",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 59.56,
+   "dur": 2.32,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "STANDARD EQUIPMENT",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C08.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "G4-5",
+   "bloco": "G4",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 61.88,
+   "dur": 2.32,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_22.mp4",
+    "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
+    "clip_dur": 2.32
+   }
+  },
+  {
+   "id": "G5-1",
+   "bloco": "G5",
+   "item": 1,
+   "tipo": "Datilo",
+   "ini": 64.2,
+   "dur": 2.66,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“DON'T OPEN",
+     "THE ORE JARS.”"
+    ],
+    "fundo": "C09.png"
+   }
+  },
+  {
+   "id": "G5-2",
+   "bloco": "G5",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 66.86,
+   "dur": 2.66,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "FLAKES & CRUMBLES",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O04.png",
+    "fundo": "C10.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "G5-3",
+   "bloco": "G5",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 69.52,
+   "dur": 2.45,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_28.mp4",
+    "cred": "Source: United World Films, 1960 (public domain)",
+    "clip_dur": 2.45
+   }
+  },
+  {
+   "id": "G5-4",
+   "bloco": "G5",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 71.97,
+   "dur": 2.66,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_18.mp4",
+    "cred": "Source: U.S. Atomic Energy Commission, 1949 (public domain)",
+    "clip_dur": 2.66
+   }
+  },
+  {
+   "id": "G5-5",
+   "bloco": "G5",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 74.64,
+   "dur": 2.66,
+   "fonte": "liberado",
+   "rotulos": [
+    {
+     "txt": "IN A KID'S BEDROOM",
+     "x": 0.6,
+     "y": 0.74,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_gilbert_24.mp4",
+    "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
+    "clip_dur": 2.66
+   }
+  },
+  {
+   "id": "G6-1",
+   "bloco": "G6",
+   "item": 1,
+   "tipo": "Datilo",
+   "ini": 77.3,
+   "dur": 3.28,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "A LOT OF CHRISTMAS",
+     "x": 0.6,
+     "y": 0.74,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "linhas": [
+     "$49.50",
+     "IN 1950."
+    ],
+    "fundo": "C11.png"
+   }
+  },
+  {
+   "id": "G6-2",
+   "bloco": "G6",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 80.58,
+   "dur": 3.28,
+   "fonte": "foto-arquivo",
+   "rotulos": [
+    {
+     "txt": "FEWER THAN 5,000 SOLD",
+     "x": 0.6,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "foto_gilbert_kit_bysa.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Photo: Atomicdragon136, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "G6-3",
+   "bloco": "G6",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 83.87,
+   "dur": 2.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_9.mp4",
+    "cred": "Source: 'A Is for Atom', 1953 (public domain)",
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "G6-4",
+   "bloco": "G6",
+   "item": 1,
+   "tipo": "KenBurns",
+   "ini": 86.82,
+   "dur": 3.28,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "“HIGH PRICE”",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C12.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "G7-1",
+   "bloco": "G7",
+   "item": 1,
+   "tipo": "CheckX",
+   "ini": 90.1,
+   "dur": 3.32,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "LAW",
+      false
+     ],
+     [
+      "RECALL",
+      false
+     ]
+    ],
+    "titulo": "AFTER 1950",
+    "fundo": "C13.png"
+   }
+  },
+  {
+   "id": "G7-2",
+   "bloco": "G7",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 93.42,
+   "dur": 2.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_19.mp4",
+    "cred": "Source: U.S. Atomic Energy Commission, 1949 (public domain)",
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "G7-3",
+   "bloco": "G7",
+   "item": 1,
+   "tipo": "LinhaTempo",
+   "ini": 96.37,
+   "dur": 3.32,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "1950",
+      "IN THE CATALOG"
+     ],
+     [
+      "1951",
+      "GONE"
+     ]
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "G8-1",
+   "bloco": "G8",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 99.7,
+   "dur": 2.8,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_25.mp4",
+    "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
+    "clip_dur": 2.8
+   }
+  },
+  {
+   "id": "G8-2",
+   "bloco": "G8",
+   "item": 1,
+   "tipo": "ObjetoAnimado",
+   "ini": 102.5,
+   "dur": 2.8,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "REMEMBER THIS",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O05.png",
+    "fundo": "C14.png",
+    "anim": "flutuar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "G8-3",
+   "bloco": "G8",
+   "item": 1,
+   "tipo": "VideoCheio",
+   "ini": 105.3,
+   "dur": 2.8,
+   "fonte": "liberado",
+   "rotulos": [
+    {
+     "txt": "RULES",
+     "x": 0.64,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_cpsc_4.mp4",
+    "cred": "Source: U.S. CPSC, c. 1978 (CC BY)",
+    "clip_dur": 2.8
+   }
+  },
+  {
+   "id": "P1-1",
+   "bloco": "P1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 108.1,
+   "dur": 2.35,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_26.mp4",
+    "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
+    "clip_dur": 2.35
+   }
+  },
+  {
+   "id": "P1-2",
+   "bloco": "P1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 110.45,
+   "dur": 1.72,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_31.mp4",
+    "cred": "Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC)",
+    "clip_dur": 1.72
+   }
+  },
+  {
+   "id": "P1-3",
+   "bloco": "P1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 112.17,
+   "dur": 2.35,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_gilbert_30.mp4",
+    "cred": "Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC)",
+    "clip_dur": 2.35
+   }
+  },
+  {
+   "id": "P1-4",
+   "bloco": "P1",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 114.51,
+   "dur": 1.29,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O06.png",
+    "palavra": "CRUSHED.",
+    "fita": true
+   }
+  },
+  {
+   "id": "K1-1",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "CartaoItem",
+   "ini": 115.8,
+   "dur": 2.63,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "CABBAGE PATCH KIDS",
+    "anos": "1983",
+    "selo": "SOLD OUT",
+    "fundo": "C15.png",
+    "img": "O07.png"
+   }
+  },
+  {
+   "id": "K1-2",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "TVRetro",
+   "ini": 118.43,
+   "dur": 2.39,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpk83_7.mp4",
+    "legenda": "TV AD, 1983",
+    "cred": "Source: Coleco TV ad, 1983",
+    "clip_dur": 2.39
+   }
+  },
+  {
+   "id": "K1-3",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "VideoCheio",
+   "ini": 120.82,
+   "dur": 2.39,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpk83_5.mp4",
+    "cred": "Source: local TV news, Dec. 1983",
+    "moldura": true,
+    "clip_dur": 2.39
+   }
+  },
+  {
+   "id": "K1-4",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "StillParallax",
+   "ini": 123.22,
+   "dur": 2.39,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F02.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "K1-5",
+   "bloco": "K1",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 125.61,
+   "dur": 2.39,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "NOVEMBER 1983."
+    ],
+    "fundo": "C16.png"
+   }
+  },
+  {
+   "id": "K2-1",
+   "bloco": "K2",
+   "item": 2,
+   "tipo": "VideoCheio",
+   "ini": 128.0,
+   "dur": 2.42,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpk83_8.mp4",
+    "cred": "Source: Coleco TV ad, 1983",
+    "moldura": true,
+    "clip_dur": 2.42
+   }
+  },
+  {
+   "id": "K2-2",
+   "bloco": "K2",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 130.42,
+   "dur": 2.78,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C17.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K2-3",
+   "bloco": "K2",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 133.2,
+   "dur": 3.62,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "ARNOLD GREENBERG · COLECO:",
+     "“WE CREATE",
+     "THE DEMAND ITSELF.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "K2-4",
+   "bloco": "K2",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 136.82,
+   "dur": 2.78,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NO DOLLS",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C18.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K3-1",
+   "bloco": "K3",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 139.6,
+   "dur": 3.77,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "WILKES-BARRE, PA."
+    ],
+    "fundo": "C19.png"
+   }
+  },
+  {
+   "id": "K3-2",
+   "bloco": "K3",
+   "item": 2,
+   "tipo": "VideoCheio",
+   "ini": 143.36,
+   "dur": 2.92,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpk83_4.mp4",
+    "cred": "Source: local TV news, Dec. 1983",
+    "moldura": true,
+    "clip_dur": 2.92
+   }
+  },
+  {
+   "id": "K3-3",
+   "bloco": "K3",
+   "item": 2,
+   "tipo": "Numero",
+   "ini": 146.28,
+   "dur": 3.77,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 1000,
+    "rotulo": "PEOPLE",
+    "sub": "250 DOLLS · 8 HOURS",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "F03.png"
+   }
+  },
+  {
+   "id": "K3-4",
+   "bloco": "K3",
+   "item": 2,
+   "tipo": "VideoCheio",
+   "ini": 150.05,
+   "dur": 1.45,
+   "fonte": "terceiro",
+   "rotulos": [
+    {
+     "txt": "THE CRUSH",
+     "x": 0.62,
+     "y": 0.74,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_cpk83_3.mp4",
+    "inicio": 1.5,
+    "cred": "Source: local TV news, Dec. 1983",
+    "moldura": true,
+    "clip_dur": 1.45
+   }
+  },
+  {
+   "id": "K4-1",
+   "bloco": "K4",
+   "item": 2,
+   "tipo": "VideoCheio",
+   "ini": 151.5,
+   "dur": 2.95,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpk83_6.mp4",
+    "cred": "Source: local TV news, Dec. 1983",
+    "moldura": true,
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "K4-2",
+   "bloco": "K4",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 154.45,
+   "dur": 3.26,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "WILLIAM SHIGO",
+     "x": 0.6,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O08.png",
+    "fundo": "C20.png",
+    "anim": "balancar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "K4-3",
+   "bloco": "K4",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 157.71,
+   "dur": 3.59,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“GET BACK,",
+     "YOU'RE BREAKING",
+     "MY LEGS.”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "K5-1",
+   "bloco": "K5",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 161.3,
+   "dur": 3.22,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "BROKEN LEG",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C21.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K5-2",
+   "bloco": "K5",
+   "item": 2,
+   "tipo": "VideoCheio",
+   "ini": 164.52,
+   "dur": 2.95,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpk83_1.mp4",
+    "cred": "Source: local TV news, Dec. 1983",
+    "moldura": true,
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "K5-3",
+   "bloco": "K5",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 167.47,
+   "dur": 3.22,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "CHARLESTON, W.VA."
+    ],
+    "fundo": "F04.png"
+   }
+  },
+  {
+   "id": "K5-4",
+   "bloco": "K5",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 170.68,
+   "dur": 3.22,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“IT GOT UGLY.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "K6-1",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 173.9,
+   "dur": 3.02,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C22.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K6-2",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "StillParallax",
+   "ini": 176.92,
+   "dur": 3.02,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F05.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "K6-3",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 179.95,
+   "dur": 3.02,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "A RADIO JOKE",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C23.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K6-4",
+   "bloco": "K6",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 182.97,
+   "dur": 3.02,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C24.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K7-1",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "KenBurns",
+   "ini": 186.0,
+   "dur": 2.99,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C25.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "K7-2",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "Datilo",
+   "ini": 188.99,
+   "dur": 2.99,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "JAMES PICKEN",
+     "NASSAU COUNTY",
+     "CONSUMER AFFAIRS"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "K7-3",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "VideoCheio",
+   "ini": 191.97,
+   "dur": 2.95,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpk83_2.mp4",
+    "cred": "Source: local TV news, Dec. 1983",
+    "moldura": true,
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "K7-4",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "ObjetoAnimado",
+   "ini": 194.92,
+   "dur": 2.99,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "ADS: SUSPENDED",
+     "x": 0.6,
+     "y": 0.74,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O09.png",
+    "fundo": "C26.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "K7-5",
+   "bloco": "K7",
+   "item": 2,
+   "tipo": "CheckX",
+   "ini": 197.91,
+   "dur": 2.99,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "FALSE ADVERTISING?",
+      true
+     ]
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "K8-1",
+   "bloco": "K8",
+   "item": 2,
+   "tipo": "CheckX",
+   "ini": 200.9,
+   "dur": 3.35,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "NEW LAW",
+      false
+     ]
+    ],
+    "fundo": "C27.png"
+   }
+  },
+  {
+   "id": "K8-2",
+   "bloco": "K8",
+   "item": 2,
+   "tipo": "VideoCheio",
+   "ini": 204.25,
+   "dur": 2.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_12.mp4",
+    "cred": "Source: Universal Newsreel, 1945 (public domain)",
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "P2-1",
+   "bloco": "P2",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 207.2,
+   "dur": 4.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C28.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "P2-2",
+   "bloco": "P2",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 211.2,
+   "dur": 2.75,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_14.mp4",
+    "cred": "Source: Universal Newsreel, 1945 (public domain)",
+    "clip_dur": 2.75
+   }
+  },
+  {
+   "id": "P2-3",
+   "bloco": "P2",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 213.95,
+   "dur": 2.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O10.png",
+    "palavra": "SWALLOWED.",
+    "fita": true
+   }
+  },
+  {
+   "id": "B1-1",
+   "bloco": "B1",
+   "item": 3,
+   "tipo": "CartaoItem",
+   "ini": 215.95,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "BATTLESTAR GALACTICA TOYS",
+    "anos": "1978–1979",
+    "selo": "FIRES MISSILES",
+    "fundo": "C29.png",
+    "img": "O11.png"
+   }
+  },
+  {
+   "id": "B1-2",
+   "bloco": "B1",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 218.82,
+   "dur": 2.61,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C30.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "B1-3",
+   "bloco": "B1",
+   "item": 3,
+   "tipo": "VideoCheio",
+   "ini": 221.43,
+   "dur": 2.61,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_5.mp4",
+    "cred": "Source: U.S. CPSC, 1970s (CC BY)",
+    "clip_dur": 2.61
+   }
+  },
+  {
+   "id": "B1-4",
+   "bloco": "B1",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 224.03,
+   "dur": 2.61,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O12.png",
+    "fundo": "C31.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "B1-5",
+   "bloco": "B1",
+   "item": 3,
+   "tipo": "StillParallax",
+   "ini": 226.64,
+   "dur": 2.61,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F06.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "B2-1",
+   "bloco": "B2",
+   "item": 3,
+   "tipo": "Blueprint",
+   "ini": 229.25,
+   "dur": 3.09,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "modo": "teste",
+    "cotas": [
+     "1¼ INCH"
+    ]
+   }
+  },
+  {
+   "id": "B2-2",
+   "bloco": "B2",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 232.34,
+   "dur": 3.09,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "1¼ INCH",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O13.png",
+    "fundo": "F07.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "B2-3",
+   "bloco": "B2",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 235.44,
+   "dur": 3.09,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C32.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "B2-4",
+   "bloco": "B2",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 238.53,
+   "dur": 4.0,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“DO NOT POINT OR FIRE",
+     "RED MISSILES INTO MOUTH",
+     "OR TOWARD FACE.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "B2-5",
+   "bloco": "B2",
+   "item": 3,
+   "tipo": "VideoCheio",
+   "ini": 242.53,
+   "dur": 2.92,
+   "fonte": "liberado",
+   "rotulos": [
+    {
+     "txt": "ACCIDENTS",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_cpsc_7.mp4",
+    "cred": "Source: U.S. CPSC, c. 1974 (CC BY)",
+    "clip_dur": 2.92
+   }
+  },
+  {
+   "id": "B3-1",
+   "bloco": "B3",
+   "item": 3,
+   "tipo": "DocGrifo",
+   "ini": 245.45,
+   "dur": 3.44,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_1979_battlestar_cap.png",
+    "carimbo": "RECALL · JAN 1979",
+    "cred": "Source: U.S. CPSC, 1979 (public domain)"
+   }
+  },
+  {
+   "id": "B3-2",
+   "bloco": "B3",
+   "item": 3,
+   "tipo": "VideoCheio",
+   "ini": 248.89,
+   "dur": 2.87,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_1.mp4",
+    "cred": "Source: U.S. CPSC, c. 1978 (CC BY)",
+    "clip_dur": 2.87
+   }
+  },
+  {
+   "id": "B3-3",
+   "bloco": "B3",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 251.76,
+   "dur": 2.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C33.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "B3-4",
+   "bloco": "B3",
+   "item": 3,
+   "tipo": "VideoCheio",
+   "ini": 254.63,
+   "dur": 2.42,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_2.mp4",
+    "cred": "Source: U.S. CPSC, c. 1978 (CC BY)",
+    "clip_dur": 2.42
+   }
+  },
+  {
+   "id": "B4-1",
+   "bloco": "B4",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 257.05,
+   "dur": 3.86,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O14.png",
+    "fundo": "C34.png",
+    "anim": "balancar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "B4-2",
+   "bloco": "B4",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 260.91,
+   "dur": 3.86,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "FREE CAR",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "verde",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O15.png",
+    "fundo": "F08.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "B4-3",
+   "bloco": "B4",
+   "item": 3,
+   "tipo": "CheckX",
+   "ini": 264.77,
+   "dur": 3.86,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "FIRES MISSILES",
+      false
+     ]
+    ],
+    "titulo": "1979 MODEL",
+    "fundo": "C35.png"
+   }
+  },
+  {
+   "id": "B4-4",
+   "bloco": "B4",
+   "item": 3,
+   "tipo": "VideoCheio",
+   "ini": 268.63,
+   "dur": 1.92,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_3.mp4",
+    "cred": "Source: U.S. CPSC, c. 1978 (CC BY)",
+    "clip_dur": 1.92
+   }
+  },
+  {
+   "id": "B5-1",
+   "bloco": "B5",
+   "item": 3,
+   "tipo": "Datilo",
+   "ini": 270.55,
+   "dur": 2.83,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "IT'S A GOOD STORY."
+    ],
+    "fundo": "C36.png"
+   }
+  },
+  {
+   "id": "B5-2",
+   "bloco": "B5",
+   "item": 3,
+   "tipo": "VideoCheio",
+   "ini": 273.38,
+   "dur": 2.83,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_9.mp4",
+    "cred": "Source: U.S. CPSC, c. 1974 (CC BY)",
+    "clip_dur": 2.83
+   }
+  },
+  {
+   "id": "B5-3",
+   "bloco": "B5",
+   "item": 3,
+   "tipo": "KenBurns",
+   "ini": 276.22,
+   "dur": 2.83,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "THE PAPERWORK",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C37.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "B6-1",
+   "bloco": "B6",
+   "item": 3,
+   "tipo": "DocGrifo",
+   "ini": 279.05,
+   "dur": 3.23,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_1979_smallparts_cap.png",
+    "carimbo": "SMALL PARTS RULE · 1979",
+    "cred": "Source: Federal Register, 1979 (public domain)"
+   }
+  },
+  {
+   "id": "B6-2",
+   "bloco": "B6",
+   "item": 3,
+   "tipo": "LinhaTempo",
+   "ini": 282.28,
+   "dur": 2.69,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "1973",
+      "PROPOSED"
+     ],
+     [
+      "1979",
+      "FINAL"
+     ]
+    ],
+    "fundo": "F09.png"
+   }
+  },
+  {
+   "id": "B6-3",
+   "bloco": "B6",
+   "item": 3,
+   "tipo": "VideoCheio",
+   "ini": 284.97,
+   "dur": 2.69,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_8.mp4",
+    "cred": "Source: U.S. CPSC, c. 1974 (CC BY)",
+    "clip_dur": 2.69
+   }
+  },
+  {
+   "id": "B6-4",
+   "bloco": "B6",
+   "item": 3,
+   "tipo": "ObjetoAnimado",
+   "ini": 287.67,
+   "dur": 2.69,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "UNDER 3 ONLY",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O16.png",
+    "fundo": "C38.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "B6-5",
+   "bloco": "B6",
+   "item": 3,
+   "tipo": "VideoCheio",
+   "ini": 290.36,
+   "dur": 2.69,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_5.mp4",
+    "cred": "Source: U.S. CPSC, c. 1978 (CC BY)",
+    "clip_dur": 2.69
+   }
+  },
+  {
+   "id": "B7-1",
+   "bloco": "B7",
+   "item": 3,
+   "tipo": "CheckX",
+   "ini": 293.05,
+   "dur": 2.99,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "RECALL",
+      true
+     ],
+     [
+      "REDESIGN",
+      true
+     ],
+     [
+      "NEW RULE",
+      false
+     ]
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "B7-2",
+   "bloco": "B7",
+   "item": 3,
+   "tipo": "VideoCheio",
+   "ini": 296.04,
+   "dur": 2.92,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_6.mp4",
+    "cred": "Source: U.S. CPSC, c. 1974 (CC BY)",
+    "clip_dur": 2.92
+   }
+  },
+  {
+   "id": "B7-3",
+   "bloco": "B7",
+   "item": 3,
+   "tipo": "StillParallax",
+   "ini": 298.96,
+   "dur": 2.99,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "AIMED AT BABIES",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "F10.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "P3-1",
+   "bloco": "P3",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 301.95,
+   "dur": 3.2,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C39.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "P3-2",
+   "bloco": "P3",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 305.15,
+   "dur": 1.92,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_7.mp4",
+    "cred": "Source: U.S. CPSC, 1970s (CC BY)",
+    "clip_dur": 1.92
+   }
+  },
+  {
+   "id": "P3-3",
+   "bloco": "P3",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 307.07,
+   "dur": 2.12,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_6.mp4",
+    "cred": "Source: U.S. CPSC, 1970s (CC BY)",
+    "clip_dur": 2.12
+   }
+  },
+  {
+   "id": "P3-4",
+   "bloco": "P3",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 309.19,
+   "dur": 1.76,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O17.png",
+    "palavra": "TRAMPLED.",
+    "fita": true
+   }
+  },
+  {
+   "id": "E1-1",
+   "bloco": "E1",
+   "item": 4,
+   "tipo": "CartaoItem",
+   "ini": 310.95,
+   "dur": 3.8,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "TICKLE ME ELMO",
+    "anos": "1996",
+    "selo": "SOLD OUT",
+    "fundo": "C40.png",
+    "img": "O18.png"
+   }
+  },
+  {
+   "id": "E1-2",
+   "bloco": "E1",
+   "item": 4,
+   "tipo": "TVRetro",
+   "ini": 314.75,
+   "dur": 2.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_elmo_1.mp4",
+    "legenda": "TV AD, 1996",
+    "cred": "Source: Tyco TV ad, 1996",
+    "clip_dur": 2.45
+   }
+  },
+  {
+   "id": "E1-3",
+   "bloco": "E1",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 317.2,
+   "dur": 1.95,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_elmo_2.mp4",
+    "cred": "Source: Tyco TV ad, 1996",
+    "moldura": true,
+    "clip_dur": 1.95
+   }
+  },
+  {
+   "id": "E1-4",
+   "bloco": "E1",
+   "item": 4,
+   "tipo": "Datilo",
+   "ini": 319.15,
+   "dur": 3.45,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "DECEMBER 1996."
+    ],
+    "fundo": "F11.png"
+   }
+  },
+  {
+   "id": "E1-5",
+   "bloco": "E1",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 322.6,
+   "dur": 2.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_elmo_3.mp4",
+    "cred": "Source: Tyco TV ad, 1996",
+    "moldura": true,
+    "clip_dur": 2.45
+   }
+  },
+  {
+   "id": "E2-1",
+   "bloco": "E2",
+   "item": 4,
+   "tipo": "Numero",
+   "ini": 325.05,
+   "dur": 3.46,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 100000,
+    "rotulo": "THE FORECAST",
+    "sub": "TYCO · FALL 1996",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C41.png"
+   }
+  },
+  {
+   "id": "E2-2",
+   "bloco": "E2",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 328.51,
+   "dur": 3.46,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C42.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E2-3",
+   "bloco": "E2",
+   "item": 4,
+   "tipo": "Numero",
+   "ini": 331.97,
+   "dur": 3.46,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 1000000,
+    "rotulo": "NEW FORECAST",
+    "sub": "WITHIN A WEEK",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "F12.png"
+   }
+  },
+  {
+   "id": "E2-4",
+   "bloco": "E2",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 335.43,
+   "dur": 2.92,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_elmo_8.mp4",
+    "cred": "Source: WTOL 11, 1996",
+    "moldura": true,
+    "clip_dur": 2.92
+   }
+  },
+  {
+   "id": "E2b-1",
+   "bloco": "E2b",
+   "item": 4,
+   "tipo": "ObjetoAnimado",
+   "ini": 338.35,
+   "dur": 3.05,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "A TICKLING CHIMP",
+     "x": 0.6,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O19.png",
+    "fundo": "C43.png",
+    "anim": "balancar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "E2b-2",
+   "bloco": "E2b",
+   "item": 4,
+   "tipo": "Grade",
+   "ini": 341.4,
+   "dur": 3.05,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "12 COMPANIES: NO",
+     "x": 0.6,
+     "y": 0.18,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "total": 12,
+    "marcados": 12,
+    "icone": "pessoa",
+    "fundo": "C44.png"
+   }
+  },
+  {
+   "id": "E2b-3",
+   "bloco": "E2b",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 344.45,
+   "dur": 3.05,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C45.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E2b-4",
+   "bloco": "E2b",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 347.5,
+   "dur": 2.45,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_elmo_9.mp4",
+    "cred": "Source: U.S. CPSC, 2009 (CC BY)",
+    "clip_dur": 2.45
+   }
+  },
+  {
+   "id": "E3-1",
+   "bloco": "E3",
+   "item": 4,
+   "tipo": "Datilo",
+   "ini": 349.95,
+   "dur": 3.02,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "FREDERICTON, N.B."
+    ],
+    "fundo": "C46.png"
+   }
+  },
+  {
+   "id": "E3-2",
+   "bloco": "E3",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 352.97,
+   "dur": 2.95,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_elmo_4.mp4",
+    "cred": "Source: WTOL 11, 1996",
+    "moldura": true,
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "E3-3",
+   "bloco": "E3",
+   "item": 4,
+   "tipo": "Numero",
+   "ini": 355.92,
+   "dur": 3.02,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 48,
+    "rotulo": "ELMOS",
+    "sub": "ONE STORE · ONE SATURDAY",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "F13.png"
+   }
+  },
+  {
+   "id": "E4-1",
+   "bloco": "E4",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 358.95,
+   "dur": 2.95,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_elmo_5.mp4",
+    "cred": "Source: WTOL 11, 1996",
+    "moldura": true,
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "E4-2",
+   "bloco": "E4",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 361.9,
+   "dur": 3.43,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "ROBERT WALLER, CLERK",
+     "x": 0.58,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C47.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E4-3",
+   "bloco": "E4",
+   "item": 4,
+   "tipo": "Datilo",
+   "ini": 365.32,
+   "dur": 3.43,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“THEY",
+     "RUSHED US.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "E5-1",
+   "bloco": "E5",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 368.75,
+   "dur": 2.95,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_elmo_6.mp4",
+    "cred": "Source: WTOL 11, 1996",
+    "moldura": true,
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "E5-2",
+   "bloco": "E5",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 371.7,
+   "dur": 2.95,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C48.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E6-1",
+   "bloco": "E6",
+   "item": 4,
+   "tipo": "StillParallax",
+   "ini": 374.65,
+   "dur": 3.75,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "UP TO ~30×",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "F14.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "E6-2",
+   "bloco": "E6",
+   "item": 4,
+   "tipo": "Numero",
+   "ini": 378.4,
+   "dur": 3.75,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 30,
+    "rotulo": "THE STORE PRICE",
+    "sub": "CLASSIFIED ADS · 1996",
+    "prefixo": "",
+    "sufixo": "×",
+    "fundo": "C49.png"
+   }
+  },
+  {
+   "id": "E7-1",
+   "bloco": "E7",
+   "item": 4,
+   "tipo": "CheckX",
+   "ini": 382.15,
+   "dur": 2.08,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "RECALL",
+      false
+     ],
+     [
+      "FINE",
+      false
+     ],
+     [
+      "LAW",
+      false
+     ]
+    ],
+    "fundo": "C50.png"
+   }
+  },
+  {
+   "id": "E7-2",
+   "bloco": "E7",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 384.23,
+   "dur": 1.92,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_8.mp4",
+    "cred": "Source: U.S. CPSC, 1970s (CC BY)",
+    "clip_dur": 1.92
+   }
+  },
+  {
+   "id": "E7-3",
+   "bloco": "E7",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 386.15,
+   "dur": 1.72,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_9.mp4",
+    "cred": "Source: U.S. CPSC, 1970s (CC BY)",
+    "clip_dur": 1.72
+   }
+  },
+  {
+   "id": "E7-4",
+   "bloco": "E7",
+   "item": 4,
+   "tipo": "VideoCheio",
+   "ini": 387.87,
+   "dur": 2.08,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_elmo_7.mp4",
+    "cred": "Source: WTOL 11, 1996",
+    "moldura": true,
+    "clip_dur": 2.08
+   }
+  },
+  {
+   "id": "E7b-1",
+   "bloco": "E7b",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 389.95,
+   "dur": 2.6,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C51.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E7b-2",
+   "bloco": "E7b",
+   "item": 4,
+   "tipo": "StillParallax",
+   "ini": 392.55,
+   "dur": 2.6,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F15.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "E7b-3",
+   "bloco": "E7b",
+   "item": 4,
+   "tipo": "KenBurns",
+   "ini": 395.14,
+   "dur": 2.6,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C52.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "E7b-4",
+   "bloco": "E7b",
+   "item": 4,
+   "tipo": "Datilo",
+   "ini": 397.74,
+   "dur": 3.11,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "NEIL FRIEDMAN · TYCO:",
+     "“NO ONE PLANS",
+     "A SHORTAGE.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "P4-1",
+   "bloco": "P4",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 400.85,
+   "dur": 3.41,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C53.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "P4-2",
+   "bloco": "P4",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 404.26,
+   "dur": 1.92,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_4.mp4",
+    "cred": "Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC)",
+    "clip_dur": 1.92
+   }
+  },
+  {
+   "id": "P4-3",
+   "bloco": "P4",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 406.18,
+   "dur": 1.87,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O20.png",
+    "palavra": "HAIR.",
+    "fita": true
+   }
+  },
+  {
+   "id": "S1-1",
+   "bloco": "S1",
+   "item": 5,
+   "tipo": "CartaoItem",
+   "ini": 408.05,
+   "dur": 2.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "SNACKTIME KIDS",
+    "anos": "1996",
+    "selo": "IT EATS",
+    "fundo": "C54.png",
+    "img": "O21.png"
+   }
+  },
+  {
+   "id": "S1-2",
+   "bloco": "S1",
+   "item": 5,
+   "tipo": "VideoCheio",
+   "ini": 410.87,
+   "dur": 2.56,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_snack_3.mp4",
+    "cred": "Source: Mattel TV ad, 1996",
+    "moldura": true,
+    "clip_dur": 2.56
+   }
+  },
+  {
+   "id": "S1-3",
+   "bloco": "S1",
+   "item": 5,
+   "tipo": "TVRetro",
+   "ini": 413.43,
+   "dur": 2.56,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_snack_1.mp4",
+    "legenda": "TV AD, 1996",
+    "cred": "Source: Mattel TV ad, 1996",
+    "clip_dur": 2.56
+   }
+  },
+  {
+   "id": "S1-4",
+   "bloco": "S1",
+   "item": 5,
+   "tipo": "StillParallax",
+   "ini": 415.99,
+   "dur": 2.56,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "THE DOLL THAT ATE",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "F16.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "S2-1",
+   "bloco": "S2",
+   "item": 5,
+   "tipo": "VideoCheio",
+   "ini": 418.55,
+   "dur": 1.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_snack_2.mp4",
+    "cred": "Source: Mattel TV ad, 1996",
+    "moldura": true,
+    "clip_dur": 1.45
+   }
+  },
+  {
+   "id": "S2-2",
+   "bloco": "S2",
+   "item": 5,
+   "tipo": "ObjetoAnimado",
+   "ini": 420.0,
+   "dur": 3.95,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "THE OFF SWITCH",
+     "x": 0.6,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O22.png",
+    "fundo": "C55.png",
+    "anim": "balancar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "S2-3",
+   "bloco": "S2",
+   "item": 5,
+   "tipo": "Blueprint",
+   "ini": 423.95,
+   "dur": 3.95,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "modo": "teste",
+    "cotas": [
+     "MOTORIZED JAWS",
+     "NO STOP"
+    ]
+   }
+  },
+  {
+   "id": "S2-4",
+   "bloco": "S2",
+   "item": 5,
+   "tipo": "KenBurns",
+   "ini": 427.9,
+   "dur": 3.95,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "CHOMP.",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C56.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "S3-1",
+   "bloco": "S3",
+   "item": 5,
+   "tipo": "KenBurns",
+   "ini": 431.85,
+   "dur": 2.95,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C57.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "S3-2",
+   "bloco": "S3",
+   "item": 5,
+   "tipo": "StillParallax",
+   "ini": 434.8,
+   "dur": 2.95,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F17.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "S3-3",
+   "bloco": "S3",
+   "item": 5,
+   "tipo": "Numero",
+   "ini": 437.75,
+   "dur": 2.95,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 35,
+    "rotulo": "REPORTS",
+    "sub": "HAIR OR FINGERS · BY END OF DEC.",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C58.png"
+   }
+  },
+  {
+   "id": "S3-4",
+   "bloco": "S3",
+   "item": 5,
+   "tipo": "LinhaTempo",
+   "ini": 440.7,
+   "dur": 2.95,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "AUG",
+      "SHIPPING"
+     ],
+     [
+      "DEC",
+      "REPORTS"
+     ]
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "S4-1",
+   "bloco": "S4",
+   "item": 5,
+   "tipo": "DocGrifo",
+   "ini": 443.65,
+   "dur": 3.16,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_1996_snacktime_cap.png",
+    "carimbo": "WARNING LABELS · DEC 31, 1996",
+    "cred": "Source: U.S. CPSC, 1996 (public domain)"
+   }
+  },
+  {
+   "id": "S4-2",
+   "bloco": "S4",
+   "item": 5,
+   "tipo": "DocGrifo",
+   "ini": 446.81,
+   "dur": 3.16,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_1997_snacktime.png",
+    "carimbo": "PULLED · JAN 6, 1997",
+    "cred": "Source: U.S. CPSC (public domain)",
+    "docs_pos": [
+     [
+      0.0049,
+      0.4844,
+      0.8236,
+      0.5156
+     ]
+    ]
+   }
+  },
+  {
+   "id": "S4-3",
+   "bloco": "S4",
+   "item": 5,
+   "tipo": "KenBurns",
+   "ini": 449.98,
+   "dur": 2.64,
+   "fonte": "documento",
+   "rotulos": [
+    {
+     "txt": "$40 BACK",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "verde",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "doc_cpsc_1997_snacktime_refund.png",
+    "de": [
+     0.5,
+     0.45,
+     1.0
+    ],
+    "para": [
+     0.5,
+     0.52,
+     1.1
+    ],
+    "cred": "Source: U.S. CPSC, 1997 (public domain)"
+   }
+  },
+  {
+   "id": "S4-4",
+   "bloco": "S4",
+   "item": 5,
+   "tipo": "KenBurns",
+   "ini": 452.61,
+   "dur": 2.64,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C59.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "S4a-1",
+   "bloco": "S4a",
+   "item": 5,
+   "tipo": "Numero",
+   "ini": 455.25,
+   "dur": 3.25,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 500000,
+    "rotulo": "ALREADY SOLD",
+    "sub": "ABOUT",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "F18.png"
+   }
+  },
+  {
+   "id": "S4a-2",
+   "bloco": "S4a",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 458.5,
+   "dur": 3.25,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“JUST MAKING",
+     "IT OFFICIAL.”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "S4b-1",
+   "bloco": "S4b",
+   "item": 5,
+   "tipo": "Numero",
+   "ini": 461.75,
+   "dur": 3.95,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 80000000,
+    "rotulo": "ADOPTED",
+    "sub": "SINCE 1983",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C60.png"
+   }
+  },
+  {
+   "id": "S4b-2",
+   "bloco": "S4b",
+   "item": 5,
+   "tipo": "ObjetoAnimado",
+   "ini": 465.7,
+   "dur": 3.95,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O23.png",
+    "fundo": "F19.png",
+    "anim": "flutuar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "S5-1",
+   "bloco": "S5",
+   "item": 5,
+   "tipo": "VideoCheio",
+   "ini": 469.65,
+   "dur": 2.42,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_snack_4.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 2.42
+   }
+  },
+  {
+   "id": "S5-2",
+   "bloco": "S5",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 472.07,
+   "dur": 3.89,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "ANN BROWN",
+     "CPSC CHAIRMAN"
+    ],
+    "fundo": "C61.png"
+   }
+  },
+  {
+   "id": "S5-3",
+   "bloco": "S5",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 475.96,
+   "dur": 3.89,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“UPSETTING TO",
+     "CHILDREN AND ADULTS.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "S6-1",
+   "bloco": "S6",
+   "item": 5,
+   "tipo": "CheckX",
+   "ini": 479.85,
+   "dur": 3.66,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "NEW RULE",
+      false
+     ]
+    ],
+    "fundo": "C62.png"
+   }
+  },
+  {
+   "id": "S6-2",
+   "bloco": "S6",
+   "item": 5,
+   "tipo": "VideoCheio",
+   "ini": 483.51,
+   "dur": 1.92,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_12.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 1.92
+   }
+  },
+  {
+   "id": "S6-3",
+   "bloco": "S6",
+   "item": 5,
+   "tipo": "Datilo",
+   "ini": 485.43,
+   "dur": 3.66,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“NO SERIOUS",
+     "SAFETY HAZARD.”"
+    ],
+    "fundo": "F20.png"
+   }
+  },
+  {
+   "id": "S6-4",
+   "bloco": "S6",
+   "item": 5,
+   "tipo": "LinhaTempo",
+   "ini": 489.09,
+   "dur": 3.66,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "DEC 31",
+      "LABELS"
+     ],
+     [
+      "JAN 6",
+      "GONE"
+     ]
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "P5-1",
+   "bloco": "P5",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 492.75,
+   "dur": 1.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_furby_3.mp4",
+    "cred": "Source: Tiger Electronics TV ad, 1998",
+    "moldura": true,
+    "clip_dur": 1.45
+   }
+  },
+  {
+   "id": "P5-2",
+   "bloco": "P5",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 494.2,
+   "dur": 3.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C63.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "P5-3",
+   "bloco": "P5",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 497.2,
+   "dur": 1.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O24.png",
+    "palavra": "SPY?",
+    "fita": true
+   }
+  },
+  {
+   "id": "F1-1",
+   "bloco": "F1",
+   "item": 6,
+   "tipo": "CartaoItem",
+   "ini": 498.85,
+   "dur": 3.51,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "FURBY",
+    "anos": "1998–1999",
+    "selo": "TOP SECRET?",
+    "fundo": "C64.png",
+    "img": "O25.png"
+   }
+  },
+  {
+   "id": "F1-2",
+   "bloco": "F1",
+   "item": 6,
+   "tipo": "TVRetro",
+   "ini": 502.36,
+   "dur": 2.95,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_furby_1.mp4",
+    "legenda": "TV AD, 1998",
+    "cred": "Source: Tiger Electronics TV ad, 1998",
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "F1-3",
+   "bloco": "F1",
+   "item": 6,
+   "tipo": "VideoCheio",
+   "ini": 505.31,
+   "dur": 1.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_furby_2.mp4",
+    "cred": "Source: Tiger Electronics TV ad, 1998",
+    "moldura": true,
+    "clip_dur": 1.45
+   }
+  },
+  {
+   "id": "F1-4",
+   "bloco": "F1",
+   "item": 6,
+   "tipo": "StillParallax",
+   "ini": 506.76,
+   "dur": 3.19,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F21.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "F1-5",
+   "bloco": "F1",
+   "item": 6,
+   "tipo": "Datilo",
+   "ini": 509.96,
+   "dur": 3.19,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "DECEMBER 1998."
+    ],
+    "fundo": "C65.png"
+   }
+  },
+  {
+   "id": "F2-1",
+   "bloco": "F2",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 513.15,
+   "dur": 3.18,
+   "fonte": "foto-arquivo",
+   "rotulos": [
+    {
+     "txt": "NSA",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "foto_nsa_hq.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Photo: National Security Agency (public domain)"
+   }
+  },
+  {
+   "id": "F2-2",
+   "bloco": "F2",
+   "item": 6,
+   "tipo": "VideoCheio",
+   "ini": 516.33,
+   "dur": 2.75,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_furby_4.mp4",
+    "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
+    "clip_dur": 2.75
+   }
+  },
+  {
+   "id": "F2-3",
+   "bloco": "F2",
+   "item": 6,
+   "tipo": "ObjetoAnimado",
+   "ini": 519.08,
+   "dur": 3.18,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "RECORDERS: BANNED",
+     "x": 0.6,
+     "y": 0.74,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O26.png",
+    "fundo": "C66.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "F2-4",
+   "bloco": "F2",
+   "item": 6,
+   "tipo": "Datilo",
+   "ini": 522.27,
+   "dur": 3.18,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“TOYS LIKE",
+     "FURBIES”"
+    ],
+    "fundo": "F22.png"
+   }
+  },
+  {
+   "id": "F3-1",
+   "bloco": "F3",
+   "item": 6,
+   "tipo": "Datilo",
+   "ini": 525.45,
+   "dur": 3.55,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "ROGER SHIFFMAN",
+     "TIGER ELECTRONICS"
+    ],
+    "fundo": "C67.png"
+   }
+  },
+  {
+   "id": "F3-2",
+   "bloco": "F3",
+   "item": 6,
+   "tipo": "Datilo",
+   "ini": 529.0,
+   "dur": 4.0,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“ABSOLUTELY NO ABILITY",
+     "TO DO ANY RECORDING",
+     "WHATSOEVER.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "F3-3",
+   "bloco": "F3",
+   "item": 6,
+   "tipo": "VideoCheio",
+   "ini": 533.0,
+   "dur": 2.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_furby_5.mp4",
+    "cred": "Source: KFMB News 8 San Diego, 1999",
+    "moldura": true,
+    "clip_dur": 2.45
+   }
+  },
+  {
+   "id": "F4-1",
+   "bloco": "F4",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 535.45,
+   "dur": 3.1,
+   "fonte": "foto-arquivo",
+   "rotulos": [
+    {
+     "txt": "NO MICROPHONE MEMORY",
+     "x": 0.58,
+     "y": 0.24,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "foto_furbies_2006.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Photo: danieljordahl, CC BY 2.0"
+   }
+  },
+  {
+   "id": "F4-2",
+   "bloco": "F4",
+   "item": 6,
+   "tipo": "Blueprint",
+   "ini": 538.55,
+   "dur": 3.1,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "modo": "teste",
+    "cotas": [
+     "WORDS PRE-LOADED",
+     "UNLOCKED ON A TIMER"
+    ]
+   }
+  },
+  {
+   "id": "F4-3",
+   "bloco": "F4",
+   "item": 6,
+   "tipo": "ObjetoAnimado",
+   "ini": 541.65,
+   "dur": 3.1,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O27.png",
+    "fundo": "C68.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "F4-4",
+   "bloco": "F4",
+   "item": 6,
+   "tipo": "KenBurns",
+   "ini": 544.75,
+   "dur": 3.1,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "ON A SCHEDULE",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C69.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "F5-1",
+   "bloco": "F5",
+   "item": 6,
+   "tipo": "CheckX",
+   "ini": 547.85,
+   "dur": 3.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "FURBY RULE",
+      false
+     ]
+    ],
+    "fundo": "C70.png"
+   }
+  },
+  {
+   "id": "F5-2",
+   "bloco": "F5",
+   "item": 6,
+   "tipo": "StillParallax",
+   "ini": 550.85,
+   "dur": 3.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F23.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "F5-3",
+   "bloco": "F5",
+   "item": 6,
+   "tipo": "Datilo",
+   "ini": 553.85,
+   "dur": 3.0,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "SAME OLD",
+     "RECORDER BAN."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "P6-1",
+   "bloco": "P6",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 556.85,
+   "dur": 3.95,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C71.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "P6-2",
+   "bloco": "P6",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 560.8,
+   "dur": 2.45,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_pw_8.mp4",
+    "cred": "Source: Universal Newsreel, 1945 (public domain)",
+    "clip_dur": 2.45
+   }
+  },
+  {
+   "id": "P6-3",
+   "bloco": "P6",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 563.25,
+   "dur": 2.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O28.png",
+    "palavra": "FIRE.",
+    "fita": true
+   }
+  },
+  {
+   "id": "W1-1",
+   "bloco": "W1",
+   "item": 7,
+   "tipo": "CartaoItem",
+   "ini": 565.25,
+   "dur": 3.13,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "POWER WHEELS",
+    "anos": "1998–2001",
+    "selo": "HIDDEN FIRES",
+    "fundo": "C72.png",
+    "img": "O29.png"
+   }
+  },
+  {
+   "id": "W1-2",
+   "bloco": "W1",
+   "item": 7,
+   "tipo": "TVRetro",
+   "ini": 568.38,
+   "dur": 2.84,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_pw_1.mp4",
+    "legenda": "TV AD, 1992",
+    "cred": "Source: Power Wheels TV ad, 1992",
+    "clip_dur": 2.84
+   }
+  },
+  {
+   "id": "W1-3",
+   "bloco": "W1",
+   "item": 7,
+   "tipo": "VideoCheio",
+   "ini": 571.22,
+   "dur": 2.84,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_pw_4.mp4",
+    "cred": "Source: Power Wheels TV ad, 1992",
+    "moldura": true,
+    "clip_dur": 2.84
+   }
+  },
+  {
+   "id": "W1-4",
+   "bloco": "W1",
+   "item": 7,
+   "tipo": "VideoCheio",
+   "ini": 574.06,
+   "dur": 2.84,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_pw_5.mp4",
+    "cred": "Source: Power Wheels TV ad, 1999",
+    "moldura": true,
+    "clip_dur": 2.84
+   }
+  },
+  {
+   "id": "W1-5",
+   "bloco": "W1",
+   "item": 7,
+   "tipo": "StillParallax",
+   "ini": 576.91,
+   "dur": 2.84,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F24.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "W2-1",
+   "bloco": "W2",
+   "item": 7,
+   "tipo": "DocGrifo",
+   "ini": 579.75,
+   "dur": 3.24,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_1998_powerwheels.png",
+    "carimbo": "RECALL · OCT 22, 1998",
+    "cred": "Source: U.S. CPSC (public domain)",
+    "docs_pos": [
+     [
+      0.0049,
+      0.4265,
+      0.9703,
+      0.4833
+     ]
+    ]
+   }
+  },
+  {
+   "id": "W2-2",
+   "bloco": "W2",
+   "item": 7,
+   "tipo": "Numero",
+   "ini": 582.99,
+   "dur": 2.7,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 10000000,
+    "rotulo": "VEHICLES",
+    "sub": "UP TO · RECALLED",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C73.png"
+   }
+  },
+  {
+   "id": "W2-3",
+   "bloco": "W2",
+   "item": 7,
+   "tipo": "VideoCheio",
+   "ini": 585.7,
+   "dur": 2.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_pw_3.mp4",
+    "cred": "Source: Power Wheels TV ad, 1992",
+    "moldura": true,
+    "clip_dur": 2.45
+   }
+  },
+  {
+   "id": "W2-4",
+   "bloco": "W2",
+   "item": 7,
+   "tipo": "ObjetoAnimado",
+   "ini": 588.15,
+   "dur": 2.7,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "OVERHEAT",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O30.png",
+    "fundo": "F25.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "W3-1",
+   "bloco": "W3",
+   "item": 7,
+   "tipo": "DocGrifo",
+   "ini": 590.85,
+   "dur": 3.36,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_1998_powerwheels_fires.png",
+    "carimbo": "~150 FIRES",
+    "cred": "Source: U.S. CPSC (public domain)",
+    "docs_pos": [
+     [
+      0.3292,
+      0.4844,
+      0.5919,
+      0.5156
+     ]
+    ]
+   }
+  },
+  {
+   "id": "W3-2",
+   "bloco": "W3",
+   "item": 7,
+   "tipo": "KenBurns",
+   "ini": 594.21,
+   "dur": 2.8,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C74.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W3-3",
+   "bloco": "W3",
+   "item": 7,
+   "tipo": "VideoCheio",
+   "ini": 597.0,
+   "dur": 1.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_pw_6.mp4",
+    "cred": "Source: Power Wheels TV ad, 1999",
+    "moldura": true,
+    "clip_dur": 1.45
+   }
+  },
+  {
+   "id": "W3-4",
+   "bloco": "W3",
+   "item": 7,
+   "tipo": "StillParallax",
+   "ini": 598.45,
+   "dur": 2.8,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F26.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "W4-1",
+   "bloco": "W4",
+   "item": 7,
+   "tipo": "Numero",
+   "ini": 601.25,
+   "dur": 2.9,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 116,
+    "rotulo": "FIRES IT HEARD ABOUT",
+    "sub": "STARTING IN 1995",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C75.png"
+   }
+  },
+  {
+   "id": "W4-2",
+   "bloco": "W4",
+   "item": 7,
+   "tipo": "StillParallax",
+   "ini": 604.15,
+   "dur": 2.9,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F27.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "W4-3",
+   "bloco": "W4",
+   "item": 7,
+   "tipo": "VideoCheio",
+   "ini": 607.05,
+   "dur": 2.9,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_pw_7.mp4",
+    "cred": "Source: KFMB News 8 San Diego, 1999",
+    "moldura": true,
+    "clip_dur": 2.9
+   }
+  },
+  {
+   "id": "W4-4",
+   "bloco": "W4",
+   "item": 7,
+   "tipo": "LinhaTempo",
+   "ini": 609.95,
+   "dur": 2.9,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "1995",
+      "FIRST FIRES"
+     ],
+     [
+      "1998",
+      "RECALL"
+     ]
+    ],
+    "fundo": "C76.png"
+   }
+  },
+  {
+   "id": "W4b-1",
+   "bloco": "W4b",
+   "item": 7,
+   "tipo": "KenBurns",
+   "ini": 612.85,
+   "dur": 2.55,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C77.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W4b-2",
+   "bloco": "W4b",
+   "item": 7,
+   "tipo": "Datilo",
+   "ini": 615.4,
+   "dur": 2.55,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "ONLY AFTER",
+     "THE AGENCY ASKED."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "W5-1",
+   "bloco": "W5",
+   "item": 7,
+   "tipo": "Datilo",
+   "ini": 617.95,
+   "dur": 2.81,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "ANN BROWN",
+     "CPSC CHAIRMAN"
+    ],
+    "fundo": "F28.png"
+   }
+  },
+  {
+   "id": "W5-2",
+   "bloco": "W5",
+   "item": 7,
+   "tipo": "Datilo",
+   "ini": 620.76,
+   "dur": 3.37,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“KNEW ABOUT HUNDREDS",
+     "OF PROBLEMS… YET DID",
+     "NOTHING FOR YEARS.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "W5-3",
+   "bloco": "W5",
+   "item": 7,
+   "tipo": "KenBurns",
+   "ini": 624.14,
+   "dur": 2.81,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C78.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "W6-1",
+   "bloco": "W6",
+   "item": 7,
+   "tipo": "DocGrifo",
+   "ini": 626.95,
+   "dur": 3.18,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_2001_powerwheels_cap.png",
+    "carimbo": "$1.1M · 2001",
+    "cred": "Source: Federal Register, 2001 (public domain)"
+   }
+  },
+  {
+   "id": "W6-2",
+   "bloco": "W6",
+   "item": 7,
+   "tipo": "Numero",
+   "ini": 630.13,
+   "dur": 2.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 1100000,
+    "rotulo": "CIVIL PENALTY",
+    "sub": "RECORD FOR A TOY COMPANY",
+    "prefixo": "$",
+    "sufixo": "",
+    "fundo": "F29.png"
+   }
+  },
+  {
+   "id": "W6-3",
+   "bloco": "W6",
+   "item": 7,
+   "tipo": "Datilo",
+   "ini": 632.79,
+   "dur": 2.65,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“DENYING THE",
+     "ALLEGATIONS.”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "W6-4",
+   "bloco": "W6",
+   "item": 7,
+   "tipo": "Grade",
+   "ini": 635.44,
+   "dur": 2.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "3 INSTALLMENTS",
+     "x": 0.6,
+     "y": 0.2,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "total": 3,
+    "marcados": 3,
+    "icone": "pessoa",
+    "fundo": "C79.png"
+   }
+  },
+  {
+   "id": "W6-5",
+   "bloco": "W6",
+   "item": 7,
+   "tipo": "ObjetoAnimado",
+   "ini": 638.1,
+   "dur": 2.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O31.png",
+    "fundo": "C80.png",
+    "anim": "balancar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "P7-1",
+   "bloco": "P7",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 640.75,
+   "dur": 3.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C81.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "P7-2",
+   "bloco": "P7",
+   "item": null,
+   "tipo": "StillParallax",
+   "ini": 644.4,
+   "dur": 3.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F30.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "P7-3",
+   "bloco": "P7",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 648.05,
+   "dur": 2.0,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O32.png",
+    "palavra": "COMA.",
+    "fita": true
+   }
+  },
+  {
+   "id": "A1-1",
+   "bloco": "A1",
+   "item": 8,
+   "tipo": "CartaoItem",
+   "ini": 650.05,
+   "dur": 3.13,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "AQUA DOTS",
+    "anos": "2007",
+    "selo": "AGES 4+",
+    "fundo": "C82.png",
+    "img": "O33.png"
+   }
+  },
+  {
+   "id": "A1-2",
+   "bloco": "A1",
+   "item": 8,
+   "tipo": "TVRetro",
+   "ini": 653.18,
+   "dur": 2.84,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_aqua_4.mp4",
+    "legenda": "TV AD, 2007",
+    "cred": "Source: Aqua Dots TV ad, 2007",
+    "clip_dur": 2.84
+   }
+  },
+  {
+   "id": "A1-3",
+   "bloco": "A1",
+   "item": 8,
+   "tipo": "VideoCheio",
+   "ini": 656.02,
+   "dur": 2.84,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_aqua_5.mp4",
+    "cred": "Source: Aqua Dots TV ad, 2007",
+    "moldura": true,
+    "clip_dur": 2.84
+   }
+  },
+  {
+   "id": "A1-4",
+   "bloco": "A1",
+   "item": 8,
+   "tipo": "VideoCheio",
+   "ini": 658.86,
+   "dur": 2.84,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_aqua_6.mp4",
+    "cred": "Source: Aqua Dots TV ad, 2007",
+    "moldura": true,
+    "clip_dur": 2.84
+   }
+  },
+  {
+   "id": "A1-5",
+   "bloco": "A1",
+   "item": 8,
+   "tipo": "VideoCheio",
+   "ini": 661.71,
+   "dur": 2.84,
+   "fonte": "liberado",
+   "rotulos": [
+    {
+     "txt": "“ARTS & CRAFTS”",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "magenta",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_aqua_2.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 2.84
+   }
+  },
+  {
+   "id": "A2-1",
+   "bloco": "A2",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 664.55,
+   "dur": 2.62,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "1,5-PENTANEDIOL",
+     "x": 0.6,
+     "y": 0.24,
+     "cor": "verde",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O34.png",
+    "fundo": "C83.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "A2-2",
+   "bloco": "A2",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 667.17,
+   "dur": 2.62,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C84.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "A2-3",
+   "bloco": "A2",
+   "item": 8,
+   "tipo": "ObjetoAnimado",
+   "ini": 669.8,
+   "dur": 2.62,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "1,4-BUTANEDIOL",
+     "x": 0.6,
+     "y": 0.24,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O35.png",
+    "fundo": "F31.png",
+    "anim": "balancar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "A2-4",
+   "bloco": "A2",
+   "item": 8,
+   "tipo": "VideoCheio",
+   "ini": 672.42,
+   "dur": 2.62,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_aqua_1.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 2.62
+   }
+  },
+  {
+   "id": "A3-1",
+   "bloco": "A3",
+   "item": 8,
+   "tipo": "Blueprint",
+   "ini": 675.05,
+   "dur": 2.77,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "modo": "teste",
+    "cotas": [
+     "1,4-BUTANEDIOL",
+     "→ GHB IN THE BODY"
+    ]
+   }
+  },
+  {
+   "id": "A3-2",
+   "bloco": "A3",
+   "item": 8,
+   "tipo": "DocGrifo",
+   "ini": 677.82,
+   "dur": 3.32,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_2007_aquadots_coma.png",
+    "carimbo": "COMA · 2007",
+    "cred": "Source: U.S. CPSC (public domain)",
+    "docs_pos": [
+     [
+      0.1864,
+      0.4844,
+      0.9417,
+      0.5156
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A3-3",
+   "bloco": "A3",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 681.14,
+   "dur": 2.77,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C85.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "A3-4",
+   "bloco": "A3",
+   "item": 8,
+   "tipo": "StillParallax",
+   "ini": 683.91,
+   "dur": 2.77,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F32.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "A3-5",
+   "bloco": "A3",
+   "item": 8,
+   "tipo": "Datilo",
+   "ini": 686.68,
+   "dur": 2.77,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "GHB:",
+     "THE “KNOCKOUT DRUG”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "A4-1",
+   "bloco": "A4",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 689.45,
+   "dur": 3.43,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C86.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "A4-2",
+   "bloco": "A4",
+   "item": 8,
+   "tipo": "Numero",
+   "ini": 692.87,
+   "dur": 3.43,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 5,
+    "rotulo": "DAYS IN HOSPITAL",
+    "sub": "ANOTHER CHILD",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "F33.png"
+   }
+  },
+  {
+   "id": "A4-3",
+   "bloco": "A4",
+   "item": 8,
+   "tipo": "VideoCheio",
+   "ini": 696.3,
+   "dur": 1.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_11.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 1.95
+   }
+  },
+  {
+   "id": "A4b-1",
+   "bloco": "A4b",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 698.25,
+   "dur": 2.53,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "RECALL · NOV 7, 2007",
+     "x": 0.6,
+     "y": 0.24,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C87.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "A4b-2",
+   "bloco": "A4b",
+   "item": 8,
+   "tipo": "Numero",
+   "ini": 700.78,
+   "dur": 2.53,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 4200000,
+    "rotulo": "KITS RECALLED",
+    "sub": "NOV 7, 2007",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C88.png"
+   }
+  },
+  {
+   "id": "A4b-3",
+   "bloco": "A4b",
+   "item": 8,
+   "tipo": "StillParallax",
+   "ini": 703.32,
+   "dur": 2.53,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F34.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "A5-1",
+   "bloco": "A5",
+   "item": 8,
+   "tipo": "LinhaTempo",
+   "ini": 705.85,
+   "dur": 2.8,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "marcos": [
+     [
+      "NOV 7",
+      "RECALL"
+     ],
+     [
+      "DEC 25",
+      "CHRISTMAS"
+     ]
+    ],
+    "fundo": "F35.png"
+   }
+  },
+  {
+   "id": "A5-2",
+   "bloco": "A5",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 708.65,
+   "dur": 2.8,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C89.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "A6-1",
+   "bloco": "A6",
+   "item": 8,
+   "tipo": "Datilo",
+   "ini": 711.45,
+   "dur": 2.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "RICHARD O'BRIEN",
+     "CPSC"
+    ],
+    "fundo": "C90.png"
+   }
+  },
+  {
+   "id": "A6-2",
+   "bloco": "A6",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 714.33,
+   "dur": 2.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C91.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "A6-3",
+   "bloco": "A6",
+   "item": 8,
+   "tipo": "StillParallax",
+   "ini": 717.21,
+   "dur": 2.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F36.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "A6-4",
+   "bloco": "A6",
+   "item": 8,
+   "tipo": "Datilo",
+   "ini": 720.09,
+   "dur": 2.88,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“BEADS THAT",
+     "STUCK BETTER”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "A6-5",
+   "bloco": "A6",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 722.97,
+   "dur": 2.88,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C92.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "A7-1",
+   "bloco": "A7",
+   "item": 8,
+   "tipo": "DocGrifo",
+   "ini": 725.85,
+   "dur": 3.35,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_fr_2011_spinmaster_cap.png",
+    "carimbo": "$1.3M · 2011",
+    "cred": "Source: Federal Register, 2011 (public domain)"
+   }
+  },
+  {
+   "id": "A7-2",
+   "bloco": "A7",
+   "item": 8,
+   "tipo": "Numero",
+   "ini": 729.2,
+   "dur": 2.79,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 1300000,
+    "rotulo": "CIVIL PENALTY",
+    "sub": "SPIN MASTER · 2011",
+    "prefixo": "$",
+    "sufixo": "",
+    "fundo": "F37.png"
+   }
+  },
+  {
+   "id": "A7-3",
+   "bloco": "A7",
+   "item": 8,
+   "tipo": "CheckX",
+   "ini": 731.98,
+   "dur": 2.79,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "REPORTED IN TIME",
+      false
+     ]
+    ],
+    "fundo": "C93.png"
+   }
+  },
+  {
+   "id": "A7-4",
+   "bloco": "A7",
+   "item": 8,
+   "tipo": "KenBurns",
+   "ini": 734.77,
+   "dur": 2.79,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "A BIGGER CHANGE",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "ciano",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C94.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "A7-5",
+   "bloco": "A7",
+   "item": 8,
+   "tipo": "StillParallax",
+   "ini": 737.56,
+   "dur": 2.79,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F38.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "P8-1",
+   "bloco": "P8",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 740.35,
+   "dur": 3.09,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C95.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "P8-2",
+   "bloco": "P8",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 743.44,
+   "dur": 3.09,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_mag_5.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 3.09
+   }
+  },
+  {
+   "id": "P8-3",
+   "bloco": "P8",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 746.53,
+   "dur": 1.92,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_10.mp4",
+    "cred": "Source: U.S. CPSC, 1970s (CC BY)",
+    "clip_dur": 1.92
+   }
+  },
+  {
+   "id": "P8-4",
+   "bloco": "P8",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 748.45,
+   "dur": 1.7,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O36.png",
+    "palavra": "SURGERY.",
+    "fita": true
+   }
+  },
+  {
+   "id": "M1-1",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "CartaoItem",
+   "ini": 750.15,
+   "dur": 3.75,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "MAGNETIX",
+    "anos": "2005–2007",
+    "selo": "SWALLOWED",
+    "fundo": "C96.png",
+    "img": "O37.png"
+   }
+  },
+  {
+   "id": "M1-2",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "TVRetro",
+   "ini": 753.9,
+   "dur": 2.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_mag_1.mp4",
+    "legenda": "TV AD, 2005",
+    "cred": "Source: RoseArt TV ad, 2005",
+    "clip_dur": 2.45
+   }
+  },
+  {
+   "id": "M1-3",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "VideoCheio",
+   "ini": 756.35,
+   "dur": 1.45,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_mag_2.mp4",
+    "inicio": 1.5,
+    "cred": "Source: RoseArt TV ad, 2005",
+    "moldura": true,
+    "clip_dur": 1.45
+   }
+  },
+  {
+   "id": "M1-4",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "VideoCheio",
+   "ini": 757.8,
+   "dur": 2.95,
+   "fonte": "terceiro",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_mag_3.mp4",
+    "cred": "Source: RoseArt TV ad, 2005",
+    "moldura": true,
+    "clip_dur": 2.95
+   }
+  },
+  {
+   "id": "M1-5",
+   "bloco": "M1",
+   "item": 9,
+   "tipo": "ObjetoAnimado",
+   "ini": 760.75,
+   "dur": 3.4,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "IT FALLS OUT",
+     "x": 0.6,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "objeto": "O38.png",
+    "fundo": "F39.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "M2-1",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "Blueprint",
+   "ini": 764.15,
+   "dur": 2.73,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "modo": "teste",
+    "cotas": [
+     "2+ MAGNETS",
+     "PINCH THROUGH THE WALLS"
+    ]
+   }
+  },
+  {
+   "id": "M2-2",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 766.87,
+   "dur": 2.73,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C97.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M2-3",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "VideoCheio",
+   "ini": 769.6,
+   "dur": 2.73,
+   "fonte": "liberado",
+   "rotulos": [
+    {
+     "txt": "SMALL MAGNETS",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_mag_4.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 2.73
+   }
+  },
+  {
+   "id": "M2-4",
+   "bloco": "M2",
+   "item": 9,
+   "tipo": "ObjetoAnimado",
+   "ini": 772.32,
+   "dur": 2.73,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O39.png",
+    "fundo": "C98.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "M3-1",
+   "bloco": "M3",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 775.05,
+   "dur": 2.35,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C99.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M3-2",
+   "bloco": "M3",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 777.4,
+   "dur": 2.35,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "THANKSGIVING",
+     "2005."
+    ],
+    "fundo": "F40.png"
+   }
+  },
+  {
+   "id": "M4-1",
+   "bloco": "M4",
+   "item": 9,
+   "tipo": "DocGrifo",
+   "ini": 779.75,
+   "dur": 3.02,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_2006_magnetix.png",
+    "carimbo": "RECALL · MARCH 2006",
+    "cred": "Source: U.S. CPSC (public domain)",
+    "docs_pos": [
+     [
+      0.0674,
+      0.4844,
+      0.5542,
+      0.5156
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M4-2",
+   "bloco": "M4",
+   "item": 9,
+   "tipo": "Numero",
+   "ini": 782.77,
+   "dur": 2.52,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 3800000,
+    "rotulo": "SETS",
+    "sub": "OFFERED REPLACEMENT",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C100.png"
+   }
+  },
+  {
+   "id": "M4-3",
+   "bloco": "M4",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 785.28,
+   "dur": 2.52,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“UNUSUALLY",
+     "ABUSIVE PLAY”"
+    ],
+    "fundo": "F41.png"
+   }
+  },
+  {
+   "id": "M4-4",
+   "bloco": "M4",
+   "item": 9,
+   "tipo": "VideoCheio",
+   "ini": 787.8,
+   "dur": 2.45,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_mag_6.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 2.45
+   }
+  },
+  {
+   "id": "M4b-1",
+   "bloco": "M4b",
+   "item": 9,
+   "tipo": "Numero",
+   "ini": 790.25,
+   "dur": 2.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 1000,
+    "rotulo": "COMPLAINTS",
+    "sub": "BEFORE FIRST REPORT",
+    "prefixo": "",
+    "sufixo": "+",
+    "fundo": "C101.png"
+   }
+  },
+  {
+   "id": "M4b-2",
+   "bloco": "M4b",
+   "item": 9,
+   "tipo": "StillParallax",
+   "ini": 793.07,
+   "dur": 2.82,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F42.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "M4b-3",
+   "bloco": "M4b",
+   "item": 9,
+   "tipo": "VideoCheio",
+   "ini": 795.9,
+   "dur": 1.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsc_10.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 1.95
+   }
+  },
+  {
+   "id": "M5-1",
+   "bloco": "M5",
+   "item": 9,
+   "tipo": "DocGrifo",
+   "ini": 797.85,
+   "dur": 3.26,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_2007_magnetix_expanded.png",
+    "carimbo": "APRIL 2007 · 4M+",
+    "cred": "Source: U.S. CPSC (public domain)",
+    "docs_pos": [
+     [
+      0.5477,
+      0.4751,
+      0.8369,
+      0.5067
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M5-2",
+   "bloco": "M5",
+   "item": 9,
+   "tipo": "Numero",
+   "ini": 801.11,
+   "dur": 2.71,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 27,
+    "rotulo": "CHILDREN HURT",
+    "sub": "INTESTINAL INJURIES",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C102.png"
+   }
+  },
+  {
+   "id": "M5-3",
+   "bloco": "M5",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 803.82,
+   "dur": 2.71,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "NANCY NORD",
+     "ACTING CPSC CHAIRMAN"
+    ],
+    "fundo": "F43.png"
+   }
+  },
+  {
+   "id": "M5-4",
+   "bloco": "M5",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 806.54,
+   "dur": 2.71,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“DEEPLY CONCERNED”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "M5b-1",
+   "bloco": "M5b",
+   "item": 9,
+   "tipo": "DocGrifo",
+   "ini": 809.25,
+   "dur": 3.55,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_hearing_2007_magnetix.png",
+    "carimbo": "SENATE · 2007",
+    "cred": "Source: U.S. Congress hearing record, 2007 (public domain)",
+    "docs_pos": [
+     [
+      0.2516,
+      0.4531,
+      0.5934,
+      0.498
+     ]
+    ]
+   }
+  },
+  {
+   "id": "M5b-2",
+   "bloco": "M5b",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 812.8,
+   "dur": 3.25,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "SEN. DICK DURBIN:",
+     "“A GUNSHOT WOUND",
+     "TO THE STOMACH”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "M6-1",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 816.05,
+   "dur": 3.2,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C103.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M6-2",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 819.25,
+   "dur": 3.2,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "ASTM F963-07",
+     "FIRST MAGNET LIMIT"
+    ],
+    "fundo": "F44.png"
+   }
+  },
+  {
+   "id": "M6-3",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "CheckX",
+   "ini": 822.45,
+   "dur": 3.2,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "itens": [
+     [
+      "VOLUNTARY",
+      true
+     ],
+     [
+      "LAW",
+      false
+     ]
+    ],
+    "fundo": "C104.png"
+   }
+  },
+  {
+   "id": "M6-4",
+   "bloco": "M6",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 825.65,
+   "dur": 3.2,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "A GUIDELINE,",
+     "NOT A LAW."
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "M7-1",
+   "bloco": "M7",
+   "item": 9,
+   "tipo": "KenBurns",
+   "ini": 828.85,
+   "dur": 2.6,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C105.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "M7-2",
+   "bloco": "M7",
+   "item": 9,
+   "tipo": "Datilo",
+   "ini": 831.45,
+   "dur": 2.6,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "THE HOLE."
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "P9-1",
+   "bloco": "P9",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 834.05,
+   "dur": 2.25,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_1.mp4",
+    "cred": "Source: U.S. CPSC, 2018 (CC BY)",
+    "clip_dur": 2.25
+   }
+  },
+  {
+   "id": "P9-2",
+   "bloco": "P9",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 836.3,
+   "dur": 1.92,
+   "fonte": "liberado",
+   "rotulos": [
+    {
+     "txt": "LEAD SOLDIER",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_natal_3.mp4",
+    "cred": "Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC)",
+    "clip_dur": 1.92
+   }
+  },
+  {
+   "id": "P9-3",
+   "bloco": "P9",
+   "item": null,
+   "tipo": "NextUp",
+   "ini": 838.22,
+   "dur": 1.23,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "texto": "NEXT UP",
+    "img": "O40.png",
+    "palavra": "LEAD.",
+    "fita": true
+   }
+  },
+  {
+   "id": "L1-1",
+   "bloco": "L1",
+   "item": 10,
+   "tipo": "CartaoItem",
+   "ini": 839.45,
+   "dur": 2.98,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "nome": "LEAD-PAINT TOYS",
+    "anos": "2007–2008",
+    "selo": "RECALLED",
+    "fundo": "C106.png",
+    "img": "O41.png"
+   }
+  },
+  {
+   "id": "L1-2",
+   "bloco": "L1",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 842.43,
+   "dur": 2.71,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C107.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "L1-3",
+   "bloco": "L1",
+   "item": 10,
+   "tipo": "StillParallax",
+   "ini": 845.13,
+   "dur": 2.71,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F45.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "L1-4",
+   "bloco": "L1",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 847.84,
+   "dur": 2.71,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_12.mp4",
+    "cred": "Source: U.S. CPSC, 2011 (CC BY)",
+    "clip_dur": 2.71
+   }
+  },
+  {
+   "id": "L1-5",
+   "bloco": "L1",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 850.54,
+   "dur": 2.71,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "SUMMER 2007."
+    ],
+    "fundo": "C108.png"
+   }
+  },
+  {
+   "id": "L2-1",
+   "bloco": "L2",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 853.25,
+   "dur": 3.76,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_2007_fisherprice.png",
+    "carimbo": "RECALL · AUG 2, 2007",
+    "cred": "Source: U.S. CPSC (public domain)",
+    "docs_pos": [
+     [
+      0.0674,
+      0.4844,
+      0.5337,
+      0.5156
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L2-2",
+   "bloco": "L2",
+   "item": 10,
+   "tipo": "Numero",
+   "ini": 857.01,
+   "dur": 3.13,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 967000,
+    "rotulo": "TOYS",
+    "sub": "FISHER-PRICE · AUG 2007",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C109.png"
+   }
+  },
+  {
+   "id": "L2-3",
+   "bloco": "L2",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 860.14,
+   "dur": 3.76,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsc_2007_sarge.png",
+    "carimbo": "SARGE · AUG 2007",
+    "cred": "Source: U.S. CPSC (public domain)",
+    "docs_pos": [
+     [
+      0.0674,
+      0.4844,
+      0.6571,
+      0.5156
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L2-4",
+   "bloco": "L2",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 863.9,
+   "dur": 1.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_2.mp4",
+    "cred": "Source: U.S. CPSC, 2018 (CC BY)",
+    "clip_dur": 1.95
+   }
+  },
+  {
+   "id": "L3-1",
+   "bloco": "L3",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 865.85,
+   "dur": 2.12,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_3.mp4",
+    "cred": "Source: U.S. CPSC, 2018 (CC BY)",
+    "clip_dur": 2.12
+   }
+  },
+  {
+   "id": "L3-2",
+   "bloco": "L3",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 867.97,
+   "dur": 2.91,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C110.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "L3-3",
+   "bloco": "L3",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 870.89,
+   "dur": 2.75,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_4.mp4",
+    "cred": "Source: U.S. CPSC, 2018 (CC BY)",
+    "clip_dur": 2.75
+   }
+  },
+  {
+   "id": "L3-4",
+   "bloco": "L3",
+   "item": 10,
+   "tipo": "StillParallax",
+   "ini": 873.64,
+   "dur": 2.91,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "F46.png",
+    "rotulo_ia": "ILLUSTRATION",
+    "de": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "para": [
+     0.53,
+     0.48,
+     1.12
+    ]
+   }
+  },
+  {
+   "id": "L4-1",
+   "bloco": "L4",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 876.55,
+   "dur": 3.75,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_hearing_2007_senado.png",
+    "carimbo": "SENATE · SEPT 2007",
+    "cred": "Source: U.S. Congress hearing record, 2007 (public domain)",
+    "docs_pos": [
+     [
+      0.2353,
+      0.3824,
+      0.6896,
+      0.4491
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L4-2",
+   "bloco": "L4",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 880.3,
+   "dur": 3.12,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "BOB ECKERT",
+     "MATTEL CEO"
+    ],
+    "fundo": "C111.png"
+   }
+  },
+  {
+   "id": "L4-3",
+   "bloco": "L4",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 883.43,
+   "dur": 3.12,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“AS A DAD.”"
+    ],
+    "fundo": "#FFD23F"
+   }
+  },
+  {
+   "id": "L4b-1",
+   "bloco": "L4b",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 886.55,
+   "dur": 2.59,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "< ½ OF 1%"
+    ],
+    "fundo": "F47.png"
+   }
+  },
+  {
+   "id": "L4b-2",
+   "bloco": "L4b",
+   "item": 10,
+   "tipo": "Datilo",
+   "ini": 889.14,
+   "dur": 2.59,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "“THAT NUMBER",
+     "SHOULD BE ZERO.”"
+    ],
+    "fundo": "#15121C"
+   }
+  },
+  {
+   "id": "L4b-3",
+   "bloco": "L4b",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 891.74,
+   "dur": 3.11,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_hearing_2007_sarge.png",
+    "carimbo": "HEARING · 2007",
+    "cred": "Source: U.S. Congress hearing record, 2007 (public domain)",
+    "docs_pos": [
+     [
+      0.2848,
+      0.4815,
+      0.4096,
+      0.5185
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L5-1",
+   "bloco": "L5",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 894.85,
+   "dur": 3.67,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_hearing_2007_camara.png",
+    "carimbo": "HOUSE · SEPT 2007",
+    "cred": "Source: U.S. Congress hearing record, 2007 (public domain)",
+    "docs_pos": [
+     [
+      0.2751,
+      0.3266,
+      0.7249,
+      0.4692
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L5-2",
+   "bloco": "L5",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 898.52,
+   "dur": 3.06,
+   "fonte": "Codex+Remotion",
+   "rotulos": [
+    {
+     "txt": "NO REQUIREMENT",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "vermelho",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "C112.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "L5-3",
+   "bloco": "L5",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 901.58,
+   "dur": 1.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_5.mp4",
+    "cred": "Source: U.S. CPSC, 2018 (CC BY)",
+    "clip_dur": 1.95
+   }
+  },
+  {
+   "id": "L5-4",
+   "bloco": "L5",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 903.53,
+   "dur": 2.42,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_6.mp4",
+    "cred": "Source: U.S. CPSC, 2018 (CC BY)",
+    "clip_dur": 2.42
+   }
+  },
+  {
+   "id": "L6-1",
+   "bloco": "L6",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 905.95,
+   "dur": 2.41,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsia_2008_titulo.png",
+    "carimbo": "LAW · AUG 14, 2008",
+    "cred": "Source: Pub. L. 110-314, 2008 (public domain)",
+    "docs_pos": [
+     [
+      0.2651,
+      0.4491,
+      0.6233,
+      0.5509
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L6-2",
+   "bloco": "L6",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 908.36,
+   "dur": 2.01,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsia_1.mp4",
+    "cred": "Source: U.S. CPSC, 2022 (CC BY)",
+    "clip_dur": 2.01
+   }
+  },
+  {
+   "id": "L6-3",
+   "bloco": "L6",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 910.38,
+   "dur": 2.41,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsia_2008_600ppm.png",
+    "carimbo": "LEAD LIMITS",
+    "cred": "Source: Pub. L. 110-314, 2008 (public domain)",
+    "docs_pos": [
+     [
+      0.2418,
+      0.5158,
+      0.7102,
+      0.5949
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L6-4",
+   "bloco": "L6",
+   "item": 10,
+   "tipo": "Numero",
+   "ini": 912.79,
+   "dur": 2.01,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "de": 0,
+    "ate": 90,
+    "rotulo": "PPM IN TOY PAINT",
+    "sub": "CPSIA · 2008",
+    "prefixo": "",
+    "sufixo": "",
+    "fundo": "C113.png"
+   }
+  },
+  {
+   "id": "L6-5",
+   "bloco": "L6",
+   "item": 10,
+   "tipo": "DocGrifo",
+   "ini": 914.8,
+   "dur": 2.41,
+   "fonte": "documento",
+   "rotulos": [],
+   "props": {
+    "img": "doc_cpsia_2008_100ppm.png",
+    "carimbo": "THIRD-PARTY TESTING",
+    "cred": "Source: Pub. L. 110-314, 2008 (public domain)",
+    "docs_pos": [
+     [
+      0.4246,
+      0.4766,
+      0.6242,
+      0.5196
+     ]
+    ]
+   }
+  },
+  {
+   "id": "L6-6",
+   "bloco": "L6",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 917.22,
+   "dur": 1.92,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_7.mp4",
+    "cred": "Source: U.S. CPSC, 2018 (CC BY)",
+    "clip_dur": 1.92
+   }
+  },
+  {
+   "id": "L6-7",
+   "bloco": "L6",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 919.14,
+   "dur": 2.01,
+   "fonte": "documento",
+   "rotulos": [
+    {
+     "txt": "1977: 600 PPM",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "img": "doc_fr_1977_leadpaint_ban.png",
+    "de": [
+     0.5,
+     0.45,
+     1.0
+    ],
+    "para": [
+     0.5,
+     0.52,
+     1.1
+    ],
+    "cred": "Source: Federal Register, 1977 (public domain)"
+   }
+  },
+  {
+   "id": "L7-1",
+   "bloco": "L7",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 921.15,
+   "dur": 2.27,
+   "fonte": "Remotion",
+   "rotulos": [
+    {
+     "txt": "REMEMBER?",
+     "x": 0.62,
+     "y": 0.26,
+     "cor": "amarelo",
+     "t": 0.25,
+     "rot": -4
+    }
+   ],
+   "props": {
+    "clip": "rv_gilbert_6.mp4",
+    "inicio": 0,
+    "callback": true
+   }
+  },
+  {
+   "id": "L7-2",
+   "bloco": "L7",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 923.42,
+   "dur": 2.27,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_8.mp4",
+    "cred": "Source: U.S. CPSC, 2018 (CC BY)",
+    "clip_dur": 2.27
+   }
+  },
+  {
+   "id": "L7-3",
+   "bloco": "L7",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 925.7,
+   "dur": 2.27,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_10.mp4",
+    "cred": "Source: U.S. CPSC, 2011 (CC BY)",
+    "clip_dur": 2.27
+   }
+  },
+  {
+   "id": "L7-4",
+   "bloco": "L7",
+   "item": 10,
+   "tipo": "KenBurns",
+   "ini": 927.97,
+   "dur": 2.27,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C114.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "L8-1",
+   "bloco": "L8",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 930.25,
+   "dur": 2.77,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_11.mp4",
+    "cred": "Source: U.S. CPSC, 2011 (CC BY)",
+    "clip_dur": 2.77
+   }
+  },
+  {
+   "id": "L8-2",
+   "bloco": "L8",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 933.02,
+   "dur": 2.77,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsia_2.mp4",
+    "cred": "Source: U.S. CPSC, 2009 (CC BY)",
+    "clip_dur": 2.77
+   }
+  },
+  {
+   "id": "L8-3",
+   "bloco": "L8",
+   "item": 10,
+   "tipo": "VideoCheio",
+   "ini": 935.8,
+   "dur": 1.75,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_chumbo_9.mp4",
+    "cred": "Source: U.S. CPSC, 2018 (CC BY)",
+    "clip_dur": 1.75
+   }
+  },
+  {
+   "id": "FC1-1",
+   "bloco": "FC1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 937.55,
+   "dur": 1.9,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsia_3.mp4",
+    "cred": "Source: U.S. CPSC, 2009 (CC BY)",
+    "clip_dur": 1.9
+   }
+  },
+  {
+   "id": "FC1-2",
+   "bloco": "FC1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 939.45,
+   "dur": 1.9,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_natal_2.mp4",
+    "cred": "Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC)",
+    "clip_dur": 1.9
+   }
+  },
+  {
+   "id": "FC1-3",
+   "bloco": "FC1",
+   "item": null,
+   "tipo": "KenBurns",
+   "ini": 941.36,
+   "dur": 1.9,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "img": "C115.png",
+    "de": [
+     0.5,
+     0.5,
+     1.02
+    ],
+    "para": [
+     0.56,
+     0.47,
+     1.15
+    ],
+    "cred": "Illustration"
+   }
+  },
+  {
+   "id": "FC1-4",
+   "bloco": "FC1",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 943.26,
+   "dur": 1.9,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsia_4.mp4",
+    "cred": "Source: U.S. CPSC, 2009 (CC BY)",
+    "clip_dur": 1.9
+   }
+  },
+  {
+   "id": "FC1-5",
+   "bloco": "FC1",
+   "item": null,
+   "tipo": "Datilo",
+   "ini": 945.17,
+   "dur": 2.28,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "linhas": [
+     "NAUGHTIEST NAME",
+     "ON THE LIST:",
+     "THE RULEBOOK."
+    ],
+    "fundo": "F48.png"
+   }
+  },
+  {
+   "id": "FC2-1",
+   "bloco": "FC2",
+   "item": null,
+   "tipo": "VideoCheio",
+   "ini": 947.45,
+   "dur": 1.95,
+   "fonte": "liberado",
+   "rotulos": [],
+   "props": {
+    "clip": "rv_cpsia_5.mp4",
+    "cred": "Source: U.S. CPSC, 2009 (CC BY)",
+    "clip_dur": 1.95
+   }
+  },
+  {
+   "id": "FC2-2",
+   "bloco": "FC2",
+   "item": null,
+   "tipo": "ObjetoAnimado",
+   "ini": 949.4,
+   "dur": 3.65,
+   "fonte": "Codex+Remotion",
+   "rotulos": [],
+   "props": {
+    "objeto": "O42.png",
+    "fundo": "C116.png",
+    "anim": "pulsar",
+    "escala": 1.25
+   }
+  },
+  {
+   "id": "FC2-3",
+   "bloco": "FC2",
+   "item": null,
+   "tipo": "CartaoVideo",
+   "ini": 953.05,
+   "dur": 4.0,
+   "fonte": "Remotion",
+   "rotulos": [],
+   "props": {
+    "titulo": "THE MOST DANGEROUS VINTAGE CANDY EVER SOLD",
+    "img": "thumb_002_A.jpg",
+    "texto": "WATCH NEXT",
+    "fita": true
+   }
+  }
+ ]
+}

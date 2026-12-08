@@ -1,0 +1,269 @@
+{
+ "pasta": "canais/come-again/videos/003-christmas-toys",
+ "roteiro": "canais/come-again/videos/003-christmas-toys/blocos.json",
+ "idioma": "en",
+ "blocos": 90,
+ "nota": 2.8,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [
+  38
+ ],
+ "referencias": [
+  {
+   "cobertura": 0.03333333333333333,
+   "ordem": 0.6666666666666666,
+   "ngramas": 0.0053435114503816794,
+   "sim_media": 0.13787252150538726,
+   "gemeos": 3,
+   "blocos": 90,
+   "posicoes": [
+    [
+     3,
+     243
+    ],
+    [
+     38,
+     40
+    ],
+    [
+     47,
+     184
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 3,
+     "cos": 0.31,
+     "nosso": "It was called the U-238 Atomic Energy Lab, and it came from Alfred Carlton Gilbert, the New Haven toy maker who had already sold America the Erector Set.",
+     "ref": "Gilbert toy company also released the Atomic Energy Lab in 1950. This set taught kids how to conduct up to 150 chemical reaction experiments."
+    },
+    {
+     "bloco": 47,
+     "cos": 0.31,
+     "nosso": "Furby. A fuzzy robot owl that started out speaking its own language, then slowly switched to English, as if it were learning from you. That was the whole selling point. And in December 1998, that was the problem.",
+     "ref": "toys were programmed to speak their own language called Furbish, as well as phrases in English. Over the years, Furby has been programmed to speak 24 languages."
+    },
+    {
+     "bloco": 38,
+     "cos": 0.31,
+     "nosso": "Remember the doll from the riot? Years later, the same Cabbage Patch line came back for Christmas 1996 with a new trick: Snacktime Kids, the dolls that ate.",
+     "ref": "1994, toy company Mattel took over their manufacturing, and in 1996 their Snacktime Cabbage Patch kid was released. This doll was designed to ‘eat’ the plastic"
+    }
+   ],
+   "ref": "canais/come-again/videos/003-christmas-toys/ref/manada-fm7u26qdJW4.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 4290,
+   "nota": 2.8,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.022222222222222223,
+   "ordem": 0.0,
+   "ngramas": 0.003816793893129771,
+   "sim_media": 0.13248799315180476,
+   "gemeos": 2,
+   "blocos": 90,
+   "posicoes": [
+    [
+     38,
+     222
+    ],
+    [
+     61,
+     200
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 38,
+     "cos": 0.36,
+     "nosso": "Remember the doll from the riot? Years later, the same Cabbage Patch line came back for Christmas 1996 with a new trick: Snacktime Kids, the dolls that ate.",
+     "ref": "Hungry Hippos here comes the cannibal Cabbage Patch Kids snack time dolls were a must have gift for Christmas 1996 they could bite and swallow plastic"
+    },
+    {
+     "bloco": 61,
+     "cos": 0.33,
+     "nosso": "Aqua Dots. Tiny colored beads you arranged into a picture, sprayed with water, and they fused together. An arts and crafts kit for ages four and up. What could be more wholesome? Well, that depends on the glue.",
+     "ref": "dots you create spray and play aquad Dots are small colorful balls that you arrange into patterns or images spray the design with water and they solidify"
+    }
+   ],
+   "ref": "canais/come-again/videos/003-christmas-toys/ref/manada-MAgM3opu7H0.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 4367,
+   "nota": 1.5,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.011111111111111112,
+   "ordem": 0.0,
+   "ngramas": 0.0030534351145038168,
+   "sim_media": 0.14060024352324837,
+   "gemeos": 1,
+   "blocos": 90,
+   "posicoes": [
+    [
+     48,
+     8
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 48,
+     "cos": 0.33,
+     "nosso": "That month, an internal memo went around the NSA. Personal recording equipment was already banned in its spaces, and the memo said that included toys like Furbies, with built-in recorders that repeat the audio.",
+     "ref": "recording equipment is prohibited. And this includes toys such as Furbies. They thought it could sit on somebody's desk, hear something classified, and then repeat it. And there was one problem,"
+    }
+   ],
+   "ref": "canais/come-again/videos/003-christmas-toys/ref/manada-ot51FtzLbK8.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3154,
+   "nota": 0.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.011111111111111112,
+   "ordem": 0.0,
+   "ngramas": 0.0015267175572519084,
+   "sim_media": 0.1086868162690651,
+   "gemeos": 1,
+   "blocos": 90,
+   "posicoes": [
+    [
+     70,
+     61
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 70,
+     "cos": 0.37,
+     "nosso": "Magnetix. Plastic rods and steel balls that snapped together into towers and bridges. A building set is the most educational gift there is, right? Except these pieces hid tiny, powerful magnets, and the magnets could fall out.",
+     "ref": "together using magnets the problem is that the magnets contained in the plastic connector pieces could easily fall out and children could easily swallow these tiny magnets"
+    }
+   ],
+   "ref": "canais/come-again/videos/003-christmas-toys/ref/manada-PXfOWMgWYLk.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 1947,
+   "nota": 0.7,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.011111111111111112,
+   "ordem": 0.0,
+   "ngramas": 0.0007633587786259542,
+   "sim_media": 0.10782683966242186,
+   "gemeos": 1,
+   "blocos": 90,
+   "posicoes": [
+    [
+     30,
+     94
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 30,
+     "cos": 0.36,
+     "nosso": "Funny thing is, the toy almost wasn't Elmo. It started out as a tickling chimp that a dozen companies turned down, and nearly became a Tasmanian Devil before Sesame Street got it.",
+     "ref": "big with Elmo and his infectious laugh they released Tickle Me Elmo and the Sesame Street doll became the most in-demand toy of the Christmas season during the Tickle"
+    }
+   ],
+   "ref": "canais/come-again/videos/003-christmas-toys/ref/manada-ahG8HcgVJQQ.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 1682,
+   "nota": 0.7,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0022900763358778627,
+   "sim_media": 0.1260582600437475,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/come-again/pesquisa/ritmo-2026-11-30/dados/PZxGZWeoNXE.transcricao.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3128,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0015267175572519084,
+   "sim_media": 0.13078208893927337,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/come-again/videos/003-christmas-toys/ref/manada-2P87ieWQpRU.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 2937,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0007633587786259542,
+   "sim_media": 0.11406090480835127,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/come-again/videos/003-christmas-toys/ref/manada-IjC0Iq-6qeE.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3272,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0007633587786259542,
+   "sim_media": 0.12479675572407714,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/come-again/pesquisa/ritmo-2026-11-30/dados/30jxZ2CMUHc.transcricao.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3235,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.11309206871645103,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/come-again/pesquisa/ritmo-2026-11-30/dados/3Ika6QR1TPE.transcricao.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 2539,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
