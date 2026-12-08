@@ -33,6 +33,9 @@ O `autocomplete` roda por `curl` via WARP (`client=youtube`). O `api` usa o toke
 ### Reprodução (`player.py`, corrigido em 08/12/2026)
 Causa da falha antiga (só 10 de 17 tocavam ≥ 60 s): em headless o **autoplay não começa** (`paused` + `unstarted-mode`, `currentTime` 0) e, às vezes, um **pré-roll fica parado** (`.ad-showing`). O módulo agora: dá `video.play()` mudo e, se não pegar, clica no player; se há anúncio, clica em pular (`.ytp-skip-ad-button`, `.ytp-ad-skip-button*`) ou espera o não pulável terminar; só conta como tocou quando `currentTime` ≥ alvo **fora de anúncio**. Registra por vídeo: `status` = `tocou` | `tocou_apos_anuncio` | `anuncio_pulado` | `falhou_anuncio` | `falhou_autoplay` | `erro_player`, mais `anuncios`/`pulados`. Meta ≥ 90% (conferir em `COLETA.md`, linha "Reprodução").
 
+## Modo "sementes de canal" (08/12/2026, `sem.py`)
+Quando o Rodrigo traz canais (não termos): em `config.json` ponha `"sementes": [urls]` (e `n_pop`, `n_rec`, `n_rel`) depois do `init`, e rode `minerar.py navegar PASTA 500 --fase sementes` (R1 → canais → assistir → R2 → relacionados → R3; repita se sair com 3), escreva os termos de busca a partir dos títulos (registre a origem em `termos-origem.md`) e rode `--fase busca`; depois `dados` e `--fase top` (assiste os 3 mais vistos de cada semente pela API; **`sort=p` na URL e o chip "Popular" não funcionam em headless**). `ficha_video.py ID rotulo PASTA/fichas` faz contact sheets + transcrição (download completo pelo yt-dlp: o ffmpeg não usa o proxy e leva 403). Exemplo: `pesquisa/psicologia-canais-2026-12-08/`.
+
 ## Critérios de análise (mentoria, `relatorios/mentoria/ROTEIRO-MENTORIA.md`)
 - **VPH > 500** (`vph_gt_500` em `videos.csv`; VPH = views ÷ horas desde a publicação, média da vida inteira).
 - **Outlier ≥ 3× a mediana do canal** (`outlier`/`x_mediana`; mediana = últimos 30 vídeos longos > 180 s; só para os canais de `canais.csv`).

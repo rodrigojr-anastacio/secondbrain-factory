@@ -26,10 +26,13 @@ def main():
     i.add_argument("--rodadas-home", type=int, default=3); i.add_argument("--regex"); i.add_argument("--raizes"); i.add_argument("--sufixos"); i.add_argument("--canal-api", default="lugares-guerra-en"); i.add_argument("--n-canais", type=int, default=40)
     for n in ["navegar", "dados", "autocomplete", "montar", "api", "tabelas", "palavras", "home", "thumbs", "coleta"]:
         s = sp.add_parser(n); s.add_argument("pasta"); s.add_argument("orcamento", nargs="?", type=int, default=540)
+        if n == "navegar": s.add_argument("--fase", choices=["sementes", "populares", "top", "busca"], help="modo sementes de canal (config.sementes): sementes = R1+canais+R2+relacionados+R3; busca = termos depois")
     a = ap.parse_args()
     if a.cmd == "init": return init(a)
     P = os.path.abspath(a.pasta)
     if a.cmd == "navegar":
+        if getattr(a, "fase", None):
+            import sem; return sem.rodar(P, a.orcamento, a.fase)
         import nav; return nav.rodar(P, a.orcamento)
     import dados
     seq = dict(autocomplete=dados.autocomplete, montar=dados.montar, api=dados.api, tabelas=dados.tabelas, palavras=dados.palavras, home=dados.home_md, thumbs=dados.thumbs, coleta=dados.coleta_md)

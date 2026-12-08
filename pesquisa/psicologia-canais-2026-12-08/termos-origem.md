@@ -1,0 +1,23 @@
+# Termos de busca e de onde vieram (nada inventado)
+
+- `carl jung` ← títulos Shadow Work/Self Awakens (sufixo '- Carl Jung')
+- `carl jung individuation` ← Shadow Work: 'Individuation: The Final Stage…'
+- `jung shadow work` ← nome do canal The Shadow Work + relacionados
+- `metanoia` ← Shadow Work: 'Metanoia: The Phase…' (22 mil views)
+- `one last message before` ← Digital Solace: padrão 'One Last Message/Reminder Before…'
+- `message from the universe` ← Digital Solace: 'This Will Find You Right Before Your Life Takes Off'
+- `law of detachment` ← QuiteSolace: outlier 725 mil
+- `law of detachment letting go` ← QuiteSolace título completo
+- `letting go` ← home R3: 'Tom Hardy's Powerful Advice on Letting Go'; QuiteSolace
+- `stoic rules to let go of someone` ← home R2: Stoic Saga
+- `stoicism inner peace` ← home R2: Stoic Saga/Stoic Journal
+- `psychology of people who` ← home R2: Koo Psychology 831 mil
+- `psychology of attraction` ← home R3: Human Behavior Psychology
+- `why intelligent people scare society` ← home R3: Psyphos 3,4 mi
+- `schopenhauer` ← home R3: Psyphos
+- `nietzsche solitude` ← home R2: The Temporal Nomad
+- `train your mind to obey you` ← home R3: Presence & Purpose 843 mil
+- `emotional intelligence audiobook` ← home R3: Elite Audiobooks
+- `awakened people` ← Self Awakens: 'Why Awakened People Lose Their Zest For Life'
+- `signs a higher power is protecting you` ← home R2/R3: Sacred Soul Dispatch
+- `law of opposites audiobook` ← home R2/R3: item recorrente

@@ -1,0 +1,776 @@
+corpus,termo,tipo,n_outliers,pct_outliers,n_comuns,pct_comuns,lift,N_outliers,N_comuns
+titulos_de_nicho,carl,palavra,105,29.2,214,17.69,1.65,359,1210
+titulos_de_nicho,jung,palavra,99,27.6,202,16.69,1.65,359,1210
+titulos_de_nicho,carl jung,bigrama,99,27.6,202,16.69,1.65,359,1210
+titulos_de_nicho,stoicism,palavra,88,24.5,382,31.57,0.78,359,1210
+titulos_de_nicho,yourself,palavra,57,15.9,145,11.98,1.32,359,1210
+titulos_de_nicho,psychology,palavra,52,14.5,152,12.56,1.15,359,1210
+titulos_de_nicho,stoic,palavra,46,12.8,151,12.48,1.02,359,1210
+titulos_de_nicho,people,palavra,40,11.1,155,12.81,0.87,359,1210
+titulos_de_nicho,audiobook,palavra,37,10.3,154,12.73,0.81,359,1210
+titulos_de_nicho,life,palavra,36,10.0,101,8.35,1.2,359,1210
+titulos_de_nicho,psychology of,bigrama,35,9.7,123,10.17,0.96,359,1210
+titulos_de_nicho,mindset,palavra,35,9.7,104,8.6,1.13,359,1210
+titulos_de_nicho,sleep,palavra,31,8.6,76,6.28,1.37,359,1210
+titulos_de_nicho,stop,palavra,30,8.4,122,10.08,0.83,359,1210
+titulos_de_nicho,mind,palavra,30,8.4,132,10.91,0.76,359,1210
+titulos_de_nicho,mindset audiobook,bigrama,30,8.4,85,7.02,1.18,359,1210
+titulos_de_nicho,fall,palavra,26,7.2,37,3.06,2.34,359,1210
+titulos_de_nicho,your mind,bigrama,25,7.0,83,6.86,1.01,359,1210
+titulos_de_nicho,deep,palavra,24,6.7,79,6.53,1.02,359,1210
+titulos_de_nicho,of people,bigrama,24,6.7,45,3.72,1.78,359,1210
+titulos_de_nicho,people who,bigrama,24,6.7,49,4.05,1.64,359,1210
+titulos_de_nicho,self,palavra,21,5.8,70,5.79,1.0,359,1210
+titulos_de_nicho,432hz,palavra,20,5.6,112,9.26,0.6,359,1210
+titulos_de_nicho,master,palavra,20,5.6,39,3.22,1.71,359,1210
+titulos_de_nicho,body,palavra,19,5.3,110,9.09,0.58,359,1210
+titulos_de_nicho,only,palavra,19,5.3,22,1.82,2.85,359,1210
+titulos_de_nicho,healing,palavra,19,5.3,125,10.33,0.51,359,1210
+titulos_de_nicho,the psychology,bigrama,19,5.3,87,7.19,0.73,359,1210
+titulos_de_nicho,control,palavra,18,5.0,59,4.88,1.02,359,1210
+titulos_de_nicho,everything,palavra,18,5.0,72,5.95,0.84,359,1210
+titulos_de_nicho,asleep,palavra,17,4.7,16,1.32,3.48,359,1210
+titulos_de_nicho,think,palavra,17,4.7,30,2.48,1.88,359,1210
+titulos_de_nicho,go,palavra,16,4.5,26,2.15,2.04,359,1210
+titulos_de_nicho,never,palavra,16,4.5,78,6.45,0.69,359,1210
+titulos_de_nicho,fall asleep,bigrama,16,4.5,16,1.32,3.27,359,1210
+titulos_de_nicho,stay,palavra,16,4.5,37,3.06,1.44,359,1210
+titulos_de_nicho,your life,bigrama,15,4.2,49,4.05,1.02,359,1210
+titulos_de_nicho,minutes,palavra,15,4.2,26,2.15,1.91,359,1210
+titulos_de_nicho,awakening,palavra,15,4.2,34,2.81,1.47,359,1210
+titulos_de_nicho,frequency,palavra,14,3.9,70,5.79,0.67,359,1210
+titulos_de_nicho,habits,palavra,14,3.9,56,4.63,0.84,359,1210
+titulos_de_nicho,let,palavra,14,3.9,32,2.64,1.45,359,1210
+titulos_de_nicho,need,palavra,14,3.9,24,1.98,1.93,359,1210
+titulos_de_nicho,philosophy,palavra,14,3.9,53,4.38,0.88,359,1210
+titulos_de_nicho,calm,palavra,14,3.9,44,3.64,1.06,359,1210
+titulos_de_nicho,stress,palavra,13,3.6,54,4.46,0.8,359,1210
+titulos_de_nicho,power,palavra,13,3.6,46,3.8,0.94,359,1210
+titulos_de_nicho,focus,palavra,13,3.6,33,2.73,1.31,359,1210
+titulos_de_nicho,someone,palavra,13,3.6,14,1.16,3.02,359,1210
+titulos_de_nicho,motivation,palavra,13,3.6,19,1.57,2.25,359,1210
+titulos_de_nicho,signs,palavra,13,3.6,24,1.98,1.79,359,1210
+titulos_de_nicho,become,palavra,13,3.6,53,4.38,0.82,359,1210
+titulos_de_nicho,on yourself,bigrama,12,3.3,27,2.23,1.47,359,1210
+titulos_de_nicho,asleep to,bigrama,12,3.3,12,0.99,3.24,359,1210
+titulos_de_nicho,you need,bigrama,12,3.3,21,1.74,1.88,359,1210
+titulos_de_nicho,need to,bigrama,12,3.3,19,1.57,2.08,359,1210
+titulos_de_nicho,lessons,palavra,12,3.3,33,2.73,1.21,359,1210
+titulos_de_nicho,deep sleep,bigrama,11,3.1,27,2.23,1.35,359,1210
+titulos_de_nicho,the only,bigrama,11,3.1,10,0.83,3.53,359,1210
+titulos_de_nicho,minutes you,bigrama,11,3.1,10,0.83,3.53,359,1210
+titulos_de_nicho,stoic philosophy,bigrama,11,3.1,39,3.22,0.94,359,1210
+titulos_de_nicho,before,palavra,11,3.1,32,2.64,1.14,359,1210
+titulos_de_nicho,stoic rules,bigrama,11,3.1,18,1.49,2.01,359,1210
+titulos_de_nicho,10 stoic,bigrama,11,3.1,24,1.98,1.51,359,1210
+titulos_de_nicho,rules,palavra,11,3.1,29,2.4,1.26,359,1210
+titulos_de_nicho,to stop,bigrama,10,2.8,29,2.4,1.14,359,1210
+titulos_de_nicho,focus on,bigrama,10,2.8,24,1.98,1.38,359,1210
+titulos_de_nicho,emotional,palavra,10,2.8,32,2.64,1.04,359,1210
+titulos_de_nicho,spiritual,palavra,10,2.8,43,3.55,0.78,359,1210
+titulos_de_nicho,like,palavra,10,2.8,19,1.57,1.73,359,1210
+titulos_de_nicho,no,palavra,10,2.8,18,1.49,1.82,359,1210
+titulos_de_nicho,healing frequency,bigrama,10,2.8,42,3.47,0.79,359,1210
+titulos_de_nicho,brain,palavra,9,2.5,43,3.55,0.7,359,1210
+titulos_de_nicho,heal,palavra,9,2.5,15,1.24,1.96,359,1210
+titulos_de_nicho,master your,bigrama,9,2.5,14,1.16,2.09,359,1210
+titulos_de_nicho,yourself and,bigrama,9,2.5,14,1.16,2.09,359,1210
+titulos_de_nicho,shadow,palavra,9,2.5,16,1.32,1.84,359,1210
+titulos_de_nicho,can't,palavra,9,2.5,20,1.65,1.48,359,1210
+titulos_de_nicho,back,palavra,9,2.5,29,2.4,1.03,359,1210
+titulos_de_nicho,day,palavra,9,2.5,29,2.4,1.03,359,1210
+titulos_de_nicho,again,palavra,9,2.5,32,2.64,0.93,359,1210
+titulos_de_nicho,inner,palavra,9,2.5,27,2.23,1.1,359,1210
+titulos_de_nicho,time,palavra,9,2.5,13,1.07,2.25,359,1210
+titulos_de_nicho,after,palavra,9,2.5,12,0.99,2.43,359,1210
+titulos_de_nicho,empath,palavra,9,2.5,19,1.57,1.56,359,1210
+titulos_de_nicho,you stoicism,bigrama,9,2.5,30,2.48,1.0,359,1210
+titulos_de_nicho,make,palavra,9,2.5,33,2.73,0.91,359,1210
+titulos_de_nicho,stoic lessons,bigrama,9,2.5,21,1.74,1.41,359,1210
+titulos_de_nicho,body and,bigrama,8,2.2,27,2.23,0.98,359,1210
+titulos_de_nicho,change,palavra,8,2.2,41,3.39,0.65,359,1210
+titulos_de_nicho,let go,bigrama,8,2.2,15,1.24,1.74,359,1210
+titulos_de_nicho,emotions,palavra,8,2.2,25,2.07,1.06,359,1210
+titulos_de_nicho,negative,palavra,8,2.2,41,3.39,0.65,359,1210
+titulos_de_nicho,anyone,palavra,8,2.2,30,2.48,0.88,359,1210
+titulos_de_nicho,peace,palavra,8,2.2,44,3.64,0.61,359,1210
+titulos_de_nicho,yourself carl,bigrama,8,2.2,18,1.49,1.46,359,1210
+titulos_de_nicho,emotionally,palavra,8,2.2,22,1.82,1.2,359,1210
+titulos_de_nicho,silent,palavra,8,2.2,21,1.74,1.26,359,1210
+titulos_de_nicho,it's,palavra,8,2.2,18,1.49,1.46,359,1210
+titulos_de_nicho,spiritual awakening,bigrama,8,2.2,22,1.82,1.2,359,1210
+titulos_de_nicho,nobody,palavra,8,2.2,15,1.24,1.74,359,1210
+titulos_de_nicho,feel,palavra,8,2.2,21,1.74,1.26,359,1210
+titulos_de_nicho,habits that,bigrama,8,2.2,27,2.23,0.98,359,1210
+titulos_de_nicho,your brain,bigrama,7,1.9,40,3.31,0.58,359,1210
+titulos_de_nicho,go of,bigrama,7,1.9,14,1.16,1.63,359,1210
+titulos_de_nicho,your emotions,bigrama,7,1.9,15,1.24,1.52,359,1210
+titulos_de_nicho,the power,bigrama,7,1.9,15,1.24,1.52,359,1210
+titulos_de_nicho,power of,bigrama,7,1.9,20,1.65,1.15,359,1210
+titulos_de_nicho,thinking,palavra,7,1.9,8,0.66,2.78,359,1210
+titulos_de_nicho,changes,palavra,7,1.9,29,2.4,0.8,359,1210
+titulos_de_nicho,jung's,palavra,7,1.9,13,1.07,1.75,359,1210
+titulos_de_nicho,for deep,bigrama,7,1.9,20,1.65,1.15,359,1210
+titulos_de_nicho,love,palavra,7,1.9,15,1.24,1.52,359,1210
+titulos_de_nicho,full,palavra,7,1.9,36,2.98,0.65,359,1210
+titulos_de_nicho,fall into,bigrama,7,1.9,19,1.57,1.21,359,1210
+titulos_de_nicho,into deep,bigrama,7,1.9,20,1.65,1.15,359,1210
+titulos_de_nicho,you'll,palavra,7,1.9,10,0.83,2.25,359,1210
+titulos_de_nicho,you can't,bigrama,7,1.9,14,1.16,1.63,359,1210
+titulos_de_nicho,relief,palavra,7,1.9,27,2.23,0.86,359,1210
+titulos_de_nicho,use your,bigrama,7,1.9,1,0.08,15.74,359,1210
+titulos_de_nicho,use,palavra,7,1.9,4,0.33,5.25,359,1210
+titulos_de_nicho,signs your,bigrama,7,1.9,6,0.5,3.63,359,1210
+titulos_de_nicho,to use,bigrama,7,1.9,2,0.17,9.45,359,1210
+titulos_de_nicho,over,palavra,7,1.9,7,0.58,3.15,359,1210
+titulos_de_nicho,silence,palavra,7,1.9,16,1.32,1.43,359,1210
+titulos_de_nicho,learn,palavra,7,1.9,9,0.74,2.49,359,1210
+titulos_de_nicho,awakened,palavra,7,1.9,10,0.83,2.25,359,1210
+titulos_de_nicho,alone,palavra,7,1.9,28,2.31,0.83,359,1210
+titulos_de_nicho,you're,palavra,7,1.9,21,1.74,1.1,359,1210
+titulos_de_nicho,finally,palavra,7,1.9,16,1.32,1.43,359,1210
+titulos_de_nicho,lessons to,bigrama,7,1.9,14,1.16,1.63,359,1210
+titulos_de_nicho,you sleep,bigrama,6,1.7,11,0.91,1.76,359,1210
+titulos_de_nicho,eliminate,palavra,6,1.7,23,1.9,0.86,359,1210
+titulos_de_nicho,everything changes,bigrama,6,1.7,20,1.65,0.99,359,1210
+titulos_de_nicho,carl jung's,bigrama,6,1.7,12,0.99,1.62,359,1210
+titulos_de_nicho,too,palavra,6,1.7,20,1.65,0.99,359,1210
+titulos_de_nicho,anything,palavra,6,1.7,12,0.99,1.62,359,1210
+titulos_de_nicho,deep healing,bigrama,6,1.7,39,3.22,0.51,359,1210
+titulos_de_nicho,wisdom,palavra,6,1.7,29,2.4,0.69,359,1210
+titulos_de_nicho,your shadow,bigrama,6,1.7,6,0.5,3.11,359,1210
+titulos_de_nicho,rewire your,bigrama,6,1.7,17,1.4,1.16,359,1210
+titulos_de_nicho,rewire,palavra,6,1.7,17,1.4,1.16,359,1210
+titulos_de_nicho,to let,bigrama,6,1.7,4,0.33,4.5,359,1210
+titulos_de_nicho,to yourself,bigrama,6,1.7,6,0.5,3.11,359,1210
+titulos_de_nicho,hz,palavra,6,1.7,25,2.07,0.79,359,1210
+titulos_de_nicho,inner peace,bigrama,6,1.7,18,1.49,1.09,359,1210
+titulos_de_nicho,time to,bigrama,6,1.7,5,0.41,3.68,359,1210
+titulos_de_nicho,7 signs,bigrama,6,1.7,6,0.5,3.11,359,1210
+titulos_de_nicho,it's time,bigrama,6,1.7,5,0.41,3.68,359,1210
+titulos_de_nicho,like this,bigrama,6,1.7,1,0.08,13.49,359,1210
+titulos_de_nicho,the art,bigrama,6,1.7,12,0.99,1.62,359,1210
+titulos_de_nicho,art,palavra,6,1.7,14,1.16,1.4,359,1210
+titulos_de_nicho,art of,bigrama,6,1.7,14,1.16,1.4,359,1210
+titulos_de_nicho,awakening carl,bigrama,6,1.7,14,1.16,1.4,359,1210
+titulos_de_nicho,you'll never,bigrama,6,1.7,5,0.41,3.68,359,1210
+titulos_de_nicho,strange,palavra,6,1.7,6,0.5,3.11,359,1210
+titulos_de_nicho,things,palavra,6,1.7,43,3.55,0.47,359,1210
+titulos_de_nicho,stage,palavra,6,1.7,14,1.16,1.4,359,1210
+titulos_de_nicho,every,palavra,6,1.7,36,2.98,0.55,359,1210
+titulos_de_nicho,432hz fall,bigrama,6,1.7,14,1.16,1.4,359,1210
+titulos_de_nicho,to stay,bigrama,6,1.7,15,1.24,1.31,359,1210
+titulos_de_nicho,stay calm,bigrama,6,1.7,18,1.49,1.09,359,1210
+titulos_de_nicho,nothing,palavra,6,1.7,19,1.57,1.04,359,1210
+titulos_de_nicho,these,palavra,6,1.7,33,2.73,0.6,359,1210
+titulos_de_nicho,while you,bigrama,5,1.4,10,0.83,1.61,359,1210
+titulos_de_nicho,alpha,palavra,5,1.4,12,0.99,1.35,359,1210
+titulos_de_nicho,waves,palavra,5,1.4,13,1.07,1.25,359,1210
+titulos_de_nicho,alpha waves,bigrama,5,1.4,12,0.99,1.35,359,1210
+titulos_de_nicho,damage,palavra,5,1.4,12,0.99,1.35,359,1210
+titulos_de_nicho,while,palavra,5,1.4,14,1.16,1.16,359,1210
+titulos_de_nicho,release,palavra,5,1.4,21,1.74,0.78,359,1210
+titulos_de_nicho,melatonin,palavra,5,1.4,10,0.83,1.61,359,1210
+titulos_de_nicho,discipline,palavra,5,1.4,40,3.31,0.42,359,1210
+titulos_de_nicho,to master,bigrama,5,1.4,10,0.83,1.61,359,1210
+titulos_de_nicho,control your,bigrama,5,1.4,21,1.74,0.78,359,1210
+titulos_de_nicho,to control,bigrama,5,1.4,8,0.66,1.98,359,1210
+titulos_de_nicho,mind carl,bigrama,5,1.4,1,0.08,11.24,359,1210
+titulos_de_nicho,letting,palavra,5,1.4,11,0.91,1.47,359,1210
+titulos_de_nicho,full body,bigrama,5,1.4,33,2.73,0.5,359,1210
+titulos_de_nicho,remove,palavra,5,1.4,6,0.5,2.59,359,1210
+titulos_de_nicho,to fall,bigrama,5,1.4,4,0.33,3.75,359,1210
+titulos_de_nicho,old self,bigrama,5,1.4,7,0.58,2.25,359,1210
+titulos_de_nicho,your old,bigrama,5,1.4,6,0.5,2.59,359,1210
+titulos_de_nicho,old,palavra,5,1.4,12,0.99,1.35,359,1210
+titulos_de_nicho,watch,palavra,5,1.4,13,1.07,1.25,359,1210
+titulos_de_nicho,the day,bigrama,5,1.4,8,0.66,1.98,359,1210
+titulos_de_nicho,yourself to,bigrama,5,1.4,7,0.58,2.25,359,1210
+titulos_de_nicho,force,palavra,5,1.4,9,0.74,1.78,359,1210
+titulos_de_nicho,and stay,bigrama,5,1.4,7,0.58,2.25,359,1210
+titulos_de_nicho,stay silent,bigrama,5,1.4,9,0.74,1.78,359,1210
+titulos_de_nicho,makes,palavra,5,1.4,18,1.49,0.91,359,1210
+titulos_de_nicho,keep,palavra,5,1.4,14,1.16,1.16,359,1210
+titulos_de_nicho,your powers,bigrama,5,1.4,1,0.08,11.24,359,1210
+titulos_de_nicho,over it's,bigrama,5,1.4,1,0.08,11.24,359,1210
+titulos_de_nicho,awakening is,bigrama,5,1.4,4,0.33,3.75,359,1210
+titulos_de_nicho,your spiritual,bigrama,5,1.4,6,0.5,2.59,359,1210
+titulos_de_nicho,powers,palavra,5,1.4,1,0.08,11.24,359,1210
+titulos_de_nicho,is over,bigrama,5,1.4,3,0.25,4.82,359,1210
+titulos_de_nicho,even,palavra,5,1.4,10,0.83,1.61,359,1210
+titulos_de_nicho,and you'll,bigrama,5,1.4,5,0.41,3.07,359,1210
+titulos_de_nicho,master this,bigrama,5,1.4,7,0.58,2.25,359,1210
+titulos_de_nicho,final,palavra,5,1.4,15,1.24,1.09,359,1210
+titulos_de_nicho,attractive,palavra,5,1.4,9,0.74,1.78,359,1210
+titulos_de_nicho,you think,bigrama,5,1.4,6,0.5,2.59,359,1210
+titulos_de_nicho,nervous,palavra,5,1.4,2,0.17,6.75,359,1210
+titulos_de_nicho,child,palavra,5,1.4,11,0.91,1.47,359,1210
+titulos_de_nicho,don't,palavra,5,1.4,12,0.99,1.35,359,1210
+titulos_de_nicho,the strange,bigrama,5,1.4,2,0.17,6.75,359,1210
+titulos_de_nicho,win,palavra,5,1.4,14,1.16,1.16,359,1210
+titulos_de_nicho,andrew,palavra,5,1.4,4,0.33,3.75,359,1210
+titulos_de_nicho,huberman motivation,bigrama,5,1.4,4,0.33,3.75,359,1210
+titulos_de_nicho,huberman,palavra,5,1.4,4,0.33,3.75,359,1210
+titulos_de_nicho,andrew huberman,bigrama,5,1.4,4,0.33,3.75,359,1210
+titulos_de_nicho,build,palavra,5,1.4,29,2.4,0.57,359,1210
+titulos_de_nicho,mental,palavra,5,1.4,17,1.4,0.96,359,1210
+titulos_de_nicho,smart,palavra,5,1.4,4,0.33,3.75,359,1210
+titulos_de_nicho,rarest,palavra,5,1.4,3,0.25,4.82,359,1210
+titulos_de_nicho,when life,bigrama,5,1.4,2,0.17,6.75,359,1210
+titulos_de_nicho,them,palavra,5,1.4,20,1.65,0.82,359,1210
+titulos_de_nicho,make you,bigrama,5,1.4,16,1.32,1.02,359,1210
+titulos_de_nicho,the body,bigrama,4,1.1,14,1.16,0.93,359,1210
+titulos_de_nicho,melatonin release,bigrama,4,1.1,7,0.58,1.8,359,1210
+titulos_de_nicho,soul,palavra,4,1.1,22,1.82,0.6,359,1210
+titulos_de_nicho,eliminate stress,bigrama,4,1.1,12,0.99,1.08,359,1210
+titulos_de_nicho,to change,bigrama,4,1.1,7,0.58,1.8,359,1210
+titulos_de_nicho,forget,palavra,4,1.1,5,0.41,2.45,359,1210
+titulos_de_nicho,everyone,palavra,4,1.1,21,1.74,0.63,359,1210
+titulos_de_nicho,you stop,bigrama,4,1.1,27,2.23,0.49,359,1210
+titulos_de_nicho,much,palavra,4,1.1,13,1.07,1.0,359,1210
+titulos_de_nicho,too much,bigrama,4,1.1,9,0.74,1.42,359,1210
+titulos_de_nicho,the life,bigrama,4,1.1,3,0.25,3.86,359,1210
+titulos_de_nicho,music,palavra,4,1.1,27,2.23,0.49,359,1210
+titulos_de_nicho,reading for,bigrama,4,1.1,7,0.58,1.8,359,1210
+titulos_de_nicho,reading,palavra,4,1.1,8,0.66,1.59,359,1210
+titulos_de_nicho,bible,palavra,4,1.1,6,0.5,2.08,359,1210
+titulos_de_nicho,to carl,bigrama,4,1.1,3,0.25,3.86,359,1210
+titulos_de_nicho,letting go,bigrama,4,1.1,6,0.5,2.08,359,1210
+titulos_de_nicho,peaceful,palavra,4,1.1,4,0.33,3.0,359,1210
+titulos_de_nicho,read,palavra,4,1.1,8,0.66,1.59,359,1210
+titulos_de_nicho,someone you,bigrama,4,1.1,5,0.41,2.45,359,1210
+titulos_de_nicho,rules to,bigrama,4,1.1,16,1.32,0.82,359,1210
+titulos_de_nicho,powerful,palavra,4,1.1,15,1.24,0.87,359,1210
+titulos_de_nicho,detach,palavra,4,1.1,4,0.33,3.0,359,1210
+titulos_de_nicho,die,palavra,4,1.1,3,0.25,3.86,359,1210
+titulos_de_nicho,day you,bigrama,4,1.1,6,0.5,2.08,359,1210
+titulos_de_nicho,anxiety,palavra,4,1.1,9,0.74,1.42,359,1210
+titulos_de_nicho,transform,palavra,4,1.1,6,0.5,2.08,359,1210
+titulos_de_nicho,force yourself,bigrama,4,1.1,4,0.33,3.0,359,1210
+titulos_de_nicho,intelligence,palavra,4,1.1,9,0.74,1.42,359,1210
+titulos_de_nicho,train,palavra,4,1.1,26,2.15,0.51,359,1210
+titulos_de_nicho,mind to,bigrama,4,1.1,17,1.4,0.77,359,1210
+titulos_de_nicho,jung 7,bigrama,4,1.1,1,0.08,9.0,359,1210
+titulos_de_nicho,happens,palavra,4,1.1,6,0.5,2.08,359,1210
+titulos_de_nicho,you focus,bigrama,4,1.1,1,0.08,9.0,359,1210
+titulos_de_nicho,cares,palavra,4,1.1,4,0.33,3.0,359,1210
+titulos_de_nicho,start,palavra,4,1.1,19,1.57,0.69,359,1210
+titulos_de_nicho,learn to,bigrama,4,1.1,1,0.08,9.0,359,1210
+titulos_de_nicho,empaths,palavra,4,1.1,4,0.33,3.0,359,1210
+titulos_de_nicho,never again,bigrama,4,1.1,2,0.17,5.4,359,1210
+titulos_de_nicho,work,palavra,4,1.1,17,1.4,0.77,359,1210
+titulos_de_nicho,unstoppable,palavra,4,1.1,7,0.58,1.8,359,1210
+titulos_de_nicho,you feel,bigrama,4,1.1,8,0.66,1.59,359,1210
+titulos_de_nicho,the empath,bigrama,4,1.1,10,0.83,1.29,359,1210
+titulos_de_nicho,silently,palavra,4,1.1,3,0.25,3.86,359,1210
+titulos_de_nicho,silently attractive,bigrama,4,1.1,2,0.17,5.4,359,1210
+titulos_de_nicho,think like,bigrama,4,1.1,2,0.17,5.4,359,1210
+titulos_de_nicho,type,palavra,4,1.1,4,0.33,3.0,359,1210
+titulos_de_nicho,and spirit,bigrama,4,1.1,11,0.91,1.17,359,1210
+titulos_de_nicho,spirit,palavra,4,1.1,15,1.24,0.87,359,1210
+titulos_de_nicho,system,palavra,4,1.1,4,0.33,3.0,359,1210
+titulos_de_nicho,nervous system,bigrama,4,1.1,2,0.17,5.4,359,1210
+titulos_de_nicho,sleep in,bigrama,4,1.1,6,0.5,2.08,359,1210
+titulos_de_nicho,to sleep,bigrama,4,1.1,2,0.17,5.4,359,1210
+titulos_de_nicho,before you,bigrama,4,1.1,6,0.5,2.08,359,1210
+titulos_de_nicho,stress relief,bigrama,4,1.1,21,1.74,0.63,359,1210
+titulos_de_nicho,all negative,bigrama,4,1.1,13,1.07,1.0,359,1210
+titulos_de_nicho,others,palavra,4,1.1,9,0.74,1.42,359,1210
+titulos_de_nicho,behind,palavra,4,1.1,11,0.91,1.17,359,1210
+titulos_de_nicho,strange psychology,bigrama,4,1.1,2,0.17,5.4,359,1210
+titulos_de_nicho,psychology behind,bigrama,4,1.1,5,0.41,2.45,359,1210
+titulos_de_nicho,no one,bigrama,4,1.1,8,0.66,1.59,359,1210
+titulos_de_nicho,432hz deep,bigrama,4,1.1,23,1.9,0.57,359,1210
+titulos_de_nicho,to become,bigrama,4,1.1,15,1.24,0.87,359,1210
+titulos_de_nicho,take,palavra,4,1.1,20,1.65,0.66,359,1210
+titulos_de_nicho,success,palavra,4,1.1,9,0.74,1.42,359,1210
+titulos_de_nicho,frequency for,bigrama,4,1.1,22,1.82,0.6,359,1210
+titulos_de_nicho,for body,bigrama,4,1.1,11,0.91,1.17,359,1210
+titulos_de_nicho,cut,palavra,4,1.1,10,0.83,1.29,359,1210
+titulos_de_nicho,who cut,bigrama,4,1.1,6,0.5,2.08,359,1210
+titulos_de_nicho,off,palavra,4,1.1,8,0.66,1.59,359,1210
+titulos_de_nicho,the rarest,bigrama,4,1.1,3,0.25,3.86,359,1210
+titulos_de_nicho,signs you,bigrama,4,1.1,5,0.41,2.45,359,1210
+titulos_de_nicho,walk,palavra,4,1.1,8,0.66,1.59,359,1210
+titulos_de_nicho,about life,bigrama,4,1.1,0,0.0,26.99,359,1210
+titulos_de_nicho,life stoicism,bigrama,4,1.1,20,1.65,0.66,359,1210
+titulos_de_nicho,8 stoic,bigrama,4,1.1,1,0.08,9.0,359,1210
+titulos_de_nicho,7 stoic,bigrama,4,1.1,16,1.32,0.82,359,1210
+todos,carl,palavra,311,49.1,799,35.88,1.37,633,2227
+todos,carl jung,bigrama,295,46.6,771,34.62,1.35,633,2227
+todos,jung,palavra,295,46.6,774,34.76,1.34,633,2227
+todos,stoicism,palavra,88,13.9,382,17.15,0.81,633,2227
+todos,life,palavra,78,12.3,250,11.23,1.1,633,2227
+todos,people,palavra,63,10.0,264,11.85,0.84,633,2227
+todos,yourself,palavra,57,9.0,145,6.51,1.38,633,2227
+todos,psychology,palavra,52,8.2,152,6.83,1.2,633,2227
+todos,stop,palavra,51,8.1,215,9.65,0.83,633,2227
+todos,stoic,palavra,46,7.3,151,6.78,1.07,633,2227
+todos,audiobook,palavra,40,6.3,174,7.81,0.81,633,2227
+todos,everything,palavra,39,6.2,138,6.2,0.99,633,2227
+todos,only,palavra,35,5.5,71,3.19,1.72,633,2227
+todos,before,palavra,35,5.5,139,6.24,0.88,633,2227
+todos,psychology of,bigrama,35,5.5,123,5.52,1.0,633,2227
+todos,mindset,palavra,35,5.5,104,4.67,1.18,633,2227
+todos,your life,bigrama,33,5.2,124,5.57,0.93,633,2227
+todos,signs,palavra,33,5.2,67,3.01,1.72,633,2227
+todos,sleep,palavra,31,4.9,76,3.41,1.43,633,2227
+todos,mind,palavra,30,4.7,132,5.93,0.8,633,2227
+todos,mindset audiobook,bigrama,30,4.7,85,3.82,1.23,633,2227
+todos,never,palavra,28,4.4,125,5.61,0.79,633,2227
+todos,need,palavra,28,4.4,64,2.87,1.53,633,2227
+todos,fall,palavra,27,4.3,42,1.89,2.24,633,2227
+todos,people who,bigrama,27,4.3,60,2.69,1.57,633,2227
+todos,you're,palavra,27,4.3,104,4.67,0.91,633,2227
+todos,think,palavra,26,4.1,47,2.11,1.93,633,2227
+todos,let,palavra,25,3.9,50,2.25,1.74,633,2227
+todos,your mind,bigrama,25,3.9,83,3.73,1.05,633,2227
+todos,deep,palavra,25,3.9,80,3.59,1.09,633,2227
+todos,of people,bigrama,25,3.9,51,2.29,1.71,633,2227
+todos,go,palavra,24,3.8,46,2.07,1.82,633,2227
+todos,you need,bigrama,23,3.6,49,2.2,1.64,633,2227
+todos,minutes,palavra,23,3.6,52,2.33,1.54,633,2227
+todos,become,palavra,23,3.6,81,3.64,0.99,633,2227
+todos,spiritual,palavra,23,3.6,94,4.22,0.86,633,2227
+todos,need to,bigrama,22,3.5,48,2.16,1.6,633,2227
+todos,someone,palavra,22,3.5,33,1.48,2.31,633,2227
+todos,right,palavra,22,3.5,57,2.56,1.35,633,2227
+todos,find,palavra,22,3.5,84,3.77,0.92,633,2227
+todos,body,palavra,21,3.3,116,5.21,0.63,633,2227
+todos,432hz,palavra,21,3.3,112,5.03,0.66,633,2227
+todos,master,palavra,21,3.3,43,1.93,1.7,633,2227
+todos,self,palavra,21,3.3,70,3.14,1.05,633,2227
+todos,motivation,palavra,21,3.3,44,1.98,1.66,633,2227
+todos,control,palavra,20,3.2,71,3.19,0.98,633,2227
+todos,healing,palavra,19,3.0,125,5.61,0.53,633,2227
+todos,the psychology,bigrama,19,3.0,87,3.91,0.76,633,2227
+todos,empath,palavra,18,2.8,50,2.25,1.25,633,2227
+todos,jung's,palavra,17,2.7,31,1.39,1.9,633,2227
+todos,asleep,palavra,17,2.7,16,0.72,3.63,633,2227
+todos,the only,bigrama,17,2.7,29,1.3,2.03,633,2227
+todos,these,palavra,17,2.7,56,2.51,1.06,633,2227
+todos,no,palavra,17,2.7,59,2.65,1.01,633,2227
+todos,stay,palavra,17,2.7,49,2.2,1.21,633,2227
+todos,again,palavra,16,2.5,55,2.47,1.01,633,2227
+todos,power,palavra,16,2.5,67,3.01,0.83,633,2227
+todos,carl jung's,bigrama,16,2.5,28,1.26,1.98,633,2227
+todos,fall asleep,bigrama,16,2.5,16,0.72,3.41,633,2227
+todos,minutes you,bigrama,16,2.5,26,1.17,2.13,633,2227
+todos,like,palavra,16,2.5,38,1.71,1.46,633,2227
+todos,find you,bigrama,16,2.5,60,2.69,0.93,633,2227
+todos,nothing,palavra,15,2.4,40,1.8,1.3,633,2227
+todos,day,palavra,15,2.4,69,3.1,0.76,633,2227
+todos,it's,palavra,15,2.4,41,1.84,1.27,633,2227
+todos,philosophy,palavra,15,2.4,60,2.69,0.87,633,2227
+todos,wisdom,palavra,15,2.4,77,3.46,0.68,633,2227
+todos,universe,palavra,15,2.4,34,1.53,1.53,633,2227
+todos,the universe,bigrama,15,2.4,33,1.48,1.58,633,2227
+todos,time,palavra,15,2.4,24,1.08,2.15,633,2227
+todos,awakening,palavra,15,2.4,34,1.53,1.53,633,2227
+todos,heal,palavra,14,2.2,23,1.03,2.1,633,2227
+todos,frequency,palavra,14,2.2,72,3.23,0.68,633,2227
+todos,change,palavra,14,2.2,73,3.28,0.67,633,2227
+todos,habits,palavra,14,2.2,56,2.51,0.87,633,2227
+todos,to stop,bigrama,14,2.2,44,1.98,1.11,633,2227
+todos,things,palavra,14,2.2,72,3.23,0.68,633,2227
+todos,life carl,bigrama,14,2.2,26,1.17,1.86,633,2227
+todos,calm,palavra,14,2.2,44,1.98,1.11,633,2227
+todos,finally,palavra,14,2.2,36,1.62,1.35,633,2227
+todos,stress,palavra,13,2.1,54,2.42,0.84,633,2227
+todos,focus,palavra,13,2.1,36,1.62,1.25,633,2227
+todos,too,palavra,13,2.1,34,1.53,1.33,633,2227
+todos,you carl,bigrama,13,2.1,46,2.07,0.98,633,2227
+todos,love,palavra,13,2.1,23,1.03,1.95,633,2227
+todos,right before,bigrama,13,2.1,42,1.89,1.08,633,2227
+todos,you'll,palavra,13,2.1,26,1.17,1.73,633,2227
+todos,happens,palavra,13,2.1,36,1.62,1.25,633,2227
+todos,back,palavra,13,2.1,38,1.71,1.19,633,2227
+todos,being,palavra,13,2.1,59,2.65,0.77,633,2227
+todos,nobody,palavra,12,1.9,21,0.94,1.96,633,2227
+todos,let go,bigrama,12,1.9,25,1.12,1.66,633,2227
+todos,anyone,palavra,12,1.9,45,2.02,0.93,633,2227
+todos,you stop,bigrama,12,1.9,60,2.69,0.7,633,2227
+todos,on yourself,bigrama,12,1.9,27,1.21,1.54,633,2227
+todos,changes,palavra,12,1.9,56,2.51,0.75,633,2227
+todos,don't,palavra,12,1.9,46,2.07,0.91,633,2227
+todos,asleep to,bigrama,12,1.9,12,0.54,3.38,633,2227
+todos,watch,palavra,12,1.9,37,1.66,1.13,633,2227
+todos,rules,palavra,12,1.9,36,1.62,1.16,633,2227
+todos,after,palavra,12,1.9,18,0.81,2.28,633,2227
+todos,7 signs,bigrama,12,1.9,20,0.9,2.06,633,2227
+todos,lessons,palavra,12,1.9,36,1.62,1.16,633,2227
+todos,video,palavra,12,1.9,33,1.48,1.26,633,2227
+todos,will find,bigrama,12,1.9,44,1.98,0.95,633,2227
+todos,the day,bigrama,11,1.7,33,1.48,1.16,633,2227
+todos,deep sleep,bigrama,11,1.7,27,1.21,1.41,633,2227
+todos,see,palavra,11,1.7,35,1.57,1.09,633,2227
+todos,stoic philosophy,bigrama,11,1.7,39,1.75,0.98,633,2227
+todos,stoic rules,bigrama,11,1.7,18,0.81,2.09,633,2227
+todos,10 stoic,bigrama,11,1.7,24,1.08,1.58,633,2227
+todos,can't,palavra,11,1.7,36,1.62,1.06,633,2227
+todos,signs your,bigrama,11,1.7,11,0.49,3.37,633,2227
+todos,spiritual wisdom,bigrama,11,1.7,72,3.23,0.53,633,2227
+todos,person,palavra,11,1.7,27,1.21,1.41,633,2227
+todos,them,palavra,11,1.7,34,1.53,1.12,633,2227
+todos,feel,palavra,11,1.7,53,2.38,0.72,633,2227
+todos,every,palavra,10,1.6,60,2.69,0.58,633,2227
+todos,day you,bigrama,10,1.6,28,1.26,1.23,633,2227
+todos,final,palavra,10,1.6,28,1.26,1.23,633,2227
+todos,stage,palavra,10,1.6,27,1.21,1.28,633,2227
+todos,the empath,bigrama,10,1.6,25,1.12,1.38,633,2227
+todos,old,palavra,10,1.6,23,1.03,1.5,633,2227
+todos,you've,palavra,10,1.6,26,1.17,1.33,633,2227
+todos,focus on,bigrama,10,1.6,24,1.08,1.44,633,2227
+todos,start,palavra,10,1.6,33,1.48,1.05,633,2227
+todos,emotional,palavra,10,1.6,32,1.44,1.08,633,2227
+todos,like this,bigrama,10,1.6,3,0.13,10.06,633,2227
+todos,alone,palavra,10,1.6,40,1.8,0.87,633,2227
+todos,healing frequency,bigrama,10,1.6,42,1.89,0.83,633,2227
+todos,make,palavra,10,1.6,52,2.33,0.67,633,2227
+todos,brain,palavra,9,1.4,43,1.93,0.73,633,2227
+todos,body and,bigrama,9,1.4,27,1.21,1.15,633,2227
+todos,go of,bigrama,9,1.4,17,0.76,1.81,633,2227
+todos,negative,palavra,9,1.4,43,1.93,0.73,633,2227
+todos,master your,bigrama,9,1.4,15,0.67,2.04,633,2227
+todos,thinking,palavra,9,1.4,12,0.54,2.53,633,2227
+todos,yourself and,bigrama,9,1.4,14,0.63,2.18,633,2227
+todos,everything changes,bigrama,9,1.4,37,1.66,0.84,633,2227
+todos,anything,palavra,9,1.4,18,0.81,1.71,633,2227
+todos,once,palavra,9,1.4,21,0.94,1.47,633,2227
+todos,shadow,palavra,9,1.4,16,0.72,1.92,633,2227
+todos,you can't,bigrama,9,1.4,26,1.17,1.2,633,2227
+todos,powerful,palavra,9,1.4,22,0.99,1.41,633,2227
+todos,must,palavra,9,1.4,29,1.3,1.07,633,2227
+todos,hz,palavra,9,1.4,40,1.8,0.78,633,2227
+todos,no one,bigrama,9,1.4,24,1.08,1.29,633,2227
+todos,silent,palavra,9,1.4,27,1.21,1.15,633,2227
+todos,you think,bigrama,9,1.4,13,0.58,2.35,633,2227
+todos,inner,palavra,9,1.4,34,1.53,0.92,633,2227
+todos,use,palavra,9,1.4,5,0.22,5.76,633,2227
+todos,you right,bigrama,9,1.4,28,1.26,1.11,633,2227
+todos,learn,palavra,9,1.4,25,1.12,1.24,633,2227
+todos,you stoicism,bigrama,9,1.4,30,1.35,1.04,633,2227
+todos,stoic lessons,bigrama,9,1.4,21,0.94,1.47,633,2227
+todos,want,palavra,8,1.3,34,1.53,0.82,633,2227
+todos,you want,bigrama,8,1.3,26,1.17,1.06,633,2227
+todos,to change,bigrama,8,1.3,22,0.99,1.25,633,2227
+todos,ever,palavra,8,1.3,27,1.21,1.02,633,2227
+todos,emotions,palavra,8,1.3,25,1.12,1.1,633,2227
+todos,get,palavra,8,1.3,44,1.98,0.63,633,2227
+todos,world,palavra,8,1.3,12,0.54,2.25,633,2227
+todos,god,palavra,8,1.3,30,1.35,0.92,633,2227
+todos,for deep,bigrama,8,1.3,20,0.9,1.37,633,2227
+todos,peace,palavra,8,1.3,44,1.98,0.63,633,2227
+todos,the final,bigrama,8,1.3,21,0.94,1.31,633,2227
+todos,best,palavra,8,1.3,37,1.66,0.75,633,2227
+todos,to let,bigrama,8,1.3,8,0.36,3.31,633,2227
+todos,yourself carl,bigrama,8,1.3,18,0.81,1.52,633,2227
+todos,win,palavra,8,1.3,21,0.94,1.31,633,2227
+todos,emotionally,palavra,8,1.3,22,0.99,1.25,633,2227
+todos,relief,palavra,8,1.3,31,1.39,0.89,633,2227
+todos,even,palavra,8,1.3,25,1.12,1.1,633,2227
+todos,think like,bigrama,8,1.3,2,0.09,11.26,633,2227
+todos,time to,bigrama,8,1.3,6,0.27,4.33,633,2227
+todos,to use,bigrama,8,1.3,2,0.09,11.26,633,2227
+todos,over,palavra,8,1.3,12,0.54,2.25,633,2227
+todos,spiritual awakening,bigrama,8,1.3,22,0.99,1.25,633,2227
+todos,it's time,bigrama,8,1.3,6,0.27,4.33,633,2227
+todos,what happens,bigrama,8,1.3,16,0.72,1.71,633,2227
+todos,the art,bigrama,8,1.3,17,0.76,1.61,633,2227
+todos,art,palavra,8,1.3,19,0.85,1.44,633,2227
+todos,art of,bigrama,8,1.3,19,0.85,1.44,633,2227
+todos,habits that,bigrama,8,1.3,27,1.21,1.02,633,2227
+todos,your brain,bigrama,7,1.1,40,1.8,0.61,633,2227
+todos,change your,bigrama,7,1.1,34,1.53,0.71,633,2227
+todos,your emotions,bigrama,7,1.1,15,0.67,1.59,633,2227
+todos,the power,bigrama,7,1.1,26,1.17,0.93,633,2227
+todos,power of,bigrama,7,1.1,34,1.53,0.71,633,2227
+todos,terrifying,palavra,7,1.1,12,0.54,1.97,633,2227
+todos,much,palavra,7,1.1,19,0.85,1.26,633,2227
+todos,full,palavra,7,1.1,39,1.75,0.62,633,2227
+todos,fall into,bigrama,7,1.1,20,0.9,1.2,633,2227
+todos,into deep,bigrama,7,1.1,20,0.9,1.2,633,2227
+todos,see this,bigrama,7,1.1,19,0.85,1.26,633,2227
+todos,before your,bigrama,7,1.1,33,1.48,0.74,633,2227
+todos,your old,bigrama,7,1.1,13,0.58,1.83,633,2227
+todos,women,palavra,7,1.1,5,0.22,4.48,633,2227
+todos,energy,palavra,7,1.1,51,2.29,0.48,633,2227
+todos,rarest,palavra,7,1.1,14,0.63,1.7,633,2227
+todos,secret,palavra,7,1.1,14,0.63,1.7,633,2227
+todos,use your,bigrama,7,1.1,1,0.04,16.43,633,2227
+todos,this video,bigrama,7,1.1,24,1.08,1.01,633,2227
+todos,now,palavra,7,1.1,16,0.72,1.49,633,2227
+todos,silence,palavra,7,1.1,25,1.12,0.97,633,2227
+todos,empaths,palavra,7,1.1,16,0.72,1.49,633,2227
+todos,chapter,palavra,7,1.1,17,0.76,1.41,633,2227
+todos,strange,palavra,7,1.1,8,0.36,2.9,633,2227
+todos,awakened,palavra,7,1.1,10,0.45,2.35,633,2227
+todos,know,palavra,7,1.1,24,1.08,1.01,633,2227
+todos,signs you,bigrama,7,1.1,10,0.45,2.35,633,2227
+todos,lessons to,bigrama,7,1.1,14,0.63,1.7,633,2227
+todos,you're not,bigrama,7,1.1,21,0.94,1.15,633,2227
+todos,alpha,palavra,6,0.9,12,0.54,1.69,633,2227
+todos,waves,palavra,6,0.9,13,0.58,1.56,633,2227
+todos,you sleep,bigrama,6,0.9,11,0.49,1.84,633,2227
+todos,alpha waves,bigrama,6,0.9,12,0.54,1.69,633,2227
+todos,while,palavra,6,0.9,17,0.76,1.21,633,2227
+todos,eliminate,palavra,6,0.9,26,1.17,0.8,633,2227
+todos,people carl,bigrama,6,0.9,14,0.63,1.46,633,2227
+todos,build,palavra,6,0.9,32,1.44,0.65,633,2227
+todos,everyone,palavra,6,0.9,41,1.84,0.51,633,2227
+todos,too much,bigrama,6,0.9,12,0.54,1.69,633,2227
+todos,force,palavra,6,0.9,13,0.58,1.56,633,2227
+todos,music,palavra,6,0.9,41,1.84,0.51,633,2227
+todos,letting,palavra,6,0.9,16,0.72,1.28,633,2227
+todos,deep healing,bigrama,6,0.9,39,1.75,0.53,633,2227
+todos,remove,palavra,6,0.9,7,0.31,2.82,633,2227
+todos,before everything,bigrama,6,0.9,10,0.45,2.01,633,2227
+todos,sign,palavra,6,0.9,10,0.45,2.01,633,2227
+todos,when life,bigrama,6,0.9,3,0.13,6.03,633,2227
+todos,your shadow,bigrama,6,0.9,6,0.27,3.25,633,2227
+todos,stage of,bigrama,6,0.9,18,0.81,1.14,633,2227
+todos,rewire your,bigrama,6,0.9,17,0.76,1.21,633,2227
+todos,rewire,palavra,6,0.9,17,0.76,1.21,633,2227
+todos,reality,palavra,6,0.9,22,0.99,0.94,633,2227
+todos,the best,bigrama,6,0.9,25,1.12,0.83,633,2227
+todos,living,palavra,6,0.9,21,0.94,0.98,633,2227
+todos,to yourself,bigrama,6,0.9,6,0.27,3.25,633,2227
+todos,coming,palavra,6,0.9,13,0.58,1.56,633,2227
+todos,child,palavra,6,0.9,12,0.54,1.69,633,2227
+todos,stop being,bigrama,6,0.9,21,0.94,0.98,633,2227
+todos,transform,palavra,6,0.9,9,0.4,2.22,633,2227
+todos,before you,bigrama,6,0.9,17,0.76,1.21,633,2227
+todos,the rarest,bigrama,6,0.9,13,0.58,1.56,633,2227
+todos,jung spiritual,bigrama,6,0.9,10,0.45,2.01,633,2227
+todos,makes,palavra,6,0.9,31,1.39,0.67,633,2227
+todos,inner peace,bigrama,6,0.9,18,0.81,1.14,633,2227
+todos,your spiritual,bigrama,6,0.9,6,0.27,3.25,633,2227
+todos,awakening carl,bigrama,6,0.9,14,0.63,1.46,633,2227
+todos,learn to,bigrama,6,0.9,12,0.54,1.69,633,2227
+todos,never again,bigrama,6,0.9,5,0.22,3.84,633,2227
+todos,you'll never,bigrama,6,0.9,6,0.27,3.25,633,2227
+todos,master this,bigrama,6,0.9,7,0.31,2.82,633,2227
+todos,understand,palavra,6,0.9,16,0.72,1.28,633,2227
+todos,you feel,bigrama,6,0.9,22,0.99,0.94,633,2227
+todos,off,palavra,6,0.9,16,0.72,1.28,633,2227
+todos,quantum,palavra,6,0.9,8,0.36,2.48,633,2227
+todos,432hz fall,bigrama,6,0.9,14,0.63,1.46,633,2227
+todos,to stay,bigrama,6,0.9,20,0.9,1.03,633,2227
+todos,to become,bigrama,6,0.9,27,1.21,0.77,633,2227
+todos,stay calm,bigrama,6,0.9,18,0.81,1.14,633,2227
+todos,walk,palavra,6,0.9,15,0.67,1.36,633,2227
+todos,while you,bigrama,5,0.8,10,0.45,1.68,633,2227
+todos,damage,palavra,5,0.8,12,0.54,1.41,633,2227
+todos,release,palavra,5,0.8,22,0.99,0.78,633,2227
+todos,soul,palavra,5,0.8,43,1.93,0.4,633,2227
+todos,melatonin,palavra,5,0.8,10,0.45,1.68,633,2227
+todos,the life,bigrama,5,0.8,9,0.4,1.85,633,2227
+todos,discipline,palavra,5,0.8,43,1.93,0.4,633,2227
+todos,heal the,bigrama,5,0.8,6,0.27,2.71,633,2227
+todos,to master,bigrama,5,0.8,11,0.49,1.53,633,2227
+todos,control your,bigrama,5,0.8,23,1.03,0.75,633,2227
+todos,to control,bigrama,5,0.8,11,0.49,1.53,633,2227
+todos,trying to,bigrama,5,0.8,17,0.76,1.01,633,2227
+todos,trying,palavra,5,0.8,21,0.94,0.82,633,2227
+todos,act,palavra,5,0.8,14,0.63,1.21,633,2227
+todos,the terrifying,bigrama,5,0.8,8,0.36,2.07,633,2227
+todos,mind carl,bigrama,5,0.8,1,0.04,11.73,633,2227
+todos,meditation,palavra,5,0.8,22,0.99,0.78,633,2227
+todos,to carl,bigrama,5,0.8,9,0.4,1.85,633,2227
+todos,letting go,bigrama,5,0.8,6,0.27,2.71,633,2227
+todos,full body,bigrama,5,0.8,33,1.48,0.53,633,2227
+todos,to fall,bigrama,5,0.8,5,0.22,3.2,633,2227
+todos,final stage,bigrama,5,0.8,18,0.81,0.95,633,2227
+todos,dangerous,palavra,5,0.8,11,0.49,1.53,633,2227
+todos,old self,bigrama,5,0.8,7,0.31,2.35,633,2227
+todos,starts,palavra,5,0.8,10,0.45,1.68,633,2227
+todos,someone you,bigrama,5,0.8,6,0.27,2.71,633,2227
+todos,to win,bigrama,5,0.8,6,0.27,2.71,633,2227
+todos,in life,bigrama,5,0.8,18,0.81,0.95,633,2227
+todos,detach,palavra,5,0.8,7,0.31,2.35,633,2227
+todos,everything you,bigrama,5,0.8,19,0.85,0.9,633,2227
+todos,and become,bigrama,5,0.8,8,0.36,2.07,633,2227
+todos,even when,bigrama,5,0.8,7,0.31,2.35,633,2227
+todos,feminine,palavra,5,0.8,2,0.09,7.04,633,2227
+todos,transform your,bigrama,5,0.8,7,0.31,2.35,633,2227
+todos,enter,palavra,5,0.8,15,0.67,1.14,633,2227
+todos,yourself to,bigrama,5,0.8,7,0.31,2.35,633,2227
+todos,and stay,bigrama,5,0.8,9,0.4,1.85,633,2227
+todos,stay silent,bigrama,5,0.8,9,0.4,1.85,633,2227
+todos,true,palavra,5,0.8,9,0.4,1.85,633,2227
+todos,keep,palavra,5,0.8,23,1.03,0.75,633,2227
+todos,the secret,bigrama,5,0.8,7,0.31,2.35,633,2227
+todos,your powers,bigrama,5,0.8,1,0.04,11.73,633,2227
+todos,over it's,bigrama,5,0.8,1,0.04,11.73,633,2227
+todos,awakening is,bigrama,5,0.8,4,0.18,3.91,633,2227
+todos,powers,palavra,5,0.8,1,0.04,11.73,633,2227
+todos,is over,bigrama,5,0.8,5,0.22,3.2,633,2227
+todos,breakthrough,palavra,5,0.8,8,0.36,2.07,633,2227
+todos,your breakthrough,bigrama,5,0.8,4,0.18,3.91,633,2227
+todos,last,palavra,5,0.8,17,0.76,1.01,633,2227
+todos,souls,palavra,5,0.8,4,0.18,3.91,633,2227
+todos,falls,palavra,5,0.8,9,0.4,1.85,633,2227
+todos,and you'll,bigrama,5,0.8,5,0.22,3.2,633,2227
+todos,before the,bigrama,5,0.8,31,1.39,0.56,633,2227
+todos,forever,palavra,5,0.8,19,0.85,0.9,633,2227
+todos,work,palavra,5,0.8,23,1.03,0.75,633,2227
+todos,unstoppable,palavra,5,0.8,7,0.31,2.35,633,2227
+todos,entering,palavra,5,0.8,7,0.31,2.35,633,2227
+todos,succeed,palavra,5,0.8,2,0.09,7.04,633,2227
+todos,biggest,palavra,5,0.8,11,0.49,1.53,633,2227
+todos,this because,bigrama,5,0.8,13,0.58,1.3,633,2227
+todos,because,palavra,5,0.8,18,0.81,0.95,633,2227
+todos,attractive,palavra,5,0.8,10,0.45,1.68,633,2227
+todos,happens when,bigrama,5,0.8,9,0.4,1.85,633,2227
+todos,type,palavra,5,0.8,9,0.4,1.85,633,2227
+todos,and spirit,bigrama,5,0.8,11,0.49,1.53,633,2227
+todos,spirit,palavra,5,0.8,17,0.76,1.01,633,2227
+todos,clearly,palavra,5,0.8,6,0.27,2.71,633,2227
+todos,theory,palavra,5,0.8,10,0.45,1.68,633,2227
+todos,nervous,palavra,5,0.8,4,0.18,3.91,633,2227
+todos,all negative,bigrama,5,0.8,13,0.58,1.3,633,2227
+todos,others,palavra,5,0.8,13,0.58,1.3,633,2227
+todos,the strange,bigrama,5,0.8,3,0.13,5.03,633,2227
+todos,behind,palavra,5,0.8,17,0.76,1.01,633,2227
+todos,andrew,palavra,5,0.8,6,0.27,2.71,633,2227
+todos,huberman motivation,bigrama,5,0.8,5,0.22,3.2,633,2227
+todos,huberman,palavra,5,0.8,6,0.27,2.71,633,2227
+todos,andrew huberman,bigrama,5,0.8,6,0.27,2.71,633,2227
+todos,music for,bigrama,5,0.8,27,1.21,0.64,633,2227
+todos,worrying,palavra,5,0.8,6,0.27,2.71,633,2227
+todos,stop worrying,bigrama,5,0.8,6,0.27,2.71,633,2227
+todos,take,palavra,5,0.8,22,0.99,0.78,633,2227
+todos,dispenza motivation,bigrama,5,0.8,6,0.27,2.71,633,2227
+todos,joe,palavra,5,0.8,6,0.27,2.71,633,2227
+todos,joe dispenza,bigrama,5,0.8,6,0.27,2.71,633,2227
+todos,dispenza,palavra,5,0.8,6,0.27,2.71,633,2227
+todos,begins,palavra,5,0.8,24,1.08,0.72,633,2227
+todos,success,palavra,5,0.8,11,0.49,1.53,633,2227
+todos,without,palavra,5,0.8,61,2.74,0.29,633,2227
+todos,nice,palavra,5,0.8,8,0.36,2.07,633,2227
+todos,explained,palavra,5,0.8,13,0.58,1.3,633,2227
+todos,give,palavra,5,0.8,19,0.85,0.9,633,2227
+todos,where,palavra,5,0.8,10,0.45,1.68,633,2227
+todos,mental,palavra,5,0.8,17,0.76,1.01,633,2227
+todos,smart,palavra,5,0.8,8,0.36,2.07,633,2227
+todos,respect,palavra,5,0.8,35,1.57,0.5,633,2227
+todos,season,palavra,5,0.8,6,0.27,2.71,633,2227
+todos,make you,bigrama,5,0.8,19,0.85,0.9,633,2227
+todos,the body,bigrama,4,0.6,14,0.63,0.97,633,2227
+todos,melatonin release,bigrama,4,0.6,7,0.31,1.88,633,2227
+todos,eliminate stress,bigrama,4,0.6,12,0.54,1.13,633,2227
+todos,life you,bigrama,4,0.6,9,0.4,1.48,633,2227
+todos,again carl,bigrama,4,0.6,17,0.76,0.8,633,2227
+todos,angry,palavra,4,0.6,12,0.54,1.13,633,2227
+todos,bothered,palavra,4,0.6,10,0.45,1.34,633,2227
+todos,or bothered,bigrama,4,0.6,8,0.36,1.66,633,2227
+todos,bothered by,bigrama,4,0.6,9,0.4,1.48,633,2227
+todos,by anyone,bigrama,4,0.6,10,0.45,1.34,633,2227
+todos,thoughts,palavra,4,0.6,25,1.12,0.55,633,2227
+todos,forget,palavra,4,0.6,7,0.31,1.88,633,2227
+todos,stop trying,bigrama,4,0.6,9,0.4,1.48,633,2227
+todos,always,palavra,4,0.6,21,0.94,0.65,633,2227
+todos,works,palavra,4,0.6,6,0.27,2.17,633,2227
+todos,reading for,bigrama,4,0.6,7,0.31,1.88,633,2227
+todos,reading,palavra,4,0.6,8,0.36,1.66,633,2227
+todos,meditation music,bigrama,4,0.6,22,0.99,0.63,633,2227
+todos,bible,palavra,4,0.6,6,0.27,2.17,633,2227
+todos,truth,palavra,4,0.6,13,0.58,1.04,633,2227
+todos,becomes,palavra,4,0.6,11,0.49,1.22,633,2227
+todos,peaceful,palavra,4,0.6,4,0.18,3.13,633,2227
+todos,this once,bigrama,4,0.6,7,0.31,1.88,633,2227
+todos,you'll only,bigrama,4,0.6,5,0.22,2.56,633,2227
+todos,only see,bigrama,4,0.6,5,0.22,2.56,633,2227
+todos,once right,bigrama,4,0.6,7,0.31,1.88,633,2227
+todos,the sign,bigrama,4,0.6,3,0.13,4.02,633,2227
+todos,will change,bigrama,4,0.6,21,0.94,0.65,633,2227
+todos,tonight,palavra,4,0.6,4,0.18,3.13,633,2227
+todos,watch this,bigrama,4,0.6,18,0.81,0.76,633,2227
+todos,read,palavra,4,0.6,8,0.36,1.66,633,2227
+todos,happens carl,bigrama,4,0.6,7,0.31,1.88,633,2227
+todos,this carl,bigrama,4,0.6,6,0.27,2.17,633,2227
+todos,rules to,bigrama,4,0.6,17,0.76,0.8,633,2227
+todos,of someone,bigrama,4,0.6,3,0.13,4.02,633,2227
+todos,spiritually,palavra,4,0.6,7,0.31,1.88,633,2227
+todos,5 things,bigrama,4,0.6,7,0.31,1.88,633,2227
+todos,awake,palavra,4,0.6,4,0.18,3.13,633,2227
+todos,have no,bigrama,4,0.6,4,0.18,3.13,633,2227
+todos,die,palavra,4,0.6,7,0.31,1.88,633,2227
+todos,scares,palavra,4,0.6,6,0.27,2.17,633,2227
+todos,free,palavra,4,0.6,15,0.67,0.91,633,2227
+todos,meet,palavra,4,0.6,2,0.09,5.63,633,2227
+todos,man,palavra,4,0.6,9,0.4,1.48,633,2227
+todos,anxiety,palavra,4,0.6,9,0.4,1.48,633,2227
+todos,attract,palavra,4,0.6,8,0.36,1.66,633,2227
+todos,doesn't,palavra,4,0.6,7,0.31,1.88,633,2227
+todos,feminine energy,bigrama,4,0.6,1,0.04,9.39,633,2227
+todos,most people,bigrama,4,0.6,20,0.9,0.69,633,2227
+todos,to handle,bigrama,4,0.6,5,0.22,2.56,633,2227
+todos,handle,palavra,4,0.6,6,0.27,2.17,633,2227
+todos,force yourself,bigrama,4,0.6,4,0.18,3.13,633,2227
+todos,intelligence,palavra,4,0.6,14,0.63,0.97,633,2227
+todos,ready,palavra,4,0.6,14,0.63,0.97,633,2227
+todos,lead,palavra,4,0.6,0,0.0,28.16,633,2227
+todos,secret of,bigrama,4,0.6,1,0.04,9.39,633,2227
+todos,train,palavra,4,0.6,26,1.17,0.53,633,2227
+todos,mind to,bigrama,4,0.6,17,0.76,0.8,633,2227
+todos,jung 7,bigrama,4,0.6,1,0.04,9.39,633,2227
+todos,it carl,bigrama,4,0.6,17,0.76,0.8,633,2227
+todos,this before,bigrama,4,0.6,13,0.58,1.04,633,2227
+todos,and watch,bigrama,4,0.6,4,0.18,3.13,633,2227
+todos,the right,bigrama,4,0.6,8,0.36,1.66,633,2227
+todos,everything falls,bigrama,4,0.6,8,0.36,1.66,633,2227
+todos,you focus,bigrama,4,0.6,1,0.04,9.39,633,2227
+todos,video must,bigrama,4,0.6,7,0.31,1.88,633,2227
+todos,must find,bigrama,4,0.6,6,0.27,2.17,633,2227
+todos,cares,palavra,4,0.6,5,0.22,2.56,633,2227
+todos,begin,palavra,4,0.6,12,0.54,1.13,633,2227
+todos,chapter of,bigrama,4,0.6,9,0.4,1.48,633,2227
+todos,understand this,bigrama,4,0.6,6,0.27,2.17,633,2227
+todos,new,palavra,4,0.6,12,0.54,1.13,633,2227
+todos,you're entering,bigrama,4,0.6,5,0.22,2.56,633,2227
+todos,signs you're,bigrama,4,0.6,17,0.76,0.8,633,2227
+todos,meant,palavra,4,0.6,18,0.81,0.76,633,2227
+todos,their life,bigrama,4,0.6,2,0.09,5.63,633,2227
+todos,video you,bigrama,4,0.6,1,0.04,9.39,633,2227
+todos,the last,bigrama,4,0.6,6,0.27,2.17,633,2227
+todos,silently,palavra,4,0.6,5,0.22,2.56,633,2227
+todos,silently attractive,bigrama,4,0.6,2,0.09,5.63,633,2227
+todos,you understand,bigrama,4,0.6,6,0.27,2.17,633,2227
+todos,signs carl,bigrama,4,0.6,2,0.09,5.63,633,2227
+todos,fall in,bigrama,4,0.6,3,0.13,4.02,633,2227
+todos,in love,bigrama,4,0.6,4,0.18,3.13,633,2227
+todos,purpose,palavra,4,0.6,12,0.54,1.13,633,2227
+todos,system,palavra,4,0.6,7,0.31,1.88,633,2227
+todos,nervous system,bigrama,4,0.6,4,0.18,3.13,633,2227
+todos,sleep in,bigrama,4,0.6,6,0.27,2.17,633,2227
+todos,to think,bigrama,4,0.6,9,0.4,1.48,633,2227
+todos,to sleep,bigrama,4,0.6,2,0.09,5.63,633,2227
+todos,hidden,palavra,4,0.6,21,0.94,0.65,633,2227
+todos,stress relief,bigrama,4,0.6,21,0.94,0.65,633,2227
+todos,strange psychology,bigrama,4,0.6,2,0.09,5.63,633,2227
+todos,psychology behind,bigrama,4,0.6,5,0.22,2.56,633,2227
+todos,quietly,palavra,4,0.6,20,0.9,0.69,633,2227
+todos,432hz deep,bigrama,4,0.6,23,1.03,0.6,633,2227
+todos,reinvent,palavra,4,0.6,8,0.36,1.66,633,2227
+todos,being nice,bigrama,4,0.6,4,0.18,3.13,633,2227
+todos,frequency for,bigrama,4,0.6,23,1.03,0.6,633,2227
+todos,for body,bigrama,4,0.6,11,0.49,1.22,633,2227
+todos,remember,palavra,4,0.6,2,0.09,5.63,633,2227
+todos,you finally,bigrama,4,0.6,4,0.18,3.13,633,2227
+todos,deserve,palavra,4,0.6,3,0.13,4.02,633,2227
+todos,entered,palavra,4,0.6,2,0.09,5.63,633,2227
+todos,entered the,bigrama,4,0.6,1,0.04,9.39,633,2227
+todos,cut,palavra,4,0.6,12,0.54,1.13,633,2227
+todos,who cut,bigrama,4,0.6,6,0.27,2.17,633,2227
+todos,decisions,palavra,4,0.6,5,0.22,2.56,633,2227
+todos,hate,palavra,4,0.6,8,0.36,1.66,633,2227
+todos,10 signs,bigrama,4,0.6,4,0.18,3.13,633,2227
+todos,break,palavra,4,0.6,14,0.63,0.97,633,2227
+todos,lose,palavra,4,0.6,14,0.63,0.97,633,2227
+todos,regret,palavra,4,0.6,6,0.27,2.17,633,2227
+todos,truths,palavra,4,0.6,9,0.4,1.48,633,2227
+todos,about life,bigrama,4,0.6,1,0.04,9.39,633,2227
+todos,life stoicism,bigrama,4,0.6,20,0.9,0.69,633,2227
+todos,8 stoic,bigrama,4,0.6,1,0.04,9.39,633,2227
+todos,7 stoic,bigrama,4,0.6,16,0.72,0.85,633,2227

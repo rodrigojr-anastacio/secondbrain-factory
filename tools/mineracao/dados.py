@@ -37,6 +37,9 @@ def montar(P):
         for it in its: add(it, "busca", q)
     for vid, a in ass.items():
         for it in a["related"]: add(it, "relacionado", vid)
+    for u, sm in common.load(P + "/bruto/sementes.json").items():   # modo sementes de canal (sem.py)
+        for k in ("populares", "recentes"):
+            for it in sm[k]: add(it, "semente", u)
     for i, r in enumerate(home, 1):
         for it in r["items"]:
             if not any("Sponsored" in l for l in it["lines"]): add(it, "home-r%d" % i, "home")
@@ -64,7 +67,12 @@ def api(P):
         cont[v["canal_id"]] += 1
         if R.search(v["titulo"]): nich[v["canal_id"]] += 1
     nome = {v["canal_id"]: v["canal"] for v in V.values()}
-    cand = [x for x, n in nich.most_common() if n >= c.get("min_aparicoes", 2)][:c.get("n_canais", 40)]
+    forc = []   # canais-semente entram sempre (modo sementes de canal)
+    for r in raw:
+        v = V.get(r["id"])
+        if v and "semente" in r["outras"] + [r["origem"]] and v["canal_id"] not in forc: forc.append(v["canal_id"])
+    cand = forc + [x for x, n in nich.most_common() if n >= c.get("min_aparicoes", 2) and x not in forc][:max(c.get("n_canais", 40) - len(forc), 0)]
+    common.save(P + "/bruto/canais-semente.json", forc)
     cinfo = {}
     for i in range(0, len(cand), 50):
         for ch in yt.channels().list(part="snippet,statistics,contentDetails", id=",".join(cand[i:i + 50])).execute()["items"]: cinfo[ch["id"]] = ch
