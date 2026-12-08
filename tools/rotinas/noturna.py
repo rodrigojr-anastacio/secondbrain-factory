@@ -16,7 +16,9 @@ Subcomandos (tools/rotinas/noturna.sh <sub> …):
   vigia [--sem-telegram]
         a cada 10 min (timer fabrica-noturna-vigia): sincroniza status; embalagem reprovada no crivo (BLOQUEIO.md)
         → descarta o tema e põe o próximo do backlog NA MESMA NOITE (1×, até LIMITE_SUBSTITUTO); vídeo pronto →
-        entrega no Drive (tools/entregar_drive.sh; Em Relevo por rclone direto) se houver espaço, senão fica na
+        entrega no Drive (entrega_drive.py → tools/entregar_drive.sh, conferindo o tamanho do video.mp4 no destino;
+        out/video.mp4 vira entrega/video.mp4; publicado ou já no Drive não reenvia; também pega vídeo pronto de job
+        manual/retomada fora do lote, desde ENTREGA_DESDE) se houver espaço, senão fica na
         fila de entrega e avisa 1× no Telegram.
   manha [--noite AAAA-MM-DD] [--sem-telegram] [--dry-run]
         07:30 (timer fabrica-noturna-manha): resumo curto por canal no Telegram (pronto?, título aprovado,
@@ -44,6 +46,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import backlog as B  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import codex_janela as CJ  # noqa: E402
+import entrega_drive as ED  # noqa: E402
 from psycopg.types.json import Jsonb  # noqa: E402
 
 REPO, TZ = B.REPO, B.TZ
@@ -63,6 +66,8 @@ PADRAO = {
     "MAX_SEMANA_CORTE": "90",       # % semanal do Max: acima disso produz no máx. MAX_SEMANA_CORTE_N vídeos
     "MAX_SEMANA_CORTE_N": "2", "MAX_SEMANA_PARAR": "97",
     "MAX_LEITURA_VELHA_H": "24",
+    "ENTREGA_DESDE": "2026-12-01",  # 08/12/2026: entrega avulsa (job manual/retomada) só de vídeo criado desde esta data
+    "ENTREGA_MP4_MIN": "20",        # mp4 parado há >= N min antes da entrega avulsa (o job já terminou de gravar)
 }
 # Necessidade estimada por vídeo (US$), de financas.consumo (média dos vídeos 013+ em 14/11/2026) + reserva.
 NECESSIDADE = {
@@ -277,9 +282,11 @@ def gerar_briefs(canal, it, vid_id, numero, pasta, noite, prazo, destino=REF):
                  f"A pasta do vídeo terá `RAMO.txt` com `{ramo}`: crivos e QA leem esse arquivo e julgam pelo ramo.\n")
     evid ="\n".join(f"  - [{e.get('tipo', '')}] {e.get('fonte', '')}: {e.get('numero', '')} ({e.get('data', '')}) {e.get('link', '')}".rstrip()
                      for e in (it["evidencias"] or []))
-    entrega_drive = ("**Não rode `entregar_drive.sh` nem `rclone`.** Deixe tudo em `" + pasta + "/entrega/` (video.mp4, legendas.srt, "
-                     "thumb-A/B/C.jpg, thumbnail.jpg, pacote/youtube.txt com os 3 pares título+thumb e o padrão de cada um). A rotina noturna "
-                     "(`noturna.py vigia`) sobe ao Drive se houver espaço e avisa o Rodrigo se não houver.")
+    entrega_drive = ("**Não rode `entregar_drive.sh` nem `rclone`.** Deixe tudo em `" + pasta + "/entrega/`: **`entrega/video.mp4` é obrigatório** "
+                     "(o render fica em `out/video.mp4`: copie ou faça hardlink `ln out/video.mp4 entrega/video.mp4`), legendas.srt, "
+                     "thumb-A/B/C.jpg, thumbnail.jpg, pacote/youtube.txt com os 3 pares título+thumb e o padrão de cada um. A rotina noturna "
+                     "(`noturna.py vigia`) sobe ao Drive, confere o tamanho do video.mp4 lá e só então marca entregue; avisa o Rodrigo se faltar espaço. "
+                     "Antes da resposta final, confira `ls -l entrega/video.mp4`.")
     txt = f"""# BRIEF lote noturno: {cfgc['nome']} {nnn} — {it['tema']} (noite de {B.fmt_d(noite)}/{noite:%Y}; pode ir ao ar: {B.janela(noite)})
 <!-- Gerado por tools/rotinas/noturna.py em {datetime.now(TZ):%d/%m/%Y %H:%M} (noite de {noite:%d/%m}) a partir do backlog vivo
      (youtube.backlog id {it['id']}). Etapas: {e1.name} (Opus) e {e2.name} (Sonnet, --depende-de). -->
@@ -320,7 +327,7 @@ Repo `~/workspace/fabrica-youtube`. Leia `~/.claude/CLAUDE.md` (headless), `MAPA
         m = m.replace("<pasta do vídeo>", pasta)
         m = m.replace("--video <id>", f"--video {vid_id}")
         m = m.replace("canais/<slug>/biblia/", biblia)
-        m = m.replace("<com ou sem Drive, conforme o brief do lote>", "sem Drive: deixe em `entrega/`; a rotina noturna sobe")
+        m = m.replace("<com ou sem Drive, conforme o brief do lote>", "sem Drive: deixe em `entrega/` com **`entrega/video.mp4`** (copie/hardlink de `out/video.mp4`); a rotina noturna sobe e confere")
         m = m.replace("Codex com fallback Gemini desde 23/11/2026", "Codex; fallback Gemini só com saldo acima da folga e, no limite de cota, espera o reset (24/11/2026)")
         return m
     hdr = f"<!-- Gerado por tools/rotinas/noturna.py (noite de {noite:%d/%m}); vídeo id {vid_id}, pasta {pasta}, pode ir ao ar: {B.janela(noite)}. -->\n"
@@ -334,7 +341,7 @@ Repo `~/workspace/fabrica-youtube`. Leia `~/.claude/CLAUDE.md` (headless), `MAPA
                  "`sleep`: grave `ETAPA2-PENDENTE.md` na pasta (cenas faltando + horário do reset que ele imprimiu), commit + push do que "
                  "já está pronto e **encerre o turno**. A fila põe o job em `pausado_codex` e o retoma (--resume) no reset/aviso; "
                  "aí continue de onde parou (rode o mesmo comando). Voz pode ser feita antes das imagens.\n")
-    e2.write_text(hdr + sub(m2) + f"\n- Prazo: pronto até {prazo:%d/%m %H:%M}. Teto US$ {TETO[canal]}. Entrega: só `entrega/` (a rotina noturna sobe ao Drive).\n" + codex)
+    e2.write_text(hdr + sub(m2) + f"\n- Prazo: pronto até {prazo:%d/%m %H:%M}. Teto US$ {TETO[canal]}. Entrega: só `entrega/`, com **`entrega/video.mp4`** obrigatório (o render fica em `out/`: `ln out/video.mp4 entrega/video.mp4` ou cópia); a rotina noturna sobe ao Drive e confere o tamanho.\n" + codex)
     return principal, e1, e2
 
 
@@ -539,23 +546,78 @@ def status_job(con, nome):
     return r[0] if r else None
 
 
+def _publicado(con, video_id):
+    v = con.execute("SELECT status, youtube_id FROM youtube.videos WHERE id=%s", (video_id,)).fetchone() if video_id else None
+    return bool(v and (v[1] or v[0] == "publicado"))
+
+
 def entregar(con, row, canal, pasta, enviar_tg):
-    """Sobe <pasta>/entrega ao Drive. Devolve 'entregue' | 'sem_espaco' | 'erro'."""
+    """Sobe <pasta>/entrega ao Drive com conferência (entrega_drive.py, 08/12/2026).
+    Só marca 'entregue' com video.mp4 no Drive do mesmo tamanho do local (ou vídeo já publicado / já no Drive).
+    Devolve 'entregue' | 'sem_espaco' | 'erro'."""
     item = Path(pasta).name
-    src = REPO / pasta / "entrega"
-    if not src.is_dir() or not any(src.iterdir()):
-        return "erro"
-    r = subprocess.run([str(REPO / "tools/entregar_drive.sh"), canal, item], capture_output=True, text=True, timeout=3600)
-    rc = r.returncode
-    st = "entregue" if rc == 0 else ("sem_espaco" if rc == 3 else "erro")
-    con.execute("UPDATE youtube.producao_noturna SET entrega=%s, entregue_em=CASE WHEN %s='entregue' THEN now() END, atualizado_em=now() WHERE id=%s",
-                (st, st, row["id"]))
-    log(f"entrega {canal}/{item}: {st} (rc {rc})")
+    est, motivo = ED.entregar(canal, pasta, publicado=_publicado(con, row["video_id"]))
+    st = {"entregue": "entregue", "publicado": "entregue", "sem_espaco": "sem_espaco"}.get(est, "erro")
+    con.execute("UPDATE youtube.producao_noturna SET entrega=%s, entregue_em=CASE WHEN %s='entregue' THEN coalesce(entregue_em, now()) END, "
+                "obs=%s, atualizado_em=now() WHERE id=%s", (st, st, f"entrega: {est}: {motivo}"[:500], row["id"]))
+    log(f"entrega {canal}/{item}: {st} ({est}: {motivo})")
     if st == "sem_espaco" and not row["avisado_em"]:
         telegram("[fábrica] Drive sem espaço", f"{B.CANAIS[canal]['nome']} {item} pronto, mas o Drive não tem espaço: ficou na fila de entrega "
                  f"({pasta}/entrega). Libere espaço (pastas vazias = já subiu) e eu tento de novo sozinho.", enviar_tg)
         con.execute("UPDATE youtube.producao_noturna SET avisado_em=now() WHERE id=%s", (row["id"],))
     return st
+
+
+ESTADO_AVULSOS = Path.home() / ".local/state/fabrica/entregas-drive.json"
+
+
+def avulsos_candidatos(con, c, agora):
+    """Vídeos prontos fora do lote da noite (job manual/retomada, ou linha da noturna que não ficou 'pronto', ex.: 023).
+    Critério (o mais seguro): youtube.videos status 'pronto', sem youtube_id, criado desde ENTREGA_DESDE; nenhuma linha da
+    noturna 'pronto' para ele (essas o laço principal entrega); pasta com QA.md, sem BLOQUEIO.md/ETAPA2-PENDENTE.md; e
+    video.mp4 (entrega/ ou out/) parado há >= ENTREGA_MP4_MIN minutos (job já terminou de gravar)."""
+    rows = con.execute("""SELECT v.id, v.canal_slug, v.pasta FROM youtube.videos v
+                          WHERE v.status='pronto' AND v.youtube_id IS NULL AND v.pasta IS NOT NULL AND v.criado_em >= %s::date
+                            AND NOT EXISTS (SELECT 1 FROM youtube.producao_noturna p WHERE p.video_id=v.id AND p.status='pronto')
+                          ORDER BY v.id""", (c["ENTREGA_DESDE"],)).fetchall()
+    out = []
+    for vid, canal, pasta in rows:
+        pdir = REPO / pasta
+        if not (pdir / "QA.md").exists() or (pdir / "BLOQUEIO.md").exists() or (pdir / "ETAPA2-PENDENTE.md").exists():
+            continue
+        mp4 = ED.mp4_local(pdir, preparar=False)
+        if not mp4 or agora.timestamp() - mp4.stat().st_mtime < int(c["ENTREGA_MP4_MIN"]) * 60:
+            continue
+        out.append((vid, canal, pasta, mp4.stat().st_size))
+    return out
+
+
+def entregar_avulsos(con, c, agora, dry=False):
+    """Entrega os avulsos; estado em ~/.local/state/fabrica/entregas-drive.json (não re-checa o Drive do que já foi
+    entregue com o mesmo tamanho; erro/sem espaço tenta de novo a cada 60 min)."""
+    try:
+        est = json.loads(ESTADO_AVULSOS.read_text())
+    except (OSError, ValueError):
+        est = {}
+    feitos = []
+    for vid, canal, pasta, tam in avulsos_candidatos(con, c, agora):
+        e = est.get(pasta) or {}
+        if e.get("estado") in ("entregue", "publicado") and e.get("bytes") == tam:
+            continue
+        if e.get("estado") and e.get("em") and agora.timestamp() - e["em"] < 3600:
+            continue
+        st, motivo = ED.entregar(canal, pasta, publicado=_publicado(con, vid), dry_run=dry)
+        feitos.append((pasta, st, motivo))
+        log(f"entrega avulsa{' (dry-run)' if dry else ''} {canal}/{Path(pasta).name} (video {vid}): {st} ({motivo})")
+        if dry:
+            continue
+        est[pasta] = {"estado": st, "motivo": motivo, "bytes": tam, "em": agora.timestamp(), "video_id": vid}
+        if st in ("erro", "sem_espaco"):
+            evento("entrega_drive_avulsa", "aviso", f"{canal} {Path(pasta).name}: {st}: {motivo}"[:300])
+    if feitos and not dry:
+        ESTADO_AVULSOS.parent.mkdir(parents=True, exist_ok=True)
+        ESTADO_AVULSOS.write_text(json.dumps(est, ensure_ascii=False, indent=1))
+    return feitos
 
 
 def vigia(a):
@@ -639,6 +701,11 @@ def vigia(a):
                 if row["entrega"] in ("sem_espaco", "erro") and row["atualizado_em"] and agora - row["atualizado_em"] < timedelta(minutes=60):
                     continue
                 entregar(con, row, canal, pasta, enviar)
+        # vídeos prontos fora do lote da noite (job manual/retomada): 08/12/2026
+        try:
+            entregar_avulsos(con, c, agora)
+        except Exception as e:  # noqa: BLE001
+            log(f"vigia: entrega avulsa falhou ({e})")
 
 
 # ---------------- manhã ----------------
