@@ -18,6 +18,7 @@ export const Datilo = ({ p }) => {
   const vis = txt.slice(0, n);
   const fim = n >= txt.length;
   const cursor = Math.floor(f / 8) % 2 === 0;
+  const claro = /^#[0-9a-f]{6}$/i.test(p.fundo || '') && (parseInt(p.fundo.slice(1, 3), 16) * 0.3 + parseInt(p.fundo.slice(3, 5), 16) * 0.59 + parseInt(p.fundo.slice(5, 7), 16) * 0.11) > 150;
   const img = /\.(jpe?g|png|webp)$/i.test(p.fundo || '');
   // destaque: pinta trechos em amarelo
   const partes = [];
@@ -36,7 +37,7 @@ export const Datilo = ({ p }) => {
       <div style={{ position: 'absolute', left: 160, right: 160, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
         {p.cabecalho ? <div style={{ alignSelf: 'flex-start', fontFamily: COND, fontWeight: 700, fontSize: 40, letterSpacing: 6, color: CARVAO, background: AMARELO, padding: '4px 18px 0', marginBottom: 36, opacity: lin(f, 0, 6),
           transform: 'rotate(-1.5deg)' }}>{p.cabecalho}</div> : null}
-        <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: p.tam ?? 64, lineHeight: 1.35, color: PAPEL, whiteSpace: 'pre-wrap', textShadow: '0 3px 0 rgba(0,0,0,.7), 0 0 18px rgba(0,0,0,.6)' }}>
+        <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: p.tam ?? 64, lineHeight: 1.35, color: claro ? CARVAO : PAPEL, whiteSpace: 'pre-wrap', textShadow: claro ? 'none' : '0 3px 0 rgba(0,0,0,.7), 0 0 18px rgba(0,0,0,.6)' }}>
           {partes}<span style={{ color: MAGENTA, opacity: (fim ? cursor : true) && f >= t0 - 4 ? 1 : 0 }}>▌</span>
         </div>
       </div>

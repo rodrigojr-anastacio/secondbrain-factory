@@ -18,18 +18,18 @@ formula:
   titulo: "The Most Dangerous <categoria> Ever Sold"            # biblia/titulo.md
   titulo_alternativo: "The Most Dangerous <década> <categoria> Ever Sold"
   duracao_min: 15-18
-  palavras: ~2.400-2.800 (~158 ppm na Verity)
+  palavras: ~2.400-2.800 (~158 ppm na Verity; Ethan desde o 003, medir)
   itens: 8-9
   estrutura: "hook de extremos (~10 s) → 8-9 itens (~1,7 min: nostalgia → caso → mecanismo → o que mudou → ponte 'But while…') → lição transversal + CTA"
 cadencia: "decisão do Rodrigo (NÃO está em ~/.config/fabrica/noturna.env); teste = 4 vídeos, 1/semana (RELATORIO §8)"
 teto_usd_video: 4               # Fish ~US$ 0,30-1 + Runpod ~US$ 0,05-0,30 + Codex US$ 0; fallback de imagem só pontual
 voz:
   motor: fish
-  voz: 8d21b053e2804e2a890e1cf62f267b6f   # "Verity" (biblioteca Fish): escolhida para o teste em 29/11/2026
-  voz_reserva: 536d3a5e000945adb7038665781a4aca   # "Ethan" (Fish Official, mais grave): a preferida do Rodrigo nas alternativas; entra se a Verity não performar
+  voz: 536d3a5e000945adb7038665781a4aca   # "Ethan" (Fish Official, mais grave): voz do canal a partir do 003 (pedido do Rodrigo, 08/12/2026; A/B em pesquisa/ajustes-2026-12-08/)
+  voz_reserva: 8d21b053e2804e2a890e1cf62f267b6f   # "Verity" (biblioteca Fish): voz do 001 e do 002 (teste de 29/11/2026; "um pouco estridente")
   modelo: s2.1-pro
   modo: por_frase               # 1 chamada por frase + 0,32 s de pausa (igual à amostra)
-  ppm: 158                      # medido na amostra (Hipótese até o 1º vídeo)
+  ppm: 158                      # Verity na amostra; Verity a velocidade 1.0 deu ~185 ppm no 002 (usou 0.93). Ethan: medir no teste de 60 s do 003 (biblia/voz.md)
   sintetica: true
   tom: "casual, curioso, seco-espirituoso; nunca trailer, nunca sensacionalista"
 visual:

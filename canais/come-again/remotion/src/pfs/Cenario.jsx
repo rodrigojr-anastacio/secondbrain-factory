@@ -11,7 +11,7 @@ import { T } from './tempos.mjs';
    objeto: { img? (PNG recortado com alfa, ponta para CIMA) | svg?: "dardo" | "clackers", anim: "cair-cravar" | "balancar" | "girar" | "pulsar",
              x, y (0–1: ponto de apoio/impacto no quadro), escala (1 = ~700 px de altura), t (início, 0), queda (quadros até cravar, 20), rot_final (graus, 180 = ponta para baixo) }
      cair-cravar: cai girando e crava (ponta para baixo) com tremida da cena e torrões; 'balancar': pêndulo pelo topo (clackers);
-     'girar': rotação contínua; 'pulsar': escala 1 ± 6%.
+     'flutuar' (= 'girar' desde 08/12/2026; antes girava 180°/s e borrava): sobe/desce com balanço ±5°; 'pulsar': escala 1 ± 6%.
    Tipo de plano "ObjetoAnimado" (forma do storyboard): {fundo:"C01.png", objeto:"O01.png", anim} → vira Cenario com objeto
      (sem o PNG, desenha o objeto genérico em SVG pelo nome: O01/dardo = dardo, O02/clackers = clackers).
    SFX: 'cair-cravar' → 'whoosh' em t e 'stamp' no impacto.
@@ -58,8 +58,10 @@ export const ObjetoAnimado = ({ o, f }) => {
     tx = -OW / 2;
   } else if (o.anim === 'balancar') {
     rot = Math.sin(lf / 9) * (svg === 'clackers' && !usaImg ? 8 : 22); origem = 'center top'; tx = -OW / 2;
-  } else if (o.anim === 'girar') {
-    rot = lf * 6; tx = -OW / 2; ty = -OH / 2;
+  } else if (o.anim === 'girar' || o.anim === 'flutuar') {
+    // 08/12/2026: 'girar' era rotação contínua de 6°/quadro (180°/s): a ponta andava ~57 px por quadro e virava borrão/rastro no vídeo.
+    // Agora 'girar' = 'flutuar': sobe e desce devagar com balanço de ±5° (sem rastro). Não volte a girar rápido.
+    rot = Math.sin(lf / 22) * 5; ty = -OH / 2 + Math.sin(lf / 18) * 10; tx = -OW / 2;
   } else if (o.anim === 'pulsar') {
     sc = 1 + 0.06 * Math.sin(lf / 5); tx = -OW / 2; ty = -OH / 2;
   } else { tx = -OW / 2; ty = -OH / 2; }

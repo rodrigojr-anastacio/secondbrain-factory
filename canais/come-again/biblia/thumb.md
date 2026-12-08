@@ -18,3 +18,6 @@ Fonte: RELATORIO §8 (thumb) e `pesquisa/novo-canal-2026-11-28-produtos-vs-golpe
 - Legível a 168×94: no máximo 1 palavra grande + etiquetas pequenas.
 - 1280×720, `out/thumbnail.jpg` < 2 MB; as 3 variantes para o "Testar e comparar" com o padrão anotado (`youtube.embalagem_variantes`: `padrao_thumb` = `still-life-palavra` | `grade-produtos` | `prova-carimbo`).
 - Hipótese (sem dado ainda): A ganha em tema "mistério do objeto"; B em categoria com muitos itens reconhecíveis (doces, salgadinhos).
+
+## Lição da pesquisa de 08/12/2026 (`pesquisa/come-again-palavras-chave-2026-12-08/RELATORIO.md`)
+- Com o título dos clones saturado, a thumb tem de mostrar **a categoria estreita em menos de 1 s** (o presente de Natal, a garrafa, o escorregador) e **a palavra** do problema ("naughty list.", "2024?", "too hot."), sem repetir o título. Still life + 1 palavra segue o padrão mais forte dos modelos (Steve "poison." 6,3 mi; ToyAutopsy "burned." 2,1 mi). Grade de produtos rotulados funcionou no outlier "Most Controversial Candy Ever Made!" (1,1 mi, 20,9×). Hipótese até o CTR por par do 003+.

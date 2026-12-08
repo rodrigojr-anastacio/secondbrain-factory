@@ -1,0 +1,261 @@
+{
+ "video": "001-80s-toys",
+ "duracao_min": 15.91,
+ "planos": 367,
+ "trocas_min": 23.1,
+ "pct_tempo_com_midia": 63.7,
+ "area_media_tela_todo_video_pct": 34.2,
+ "area_media_quando_ha_midia_pct": 53.7,
+ "por_tipo": {
+  "KenBurns": {
+   "planos": 90,
+   "pct_tempo": 21.2,
+   "area_pct": 100.0
+  },
+  "TVRetro": {
+   "planos": 61,
+   "pct_tempo": 16.2,
+   "area_pct": 26.6
+  },
+  "ObjetoAnimado": {
+   "planos": 51,
+   "pct_tempo": 12.8,
+   "area_pct": 26.6
+  },
+  "Numero": {
+   "planos": 35,
+   "pct_tempo": 11.8,
+   "area_pct": 0.0
+  },
+  "Datilo": {
+   "planos": 33,
+   "pct_tempo": 8.2,
+   "area_pct": 0.0
+  },
+  "CheckX": {
+   "planos": 19,
+   "pct_tempo": 5.8,
+   "area_pct": 0.0
+  },
+  "DocGrifo": {
+   "planos": 13,
+   "pct_tempo": 4.7,
+   "area_pct": 33.3
+  },
+  "StillParallax": {
+   "planos": 16,
+   "pct_tempo": 4.6,
+   "area_pct": 61.4
+  },
+  "LinhaTempo": {
+   "planos": 12,
+   "pct_tempo": 3.9,
+   "area_pct": 0.0
+  },
+  "Blueprint": {
+   "planos": 13,
+   "pct_tempo": 3.5,
+   "area_pct": 0.0
+  },
+  "CartaoItem": {
+   "planos": 8,
+   "pct_tempo": 2.5,
+   "area_pct": 11.8
+  },
+  "Grade": {
+   "planos": 7,
+   "pct_tempo": 2.3,
+   "area_pct": 0.0
+  },
+  "Polaroid": {
+   "planos": 7,
+   "pct_tempo": 1.6,
+   "area_pct": 33.0
+  },
+  "TituloVideo": {
+   "planos": 1,
+   "pct_tempo": 0.3,
+   "area_pct": 0.0
+  },
+  "NextUp": {
+   "planos": 1,
+   "pct_tempo": 0.3,
+   "area_pct": 0.0
+  }
+ },
+ "assets_distintos": 98,
+ "assets_distintos_min": 6.2,
+ "assets_repetidos": 62,
+ "max_repeticoes": 7,
+ "pct_tempo_asset_repetido": 36.3,
+ "planos_repetidos": 148,
+ "top_repetidos": [
+  [
+   "O19.png",
+   7
+  ],
+  [
+   "O12.png",
+   6
+  ],
+  [
+   "S14.png",
+   6
+  ],
+  [
+   "O01.png",
+   6
+  ],
+  [
+   "O10.png",
+   5
+  ],
+  [
+   "S01.png",
+   5
+  ],
+  [
+   "rv_cpsc_lab_b.mp4",
+   5
+  ],
+  [
+   "rv_cpsc_lab.mp4",
+   5
+  ],
+  [
+   "S10.png",
+   5
+  ],
+  [
+   "S02.png",
+   5
+  ],
+  [
+   "S17.png",
+   5
+  ],
+  [
+   "b2_cpsc_enfermeira_pronto-socorro_1974.mp4",
+   5
+  ],
+  [
+   "O17.png",
+   5
+  ],
+  [
+   "S19.png",
+   5
+  ],
+  [
+   "S22.png",
+   5
+  ]
+ ],
+ "ampliacao": {
+  "planos_medidos": 167,
+  "acima_1_3": 114,
+  "acima_1_6": 6,
+  "pior": [
+   {
+    "id": "L5b-3",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.1,
+    "ampliacao": 2.42,
+    "dur": 104
+   },
+   {
+    "id": "A5-3",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.09,
+    "ampliacao": 2.41,
+    "dur": 97
+   },
+   {
+    "id": "G6b-6",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse_b.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.09,
+    "ampliacao": 2.4,
+    "dur": 88
+   },
+   {
+    "id": "C4-7",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse_b.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.09,
+    "ampliacao": 2.4,
+    "dur": 88
+   },
+   {
+    "id": "G3-4",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.08,
+    "ampliacao": 2.38,
+    "dur": 81
+   },
+   {
+    "id": "K4-3",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse_b.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.08,
+    "ampliacao": 2.37,
+    "dur": 71
+   },
+   {
+    "id": "G6b-5",
+    "tipo": "KenBurns",
+    "arq": "S10.png",
+    "nativo": "1536x864",
+    "cover": 1.25,
+    "zoom": 1.22,
+    "ampliacao": 1.52,
+    "dur": 60
+   },
+   {
+    "id": "P1-3",
+    "tipo": "KenBurns",
+    "arq": "S11.png",
+    "nativo": "1536x864",
+    "cover": 1.25,
+    "zoom": 1.22,
+    "ampliacao": 1.52,
+    "dur": 58
+   },
+   {
+    "id": "V1-5",
+    "tipo": "KenBurns",
+    "arq": "S11.png",
+    "nativo": "1536x864",
+    "cover": 1.25,
+    "zoom": 1.22,
+    "ampliacao": 1.52,
+    "dur": 55
+   },
+   {
+    "id": "V6-2",
+    "tipo": "KenBurns",
+    "arq": "S13.png",
+    "nativo": "1536x864",
+    "cover": 1.25,
+    "zoom": 1.22,
+    "ampliacao": 1.52,
+    "dur": 57
+   }
+  ]
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "video": "002-vintage-candy",
+ "duracao_min": 17.01,
+ "planos": 397,
+ "pct_planos_midia_cheia": 38.0,
+ "pct_tempo_com_midia": 73.9,
+ "molduras": {
+  "TVRetro": 62,
+  "ObjetoAnimado": 78,
+  "CartaoItem": 10,
+  "DocGrifo": 29,
+  "NextUp": 9,
+  "CartaoVideo": 1
+ },
+ "assets_distintos": 116,
+ "assets_distintos_min": 6.8,
+ "repeticoes": 199,
+ "callbacks": 0,
+ "repetidos": [
+  {
+   "plano": "Y1-2",
+   "asset": "S40.png",
+   "ja_em": [
+    "Y1-1"
+   ]
+  },
+  {
+   "plano": "Y1-5",
+   "asset": "O41.png",
+   "ja_em": [
+    "H1-2"
+   ]
+  },
+  {
+   "plano": "Y2-1",
+   "asset": "O40.png",
+   "ja_em": [
+    "Y1-1"
+   ]
+  },
+  {
+   "plano": "Y2-3",
+   "asset": "S41.png",
+   "ja_em": [
+    "Y2-2"
+   ]
+  },
+  {
+   "plano": "Y2-4",
+   "asset": "S40.png",
+   "ja_em": [
+    "Y1-1",
+    "Y1-2"
+   ]
+  },
+  {
+   "plano": "Y3-2",
+   "asset": "O60.png",
+   "ja_em": [
+    "Y1-6"
+   ]
+  },
+  {
+   "plano": "Y3-5",
+   "asset": "S40.png",
+   "ja_em": [
+    "Y1-1",
+    "Y1-2",
+    "Y2-4"
+   ]
+  },
+  {
+   "plano": "Y3-6",
+   "asset": "O40.png",
+   "ja_em": [
+    "Y1-1",
+    "Y2-1"
+   ]
+  },
+  {
+   "plano": "Y5-1",
+   "asset": "O40.png",
+   "ja_em": [
+    "Y1-1",
+    "Y2-1",
+    "Y3-6"
+   ]
+  },
+  {
+   "plano": "Y5-3",
+   "asset": "F20.png",
+   "ja_em": [
+    "Y1-3"
+   ]
+  },
+  {
+   "plano": "Y6-1",
+   "asset": "S43.png",
+   "ja_em": [
+    "Y4-1"
+   ]
+  },
+  {
+   "plano": "Y7-3",
+   "asset": "S40.png",
+   "ja_em": [
+    "Y1-1",
+    "Y1-2",
+    "Y2-4",
+    "Y3-5"
+   ]
+  },
+  {
+   "plano": "Y7-5",
+   "asset": "O60.png",
+   "ja_em": [
+    "Y1-6",
+    "Y3-2"
+   ]
+  },
+  {
+   "plano": "Y8-2",
+   "asset": "S40.png",
+   "ja_em": [
+    "Y1-1",
+    "Y1-2",
+    "Y2-4",
+    "Y3-5",
+    "Y7-3"
+   ]
+  },
+  {
+   "plano": "P1-1",
+   "asset": "O40.png",
+   "ja_em": [
+    "Y1-1",
+    "Y2-1",
+    "Y3-6",
+    "Y5-1"
+   ]
+  },
+  {
+   "plano": "K1-1",
+   "asset": "O45.png",
+   "ja_em": [
+    "P1-2"
+   ]
+  },
+  {
+   "plano": "K1-2",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1"
+   ]
+  },
+  {
+   "plano": "K1-3",
+   "asset": "rv_candyfactory_c.mp4",
+   "ja_em": [
+    "H1-1"
+   ]
+  },
+  {
+   "plano": "K1-4",
+   "asset": "O45.png",
+   "ja_em": [
+    "P1-2",
+    "K1-1"
+   ]
+  },
+  {
+   "plano": "K1-5",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1",
+    "K1-2"
+   ]
+  },
+  {
+   "plano": "K1-6",
+   "asset": "O48.png",
+   "ja_em": [
+    "H1-4"
+   ]
+  },
+  {
+   "plano": "K2-1",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1",
+    "K1-2",
+    "K1-5"
+   ]
+  },
+  {
+   "plano": "K2-2",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1",
+    "K1-2",
+    "K1-5",
+    "K2-1"
+   ]
+  },
+  {
+   "plano": "K2-3",
+   "asset": "O45.png",
+   "ja_em": [
+    "P1-2",
+    "K1-1",
+    "K1-4"
+   ]
+  },
+  {
+   "plano": "K3-2",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1",
+    "K1-2",
+    "K1-5",
+    "K2-1",
+    "K2-2"
+   ]
+  },
+  {
+   "plano": "K3-4",
+   "asset": "O45.png",
+   "ja_em": [
+    "P1-2",
+    "K1-1",
+    "K1-4",
+    "K2-3"
+   ]
+  },
+  {
+   "plano": "K4-1",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1",
+    "K1-2",
+    "K1-5",
+    "K2-1",
+    "K2-2"
+   ]
+  },
+  {
+   "plano": "K4-2",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1",
+    "K1-2",
+    "K1-5",
+    "K2-1",
+    "K2-2"
+   ]
+  },
+  {
+   "plano": "K4-4",
+   "asset": "F21.png",
+   "ja_em": [
+    "H1-5"
+   ]
+  },
+  {
+   "plano": "K4-5",
+   "asset": "F21.png",
+   "ja_em": [
+    "H1-5",
+    "K4-4"
+   ]
+  },
+  {
+   "plano": "K5-2",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1",
+    "K1-2",
+    "K1-5",
+    "K2-1",
+    "K2-2"
+   ]
+  },
+  {
+   "plano": "K6-3",
+   "asset": "O45.png",
+   "ja_em": [
+    "P1-2",
+    "K1-1",
+    "K1-4",
+    "K2-3",
+    "K3-4"
+   ]
+  },
+  {
+   "plano": "K7-3",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1",
+    "K1-2",
+    "K1-5",
+    "K2-1",
+    "K2-2"
+   ]
+  },
+  {
+   "plano": "K8-2",
+   "asset": "S44.png",
+   "ja_em": [
+    "K1-1",
+    "K1-2",
+    "K1-5",
+    "K2-1",
+    "K2-2"
+   ]
+  },
+  {
+   "plano": "K8-3",
+   "asset": "O42.png",
+   "ja_em": [
+    "K4-3"
+   ]
+  },
+  {
+   "plano": "P2-1",
+   "asset": "O44.png",
+   "ja_em": [
+    "K4-6"
+   ]
+  },
+  {
+   "plano": "O1-1",
+   "asset": "O46.png",
+   "ja_em": [
+    "P2-2"
+   ]
+  },
+  {
+   "plano": "O1-2",
+   "asset": "S46.png",
+   "ja_em": [
+    "O1-1"
+   ]
+  },
+  {
+   "plano": "O2-1",
+   "asset": "S46.png",
+   "ja_em": [
+    "O1-1",
+    "O1-2"
+   ]
+  },
+  {
+   "plano": "O2-2",
+   "asset": "S46.png",
+   "ja_em": [
+    "O1-1",
+    "O1-2",
+    "O2-1"
+   ]
+  }
+ ],
+ "erros": [
+  "R1 repetição: 199 uso(s) de asset já visto (ex.: Y1-2 S40.png ← Y1-1; Y1-5 O41.png ← H1-2; Y2-1 O40.png ← Y1-1; Y2-3 S41.png ← Y2-2; Y2-4 S40.png ← Y1-1,Y1-2; Y3-2 O60.png ← Y1-6)",
+  "R2 tamanho: só 38% dos planos com mídia estão em tela cheia (≥ 85% da área); mínimo 80%",
+  "R2 tamanho: mídia (foto/vídeo/ilustração) em só 74% do tempo; mínimo 75% (ponha Datilo/Numero/CheckX sobre foto de fundo)",
+  "R3 densidade: 6.8 assets distintos/min (piso 12; meta 18–23)"
+ ],
+ "avisos": [],
+ "aprovado": false
+}

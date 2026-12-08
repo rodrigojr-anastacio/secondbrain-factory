@@ -90,12 +90,13 @@ export const GradeBlueprint = ({ deriva = true }) => {
 };
 
 // Fundo: fundo="quintal.jpg" (cenário; zoom lento) | "memphis" (padrão) | "memphis-roxo" | "listras" | "blueprint" | "papel" | "carvao" | CSS ("#..", "linear-gradient(...)")
+// 08/12/2026: `desfoque` foi desligado (nada de blur no canal; o parâmetro é aceito e ignorado).
 export const Fundo = ({ fundo = 'memphis', escurecer = 0, desfoque = 0, zoom = [1.04, 1.12] }) => {
   const f = useCurrentFrame();
   let el;
   if (/\.(jpe?g|png|webp|mp4|webm)$/i.test(fundo)) {
     const z = lerp(zoom[0], zoom[1], f / 300);
-    el = <AbsoluteFill style={{ transform: `scale(${z}) translateX(${Math.sin(f / 90) * 8}px)`, filter: desfoque ? `blur(${desfoque}px)` : undefined }}><Midia arq={fundo} /></AbsoluteFill>;
+    el = <AbsoluteFill style={{ transform: `scale(${z}) translateX(${Math.sin(f / 90) * 8}px)`, }}><Midia arq={fundo} /></AbsoluteFill>;
   } else if (fundo === 'memphis') el = <Memphis />;
   else if (fundo === 'memphis-roxo') el = <Memphis base="#2b1a5c" base2={ROXO} seed="r" />;
   else if (fundo === 'memphis-magenta') el = <Memphis base="#5c0f33" base2={MAGENTA} seed="g" />;

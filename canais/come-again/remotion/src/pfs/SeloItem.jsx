@@ -15,9 +15,9 @@ export const SeloItem = ({ lista, letreiro = true }) => {
   return (
     <div style={{ position: 'absolute', left: 34, top: (letreiro ? ALT_LETREIRO : 0) + 22, display: 'flex', alignItems: 'stretch', transform: `scale(${s})`, transformOrigin: 'left center', zIndex: 49,
       filter: `drop-shadow(5px 6px 0 ${CARVAO})` }}>
-      <div style={{ background: AMARELO, clipPath: 'polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%)', padding: '2px 16px 0 26px', fontFamily: DISPLAY, fontSize: 40, color: CARVAO, letterSpacing: 1 }}>
-        No. {o.num}</div>
-      <div style={{ background: CARVAO, padding: '7px 18px 0', fontFamily: COND, fontWeight: 700, fontSize: 32, color: BRANCO, letterSpacing: 2.5, border: `3px solid ${AMARELO}`, borderLeft: 'none' }}>
+      {o.mostrar_num && o.num != null ? <div style={{ background: AMARELO, clipPath: 'polygon(14px 0, 100% 0, 100% 100%, 14px 100%, 0 50%)', padding: '2px 16px 0 26px', fontFamily: DISPLAY, fontSize: 40, color: CARVAO, letterSpacing: 1 }}>
+        No. {o.num}</div> : null}
+      <div style={{ background: CARVAO, padding: '7px 18px 0', fontFamily: COND, fontWeight: 700, fontSize: 32, color: BRANCO, letterSpacing: 2.5, border: `3px solid ${AMARELO}`, borderLeft: o.mostrar_num && o.num != null ? 'none' : `3px solid ${AMARELO}` }}>
         {String(o.nome).toUpperCase()}</div>
     </div>
   );

@@ -22,3 +22,5 @@ export { Embalagem } from './Embalagem.jsx';
 export { Whip } from './Whip.jsx';
 export { normalizar, normalizarTimeline } from './contrato.mjs';
 export { T } from './tempos.mjs';
+export { CartaoVideo } from './CartaoVideo.jsx';
+export { VideoCheio } from './VideoCheio.jsx';

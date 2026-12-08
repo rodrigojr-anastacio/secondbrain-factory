@@ -1,0 +1,261 @@
+{
+ "video": "002-vintage-candy",
+ "duracao_min": 17.01,
+ "planos": 397,
+ "trocas_min": 23.3,
+ "pct_tempo_com_midia": 70.5,
+ "area_media_tela_todo_video_pct": 33.0,
+ "area_media_quando_ha_midia_pct": 46.8,
+ "por_tipo": {
+  "ObjetoAnimado": {
+   "planos": 78,
+   "pct_tempo": 20.1,
+   "area_pct": 27.6
+  },
+  "KenBurns": {
+   "planos": 85,
+   "pct_tempo": 17.6,
+   "area_pct": 100.0
+  },
+  "Datilo": {
+   "planos": 54,
+   "pct_tempo": 13.2,
+   "area_pct": 0.0
+  },
+  "TVRetro": {
+   "planos": 62,
+   "pct_tempo": 12.7,
+   "area_pct": 26.6
+  },
+  "DocGrifo": {
+   "planos": 29,
+   "pct_tempo": 9.7,
+   "area_pct": 33.3
+  },
+  "Numero": {
+   "planos": 18,
+   "pct_tempo": 6.0,
+   "area_pct": 0.0
+  },
+  "CheckX": {
+   "planos": 18,
+   "pct_tempo": 5.4,
+   "area_pct": 0.0
+  },
+  "StillParallax": {
+   "planos": 17,
+   "pct_tempo": 4.1,
+   "area_pct": 61.4
+  },
+  "LinhaTempo": {
+   "planos": 10,
+   "pct_tempo": 3.3,
+   "area_pct": 0.0
+  },
+  "CartaoItem": {
+   "planos": 10,
+   "pct_tempo": 3.2,
+   "area_pct": 11.8
+  },
+  "NextUp": {
+   "planos": 9,
+   "pct_tempo": 2.7,
+   "area_pct": 6.2
+  },
+  "Grade": {
+   "planos": 3,
+   "pct_tempo": 0.9,
+   "area_pct": 0.0
+  },
+  "Blueprint": {
+   "planos": 2,
+   "pct_tempo": 0.4,
+   "area_pct": 0.0
+  },
+  "CartaoVideo": {
+   "planos": 1,
+   "pct_tempo": 0.4,
+   "area_pct": 34.0
+  },
+  "TituloVideo": {
+   "planos": 1,
+   "pct_tempo": 0.3,
+   "area_pct": 0.0
+  }
+ },
+ "assets_distintos": 116,
+ "assets_distintos_min": 6.8,
+ "assets_repetidos": 71,
+ "max_repeticoes": 11,
+ "pct_tempo_asset_repetido": 40.4,
+ "planos_repetidos": 175,
+ "top_repetidos": [
+  [
+   "S60.png",
+   11
+  ],
+  [
+   "O53.png",
+   8
+  ],
+  [
+   "O49.png",
+   8
+  ],
+  [
+   "O47.png",
+   7
+  ],
+  [
+   "S44.png",
+   7
+  ],
+  [
+   "O50.png",
+   7
+  ],
+  [
+   "S58.png",
+   7
+  ],
+  [
+   "O48.png",
+   6
+  ],
+  [
+   "O40.png",
+   6
+  ],
+  [
+   "S40.png",
+   6
+  ],
+  [
+   "O45.png",
+   6
+  ],
+  [
+   "O46.png",
+   6
+  ],
+  [
+   "O59.png",
+   6
+  ],
+  [
+   "S46.png",
+   5
+  ],
+  [
+   "S51.png",
+   5
+  ]
+ ],
+ "ampliacao": {
+  "planos_medidos": 164,
+  "acima_1_3": 157,
+  "acima_1_6": 12,
+  "pior": [
+   {
+    "id": "T3-1",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse_b.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.09,
+    "ampliacao": 2.39,
+    "dur": 84
+   },
+   {
+    "id": "Q6-1",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.08,
+    "ampliacao": 2.38,
+    "dur": 75
+   },
+   {
+    "id": "K3-5",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.08,
+    "ampliacao": 2.37,
+    "dur": 70
+   },
+   {
+    "id": "K8-4",
+    "tipo": "TVRetro",
+    "arq": "rv_chocolate_b.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.07,
+    "ampliacao": 2.36,
+    "dur": 62
+   },
+   {
+    "id": "P3-2",
+    "tipo": "TVRetro",
+    "arq": "rv_candyfactory_b.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.07,
+    "ampliacao": 2.36,
+    "dur": 62
+   },
+   {
+    "id": "W5-1",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.07,
+    "ampliacao": 2.36,
+    "dur": 67
+   },
+   {
+    "id": "V1-5",
+    "tipo": "TVRetro",
+    "arq": "rv_chocolate_b.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.07,
+    "ampliacao": 2.36,
+    "dur": 62
+   },
+   {
+    "id": "V3-4",
+    "tipo": "TVRetro",
+    "arq": "rv_chocolate.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.07,
+    "ampliacao": 2.36,
+    "dur": 66
+   },
+   {
+    "id": "Q3-3",
+    "tipo": "TVRetro",
+    "arq": "rv_courthouse_b.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.07,
+    "ampliacao": 2.36,
+    "dur": 66
+   },
+   {
+    "id": "W4-4",
+    "tipo": "TVRetro",
+    "arq": "rv_chocolate.mp4",
+    "nativo": "400x300",
+    "cover": 2.2,
+    "zoom": 1.07,
+    "ampliacao": 2.35,
+    "dur": 54
+   }
+  ]
+ }
+}

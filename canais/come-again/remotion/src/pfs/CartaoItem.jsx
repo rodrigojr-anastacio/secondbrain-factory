@@ -40,15 +40,19 @@ export const CartaoItem = ({ p }) => {
           <div style={{ position: 'absolute', left: 0, right: 0, top: 0, height: 96, background: CARVAO }} />
           <div style={{ position: 'absolute', left: CW / 2 - 70, top: 28, width: 140, height: 40, borderRadius: 20, background: PAPEL, boxShadow: 'inset 0 4px 0 rgba(0,0,0,.35)' }} />
           <div style={{ position: 'absolute', left: 40, top: 22, fontFamily: COND, fontWeight: 700, fontSize: 40, letterSpacing: 6, color: AMARELO }}>PULLED FROM SHELVES</div>
-          {/* número */}
+          {/* número (REGRAS-002 §6.19: sem "No. N" quando num é nulo → anos grandes) */}
+          {p.num != null ? (
           <div style={{ position: 'absolute', left: 40, top: 120, width: 720, textAlign: 'center' }}>
             <div style={{ position: 'absolute', left: 40, top: 40, fontFamily: DISPLAY, fontSize: 90, color: BRANCO, letterSpacing: 2, textShadow: contorno(CARVAO, 4, 6), transform: 'rotate(-8deg)' }}>No.</div>
             <div style={{ fontFamily: DISPLAY, fontSize: tamNum, lineHeight: 1.05, color: AMARELO, textShadow: contorno(CARVAO, 9, 16), transform: `scale(${pop(f, 6, 12) || 0.001})` }}>{numTxt}</div>
-          </div>
+          </div>) : (
+          <div style={{ position: 'absolute', left: 40, top: 190, width: 740, textAlign: 'center' }}>
+            <div style={{ fontFamily: DISPLAY, fontSize: String(p.anos || '').length > 9 ? 150 : 190, lineHeight: 1.05, color: AMARELO, textShadow: contorno(CARVAO, 9, 16), transform: `scale(${pop(f, 6, 12) || 0.001})` }}>{p.anos}</div>
+          </div>)}
           {/* nome */}
           <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 170, background: CARVAO, display: 'flex', alignItems: 'center', paddingLeft: 56 }}>
             <div style={{ fontFamily: DISPLAY, fontSize: tamNome, color: BRANCO, letterSpacing: 3, lineHeight: 1 }}>{nome}</div>
-            {p.anos ? <div style={{ position: 'absolute', right: 50, top: 46, background: AMARELO, color: CARVAO, fontFamily: COND, fontWeight: 700, fontSize: 54, letterSpacing: 3, padding: '4px 20px 0',
+            {p.anos && p.num != null ? <div style={{ position: 'absolute', right: 50, top: 46, background: AMARELO, color: CARVAO, fontFamily: COND, fontWeight: 700, fontSize: 54, letterSpacing: 3, padding: '4px 20px 0',
               transform: `rotate(-3deg) scale(${pop(f, 10, 10)})` }}>{p.anos}</div> : null}
           </div>
         </div>

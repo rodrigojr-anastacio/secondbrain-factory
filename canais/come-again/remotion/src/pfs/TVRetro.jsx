@@ -62,7 +62,7 @@ export const TVRetro = ({ p }) => {
           <div style={{ marginTop: 24, width: 22, height: 22, borderRadius: 11, background: liga >= 1 ? '#ff4444' : '#551111', border: `4px solid ${CARVAO}`, boxShadow: liga >= 1 ? '0 0 16px #ff4444' : 'none' }} />
         </div>
       </div>
-      {p.legenda ? <div style={{ position: 'absolute', left: 0, right: 0, bottom: 34, textAlign: 'center' }}>
+      {p.legenda ? <div style={{ position: 'absolute', left: 0, right: 0, bottom: p.cred ? 96 : 34, textAlign: 'center' }}>
         <span style={{ fontFamily: COND, fontWeight: 700, fontSize: 40, letterSpacing: 3, color: CARVAO, background: CIANO, padding: '4px 20px', border: `4px solid ${CARVAO}` }}>{p.legenda}</span></div> : null}
       <Cred cred={p.cred} />
     </AbsoluteFill>

@@ -11,7 +11,7 @@ import { normalizar } from './pfs/contrato.mjs';
 export const TIPOS = {
   KenBurns: PFS.KenBurns, DocGrifo: PFS.DocGrifo, Numero: PFS.Numero, 'Número': PFS.Numero, Mapa2D: PFS.Mapa2D, LinhaTempo: PFS.LinhaTempo, EntaoAgora: PFS.LinhaTempo,
   CartaoItem: PFS.CartaoItem, Polaroid: PFS.Polaroid, TVRetro: PFS.TVRetro, CheckX: PFS.CheckX, Blueprint: PFS.Blueprint, NextUp: PFS.NextUp, Datilo: PFS.Datilo,
-  Cenario: PFS.Cenario, ObjetoAnimado: PFS.Cenario, StillParallax: PFS.StillParallax, TituloVideo: PFS.TituloVideo, Grade: PFS.Grade, Embalagem: PFS.Embalagem,
+  Cenario: PFS.Cenario, ObjetoAnimado: PFS.Cenario, StillParallax: PFS.StillParallax, TituloVideo: PFS.TituloVideo, Grade: PFS.Grade, Embalagem: PFS.Embalagem, CartaoVideo: PFS.CartaoVideo, VideoCheio: PFS.VideoCheio,
 };
 
 const Desconhecido = ({ p }) => <PFS.Datilo p={{ texto: `TIPO DESCONHECIDO: ${p.tipo}`, fundo: 'carvao', t0: 0, cps: 999 }} />;

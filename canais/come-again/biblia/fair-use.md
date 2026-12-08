@@ -9,7 +9,7 @@ Regra do Rodrigo de 29/11/2026 (RELATORIO §12), aplicada e medida na amostra B2
 ## Regras para trecho de terceiro (todas, sempre)
 - **≤ 5 s cada** (B2: maior 3,5 s).
 - **Sem áudio original** (recorte sem faixa de áudio; o `Midia` do Remotion já usa `muted`).
-- **Dentro de moldura** (`TVRetro` ou `Polaroid`), nunca em tela cheia.
+- **Dentro de moldura**: desde 08/12/2026 a moldura fina do `VideoCheio` com `"moldura": true` (86% da tela; pedido do Rodrigo: "os vídeos ficam num tamanho muito pequeno"); `TVRetro`/`Polaroid` só como exceção. Nunca em tela cheia **sem** moldura (isso é só para material liberado).
 - **Narração por cima**, comentando o que aparece (transformação + crítica/comentário).
 - **Total de terceiros ≤ 15–20% da duração** do vídeo, **medido** (B2: 7,2%). Meta de vídeo real (liberado + terceiro): um trecho a cada ~10–15 s.
 - Evitar acervos com Content ID ativo: **BBC, AP, Getty, British Pathé, Reuters** (B2: BBC 1971 e AP 1971 evitados).

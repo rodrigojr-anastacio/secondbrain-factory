@@ -8,9 +8,8 @@ import { Fundo, Midia, Cred, Vinheta, lin, lerp, io } from './base.jsx';
    cred, fundo (atrás da moldura; padrão "carvao"), cheio (true = tela cheia sem moldura).
    Exemplo: {"tipo":"ClipeIA","clip":"teste-clipe-ia.mp4","dur":150,"fundo":"memphis"}
 
-   StillParallax (variante B, mesmo enquadramento a partir de um still): Ken Burns + parallax falso (cópia do still em 1º plano,
-   desfocada e ampliada, só na faixa de baixo, andando mais rápido) ou camada própria `frente` (PNG com alfa).
-   props: img, de [cx,cy,z], para [cx,cy,z], frente (PNG opcional), rotulo (opcional, ex. "ILLUSTRATION"; null = sem rótulo), cred, fundo, cheio.
+   StillParallax (08/12/2026): Ken Burns limpo em TELA CHEIA (cheio=false = moldura, exceção), zoom ≤ 1,3×, sem blur; parallax só com
+   camada própria `frente` (PNG com alfa, sem desfoque). props: img, de [cx,cy,z], para [cx,cy,z], frente, rotulo/rotulo_ia ("ILLUSTRATION"), cred, fundo, cheio.
    Exemplo: {"tipo":"StillParallax","img":"quintal.jpg","de":[0.4,0.5,1.05],"para":[0.6,0.55,1.25],"frente":"camada-gramado.png","rotulo":"ILLUSTRATION"} */
 const MW = 1504, MH = 846;
 const Moldura = ({ cheio, children, rotulo, f }) => {
@@ -39,24 +38,27 @@ export const ClipeIA = ({ p }) => {
   );
 };
 
+// 08/12/2026 (Rodrigo: "numa tentativa de colocar animação nas imagens, fica com um borrão"): saiu a cópia desfocada e ampliada
+// (blur 5 px, z×1,18) na faixa de baixo, que era o borrão. Agora: Ken Burns limpo, TELA CHEIA por padrão (cheio=false só como exceção),
+// zoom da câmera limitado a 1,3× (ZMAX) e parallax só com camada `frente` própria (PNG com alfa), sem blur, andando no máx. 1,15× o fundo.
+const ZMAX = 1.3;
 export const StillParallax = ({ p }) => {
   const f = useCurrentFrame();
   const k = io(lin(f, 0, p.dur || 150));
-  const de = p.de || [0.45, 0.5, 1.05], para = p.para || [0.55, 0.5, 1.2];
-  const cx = lerp(de[0], para[0], k), cy = lerp(de[1], para[1], k), z = lerp(de[2], para[2], k);
-  const bw = p.cheio ? W : MW, bh = p.cheio ? H : MH;
+  const de = p.de || [0.47, 0.5, 1.0], para = p.para || [0.53, 0.5, 1.12];
+  const cx = lerp(de[0], para[0], k), cy = lerp(de[1], para[1], k), z = Math.min(ZMAX, Math.max(1, lerp(de[2], para[2], k)));
+  const cheio = p.cheio !== false;
+  const bw = cheio ? W : MW, bh = cheio ? H : MH;
   const tx = Math.max(-(z - 1) * bw / 2, Math.min((z - 1) * bw / 2, (0.5 - cx) * bw * z));
   const ty = Math.max(-(z - 1) * bh / 2, Math.min((z - 1) * bh / 2, (0.5 - cy) * bh * z));
-  const z2 = z * 1.18, tx2 = tx * 1.9;
+  const z2 = Math.min(ZMAX, z * 1.04), tx2 = tx * 1.15;
   return (
-    <AbsoluteFill style={{ overflow: 'hidden' }}>
-      {!p.cheio && <Fundo fundo={p.fundo || 'carvao'} escurecer={p.escurecer ?? 0.3} />}
-      <Moldura cheio={p.cheio} rotulo={p.rotulo} f={f}>
+    <AbsoluteFill style={{ overflow: 'hidden', background: CARVAO }}>
+      {!cheio && <Fundo fundo={p.fundo || 'carvao'} escurecer={p.escurecer ?? 0.3} />}
+      <Moldura cheio={cheio} rotulo={p.rotulo || p.rotulo_ia} f={f}>
         <div style={{ position: 'absolute', inset: 0, transform: `translate(${tx}px, ${ty}px) scale(${z})` }}><Midia arq={p.img} /></div>
-        {p.frente ? <div style={{ position: 'absolute', inset: 0, transform: `translate(${tx2}px, ${ty * 1.4 + 20}px) scale(${z2})`, filter: 'blur(3px)' }}><Midia arq={p.frente} /></div>
-          : <div style={{ position: 'absolute', inset: 0, transform: `translate(${tx2}px, ${ty * 1.4}px) scale(${z2})`, filter: 'blur(5px) brightness(.92)',
-            WebkitMaskImage: 'linear-gradient(to bottom, transparent 62%, #000 82%)', maskImage: 'linear-gradient(to bottom, transparent 62%, #000 82%)' }}><Midia arq={p.img} /></div>}
-        <Vinheta forca={0.35} />
+        {p.frente ? <div style={{ position: 'absolute', inset: 0, transform: `translate(${tx2}px, ${ty}px) scale(${z2})` }}><Midia arq={p.frente} /></div> : null}
+        <Vinheta forca={0.25} />
       </Moldura>
       <Cred cred={p.cred} />
     </AbsoluteFill>
