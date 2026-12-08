@@ -1,0 +1,10 @@
+*.mp4
+*.wav
+.img.lock
+remotion/node_modules
+remotion/public/*.png
+cut/cam/*.png
+cut/depth/*.png
+cut/png/*.png
+voz/*/frases/
+voz/*/blocos-cache/
