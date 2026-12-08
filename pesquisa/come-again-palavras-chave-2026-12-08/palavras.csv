@@ -1,0 +1,562 @@
+corpus,termo,tipo,n_outliers,pct_outliers,n_comuns,pct_comuns,lift,N_outliers,N_comuns
+titulos_de_nicho,toys,palavra,36,17.1,68,9.83,1.73,211,692
+titulos_de_nicho,top,palavra,32,15.2,33,4.77,3.14,211,692
+titulos_de_nicho,every,palavra,32,15.2,100,14.45,1.05,211,692
+titulos_de_nicho,ever,palavra,27,12.8,49,7.08,1.79,211,692
+titulos_de_nicho,dangerous,palavra,27,12.8,47,6.79,1.87,211,692
+titulos_de_nicho,banned,palavra,26,12.3,66,9.54,1.28,211,692
+titulos_de_nicho,food,palavra,26,12.3,154,22.25,0.55,211,692
+titulos_de_nicho,foods,palavra,26,12.3,61,8.82,1.39,211,692
+titulos_de_nicho,1980s,palavra,22,10.4,64,9.25,1.12,211,692
+titulos_de_nicho,things,palavra,20,9.5,40,5.78,1.62,211,692
+titulos_de_nicho,1970s,palavra,19,9.0,52,7.51,1.19,211,692
+titulos_de_nicho,illegal,palavra,19,9.0,44,6.36,1.4,211,692
+titulos_de_nicho,the 1980s,bigrama,17,8.1,38,5.49,1.45,211,692
+titulos_de_nicho,discontinued,palavra,16,7.6,32,4.62,1.62,211,692
+titulos_de_nicho,top 10,bigrama,16,7.6,24,3.47,2.14,211,692
+titulos_de_nicho,most dangerous,bigrama,16,7.6,27,3.9,1.91,211,692
+titulos_de_nicho,now,palavra,15,7.1,43,6.21,1.13,211,692
+titulos_de_nicho,fast,palavra,15,7.1,48,6.94,1.02,211,692
+titulos_de_nicho,sold,palavra,14,6.6,36,5.2,1.26,211,692
+titulos_de_nicho,ever sold,bigrama,14,6.6,33,4.77,1.37,211,692
+titulos_de_nicho,made,palavra,14,6.6,30,4.34,1.51,211,692
+titulos_de_nicho,fast food,bigrama,14,6.6,43,6.21,1.06,211,692
+titulos_de_nicho,controversial,palavra,13,6.2,15,2.17,2.75,211,692
+titulos_de_nicho,today,palavra,13,6.2,31,4.48,1.36,211,692
+titulos_de_nicho,explained,palavra,12,5.7,65,9.39,0.6,211,692
+titulos_de_nicho,vintage,palavra,11,5.2,37,5.35,0.96,211,692
+titulos_de_nicho,candy,palavra,11,5.2,19,2.75,1.85,211,692
+titulos_de_nicho,are illegal,bigrama,11,5.2,23,3.32,1.54,211,692
+titulos_de_nicho,illegal now,bigrama,11,5.2,24,3.47,1.47,211,692
+titulos_de_nicho,1980s that,bigrama,11,5.2,30,4.34,1.18,211,692
+titulos_de_nicho,1960s,palavra,11,5.2,15,2.17,2.33,211,692
+titulos_de_nicho,products,palavra,10,4.7,30,4.34,1.08,211,692
+titulos_de_nicho,toy,palavra,10,4.7,60,8.67,0.54,211,692
+titulos_de_nicho,exist,palavra,10,4.7,9,1.3,3.46,211,692
+titulos_de_nicho,most controversial,bigrama,10,4.7,9,1.3,3.46,211,692
+titulos_de_nicho,items,palavra,10,4.7,19,2.75,1.68,211,692
+titulos_de_nicho,candies,palavra,9,4.3,14,2.02,2.04,211,692
+titulos_de_nicho,foods that,bigrama,9,4.3,18,2.6,1.6,211,692
+titulos_de_nicho,anymore,palavra,9,4.3,4,0.58,6.57,211,692
+titulos_de_nicho,ever made,bigrama,9,4.3,5,0.72,5.37,211,692
+titulos_de_nicho,disappeared,palavra,9,4.3,20,2.89,1.44,211,692
+titulos_de_nicho,25 things,bigrama,9,4.3,18,2.6,1.6,211,692
+titulos_de_nicho,again,palavra,8,3.8,6,0.87,4.04,211,692
+titulos_de_nicho,never,palavra,8,3.8,14,2.02,1.81,211,692
+titulos_de_nicho,10 discontinued,bigrama,8,3.8,4,0.58,5.84,211,692
+titulos_de_nicho,these,palavra,8,3.8,21,3.03,1.22,211,692
+titulos_de_nicho,would,palavra,8,3.8,27,3.9,0.96,211,692
+titulos_de_nicho,that would,bigrama,8,3.8,22,3.18,1.17,211,692
+titulos_de_nicho,80s,palavra,8,3.8,30,4.34,0.86,211,692
+titulos_de_nicho,childhood,palavra,7,3.3,17,2.46,1.31,211,692
+titulos_de_nicho,eat,palavra,7,3.3,8,1.16,2.7,211,692
+titulos_de_nicho,snacks,palavra,7,3.3,21,3.03,1.07,211,692
+titulos_de_nicho,don't,palavra,7,3.3,4,0.58,5.11,211,692
+titulos_de_nicho,exist anymore,bigrama,7,3.3,2,0.29,9.2,211,692
+titulos_de_nicho,toys ever,bigrama,7,3.3,12,1.73,1.84,211,692
+titulos_de_nicho,actually,palavra,7,3.3,10,1.45,2.19,211,692
+titulos_de_nicho,would be,bigrama,7,3.3,16,2.31,1.39,211,692
+titulos_de_nicho,illegal today,bigrama,7,3.3,13,1.88,1.7,211,692
+titulos_de_nicho,vanished,palavra,7,3.3,16,2.31,1.39,211,692
+titulos_de_nicho,never eat,bigrama,6,2.8,5,0.72,3.58,211,692
+titulos_de_nicho,foods you,bigrama,6,2.8,4,0.58,4.38,211,692
+titulos_de_nicho,the deadliest,bigrama,6,2.8,26,3.76,0.74,211,692
+titulos_de_nicho,deadliest,palavra,6,2.8,32,4.62,0.61,211,692
+titulos_de_nicho,miss,palavra,6,2.8,3,0.43,5.63,211,692
+titulos_de_nicho,history,palavra,6,2.8,13,1.88,1.46,211,692
+titulos_de_nicho,full,palavra,6,2.8,4,0.58,4.38,211,692
+titulos_de_nicho,don't exist,bigrama,6,2.8,2,0.29,7.88,211,692
+titulos_de_nicho,that don't,bigrama,6,2.8,1,0.14,13.14,211,692
+titulos_de_nicho,top 30,bigrama,6,2.8,4,0.58,4.38,211,692
+titulos_de_nicho,the 1970s,bigrama,6,2.8,21,3.03,0.92,211,692
+titulos_de_nicho,toys that,bigrama,6,2.8,3,0.43,5.63,211,692
+titulos_de_nicho,kids,palavra,6,2.8,27,3.9,0.72,211,692
+titulos_de_nicho,food items,bigrama,6,2.8,6,0.87,3.03,211,692
+titulos_de_nicho,be illegal,bigrama,6,2.8,15,2.17,1.27,211,692
+titulos_de_nicho,kid,palavra,6,2.8,17,2.46,1.13,211,692
+titulos_de_nicho,you can't,bigrama,6,2.8,6,0.87,3.03,211,692
+titulos_de_nicho,can't,palavra,6,2.8,6,0.87,3.03,211,692
+titulos_de_nicho,the 1960s,bigrama,6,2.8,7,1.01,2.63,211,692
+titulos_de_nicho,candies that,bigrama,5,2.4,4,0.58,3.65,211,692
+titulos_de_nicho,eat again,bigrama,5,2.4,0,0.0,32.84,211,692
+titulos_de_nicho,candy ever,bigrama,5,2.4,3,0.43,4.69,211,692
+titulos_de_nicho,explained in,bigrama,5,2.4,31,4.48,0.52,211,692
+titulos_de_nicho,are banned,bigrama,5,2.4,7,1.01,2.19,211,692
+titulos_de_nicho,american,palavra,5,2.4,21,3.03,0.76,211,692
+titulos_de_nicho,soda,palavra,5,2.4,10,1.45,1.56,211,692
+titulos_de_nicho,snack,palavra,5,2.4,15,2.17,1.06,211,692
+titulos_de_nicho,episode,palavra,5,2.4,4,0.58,3.65,211,692
+titulos_de_nicho,full episode,bigrama,5,2.4,4,0.58,3.65,211,692
+titulos_de_nicho,dangerous toys,bigrama,5,2.4,2,0.29,6.57,211,692
+titulos_de_nicho,top 20,bigrama,5,2.4,2,0.29,6.57,211,692
+titulos_de_nicho,cereals,palavra,5,2.4,8,1.16,1.93,211,692
+titulos_de_nicho,wars,palavra,5,2.4,9,1.3,1.73,211,692
+titulos_de_nicho,star,palavra,5,2.4,7,1.01,2.19,211,692
+titulos_de_nicho,star wars,bigrama,5,2.4,7,1.01,2.19,211,692
+titulos_de_nicho,food that,bigrama,5,2.4,12,1.73,1.31,211,692
+titulos_de_nicho,things every,bigrama,5,2.4,9,1.3,1.73,211,692
+titulos_de_nicho,completely,palavra,5,2.4,14,2.02,1.13,211,692
+titulos_de_nicho,our,palavra,4,1.9,6,0.87,2.02,211,692
+titulos_de_nicho,products from,bigrama,4,1.9,7,1.01,1.75,211,692
+titulos_de_nicho,can kill,bigrama,4,1.9,1,0.14,8.76,211,692
+titulos_de_nicho,10 banned,bigrama,4,1.9,1,0.14,8.76,211,692
+titulos_de_nicho,banned candies,bigrama,4,1.9,0,0.0,26.27,211,692
+titulos_de_nicho,kill,palavra,4,1.9,2,0.29,5.25,211,692
+titulos_de_nicho,should,palavra,4,1.9,10,1.45,1.25,211,692
+titulos_de_nicho,10 foods,bigrama,4,1.9,6,0.87,2.02,211,692
+titulos_de_nicho,minutes,palavra,4,1.9,19,2.75,0.67,211,692
+titulos_de_nicho,banned in,bigrama,4,1.9,5,0.72,2.39,211,692
+titulos_de_nicho,discontinued soda,bigrama,4,1.9,2,0.29,5.25,211,692
+titulos_de_nicho,1970s that,bigrama,4,1.9,15,2.17,0.85,211,692
+titulos_de_nicho,halloween,palavra,4,1.9,15,2.17,0.85,211,692
+titulos_de_nicho,30 banned,bigrama,4,1.9,6,0.87,2.02,211,692
+titulos_de_nicho,every fast,bigrama,4,1.9,5,0.72,2.39,211,692
+titulos_de_nicho,all miss,bigrama,4,1.9,1,0.14,8.76,211,692
+titulos_de_nicho,mascots,palavra,4,1.9,4,0.58,2.92,211,692
+titulos_de_nicho,items that,bigrama,4,1.9,2,0.29,5.25,211,692
+titulos_de_nicho,recalled,palavra,4,1.9,2,0.29,5.25,211,692
+titulos_de_nicho,back,palavra,4,1.9,20,2.89,0.64,211,692
+titulos_de_nicho,drinks,palavra,4,1.9,1,0.14,8.76,211,692
+titulos_de_nicho,america,palavra,4,1.9,13,1.88,0.97,211,692
+titulos_de_nicho,i bet,bigrama,4,1.9,4,0.58,2.92,211,692
+titulos_de_nicho,of these,bigrama,4,1.9,6,0.87,2.02,211,692
+titulos_de_nicho,bet you,bigrama,4,1.9,4,0.58,2.92,211,692
+titulos_de_nicho,30 of,bigrama,4,1.9,3,0.43,3.75,211,692
+titulos_de_nicho,bet,palavra,4,1.9,4,0.58,2.92,211,692
+titulos_de_nicho,all 30,bigrama,4,1.9,3,0.43,3.75,211,692
+titulos_de_nicho,things from,bigrama,4,1.9,5,0.72,2.39,211,692
+titulos_de_nicho,school,palavra,4,1.9,17,2.46,0.75,211,692
+titulos_de_nicho,ate,palavra,4,1.9,5,0.72,2.39,211,692
+titulos_de_nicho,1960s that,bigrama,4,1.9,5,0.72,2.39,211,692
+titulos_de_nicho,are now,bigrama,4,1.9,10,1.45,1.25,211,692
+titulos_de_nicho,30 things,bigrama,4,1.9,8,1.16,1.55,211,692
+titulos_de_nicho,commercials,palavra,4,1.9,13,1.88,0.97,211,692
+titulos_de_nicho,every 1970s,bigrama,4,1.9,12,1.73,1.05,211,692
+titulos_de_nicho,that completely,bigrama,4,1.9,4,0.58,2.92,211,692
+titulos_de_nicho,completely disappeared,bigrama,4,1.9,5,0.72,2.39,211,692
+titulos_de_nicho,that vanished,bigrama,4,1.9,9,1.3,1.38,211,692
+titulos_de_nicho,car,palavra,4,1.9,2,0.29,5.25,211,692
+titulos_de_nicho,iconic,palavra,4,1.9,5,0.72,2.39,211,692
+todos,top,palavra,133,17.1,325,10.56,1.61,780,3078
+todos,things,palavra,71,9.1,209,6.79,1.34,780,3078
+todos,every,palavra,63,8.1,221,7.18,1.12,780,3078
+todos,ancient,palavra,61,7.8,85,2.76,2.82,780,3078
+todos,aliens,palavra,53,6.8,41,1.33,5.04,780,3078
+todos,ancient aliens,bigrama,50,6.4,30,0.97,6.47,780,3078
+todos,top 10,bigrama,49,6.3,166,5.39,1.16,780,3078
+todos,1970s,palavra,48,6.2,162,5.26,1.17,780,3078
+todos,full,palavra,42,5.4,103,3.35,1.6,780,3078
+todos,top 20,bigrama,39,5.0,97,3.15,1.58,780,3078
+todos,episode,palavra,38,4.9,96,3.12,1.55,780,3078
+todos,full episode,bigrama,38,4.9,88,2.86,1.69,780,3078
+todos,ever,palavra,38,4.9,114,3.7,1.31,780,3078
+todos,toys,palavra,36,4.6,68,2.21,2.07,780,3078
+todos,explained,palavra,30,3.8,146,4.74,0.81,780,3078
+todos,top 30,bigrama,28,3.6,30,0.97,3.62,780,3078
+todos,dangerous,palavra,27,3.5,47,1.53,2.24,780,3078
+todos,banned,palavra,26,3.3,66,2.14,1.54,780,3078
+todos,food,palavra,26,3.3,154,5.0,0.66,780,3078
+todos,foods,palavra,26,3.3,61,1.98,1.67,780,3078
+todos,today,palavra,26,3.3,60,1.95,1.7,780,3078
+todos,exist,palavra,25,3.2,35,1.14,2.78,780,3078
+todos,never,palavra,22,2.8,88,2.86,0.98,780,3078
+todos,these,palavra,22,2.8,67,2.18,1.29,780,3078
+todos,1980s,palavra,22,2.8,64,2.08,1.35,780,3078
+todos,caught,palavra,22,2.8,71,2.31,1.21,780,3078
+todos,camera,palavra,21,2.7,61,1.98,1.35,780,3078
+todos,made,palavra,20,2.6,86,2.79,0.91,780,3078
+todos,the 1970s,bigrama,20,2.6,69,2.24,1.14,780,3078
+todos,part,palavra,20,2.6,73,2.37,1.07,780,3078
+todos,explained in,bigrama,19,2.4,84,2.73,0.89,780,3078
+todos,secret,palavra,19,2.4,34,1.1,2.17,780,3078
+todos,illegal,palavra,19,2.4,44,1.43,1.69,780,3078
+todos,controversial,palavra,19,2.4,33,1.07,2.24,780,3078
+todos,on camera,bigrama,19,2.4,52,1.69,1.43,780,3078
+todos,caught on,bigrama,19,2.4,54,1.75,1.38,780,3078
+todos,should,palavra,18,2.3,54,1.75,1.3,780,3078
+todos,now,palavra,18,2.3,61,1.98,1.16,780,3078
+todos,time,palavra,18,2.3,35,1.14,2.0,780,3078
+todos,greatest,palavra,18,2.3,30,0.97,2.33,780,3078
+todos,american,palavra,17,2.2,68,2.21,0.98,780,3078
+todos,the 1980s,bigrama,17,2.2,38,1.23,1.74,780,3078
+todos,facts,palavra,17,2.2,19,0.62,3.44,780,3078
+todos,real,palavra,17,2.2,59,1.92,1.13,780,3078
+todos,creatures,palavra,17,2.2,33,1.07,2.0,780,3078
+todos,discontinued,palavra,16,2.1,32,1.04,1.94,780,3078
+todos,history,palavra,16,2.1,78,2.53,0.8,780,3078
+todos,most dangerous,bigrama,16,2.1,27,0.88,2.3,780,3078
+todos,marathon,palavra,16,2.1,33,1.07,1.89,780,3078
+todos,products,palavra,15,1.9,62,2.01,0.95,780,3078
+todos,most controversial,bigrama,15,1.9,24,0.78,2.42,780,3078
+todos,fast,palavra,15,1.9,55,1.79,1.07,780,3078
+todos,actually,palavra,15,1.9,46,1.49,1.27,780,3078
+todos,would,palavra,15,1.9,43,1.4,1.36,780,3078
+todos,can't,palavra,15,1.9,40,1.3,1.46,780,3078
+todos,1960s,palavra,15,1.9,34,1.1,1.72,780,3078
+todos,25 things,bigrama,15,1.9,39,1.27,1.5,780,3078
+todos,sold,palavra,14,1.8,38,1.23,1.44,780,3078
+todos,ever sold,bigrama,14,1.8,33,1.07,1.65,780,3078
+todos,could,palavra,14,1.8,25,0.81,2.17,780,3078
+todos,1970s that,bigrama,14,1.8,41,1.33,1.33,780,3078
+todos,kids,palavra,14,1.8,46,1.49,1.19,780,3078
+todos,fast food,bigrama,14,1.8,43,1.4,1.27,780,3078
+todos,that would,bigrama,14,1.8,32,1.04,1.7,780,3078
+todos,part 2,bigrama,14,1.8,43,1.4,1.27,780,3078
+todos,times,palavra,14,1.8,43,1.4,1.27,780,3078
+todos,minutes,palavra,13,1.7,54,1.75,0.94,780,3078
+todos,shouldn't,palavra,13,1.7,14,0.45,3.54,780,3078
+todos,anymore,palavra,12,1.5,13,0.42,3.51,780,3078
+todos,tv,palavra,12,1.5,41,1.33,1.14,780,3078
+todos,moments,palavra,12,1.5,63,2.05,0.75,780,3078
+todos,movies,palavra,12,1.5,28,0.91,1.66,780,3078
+todos,disturbing,palavra,12,1.5,74,2.4,0.64,780,3078
+todos,no,palavra,12,1.5,73,2.37,0.64,780,3078
+todos,after,palavra,12,1.5,27,0.88,1.72,780,3078
+todos,world,palavra,12,1.5,36,1.17,1.3,780,3078
+todos,mysteries,palavra,12,1.5,30,0.97,1.55,780,3078
+todos,wrong,palavra,12,1.5,24,0.78,1.93,780,3078
+todos,secrets,palavra,12,1.5,29,0.94,1.61,780,3078
+todos,filmed,palavra,12,1.5,20,0.65,2.31,780,3078
+todos,skinwalker,palavra,12,1.5,6,0.19,7.29,780,3078
+todos,ranch,palavra,12,1.5,5,0.16,8.61,780,3078
+todos,the secret,bigrama,12,1.5,10,0.32,4.51,780,3078
+todos,of skinwalker,bigrama,12,1.5,5,0.16,8.61,780,3078
+todos,skinwalker ranch,bigrama,12,1.5,5,0.16,8.61,780,3078
+todos,secret of,bigrama,12,1.5,6,0.19,7.29,780,3078
+todos,movie,palavra,12,1.5,36,1.17,1.3,780,3078
+todos,things every,bigrama,12,1.5,27,0.88,1.72,780,3078
+todos,vintage,palavra,11,1.4,37,1.2,1.16,780,3078
+todos,earth,palavra,11,1.4,29,0.94,1.47,780,3078
+todos,candy,palavra,11,1.4,19,0.62,2.23,780,3078
+todos,don't,palavra,11,1.4,22,0.71,1.93,780,3078
+todos,still,palavra,11,1.4,45,1.46,0.95,780,3078
+todos,are illegal,bigrama,11,1.4,23,0.75,1.85,780,3078
+todos,illegal now,bigrama,11,1.4,24,0.78,1.77,780,3078
+todos,ever made,bigrama,11,1.4,17,0.55,2.48,780,3078
+todos,items,palavra,11,1.4,28,0.91,1.52,780,3078
+todos,that shouldn't,bigrama,11,1.4,8,0.26,5.11,780,3078
+todos,1980s that,bigrama,11,1.4,30,0.97,1.42,780,3078
+todos,scary,palavra,11,1.4,25,0.81,1.7,780,3078
+todos,inside,palavra,11,1.4,19,0.62,2.23,780,3078
+todos,island,palavra,11,1.4,13,0.42,3.22,780,3078
+todos,every 1970s,bigrama,11,1.4,26,0.84,1.64,780,3078
+todos,again,palavra,10,1.3,16,0.52,2.39,780,3078
+todos,eat,palavra,10,1.3,21,0.68,1.84,780,3078
+todos,toy,palavra,10,1.3,60,1.95,0.65,780,3078
+todos,exist anymore,bigrama,10,1.3,6,0.19,6.07,780,3078
+todos,shouldn't exist,bigrama,10,1.3,4,0.13,8.77,780,3078
+todos,people,palavra,10,1.3,50,1.62,0.78,780,3078
+todos,all time,bigrama,10,1.3,20,0.65,1.93,780,3078
+todos,facts about,bigrama,10,1.3,15,0.49,2.55,780,3078
+todos,places,palavra,10,1.3,34,1.1,1.14,780,3078
+todos,alien,palavra,10,1.3,12,0.39,3.16,780,3078
+todos,built,palavra,10,1.3,44,1.43,0.89,780,3078
+todos,s2,palavra,10,1.3,14,0.45,2.72,780,3078
+todos,marathon ancient,bigrama,10,1.3,2,0.06,15.79,780,3078
+todos,the curse,bigrama,10,1.3,12,0.39,3.16,780,3078
+todos,oak,palavra,10,1.3,12,0.39,3.16,780,3078
+todos,of oak,bigrama,10,1.3,12,0.39,3.16,780,3078
+todos,curse of,bigrama,10,1.3,12,0.39,3.16,780,3078
+todos,oak island,bigrama,10,1.3,12,0.39,3.16,780,3078
+todos,curse,palavra,10,1.3,12,0.39,3.16,780,3078
+todos,candies,palavra,9,1.2,14,0.45,2.45,780,3078
+todos,foods that,bigrama,9,1.2,18,0.58,1.92,780,3078
+todos,don't exist,bigrama,9,1.2,7,0.23,4.74,780,3078
+todos,that don't,bigrama,9,1.2,7,0.23,4.74,780,3078
+todos,disappeared,palavra,9,1.2,20,0.65,1.73,780,3078
+todos,top 50,bigrama,9,1.2,7,0.23,4.74,780,3078
+todos,would be,bigrama,9,1.2,17,0.55,2.03,780,3078
+todos,kid,palavra,9,1.2,28,0.91,1.25,780,3078
+todos,i bet,bigrama,9,1.2,20,0.65,1.73,780,3078
+todos,you can't,bigrama,9,1.2,20,0.65,1.73,780,3078
+todos,bet you,bigrama,9,1.2,20,0.65,1.73,780,3078
+todos,bet,palavra,9,1.2,20,0.65,1.73,780,3078
+todos,found,palavra,9,1.2,46,1.49,0.76,780,3078
+todos,forgotten,palavra,9,1.2,31,1.01,1.13,780,3078
+todos,vanished,palavra,9,1.2,36,1.17,0.97,780,3078
+todos,happens,palavra,9,1.2,6,0.19,5.47,780,3078
+todos,completely,palavra,9,1.2,24,0.78,1.45,780,3078
+todos,s1,palavra,8,1.0,41,1.33,0.76,780,3078
+todos,you should,bigrama,8,1.0,11,0.36,2.75,780,3078
+todos,should never,bigrama,8,1.0,10,0.32,3.01,780,3078
+todos,us,palavra,8,1.0,13,0.42,2.34,780,3078
+todos,america,palavra,8,1.0,52,1.69,0.6,780,3078
+todos,10 discontinued,bigrama,8,1.0,4,0.13,7.02,780,3078
+todos,80s,palavra,8,1.0,30,0.97,1.04,780,3078
+todos,the world,bigrama,8,1.0,27,0.88,1.15,780,3078
+todos,explain,palavra,8,1.0,34,1.1,0.92,780,3078
+todos,everything,palavra,8,1.0,18,0.58,1.71,780,3078
+todos,biggest,palavra,8,1.0,29,0.94,1.07,780,3078
+todos,hidden,palavra,8,1.0,25,0.81,1.24,780,3078
+todos,unknown,palavra,8,1.0,14,0.45,2.18,780,3078
+todos,history's,palavra,8,1.0,10,0.32,3.01,780,3078
+todos,stars,palavra,8,1.0,24,0.78,1.29,780,3078
+todos,childhood,palavra,7,0.9,17,0.55,1.58,780,3078
+todos,our,palavra,7,0.9,13,0.42,2.05,780,3078
+todos,snacks,palavra,7,0.9,21,0.68,1.29,780,3078
+todos,miss,palavra,7,0.9,7,0.23,3.68,780,3078
+todos,toys ever,bigrama,7,0.9,12,0.39,2.21,780,3078
+todos,worst,palavra,7,0.9,39,1.27,0.7,780,3078
+todos,nobody,palavra,7,0.9,24,0.78,1.13,780,3078
+todos,illegal today,bigrama,7,0.9,13,0.42,2.05,780,3078
+todos,lost,palavra,7,0.9,50,1.62,0.55,780,3078
+todos,of these,bigrama,7,0.9,18,0.58,1.49,780,3078
+todos,remember,palavra,7,0.9,28,0.91,0.97,780,3078
+todos,gadgets,palavra,7,0.9,6,0.19,4.25,780,3078
+todos,school,palavra,7,0.9,26,0.84,1.04,780,3078
+todos,the 1960s,bigrama,7,0.9,16,0.52,1.67,780,3078
+todos,wars,palavra,7,0.9,16,0.52,1.67,780,3078
+todos,30 things,bigrama,7,0.9,19,0.62,1.42,780,3078
+todos,know,palavra,7,0.9,21,0.68,1.29,780,3078
+todos,what happens,bigrama,7,0.9,4,0.13,6.14,780,3078
+todos,true,palavra,7,0.9,20,0.65,1.35,780,3078
+todos,shocking,palavra,7,0.9,8,0.26,3.25,780,3078
+todos,encounters,palavra,7,0.9,21,0.68,1.29,780,3078
+todos,things that,bigrama,7,0.9,16,0.52,1.67,780,3078
+todos,best,palavra,7,0.9,81,2.63,0.34,780,3078
+todos,special,palavra,7,0.9,22,0.71,1.23,780,3078
+todos,scary things,bigrama,7,0.9,7,0.23,3.68,780,3078
+todos,extraterrestrials,palavra,7,0.9,2,0.06,11.05,780,3078
+todos,see,palavra,7,0.9,18,0.58,1.49,780,3078
+todos,10 most,bigrama,7,0.9,38,1.23,0.72,780,3078
+todos,unxplained,palavra,7,0.9,10,0.32,2.63,780,3078
+todos,the unxplained,bigrama,7,0.9,10,0.32,2.63,780,3078
+todos,that should,bigrama,7,0.9,25,0.81,1.08,780,3078
+todos,unknown creatures,bigrama,7,0.9,14,0.45,1.91,780,3078
+todos,songs,palavra,7,0.9,35,1.14,0.78,780,3078
+todos,across,palavra,7,0.9,10,0.32,2.63,780,3078
+todos,greatest mysteries,bigrama,7,0.9,4,0.13,6.14,780,3078
+todos,history's greatest,bigrama,7,0.9,4,0.13,6.14,780,3078
+todos,s3,palavra,7,0.9,19,0.62,1.42,780,3078
+todos,drag,palavra,7,0.9,9,0.29,2.91,780,3078
+todos,right,palavra,7,0.9,9,0.29,2.91,780,3078
+todos,scenes,palavra,7,0.9,11,0.36,2.4,780,3078
+todos,failed,palavra,7,0.9,21,0.68,1.29,780,3078
+todos,e7 full,bigrama,6,0.8,6,0.19,3.64,780,3078
+todos,e7,palavra,6,0.8,6,0.19,3.64,780,3078
+todos,never eat,bigrama,6,0.8,5,0.16,4.31,780,3078
+todos,foods you,bigrama,6,0.8,4,0.13,5.26,780,3078
+todos,got,palavra,6,0.8,32,1.04,0.73,780,3078
+todos,the deadliest,bigrama,6,0.8,26,0.84,0.89,780,3078
+todos,deadliest,palavra,6,0.8,32,1.04,0.73,780,3078
+todos,americans,palavra,6,0.8,11,0.36,2.06,780,3078
+todos,life,palavra,6,0.8,20,0.65,1.16,780,3078
+todos,features,palavra,6,0.8,6,0.19,3.64,780,3078
+todos,toys that,bigrama,6,0.8,3,0.1,6.77,780,3078
+todos,halloween,palavra,6,0.8,33,1.07,0.71,780,3078
+todos,famous,palavra,6,0.8,21,0.68,1.1,780,3078
+todos,most disturbing,bigrama,6,0.8,20,0.65,1.16,780,3078
+todos,food items,bigrama,6,0.8,6,0.19,3.64,780,3078
+todos,that made,bigrama,6,0.8,33,1.07,0.71,780,3078
+todos,be illegal,bigrama,6,0.8,15,0.49,1.53,780,3078
+todos,back,palavra,6,0.8,37,1.2,0.63,780,3078
+todos,want,palavra,6,0.8,9,0.29,2.49,780,3078
+todos,disasters,palavra,6,0.8,21,0.68,1.1,780,3078
+todos,30 of,bigrama,6,0.8,10,0.32,2.26,780,3078
+todos,all 30,bigrama,6,0.8,10,0.32,2.26,780,3078
+todos,things from,bigrama,6,0.8,14,0.45,1.63,780,3078
+todos,star,palavra,6,0.8,12,0.39,1.89,780,3078
+todos,star wars,bigrama,6,0.8,11,0.36,2.06,780,3078
+todos,70s,palavra,6,0.8,22,0.71,1.05,780,3078
+todos,didn't,palavra,6,0.8,10,0.32,2.26,780,3078
+todos,day,palavra,6,0.8,16,0.52,1.44,780,3078
+todos,stop,palavra,6,0.8,19,0.62,1.21,780,3078
+todos,on earth,bigrama,6,0.8,14,0.45,1.63,780,3078
+todos,scientists,palavra,6,0.8,39,1.27,0.6,780,3078
+todos,15 places,bigrama,6,0.8,7,0.23,3.16,780,3078
+todos,celebrity,palavra,6,0.8,13,0.42,1.75,780,3078
+todos,15 facts,bigrama,6,0.8,9,0.29,2.49,780,3078
+todos,ufo,palavra,6,0.8,4,0.13,5.26,780,3078
+todos,camera that,bigrama,6,0.8,12,0.39,1.89,780,3078
+todos,snl,palavra,6,0.8,16,0.52,1.44,780,3078
+todos,impossible,palavra,6,0.8,25,0.81,0.93,780,3078
+todos,origins,palavra,6,0.8,4,0.13,5.26,780,3078
+todos,scariest,palavra,6,0.8,9,0.29,2.49,780,3078
+todos,race,palavra,6,0.8,9,0.29,2.49,780,3078
+todos,drag race,bigrama,6,0.8,7,0.23,3.16,780,3078
+todos,10 things,bigrama,6,0.8,32,1.04,0.73,780,3078
+todos,that failed,bigrama,6,0.8,15,0.49,1.53,780,3078
+todos,weird,palavra,6,0.8,24,0.78,0.97,780,3078
+todos,iconic,palavra,6,0.8,19,0.62,1.21,780,3078
+todos,products from,bigrama,5,0.6,11,0.36,1.72,780,3078
+todos,bought,palavra,5,0.6,22,0.71,0.88,780,3078
+todos,candies that,bigrama,5,0.6,4,0.13,4.39,780,3078
+todos,eat again,bigrama,5,0.6,0,0.0,39.47,780,3078
+todos,candy ever,bigrama,5,0.6,3,0.1,5.64,780,3078
+todos,in 8,bigrama,5,0.6,20,0.65,0.96,780,3078
+todos,are banned,bigrama,5,0.6,7,0.23,2.63,780,3078
+todos,other,palavra,5,0.6,16,0.52,1.2,780,3078
+todos,soda,palavra,5,0.6,10,0.32,1.88,780,3078
+todos,snack,palavra,5,0.6,15,0.49,1.27,780,3078
+todos,companies,palavra,5,0.6,9,0.29,2.08,780,3078
+todos,dangerous toys,bigrama,5,0.6,2,0.06,7.89,780,3078
+todos,15 most,bigrama,5,0.6,12,0.39,1.58,780,3078
+todos,disney,palavra,5,0.6,17,0.55,1.13,780,3078
+todos,item,palavra,5,0.6,1,0.03,13.16,780,3078
+todos,cereals,palavra,5,0.6,8,0.26,2.32,780,3078
+todos,behind,palavra,5,0.6,23,0.75,0.84,780,3078
+todos,can't remember,bigrama,5,0.6,15,0.49,1.27,780,3078
+todos,remember all,bigrama,5,0.6,15,0.49,1.27,780,3078
+todos,gadgets from,bigrama,5,0.6,2,0.06,7.89,780,3078
+todos,expensive,palavra,5,0.6,13,0.42,1.46,780,3078
+todos,1960s that,bigrama,5,0.6,7,0.23,2.63,780,3078
+todos,street,palavra,5,0.6,6,0.19,3.04,780,3078
+todos,won't,palavra,5,0.6,16,0.52,1.2,780,3078
+todos,forever,palavra,5,0.6,17,0.55,1.13,780,3078
+todos,no one,bigrama,5,0.6,18,0.58,1.07,780,3078
+todos,grocery,palavra,5,0.6,11,0.36,1.72,780,3078
+todos,went,palavra,5,0.6,22,0.71,0.88,780,3078
+todos,the 1,bigrama,5,0.6,22,0.71,0.88,780,3078
+todos,finds,palavra,5,0.6,11,0.36,1.72,780,3078
+todos,only,palavra,5,0.6,15,0.49,1.27,780,3078
+todos,need,palavra,5,0.6,14,0.45,1.36,780,3078
+todos,ai,palavra,5,0.6,24,0.78,0.81,780,3078
+todos,objects,palavra,5,0.6,9,0.29,2.08,780,3078
+todos,largest,palavra,5,0.6,7,0.23,2.63,780,3078
+todos,food that,bigrama,5,0.6,12,0.39,1.58,780,3078
+todos,ocean,palavra,5,0.6,10,0.32,1.88,780,3078
+todos,search,palavra,5,0.6,10,0.32,1.88,780,3078
+todos,e2 full,bigrama,5,0.6,9,0.29,2.08,780,3078
+todos,e2,palavra,5,0.6,9,0.29,2.08,780,3078
+todos,across the,bigrama,5,0.6,1,0.03,13.16,780,3078
+todos,horror,palavra,5,0.6,18,0.58,1.07,780,3078
+todos,in 5,bigrama,5,0.6,7,0.23,2.63,780,3078
+todos,reveals,palavra,5,0.6,5,0.16,3.59,780,3078
+todos,technology,palavra,5,0.6,5,0.16,3.59,780,3078
+todos,filmed across,bigrama,5,0.6,6,0.19,3.04,780,3078
+todos,fear,palavra,5,0.6,3,0.1,5.64,780,3078
+todos,creatures filmed,bigrama,5,0.6,9,0.29,2.08,780,3078
+todos,factually,palavra,5,0.6,1,0.03,13.16,780,3078
+todos,factually right,bigrama,5,0.6,1,0.03,13.16,780,3078
+todos,gets,palavra,5,0.6,4,0.13,4.39,780,3078
+todos,gets factually,bigrama,5,0.6,1,0.03,13.16,780,3078
+todos,ranch s2,bigrama,5,0.6,3,0.1,5.64,780,3078
+todos,mega,palavra,5,0.6,15,0.49,1.27,780,3078
+todos,20 times,bigrama,5,0.6,10,0.32,1.88,780,3078
+todos,style,palavra,5,0.6,10,0.32,1.88,780,3078
+todos,style explained,bigrama,5,0.6,9,0.29,2.08,780,3078
+todos,dancing,palavra,5,0.6,10,0.32,1.88,780,3078
+todos,dancing with,bigrama,5,0.6,10,0.32,1.88,780,3078
+todos,the stars,bigrama,5,0.6,10,0.32,1.88,780,3078
+todos,new,palavra,4,0.5,19,0.62,0.81,780,3078
+todos,can kill,bigrama,4,0.5,1,0.03,10.53,780,3078
+todos,10 banned,bigrama,4,0.5,1,0.03,10.53,780,3078
+todos,banned candies,bigrama,4,0.5,0,0.0,31.58,780,3078
+todos,kill,palavra,4,0.5,4,0.13,3.51,780,3078
+todos,the earth,bigrama,4,0.5,9,0.29,1.66,780,3078
+todos,10 foods,bigrama,4,0.5,6,0.19,2.43,780,3078
+todos,banned in,bigrama,4,0.5,5,0.16,2.87,780,3078
+todos,discontinued soda,bigrama,4,0.5,2,0.06,6.32,780,3078
+todos,rare,palavra,4,0.5,14,0.45,1.09,780,3078
+todos,story,palavra,4,0.5,6,0.19,2.43,780,3078
+todos,modern,palavra,4,0.5,6,0.19,2.43,780,3078
+todos,that could,bigrama,4,0.5,8,0.26,1.86,780,3078
+todos,80's,palavra,4,0.5,3,0.1,4.51,780,3078
+todos,darkest,palavra,4,0.5,9,0.29,1.66,780,3078
+todos,serial,palavra,4,0.5,7,0.23,2.11,780,3078
+todos,30 most,bigrama,4,0.5,4,0.13,3.51,780,3078
+todos,30 banned,bigrama,4,0.5,6,0.19,2.43,780,3078
+todos,weirdest,palavra,4,0.5,10,0.32,1.5,780,3078
+todos,every fast,bigrama,4,0.5,5,0.16,2.87,780,3078
+todos,all miss,bigrama,4,0.5,1,0.03,10.53,780,3078
+todos,mascots,palavra,4,0.5,4,0.13,3.51,780,3078
+todos,items that,bigrama,4,0.5,5,0.16,2.87,780,3078
+todos,recalled,palavra,4,0.5,2,0.06,6.32,780,3078
+todos,part 3,bigrama,4,0.5,12,0.39,1.26,780,3078
+todos,drinks,palavra,4,0.5,3,0.1,4.51,780,3078
+todos,these 1970s,bigrama,4,0.5,6,0.19,2.43,780,3078
+todos,christmas,palavra,4,0.5,23,0.75,0.67,780,3078
+todos,forced,palavra,4,0.5,8,0.26,1.86,780,3078
+todos,a kid,bigrama,4,0.5,0,0.0,31.58,780,3078
+todos,ate,palavra,4,0.5,8,0.26,1.86,780,3078
+todos,are now,bigrama,4,0.5,12,0.39,1.26,780,3078
+todos,villains,palavra,4,0.5,7,0.23,2.11,780,3078
+todos,commercials,palavra,4,0.5,17,0.55,0.9,780,3078
+todos,old,palavra,4,0.5,23,0.75,0.67,780,3078
+todos,you won't,bigrama,4,0.5,13,0.42,1.17,780,3078
+todos,something,palavra,4,0.5,10,0.32,1.5,780,3078
+todos,have vanished,bigrama,4,0.5,3,0.1,4.51,780,3078
+todos,zoo,palavra,4,0.5,4,0.13,3.51,780,3078
+todos,turned,palavra,4,0.5,13,0.42,1.17,780,3078
+todos,days,palavra,4,0.5,21,0.68,0.73,780,3078
+todos,age,palavra,4,0.5,6,0.19,2.43,780,3078
+todos,years,palavra,4,0.5,19,0.62,0.81,780,3078
+todos,happens to,bigrama,4,0.5,2,0.06,6.32,780,3078
+todos,body,palavra,4,0.5,11,0.36,1.37,780,3078
+todos,your body,bigrama,4,0.5,9,0.29,1.66,780,3078
+todos,taking,palavra,4,0.5,4,0.13,3.51,780,3078
+todos,signs,palavra,4,0.5,11,0.36,1.37,780,3078
+todos,of 2026,bigrama,4,0.5,2,0.06,6.32,780,3078
+todos,close,palavra,4,0.5,4,0.13,3.51,780,3078
+todos,get,palavra,4,0.5,38,1.23,0.41,780,3078
+todos,them,palavra,4,0.5,22,0.71,0.7,780,3078
+todos,started,palavra,4,0.5,3,0.1,4.51,780,3078
+todos,still can't,bigrama,4,0.5,10,0.32,1.5,780,3078
+todos,10 times,bigrama,4,0.5,26,0.84,0.6,780,3078
+todos,normal,palavra,4,0.5,14,0.45,1.09,780,3078
+todos,american pickers,bigrama,4,0.5,17,0.55,0.9,780,3078
+todos,pickers,palavra,4,0.5,17,0.55,0.9,780,3078
+todos,places on,bigrama,4,0.5,5,0.16,2.87,780,3078
+todos,knew,palavra,4,0.5,10,0.32,1.5,780,3078
+todos,tech,palavra,4,0.5,7,0.23,2.11,780,3078
+todos,america's,palavra,4,0.5,11,0.36,1.37,780,3078
+todos,things 1970s,bigrama,4,0.5,4,0.13,3.51,780,3078
+todos,10 that,bigrama,4,0.5,0,0.0,31.58,780,3078
+todos,too,palavra,4,0.5,24,0.78,0.64,780,3078
+todos,structures,palavra,4,0.5,9,0.29,1.66,780,3078
+todos,home,palavra,4,0.5,17,0.55,0.9,780,3078
+todos,e5,palavra,4,0.5,8,0.26,1.86,780,3078
+todos,e5 full,bigrama,4,0.5,8,0.26,1.86,780,3078
+todos,beneath,palavra,4,0.5,6,0.19,2.43,780,3078
+todos,s6,palavra,4,0.5,4,0.13,3.51,780,3078
+todos,forget,palavra,4,0.5,12,0.39,1.26,780,3078
+todos,anomalies,palavra,4,0.5,6,0.19,2.43,780,3078
+todos,prove,palavra,4,0.5,4,0.13,3.51,780,3078
+todos,search of,bigrama,4,0.5,9,0.29,1.66,780,3078
+todos,of aliens,bigrama,4,0.5,9,0.29,1.66,780,3078
+todos,in search,bigrama,4,0.5,9,0.29,1.66,780,3078
+todos,became,palavra,4,0.5,22,0.71,0.7,780,3078
+todos,mcu,palavra,4,0.5,8,0.26,1.86,780,3078
+todos,15 things,bigrama,4,0.5,4,0.13,3.51,780,3078
+todos,mysterious,palavra,4,0.5,28,0.91,0.55,780,3078
+todos,proof,palavra,4,0.5,7,0.23,2.11,780,3078
+todos,can explain,bigrama,4,0.5,12,0.39,1.26,780,3078
+todos,moments that,bigrama,4,0.5,9,0.29,1.66,780,3078
+todos,gta 6,bigrama,4,0.5,9,0.29,1.66,780,3078
+todos,gta,palavra,4,0.5,10,0.32,1.5,780,3078
+todos,performances,palavra,4,0.5,10,0.32,1.5,780,3078
+todos,captured,palavra,4,0.5,12,0.39,1.26,780,3078
+todos,cameras,palavra,4,0.5,15,0.49,1.02,780,3078
+todos,water,palavra,4,0.5,12,0.39,1.26,780,3078
+todos,advanced,palavra,4,0.5,12,0.39,1.26,780,3078
+todos,war,palavra,4,0.5,13,0.42,1.17,780,3078
+todos,built america,bigrama,4,0.5,16,0.52,0.96,780,3078
+todos,20 most,bigrama,4,0.5,11,0.36,1.37,780,3078
+todos,look,palavra,4,0.5,22,0.71,0.7,780,3078
+todos,robots,palavra,4,0.5,4,0.13,3.51,780,3078
+todos,e3,palavra,4,0.5,7,0.23,2.11,780,3078
+todos,e3 full,bigrama,4,0.5,7,0.23,2.11,780,3078
+todos,that completely,bigrama,4,0.5,6,0.19,2.43,780,3078
+todos,completely disappeared,bigrama,4,0.5,5,0.16,2.87,780,3078
+todos,criminals,palavra,4,0.5,7,0.23,2.11,780,3078
+todos,shows,palavra,4,0.5,15,0.49,1.02,780,3078
+todos,terrifying,palavra,4,0.5,46,1.49,0.34,780,3078
+todos,rupaul's,palavra,4,0.5,3,0.1,4.51,780,3078
+todos,rupaul's drag,bigrama,4,0.5,3,0.1,4.51,780,3078
+todos,give,palavra,4,0.5,4,0.13,3.51,780,3078
+todos,mega disasters,bigrama,4,0.5,14,0.45,1.09,780,3078
+todos,20 greatest,bigrama,4,0.5,8,0.26,1.86,780,3078
+todos,dumbest,palavra,4,0.5,6,0.19,2.43,780,3078
+todos,americans actually,bigrama,4,0.5,1,0.03,10.53,780,3078
+todos,games,palavra,4,0.5,23,0.75,0.67,780,3078
+todos,camera part,bigrama,4,0.5,6,0.19,2.43,780,3078
+todos,10 biggest,bigrama,4,0.5,13,0.42,1.17,780,3078
+todos,that vanished,bigrama,4,0.5,20,0.65,0.77,780,3078
+todos,broadway,palavra,4,0.5,1,0.03,10.53,780,3078
+todos,couples,palavra,4,0.5,5,0.16,2.87,780,3078
+todos,kitchen,palavra,4,0.5,10,0.32,1.5,780,3078
+todos,chicken,palavra,4,0.5,11,0.36,1.37,780,3078
+todos,car,palavra,4,0.5,10,0.32,1.5,780,3078
+todos,10 iconic,bigrama,4,0.5,2,0.06,6.32,780,3078
+todos,failed miserably,bigrama,4,0.5,8,0.26,1.86,780,3078
+todos,miserably,palavra,4,0.5,8,0.26,1.86,780,3078
