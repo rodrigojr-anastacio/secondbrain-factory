@@ -1,0 +1,782 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/dossie-es/videos/023-provenzano/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.1729,
+ "contagem": {
+  "bloqueante": 0,
+  "alto": 2,
+  "medio": 14,
+  "baixo": 23
+ },
+ "bloqueante": false,
+ "problemas": [
+  {
+   "quadro": "Q04",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'EXPEDIENTE 1 / EL INFORME' cobre quase toda a parte central do quadro, inclusive as mãos e a máquina de escrever. Provavelmente é intencional, mas o personagem fica bem escondido. O mapa na parede também tem linhas de regiões inventadas e sem rótulo, discretas.",
+   "t": 35.0,
+   "arquivo": "1050.png"
+  },
+  {
+   "quadro": "Q08",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A placa pendurada na estação, no alto à esquerda, está em branco, sem texto falso, o que é aceitável. Falta o nome da estação, que deveria ser colocado por código. Os faróis do trem e o desenho da locomotiva são um pouco anacrônicos para 1948, mas plausíveis.",
+   "t": 75.0,
+   "arquivo": "2250.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'EL MÉDICO' cobre quase todo o torso do médico e parte das enfermeiras. O selo 'CLASIFICADO' invade o rosto/chapéu da enfermeira à direita. Pode ser intencional (placa de capítulo), mas a sobreposição está pesada. A placa está bem legível e sem cortes.",
+   "t": 105.0,
+   "arquivo": "3150.png"
+  },
+  {
+   "quadro": "Q14",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O carro preto no barranco tem estilo dos anos 50, o que parece coerente. Os marcos da estrada têm faixa vermelha, detalhe sem problema. Registro só por precaução: o para-brisa trincado e a placa dianteira estão sem texto legível.",
+   "t": 135.0,
+   "arquivo": "4050.png"
+  },
+  {
+   "quadro": "Q16",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "A locomotiva elétrica e os carros com catenária parecem de época mais moderna. Na dúvida, confira se combina com o período da história (anos 50-60?). Os postes da catenária são discretos.",
+   "t": 155.0,
+   "arquivo": "4650.png"
+  },
+  {
+   "quadro": "Q19",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "O sinal automático indicou faixas uniformes nas bordas esquerda (3%) e direita (6%), mas o fundo é liso azul-ardósia e as faixas não são visíveis no quadro. Provável falso positivo, a conferir no render.",
+   "t": 185.0,
+   "arquivo": "5550.png"
+  },
+  {
+   "quadro": "Q19",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Caixa de legenda (lower third) vazia no canto inferior esquerdo, com tarja vermelha e sem texto, sobre o paletó. Pode ser quadro tirado antes da animação de entrada. Se o texto não aparecer depois, é placeholder.",
+   "t": 185.0,
+   "arquivo": "5550.png"
+  },
+  {
+   "quadro": "Q20",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Caixa de legenda vazia no canto inferior esquerdo, sem texto. Pode ser início da animação de entrada, mas é preciso conferir se o nome aparece.",
+   "t": 195.0,
+   "arquivo": "5850.png"
+  },
+  {
+   "quadro": "Q20",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O retrato do homem fica sobreposto a uma cena com policial batendo à porta, em crossfade. Parece transição, mas o quadro está bem sobreposto, com a cena de trás visível por cima do rosto. Conferir se é só transição.",
+   "t": 195.0,
+   "arquivo": "5850.png"
+  },
+  {
+   "quadro": "Q21",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Etiqueta no canto superior esquerdo com o texto 'LUGAR Y FECHA' em fonte de máquina de escrever, sobre uma caixa de papel. É legível, mas se for rótulo do código, o texto deve ser conferido contra o roteiro, porque pode ser placeholder do campo sem o valor real.",
+   "t": 205.0,
+   "arquivo": "6150.png"
+  },
+  {
+   "quadro": "Q23",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático indicou faixa uniforme no topo (8%, RGB 60,74,83). É o céu liso azul da cena e faz parte dela, portanto provável falso positivo.",
+   "t": 225.0,
+   "arquivo": "6750.png"
+  },
+  {
+   "quadro": "Q25",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Crossfade entre duas cenas: retrato de homem sem rosto sobre a cozinha rústica. O rosto vazio e liso parece intencional (anonimização), mas na dúvida vale conferir se não é falha de geração.",
+   "t": 245.0,
+   "arquivo": "7350.png"
+  },
+  {
+   "quadro": "Q26",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Os cantos e as bordas da máscara de binóculos são escuros, e há uma faixa escura na base, RGB(25,32,38). Provavelmente é a vinheta intencional do binóculo, não um defeito.",
+   "t": 255.0,
+   "arquivo": "7650.png"
+  },
+  {
+   "quadro": "Q27",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Faixa marrom chapada na base (cerca de 13% do quadro), que parece uma mesa ou prateleira. O fundo azul-escuro tem listras verticais discretas. Se for cenário intencional do pôster, está ok. Em dúvida entre estilo e defeito.",
+   "t": 265.0,
+   "arquivo": "7950.png"
+  },
+  {
+   "quadro": "Q27",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O carimbo 'DE REGALO' está sobreposto ao pôster e cobre parte das torres e do texto. A composição fica desbalanceada, com o lado direito vazio. A legenda 'PÓSTER' é pequena e de legibilidade fraca.",
+   "t": 265.0,
+   "arquivo": "7950.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "Sobreposição de carimbos translúcidos 'EXPEDIENTE', 'EL ESTABLO', número 'Nº 023' e uma marca vermelha tipo 'CLASIFICADO' sobre a janela e a bandeira. O texto fica fraco e sobreposto, com legibilidade ruim. Pode ser transição entre cenas, mas o texto 'EL ESTABLO' está sobre a imagem sem fundo.",
+   "t": 275.0,
+   "arquivo": "8250.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "A bandeira italiana está meio escondida atrás do advogado, com o verde vindo para a esquerda, e o gravador de cassete é de época plausível. Detalhe pequeno, apenas para conferir.",
+   "t": 275.0,
+   "arquivo": "8250.png"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Documento com texto borrado intencionalmente (sem letra legível). O mapa no fundo tem linhas inventadas, mas sem texto legível. Aceitável.",
+   "t": 285.0,
+   "arquivo": "8550.png"
+  },
+  {
+   "quadro": "Q31",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "A plaqueta de legenda diz 'CNEL. MICHELE RICCIO', com abreviatura estranha de coronel em italiano ('Cnel.' é espanhol). Confirmar o rótulo. O mapa no fundo não tem texto inventado.",
+   "t": 305.0,
+   "arquivo": "9150.png"
+  },
+  {
+   "quadro": "Q33",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Bandeira tricolor verde-branco-vermelho (Itália) à esquerda, com aspecto de bandeira real. Pode ser intencional se o tribunal for italiano; confirmar se o contexto exige bandeira nacional. A bandeira aparece cortada pela borda, o que é enquadramento normal.",
+   "t": 325.0,
+   "arquivo": "9750.png"
+  },
+  {
+   "quadro": "Q35",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Mapa na parede (canto superior direito) e etiquetas penduradas nos rolos têm linhas de texto simuladas/rabiscadas. São discretas e ilegíveis, mas são texto falso da IA.",
+   "t": 345.0,
+   "arquivo": "10350.png"
+  },
+  {
+   "quadro": "Q38",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Sinal automático acusou faixa uniforme no topo (5%, RGB 59,74,79). Visualmente é a parede de fundo azul-ardósia da sala, com uma divisão sutil entre painéis. Parece fazer parte da cena, sem defeito claro. Registrado por precaução.",
+   "t": 375.0,
+   "arquivo": "11250.png"
+  },
+  {
+   "quadro": "Q39",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Sedã moderno (aparência dos anos 2000) e placas de sinalização de autoestrada em branco, sem texto. Conferir se a época do trecho condiz. As placas vazias parecem estranhas, mas evitam texto inventado.",
+   "t": 385.0,
+   "arquivo": "11550.png"
+  },
+  {
+   "quadro": "Q43",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "As viaturas são parecidas com Alfa Romeo e as faixas azuis lembram a polícia italiana. Não há texto nem insígnia, então é só uma dúvida de época caso o trecho seja de décadas atrás, já que os modelos são dos anos 2000.",
+   "t": 425.0,
+   "arquivo": "12750.png"
+  },
+  {
+   "quadro": "Q45",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo (EXPEDIENTE 8 / LAS SILLAS) cobre o rosto do homem até quase os olhos, e o carimbo CLASIFICADO fica sobre a testa e os óculos dele. A leitura do texto está ok, mas a composição é discutível. Pode ser intencional, pois é o estilo de placa de capítulo do canal.",
+   "t": 445.0,
+   "arquivo": "13350.png"
+  },
+  {
+   "quadro": "Q46",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A tarja com o nome 'MATTEO MESSINA DENARO' fica no canto inferior esquerdo, junto à borda, e cobre parte do casaco. Está legível e dentro do quadro. É a faixa de identificação do canal, então só registro por precaução.",
+   "t": 455.0,
+   "arquivo": "13650.png"
+  },
+  {
+   "quadro": "Q50",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O cartão de título 'LAS CUATRO PÁGINAS' (com 'EXPEDIENTE 9' e 'DOSSIER · PROVENZANO · Nº 023') está semitransparente e sobreposto às páginas manuscritas e ao carimbo 'CLASIFICADO'. A leitura fica comprometida: o título se mistura com a escrita borrada e o fundo, e o carimbo fica cortado/atrás da placa. Pode ser uma animação de entrada, mas no quadro parado parece encavalado.",
+   "t": 495.0,
+   "arquivo": "14850.png"
+  },
+  {
+   "quadro": "Q50",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "As páginas manuscritas na direita são cortadas pela borda do quadro. Provavelmente é enquadramento normal, mas a faixa uniforme na base apontada pelo sinal automático não é visível, então não há problema real aí.",
+   "t": 495.0,
+   "arquivo": "14850.png"
+  },
+  {
+   "quadro": "Q51",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O mapa na parede ao fundo traz linhas de contorno inventadas sem rótulos legíveis. Os papéis sobre a mesa têm linhas de texto simuladas. Nada grave, mas o uniforme do homem à esquerda não tem insígnia clara.",
+   "t": 505.0,
+   "arquivo": "15150.png"
+  },
+  {
+   "quadro": "Q52",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O texto do jornal está representado por barras cinzas borradas, sem letras falsas legíveis. Aceitável, mas o aspecto de linhas de texto-placeholder é genérico.",
+   "t": 515.0,
+   "arquivo": "15450.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "O papel traz datas borradas (1946, 1996, 1979, 1959, 1946, 1949) e iniciais ilegíveis (E.V., J.K., F.H. etc.) escritas pela IA. Estão desfocadas de propósito, mas se os valores precisarem estar certos, devem vir do código. Há dúvida entre estilo e defeito.",
+   "t": 535.0,
+   "arquivo": "16050.png"
+  },
+  {
+   "quadro": "Q55",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Os carros dos carabinieri têm design de station wagon dos anos 90/2000 com luzes azuis. Para 2007 é plausível, mas os veículos têm placas e faixas vermelhas com detalhes pequenos, possivelmente inventados. A legenda 'GIARDINELLO, 2007' parece uma placa de lugar/data feita pelo código e está legível.",
+   "t": 545.0,
+   "arquivo": "16350.png"
+  },
+  {
+   "quadro": "Q58",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Cena marcada \"Palermo, 2023\" com carabinieri e viatura Alfa Romeo; a viatura é preta com faixa vermelha, enquanto as reais são azuis/brancas. Os uniformes têm faixa branca cruzada, estilo cerimonial. Possível erro de lugar/uniforme, mas pode ser licença estilística.",
+   "t": 575.0,
+   "arquivo": "17250.png"
+  },
+  {
+   "quadro": "Q59",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Documento de identidade italiano com texto borrado e assinatura ilegível, emblema e faixas verde/vermelha. O texto está intencionalmente desfocado, então é discreto. A carteira de papel não parece um documento italiano atual.",
+   "t": 585.0,
+   "arquivo": "17550.png"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Cabine de visita da prisão: o telefone está do lado do visitante, mas o preso fica atrás de um vidro com grades ao fundo, e a cena mistura elementos de forma ambígua. A janela com reflexo do vidro é pouco legível.",
+   "t": 605.0,
+   "arquivo": "18150.png"
+  },
+  {
+   "quadro": "Q64",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Placa pendurada à esquerda (letreiro em ferro forjado) e placa retangular na parede do prédio à direita estão em branco, sem texto. Sem texto falso, mas podem parecer vazias e estranhas.",
+   "t": 635.0,
+   "arquivo": "19050.png"
+  },
+  {
+   "quadro": "Q67",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A placa 'LUGAR Y FECHA / CORLEONE, HOY' no canto superior esquerdo encosta na borda esquerda e fica sobre o mausoléu. A fonte é pequena e o fundo é claro. É estilo intencional do canal, mas a margem com a borda é apertada.",
+   "t": 665.0,
+   "arquivo": "19950.png"
+  },
+  {
+   "quadro": "Q68",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A placa de inscrição acima da porta do mausoléu está em branco, sem texto falso. Não é defeito, mas a placa vazia pode parecer estranha. Conferir se um rótulo vai no código.",
+   "t": 675.0,
+   "arquivo": "20250.png"
+  },
+  {
+   "quadro": "Q71",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusou faixa uniforme no topo (13%, RGB 68,83,92), mas é céu liso azul-ardósia que faz parte da cena, com gradiente suave e sem emenda. Provável falso positivo; conferir só por precaução.",
+   "t": 705.0,
+   "arquivo": "21150.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 5.0,
+   "nome": "150.png",
+   "sinais": []
+  },
+  {
+   "id": "Q02",
+   "t": 15.0,
+   "nome": "450.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 25.0,
+   "nome": "750.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 35.0,
+   "nome": "1050.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 45.0,
+   "nome": "1350.png",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 55.0,
+   "nome": "1650.png",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 65.0,
+   "nome": "1950.png",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 75.0,
+   "nome": "2250.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 85.0,
+   "nome": "2550.png",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 95.0,
+   "nome": "2850.png",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 105.0,
+   "nome": "3150.png",
+   "sinais": []
+  },
+  {
+   "id": "Q12",
+   "t": 115.0,
+   "nome": "3450.png",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 125.0,
+   "nome": "3750.png",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 135.0,
+   "nome": "4050.png",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 145.0,
+   "nome": "4350.png",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 155.0,
+   "nome": "4650.png",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 165.0,
+   "nome": "4950.png",
+   "sinais": []
+  },
+  {
+   "id": "Q18",
+   "t": 175.0,
+   "nome": "5250.png",
+   "sinais": []
+  },
+  {
+   "id": "Q19",
+   "t": 185.0,
+   "nome": "5550.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 3% do quadro, cor RGB(69,76,80)",
+    "faixa uniforme na borda direita: 6% do quadro, cor RGB(68,76,79)"
+   ]
+  },
+  {
+   "id": "Q20",
+   "t": 195.0,
+   "nome": "5850.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 205.0,
+   "nome": "6150.png",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 215.0,
+   "nome": "6450.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 225.0,
+   "nome": "6750.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 8% do quadro, cor RGB(60,74,83)"
+   ]
+  },
+  {
+   "id": "Q24",
+   "t": 235.0,
+   "nome": "7050.png",
+   "sinais": []
+  },
+  {
+   "id": "Q25",
+   "t": 245.0,
+   "nome": "7350.png",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 255.0,
+   "nome": "7650.png",
+   "sinais": [
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(25,32,38)"
+   ]
+  },
+  {
+   "id": "Q27",
+   "t": 265.0,
+   "nome": "7950.png",
+   "sinais": [
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(44,33,23)",
+    "faixa uniforme na borda esquerda: 3% do quadro, cor RGB(27,31,37)",
+    "faixa uniforme na borda direita: 32% do quadro, cor RGB(27,31,37)"
+   ]
+  },
+  {
+   "id": "Q28",
+   "t": 275.0,
+   "nome": "8250.png",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 285.0,
+   "nome": "8550.png",
+   "sinais": []
+  },
+  {
+   "id": "Q30",
+   "t": 295.0,
+   "nome": "8850.png",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 305.0,
+   "nome": "9150.png",
+   "sinais": []
+  },
+  {
+   "id": "Q32",
+   "t": 315.0,
+   "nome": "9450.png",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 325.0,
+   "nome": "9750.png",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 335.0,
+   "nome": "10050.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 345.0,
+   "nome": "10350.png",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 355.0,
+   "nome": "10650.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 365.0,
+   "nome": "10950.png",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 375.0,
+   "nome": "11250.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(59,74,79)"
+   ]
+  },
+  {
+   "id": "Q39",
+   "t": 385.0,
+   "nome": "11550.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 395.0,
+   "nome": "11850.png",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 405.0,
+   "nome": "12150.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 415.0,
+   "nome": "12450.png",
+   "sinais": []
+  },
+  {
+   "id": "Q43",
+   "t": 425.0,
+   "nome": "12750.png",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 435.0,
+   "nome": "13050.png",
+   "sinais": []
+  },
+  {
+   "id": "Q45",
+   "t": 445.0,
+   "nome": "13350.png",
+   "sinais": []
+  },
+  {
+   "id": "Q46",
+   "t": 455.0,
+   "nome": "13650.png",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 465.0,
+   "nome": "13950.png",
+   "sinais": []
+  },
+  {
+   "id": "Q48",
+   "t": 475.0,
+   "nome": "14250.png",
+   "sinais": []
+  },
+  {
+   "id": "Q49",
+   "t": 485.0,
+   "nome": "14550.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 7% do quadro, cor RGB(58,72,87)"
+   ]
+  },
+  {
+   "id": "Q50",
+   "t": 495.0,
+   "nome": "14850.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(56,64,66)"
+   ]
+  },
+  {
+   "id": "Q51",
+   "t": 505.0,
+   "nome": "15150.png",
+   "sinais": []
+  },
+  {
+   "id": "Q52",
+   "t": 515.0,
+   "nome": "15450.png",
+   "sinais": []
+  },
+  {
+   "id": "Q53",
+   "t": 525.0,
+   "nome": "15750.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(68,82,92)"
+   ]
+  },
+  {
+   "id": "Q54",
+   "t": 535.0,
+   "nome": "16050.png",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 545.0,
+   "nome": "16350.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 555.0,
+   "nome": "16650.png",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 565.0,
+   "nome": "16950.png",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 575.0,
+   "nome": "17250.png",
+   "sinais": []
+  },
+  {
+   "id": "Q59",
+   "t": 585.0,
+   "nome": "17550.png",
+   "sinais": []
+  },
+  {
+   "id": "Q60",
+   "t": 595.0,
+   "nome": "17850.png",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 605.0,
+   "nome": "18150.png",
+   "sinais": []
+  },
+  {
+   "id": "Q62",
+   "t": 615.0,
+   "nome": "18450.png",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 625.0,
+   "nome": "18750.png",
+   "sinais": []
+  },
+  {
+   "id": "Q64",
+   "t": 635.0,
+   "nome": "19050.png",
+   "sinais": []
+  },
+  {
+   "id": "Q65",
+   "t": 645.0,
+   "nome": "19350.png",
+   "sinais": []
+  },
+  {
+   "id": "Q66",
+   "t": 655.0,
+   "nome": "19650.png",
+   "sinais": []
+  },
+  {
+   "id": "Q67",
+   "t": 665.0,
+   "nome": "19950.png",
+   "sinais": []
+  },
+  {
+   "id": "Q68",
+   "t": 675.0,
+   "nome": "20250.png",
+   "sinais": []
+  },
+  {
+   "id": "Q69",
+   "t": 685.0,
+   "nome": "20550.png",
+   "sinais": []
+  },
+  {
+   "id": "Q70",
+   "t": 695.0,
+   "nome": "20850.png",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 705.0,
+   "nome": "21150.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(68,83,92)"
+   ]
+  },
+  {
+   "id": "Q72",
+   "t": 715.0,
+   "nome": "21450.png",
+   "sinais": []
+  }
+ ]
+}

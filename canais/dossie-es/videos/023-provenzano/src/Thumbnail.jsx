@@ -1,56 +1,57 @@
 import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
-import { loadFont as loadStencil } from '@remotion/google-fonts/StardosStencil';
+import { loadFont as loadMarker } from '@remotion/google-fonts/PermanentMarker';
 import { TYPE, DISPLAY, PAPEL, ROJO, TINTA, PASTA } from './Video.jsx';
 
-const stencil = loadStencil('normal', { weights: ['700'] });
+const marker = loadMarker();
 
-// 022 Las 5 Familias. 3 conceitos DIFERENTES (EMBALAGEM.md, crivo r3):
-// A (objeto-simbolo): cadeira vazia com fedora presa no concreto + Empire State; "MAFIA" (faixa papel, vermelho) sobre "5 FAMILIAS" cor papel.
-// B (mapa-lugar): Manhattan aérea, 5 obras tingidas de vermelho; "MAFIA S.A." preto sobre o céu cor papel.
-// C (cena-acao): betoneira noturna sob a Ponte do Brooklyn; estêncil "MAFIA" branco gasto no tambor, sem pessoas.
+// 023 Provenzano. 2 conceitos (EMBALAGEM.md, par A e par C; o B foi reprovado no crivo r3):
+// A (objeto-simbolo): pizzini sobre a bandeira da Sicília; "MAFIA SICILIANA" em letras cor papel sobre o vermelho.
+// C (rosto-emocao): rosto apagado a borracha; Trinacria cor papel à esquerda; "MAFIA SICILIANA" em marcador preto no branco apagado.
 const Aba = () => (
   <div style={{ position: 'absolute', right: 34, top: 0, background: PASTA, padding: '14px 28px 12px', borderRadius: '0 0 14px 14px',
-    fontFamily: TYPE, fontSize: 30, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 022</div>
+    fontFamily: TYPE, fontSize: 30, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 023</div>
 );
 const img = (n, st = {}) => <Img src={staticFile(`img/${n}.jpg`)} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', ...st }} />;
 
 const A = () => (
-  <AbsoluteFill style={{ background: '#2d3e57' }}>
-    {img('thumb-A', { transform: 'translateY(105px)' })}
-    <div style={{ position: 'absolute', left: 48, top: 34, background: PAPEL, padding: '4px 22px 0', fontFamily: DISPLAY, fontSize: 76, lineHeight: 1,
-      color: ROJO, letterSpacing: 8, boxShadow: '5px 6px 0 rgba(0,0,0,.45)' }}>MAFIA</div>
-    <div style={{ position: 'absolute', left: 44, top: 104, fontFamily: DISPLAY, fontSize: 168, lineHeight: 1, color: PAPEL, letterSpacing: 5, whiteSpace: 'nowrap',
-      textShadow: '6px 7px 0 rgba(0,0,0,.6)' }}>5 FAMILIAS</div>
+  <AbsoluteFill style={{ background: '#7a2428' }}>
+    {img('thumb-A')}
+    <div style={{ position: 'absolute', left: 36, bottom: 40, fontFamily: DISPLAY, fontSize: 190, lineHeight: 0.92, color: PAPEL, letterSpacing: 5,
+      textShadow: '6px 7px 0 rgba(0,0,0,.6)' }}>MAFIA<br />SICILIANA</div>
     <Aba />
   </AbsoluteFill>
 );
 
-// 5 obras (esqueleto + grua), em px da tela 1280x720: recorte da própria base com saturação alta = vermelho do canal
-const OBRAS = [  // só esqueleto (torre) e braço da grua de cada obra, caixas justas
-  '230px 238px, 310px 238px, 310px 275px, 230px 275px', '232px 275px, 296px 275px, 296px 396px, 232px 396px',
-  '553px 222px, 628px 222px, 628px 262px, 553px 262px', '554px 262px, 604px 262px, 604px 316px, 554px 316px',
-  '958px 198px, 1032px 198px, 1032px 232px, 958px 232px', '946px 232px, 994px 232px, 994px 346px, 946px 346px',
-  '1032px 60px, 1110px 60px, 1110px 100px, 1032px 100px', '1034px 100px, 1082px 100px, 1082px 168px, 1034px 168px',
-  '722px 308px, 880px 308px, 880px 362px, 722px 362px', '698px 362px, 794px 362px, 794px 586px, 698px 586px',
-];
-const B = () => (
-  <AbsoluteFill style={{ background: PAPEL }}>
-    {img('thumb-B')}
-    {OBRAS.map((p, i) => img('thumb-B', { clipPath: `polygon(${p})`, filter: 'saturate(2.6) contrast(1.2) brightness(1.1)' }))}
-    <div style={{ position: 'absolute', left: 60, top: -6, fontFamily: DISPLAY, fontSize: 196, lineHeight: 1, color: '#111', letterSpacing: 6, whiteSpace: 'nowrap' }}>MAFIA S.A.</div>
-    <Aba />
-  </AbsoluteFill>
-);
+const Trinacria = ({ size = 330 }) => {
+  const leg = (r) => (
+    <g transform={`rotate(${r} 100 100)`}>
+      <path d="M100 100 L100 56 L142 38" fill="none" stroke="#1c1c1c" strokeWidth="25" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M100 100 L100 56 L142 38" fill="none" stroke={PAPEL} strokeWidth="19" strokeLinecap="round" strokeLinejoin="round" />
+      <ellipse cx="150" cy="34" rx="15" ry="8" transform="rotate(-20 150 34)" fill={PAPEL} stroke="#1c1c1c" strokeWidth="3" />
+    </g>
+  );
+  const ears = [0, 60, 120, 180, 240, 300].map((d) => d * Math.PI / 180);
+  return (
+    <svg width={size} height={size} viewBox="0 0 200 200" style={{ position: 'absolute', left: 30, top: 140 }}>
+      {leg(0)}{leg(120)}{leg(240)}
+      {[...Array(10)].map((_, i) => <circle key={i} cx={100 + 30 * Math.cos(i * Math.PI / 5)} cy={100 + 30 * Math.sin(i * Math.PI / 5)} r="9" fill={PAPEL} stroke="#1c1c1c" strokeWidth="2.5" />)}
+      <circle cx="100" cy="100" r="29" fill={PAPEL} stroke="#1c1c1c" strokeWidth="2.5" />
+      <circle cx="91" cy="97" r="2.6" fill="#1c1c1c" /><circle cx="109" cy="97" r="2.6" fill="#1c1c1c" />
+      <path d="M92 113 L108 113" stroke="#1c1c1c" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      {[0, 120, 240].map((r) => <path key={r} transform={`rotate(${r + 60} 100 100)`} d="M100 70 L100 52" stroke="#1c1c1c" strokeWidth="0" />)}
+    </svg>
+  );
+};
 
 const C = () => (
-  <AbsoluteFill style={{ background: '#2E3A46' }}>
+  <AbsoluteFill style={{ background: '#3b4e5f' }}>
     {img('thumb-C')}
-    <div style={{ position: 'absolute', left: 500, top: 300, width: 330, textAlign: 'center', transform: 'rotate(-17deg) skewX(-6deg)', transformOrigin: 'center',
-      fontFamily: stencil.fontFamily, fontWeight: 700, fontSize: 138, lineHeight: 1, color: '#f1ede2', opacity: 0.93, letterSpacing: 4, mixBlendMode: 'normal',
-      textShadow: '0 0 2px rgba(0,0,0,.25)' }}>MAFIA</div>
+    <Trinacria size={380} />
+    <div style={{ position: 'absolute', left: 700, top: 392, width: 360, textAlign: 'center', transform: 'rotate(-4deg)',
+      fontFamily: marker.fontFamily, fontSize: 66, lineHeight: 1.1, color: '#0d0d0d', letterSpacing: 1 }}>MAFIA<br />SICILIANA</div>
     <Aba />
   </AbsoluteFill>
 );
 
-export const Thumbnail = ({ variante = 'A' }) => (variante === 'B' ? <B /> : variante === 'C' ? <C /> : <A />);
+export const Thumbnail = ({ variante = 'A' }) => (variante === 'C' ? <C /> : <A />);
