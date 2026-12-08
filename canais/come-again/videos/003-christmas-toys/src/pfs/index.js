@@ -1,0 +1,26 @@
+// Biblioteca PFS (Pulled From Shelves): cada componente recebe { p } = o plano do timeline.json (já normalizado por contrato.mjs).
+export { KenBurns } from './KenBurns.jsx';
+export { DocGrifo } from './DocGrifo.jsx';
+export { Numero } from './Numero.jsx';
+export { Mapa2D } from './Mapa2D.jsx';
+export { LinhaTempo, EntaoAgora } from './LinhaTempo.jsx';
+export { CartaoItem } from './CartaoItem.jsx';
+export { Polaroid } from './Polaroid.jsx';
+export { TVRetro } from './TVRetro.jsx';
+export { Letreiro } from './Letreiro.jsx';
+export { SeloItem } from './SeloItem.jsx';
+export { Rotulo, Rotulos } from './Rotulo.jsx';
+export { CheckX } from './CheckX.jsx';
+export { Blueprint } from './Blueprint.jsx';
+export { NextUp } from './NextUp.jsx';
+export { Datilo } from './Datilo.jsx';
+export { Cenario, ObjetoAnimado, SvgObjeto } from './Cenario.jsx';
+export { ClipeIA, StillParallax } from './ClipeIA.jsx';
+export { TituloVideo } from './TituloVideo.jsx';
+export { Grade } from './Grade.jsx';
+export { Embalagem } from './Embalagem.jsx';
+export { Whip } from './Whip.jsx';
+export { normalizar, normalizarTimeline } from './contrato.mjs';
+export { T } from './tempos.mjs';
+export { CartaoVideo } from './CartaoVideo.jsx';
+export { VideoCheio } from './VideoCheio.jsx';

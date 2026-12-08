@@ -1,0 +1,45 @@
+# Crivo come-again/003-christmas-toys · rodada 3 · 08/12/2026
+Conferido: videos.list (16 ids: Ef7Up3B4v5U, ec_Gc2uigZo, GyYCeVybpcg, 9fQ1xrrPAx4, tZWyng1eWS0, D-x7bNXYHJw, b5-7OreGEbw, vToFAj7hErM, KaSq_fak7i8, IjC0Iq-6qeE, 3Ika6QR1TPE, PZxGZWeoNXE, ot51FtzLbK8, 44OfAzugpJI, VMgQYsvXktk, KRODSXlzJn8; todos com views a < 1% do declarado, datas iguais), medianas.json (SpitBrix 145.256, Receipts Explained 485, Good Mythical Morning 1.358.210, FlurryMoon 40.073, Controversy Explained 53.455, Crunchy 76.881, ToyAutopsy 88.185, Memory Trails 53.119, Yesterday Vault 27.189), mosaico-320, mosaico-clones-natal-320, mosaico-documento-320, thumbs das refs da Thumb B (GyYCeVybpcg, D-x7bNXYHJw, b5-7OreGEbw, Ef7Up3B4v5U, tZWyng1eWS0), grade do canal (001 e 002 `entrega/thumbnail-A/B/C.jpg`), documento real `public/img/doc_cpsc_2007_aquadots.png`, BRIEF.md (tabela de itens e loops), ANGULO.md, bíblia `biblia/` (sem RAMO.txt), canal.yaml. Colisão T2: 1 busca yt-dlp via WARP ("christmas toys pulled from shelves", 20 resultados): nenhum título igual nem com "too late". Pares A e C [MANTIDO]: conferidos itens 0, 3, 6 e 8. Par B (T2 [REESCRITO]): avaliado inteiro.
+
+## Par A: APROVADO — "The Most Controversial Christmas Toys Ever Made" + Thumb A (padrão `still-life-palavra`)
+0 Assunto em < 1 s: ok — "Christmas Toys" nas 4 primeiras palavras; presente vermelho aberto com laço na thumb.
+0b Nome pouco conhecido: n/a.
+1 Evidência: (MANTIDO, não reavaliado) — refs reconferidas por videos.list e batem (vToFAj7hErM 1.117.046, 20,9×; KaSq_fak7i8 630.951, 11,8×; IjC0Iq-6qeE 691.697, 9,0×; 3Ika6QR1TPE 6,30 mi, 8,1×; PZxGZWeoNXE 2,10 mi, 23,9×).
+2 Promessa: (MANTIDO) hook paga em 0:00–0:12 com o kit do Gilbert, objeto dominante da thumb.
+3 Par como peça só: ok — "controversial" (título) × veredito "naughty list." (thumb); nenhuma ideia repetida; juntos: "o que esses presentes fizeram?". Não conflita com o novo T2.
+4 Celular: (MANTIDO) 1 foco, 2 palavras.
+5 Diferenciação: (MANTIDO) "…Ever Made" sem título igual.
+6 Regras: ok (47 caracteres; ≤ 60 da bíblia; fórmula 4 da bíblia; sem palavra proibida; símbolo de radiação não é insígnia extremista; sem marca/rosto).
+7 Faz sentido (o par): (MANTIDO) sim; a categoria estreita "Christmas Toys" + presente aberto com brilho é o único still life de Natal com objetos retrô no mosaico dos clones.
+Nota (não reprova): a Thumb A é a 3ª still life + palavra com ponto seguida da grade do canal (001-A "too late.", 002-A "lead."); é o Padrão A da bíblia e o conceito aprovado pelo Rodrigo, então fica, mas o placar do 003 deve dizer se o padrão segue rendendo.
+
+## Par B: REPROVADO — "Christmas Toys That Were Pulled From Shelves Too Late" + Thumb B (padrão `prova-carimbo`)
+0 Assunto em < 1 s: ok — "Christmas Toys" abre o título; na thumb, só o bokeh de pisca-pisca e o laço no canto dizem Natal (fraco a 320×180, mas o título resolve).
+0b Nome pouco conhecido: n/a.
+1 Evidência: título ok · thumb ok (no limite). Título: SpitBrix "Dangerous LEGO Products That Were Recalled..." 485.468 · 10/10/2026 · 3,3× e Receipts Explained "Kids Toys That Were Actually BANNED…" 5.145 · 18/10/2026 · 10,6× (canal pequeno) têm a estrutura "[categoria] That Were [retirado]", + fórmula 3 da bíblia. Crunchy "Products Companies Had to Recall" é outro padrão (superlativo), não conta. Thumb (exploração, nicho amplo declarado): o carimbo vai sobre foto/caixa (GMM "BANNED" 1.844.537, 1,4×; Nostalgia Calling "GONE FOREVER" 196.673, 46,0×, mas lá o carimbo é secundário; o dominante é rosto + caixa) e o recorte de jornal é apoio lateral (FlurryMoon 1,8×). Nenhuma ref tem **documento como elemento dominante**; vale só porque é o Padrão C da bíblia.
+2 Promessa: **falha** — o T2 vende o vídeo inteiro como "brinquedos retirados tarde demais", mas pela tabela do BRIEF os **itens 1 e 2** (Gilbert: saiu do catálogo em 1952 pelo preço, "nada formal"; tumulto da Cabbage Patch de 1983: nada foi retirado) e mais 2 do meio (Elmo, Furby) **não** foram retirados depois de dano. O 1º "too late" de verdade é o item 3 (Battlestar, ~4:30). Quem clicou pelo par B passa os primeiros ~3,5 min ouvindo dois casos que contradizem o título. O hook é o do T1 ("…most controversial Christmas toys ever made") e não diz "too late". Pagamento do par B começa só no 4º minuto: não se paga no 1º minuto.
+3 Par como peça só: **falha** — o único texto legível da thumb, "RECALLED", é a **mesma ideia** de "Pulled From Shelves" (não a mesma palavra, mas a mesma ideia; a regra é a ideia). O que completaria o título (a data circulada "November 7, 2007" e "4.2 million") fica a ~4 px de altura a 320×180: no feed não dá para ler. Lidos juntos no feed: "RECALLED" / "…Pulled From Shelves Too Late". A thumb só repete o verbo do título; a pergunta inteira ("tarde demais por quê?") fica no título.
+4 Celular (thumb a 320×180 com o título embaixo): o carimbo vermelho lê; o resto é um bloco cinza de texto de documento, sem nenhum brinquedo na imagem ("sem foto do produto"). No mosaico dos clones de Natal (tudo brinquedo colorido) ela se destaca, mas como "papel", não como brinquedo de Natal.
+5 Diferenciação: título ok (busca de 08/12 sem igual; sai das famílias banned/fought over/riots) · thumb ok (nenhuma thumb do tema usa release real da CPSC).
+6 Regras: ok — 53 caracteres (≤ 60); fórmula 3 da bíblia (sem o número, declarado); sem palavra proibida; tarja nas linhas de marca. Atenção, caso o conceito volte em outro vídeo: o documento real traz "Aqua Dots"/"Spin Master" também no corpo e o logo da embalagem no rodapé; o rodapé teria de ser cortado.
+7 Faz sentido (o par): **talvez**. Quem viu o mosaico de Natal (bonecas, Furby, presentes) vê um papel branco com "RECALLED" e um título que diz o mesmo com "too late" no fim. A curiosidade existe só no título, e o vídeo demora ~4 min para pagá-la. "Talvez" = reprova.
+Correção pedida (a rodada 3 é a última; o par sai do vídeo): o que teria resolvido seria (a) trocar o carimbo por uma informação que o título não diz e que lê a 320×180 (ex.: "7 WEEKS" ou "4.2 MILLION" em carimbo, com o brinquedo/pote de contas genérico visível na mesa) **e** (b) um hook/item 1 que plante o "too late" no 1º minuto, ou um T2 que não contradiga os itens 1–2.
+
+## Par C: APROVADO — "10 Christmas Toys That Went Horribly Wrong" + Thumb C (padrão `rosto-emocao`)
+0 Assunto em < 1 s: ok — Papai Noel (ícone inconfundível) na thumb + "Christmas Toys" no início do título.
+0b Nome pouco conhecido: n/a.
+1 Evidência: (MANTIDO) refs reconferidas: 44OfAzugpJI 203.437, 3,8×; VMgQYsvXktk 128.944, 4,7×; KRODSXlzJn8 201.974, 46,1×.
+2 Promessa: (MANTIDO) a boneca que morde = item 5, até ~7:30.
+3 Par como peça só: ok — título "deram horrivelmente errado" × thumb "WHO WRAPPED THIS?" com a cena do desastre; não repete a ideia; juntos: "isso existiu? quais são os outros 9?". Não conflita com o resto.
+4 Celular: (MANTIDO) 1 foco (rosto do Noel).
+5 Diferenciação: (MANTIDO).
+6 Regras: ok (42 caracteres; "Horribly" não está na lista de políticas; sem criança, sangue, marca nem celebridade; o desvio de `rosto-emocao` fora dos 3 padrões da bíblia está declarado com motivo e evidência, assim como a sobrescrita do "faces turned away" para o rosto da boneca).
+7 Faz sentido (o par): (MANTIDO) sim; é a única thumb de humor com personagem no tema, e todas as outras são crianças reais ou brinquedos parados.
+Nota para a skill thumbnail (não reprova): o EMBALAGEM.md e o `variantes.json` se contradizem sobre a boneca. A composição (e o pedido do crivo r2) diz **perfil 3/4 com as mandíbulas visíveis**; a diferenciação, as obrigações e o `variantes.json` ainda dizem "de costas". Vale a **composição** (perfil 3/4, sem marca); corrigir o `variantes.json` no pacote.
+
+## Diferenciação entre as 3 thumbs: ok — A "presente aberto, objetos, palavra-ponto" / B "documento branco, carimbo RECALLED vermelho" / C "Papai Noel mordido, pergunta amarela". Composição, elemento dominante e tipo de texto diferentes; `variantes.json` existe com A/B/C e bate com o EMBALAGEM.md (exceto a nota "de costas" do C). Grade do canal: B e C fogem das duas famílias (still life + palavra; grade de produtos); com o B fora, A + C seguem diferentes entre si e da grade (C).
+
+## Obrigações para o roteiro: suficientes (para A e C) — frase-âncora do hook, kit do Gilbert nos 3 primeiros segundos, fim do item 1 ≤ 1:45, documento do Battlestar ≤ 4:30, Snacktime (com "hair") ≤ 7:30, "So what changed?" em todo item, fecho na CPSIA. Com o par B fora: o "too late" nos itens 3/5/7/8/9 e o release do Aqua Dots no item 8 deixam de ser obrigação de embalagem (podem ficar como recurso de roteiro); o pacote leva só A e C.
+
+## Veredito: REPROVADO (2 de 3) — rodada 3 de 3
+- Par B: os 3 primeiros itens do vídeo não pagam o "Pulled From Shelves Too Late" (itens 1–2 nunca foram retirados por dano; o hook é do T1), e a Thumb B só repete a ideia do título ("RECALLED" = pulled from shelves), sem nenhum brinquedo à vista. Pela regra de 07/12/2026 (≥ 2 pares aprovados na r3), o vídeo **segue só com os Pares A e C**.

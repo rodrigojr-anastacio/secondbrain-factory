@@ -1,0 +1,852 @@
+[
+ {
+  "id": "H1",
+  "texto": "From a science kit with real uranium inside, to craft beads that became a knockout drug when swallowed… these are the most controversial Christmas toys ever made.",
+  "ideia": true,
+  "item": null,
+  "nome": null,
+  "palavras": 27,
+  "ini_est": 0.0,
+  "dur_est": 10.2
+ },
+ {
+  "id": "G1",
+  "texto": "And every one of them landed somebody on a naughty list. But first, the box that ticked. Christmas, 1950. A science set under the tree sounds perfectly normal. This one came with a Geiger counter and four little jars of real uranium ore.",
+  "ideia": true,
+  "item": 1,
+  "nome": "U-238 ATOMIC ENERGY LAB",
+  "palavras": 43,
+  "ini_est": 10.2,
+  "dur_est": 16.2
+ },
+ {
+  "id": "G2",
+  "texto": "It was called the U-238 Atomic Energy Lab, and it came from Alfred Carlton Gilbert, the New Haven toy maker who had already sold America the Erector Set.",
+  "ideia": false,
+  "item": 1,
+  "nome": null,
+  "palavras": 28,
+  "ini_est": 26.4,
+  "dur_est": 10.0
+ },
+ {
+  "id": "G3",
+  "texto": "Inside were radioactive sources, a cloud chamber where you could watch particles streak by like tiny shooting stars, and a viewer that let you see flashes of radiation in the dark. The box called it the closest man had come to watching the atom.",
+  "ideia": true,
+  "item": 1,
+  "nome": null,
+  "palavras": 44,
+  "ini_est": 36.4,
+  "dur_est": 16.2
+ },
+ {
+  "id": "G4",
+  "texto": "And the strangest thing in the box wasn't the uranium. It was a booklet from the federal government, called Prospecting for Uranium, because Washington actually wanted people out hunting for the stuff.",
+  "ideia": true,
+  "item": 1,
+  "nome": null,
+  "palavras": 32,
+  "ini_est": 52.6,
+  "dur_est": 11.9
+ },
+ {
+  "id": "G5",
+  "texto": "The manual did have one warning. Don't open the ore jars, because the rocks tend to flake and crumble, and you'd risk spreading radioactive ore around your laboratory. The laboratory, of course, being a kid's bedroom.",
+  "ideia": false,
+  "item": 1,
+  "nome": null,
+  "palavras": 36,
+  "ini_est": 64.5,
+  "dur_est": 13.1
+ },
+ {
+  "id": "G6",
+  "texto": "So how many families bought one? Not many. It cost forty-nine dollars and fifty cents, which in 1950 was a lot of Christmas, and fewer than five thousand ever sold.",
+  "ideia": false,
+  "item": 1,
+  "nome": null,
+  "palavras": 30,
+  "ini_est": 77.6,
+  "dur_est": 11.0
+ },
+ {
+  "id": "G7",
+  "texto": "What changed after? Nothing. No law and no recall, just a kit that disappeared from the catalog after 1951, because parents wouldn't pay for it.",
+  "ideia": true,
+  "item": 1,
+  "nome": null,
+  "palavras": 25,
+  "ini_est": 88.6,
+  "dur_est": 9.6
+ },
+ {
+  "id": "G8",
+  "texto": "Hold on to that government booklet, though. Washington shows up in one more box on this list, and that time, it brings rules.",
+  "ideia": false,
+  "item": 1,
+  "nome": null,
+  "palavras": 23,
+  "ini_est": 98.2,
+  "dur_est": 8.4
+ },
+ {
+  "id": "P1",
+  "texto": "Uranium, at least, sat quietly in a jar. Thirty-three Christmases later, the dangerous part of the toy aisle was the shoppers.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 21,
+  "ini_est": 106.6,
+  "dur_est": 7.7
+ },
+ {
+  "id": "K1",
+  "texto": "Cabbage Patch Kids. A soft doll with yarn hair, and a birth certificate and adoption papers in every box. About as harmless as a toy gets, right? Well, not in November 1983.",
+  "ideia": true,
+  "item": 2,
+  "nome": "CABBAGE PATCH RIOTS",
+  "palavras": 32,
+  "ini_est": 114.3,
+  "dur_est": 12.2
+ },
+ {
+  "id": "K2",
+  "texto": "The maker, Coleco, ran TV ads all fall, and the stores simply didn't have the dolls. Coleco's president, Arnold Greenberg, told Time magazine exactly how it worked: we create the demand itself.",
+  "ideia": false,
+  "item": 2,
+  "nome": null,
+  "palavras": 32,
+  "ini_est": 126.5,
+  "dur_est": 11.6
+ },
+ {
+  "id": "K3",
+  "texto": "At a Zayre store in Wilkes-Barre, Pennsylvania, about a thousand people waited eight hours for two hundred and fifty advertised dolls. When it was finally time, the line turned into a crush.",
+  "ideia": true,
+  "item": 2,
+  "nome": null,
+  "palavras": 32,
+  "ini_est": 138.1,
+  "dur_est": 11.9
+ },
+ {
+  "id": "K4",
+  "texto": "A department manager named William Shigo grabbed a baseball bat to hold the crowd back. His words, as Time reported them: get back, you're breaking my legs.",
+  "ideia": false,
+  "item": 2,
+  "nome": null,
+  "palavras": 27,
+  "ini_est": 150.0,
+  "dur_est": 9.8
+ },
+ {
+  "id": "K5",
+  "texto": "A woman from nearby Kingston left with a broken leg. In Charleston, West Virginia, another store watched what Time called a near riot, and the manager summed it up in three words: it got ugly.",
+  "ideia": false,
+  "item": 2,
+  "nome": null,
+  "palavras": 35,
+  "ini_est": 159.8,
+  "dur_est": 12.6
+ },
+ {
+  "id": "K6",
+  "texto": "In Milwaukee, two radio hosts joked that the dolls would be dropped from a bomber over the ballpark, and people actually showed up in the freezing cold, holding baseball gloves and credit cards.",
+  "ideia": true,
+  "item": 2,
+  "nome": null,
+  "palavras": 33,
+  "ini_est": 172.5,
+  "dur_est": 12.1
+ },
+ {
+  "id": "K7",
+  "texto": "So what changed? In Nassau County, New York, the consumer affairs commissioner, James Picken, accused Coleco of false advertising for selling a doll on TV that nobody could buy, and Coleco pulled its TV ads, at least for a while.",
+  "ideia": true,
+  "item": 2,
+  "nome": null,
+  "palavras": 40,
+  "ini_est": 184.6,
+  "dur_est": 14.7
+ },
+ {
+  "id": "K8",
+  "texto": "No law came out of it. Just a toy company told to please stop advertising its toy.",
+  "ideia": false,
+  "item": 2,
+  "nome": null,
+  "palavras": 17,
+  "ini_est": 199.3,
+  "dur_est": 6.3
+ },
+ {
+  "id": "P2",
+  "texto": "But at least that broken leg came from the crowd. Five Christmases earlier, the hazard came out of the box, fired by a spring.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 24,
+  "ini_est": 205.6,
+  "dur_est": 8.8
+ },
+ {
+  "id": "B1",
+  "texto": "Battlestar Galactica toys. The show premiered in September 1978, and by Christmas, kids wanted the Colonial Viper, the spaceship that fired little red missiles. Spring-loaded rockets were nothing new. So what was different this time?",
+  "ideia": true,
+  "item": 3,
+  "nome": "BATTLESTAR MISSILES",
+  "palavras": 35,
+  "ini_est": 214.4,
+  "dur_est": 13.3
+ },
+ {
+  "id": "B2",
+  "texto": "The missiles were about an inch and a quarter long, which is just the right size to fit in a small mouth. In December, after a few accidents, Mattel added a warning label: do not point or fire red missiles into mouth or toward face.",
+  "ideia": false,
+  "item": 3,
+  "nome": null,
+  "palavras": 45,
+  "ini_est": 227.6,
+  "dur_est": 16.2
+ },
+ {
+  "id": "B3",
+  "texto": "The label came too late, and it wasn't enough. That January, the government and Mattel announced a recall, because children had swallowed or inhaled the missiles, including a four-year-old who died.",
+  "ideia": true,
+  "item": 3,
+  "nome": null,
+  "palavras": 31,
+  "ini_est": 243.8,
+  "dur_est": 11.6
+ },
+ {
+  "id": "B4",
+  "texto": "The deal for families: mail the red missiles back, and get a free Hot Wheels car. Which is one way to apologize, with a different toy from the same company. The 1979 Vipers didn't fire at all.",
+  "ideia": false,
+  "item": 3,
+  "nome": null,
+  "palavras": 37,
+  "ini_est": 255.4,
+  "dur_est": 13.5
+ },
+ {
+  "id": "B5",
+  "texto": "Now, you may have heard this is where the choking hazard warning came from. It's a good story. The paperwork says otherwise.",
+  "ideia": true,
+  "item": 3,
+  "nome": null,
+  "palavras": 22,
+  "ini_est": 268.8,
+  "dur_est": 8.5
+ },
+ {
+  "id": "B6",
+  "texto": "The small-parts rule the government finished that June had been in the works since 1973, and it only covers toys for children under three. These spaceships were made for older kids, so that rule wouldn't even have touched them.",
+  "ideia": false,
+  "item": 3,
+  "nome": null,
+  "palavras": 39,
+  "ini_est": 277.4,
+  "dur_est": 14.0
+ },
+ {
+  "id": "B7",
+  "texto": "So what changed? A recall and a redesign. The rule everybody credits was already on its way, and it was aimed at babies.",
+  "ideia": true,
+  "item": 3,
+  "nome": null,
+  "palavras": 23,
+  "ini_est": 291.4,
+  "dur_est": 8.9
+ },
+ {
+  "id": "P3",
+  "texto": "And if a missile in the mouth sounds bad, the next Christmas toy put a store clerk in the hospital without ever leaving its box.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 25,
+  "ini_est": 300.3,
+  "dur_est": 9.0
+ },
+ {
+  "id": "E1",
+  "texto": "Tickle Me Elmo. You squeezed him, he giggled, and after a few squeezes he shook all over and laughed like crazy. One fuzzy red doll. Who fights over that? Well, in December 1996, a lot of grown-ups.",
+  "ideia": true,
+  "item": 4,
+  "nome": "TICKLE ME ELMO",
+  "palavras": 37,
+  "ini_est": 309.3,
+  "dur_est": 14.1
+ },
+ {
+  "id": "E2",
+  "texto": "The toy maker, Tyco, went into the fall expecting to sell about a hundred thousand. Then a TV talk show host started giving them away on air, and within a week the forecast jumped to a million.",
+  "ideia": false,
+  "item": 4,
+  "nome": null,
+  "palavras": 37,
+  "ini_est": 323.4,
+  "dur_est": 13.3
+ },
+ {
+  "id": "E2b",
+  "texto": "Funny thing is, the toy almost wasn't Elmo. It started out as a tickling chimp that a dozen companies turned down, and nearly became a Tasmanian Devil before Sesame Street got it.",
+  "ideia": false,
+  "item": 4,
+  "nome": null,
+  "palavras": 32,
+  "ini_est": 336.7,
+  "dur_est": 11.6
+ },
+ {
+  "id": "E3",
+  "texto": "On a Saturday in mid-December, a Wal-Mart in Fredericton, New Brunswick, got forty-eight Elmos, and a crowd had been waiting in line for hours.",
+  "ideia": true,
+  "item": 4,
+  "nome": null,
+  "palavras": 24,
+  "ini_est": 348.3,
+  "dur_est": 9.0
+ },
+ {
+  "id": "E4",
+  "texto": "A clerk named Robert Waller was bringing the boxes down from the shelves when somebody yelled that the Elmos were there. In his words: they rushed us.",
+  "ideia": false,
+  "item": 4,
+  "nome": null,
+  "palavras": 27,
+  "ini_est": 357.3,
+  "dur_est": 9.8
+ },
+ {
+  "id": "E5",
+  "texto": "He was trampled and sent to the hospital. The Elmos, for the record, were completely unharmed.",
+  "ideia": false,
+  "item": 4,
+  "nome": null,
+  "palavras": 16,
+  "ini_est": 367.1,
+  "dur_est": 5.9
+ },
+ {
+  "id": "E6",
+  "texto": "Within days, classified ads were asking up to almost thirty times the store price, for a doll that just laughed.",
+  "ideia": true,
+  "item": 4,
+  "nome": null,
+  "palavras": 20,
+  "ini_est": 373.0,
+  "dur_est": 7.5
+ },
+ {
+  "id": "E7",
+  "texto": "So what changed? Officially, nothing. No recall, no fine, no law, because the toy itself was never the problem. Tyco just chartered planes to fly more Elmos in from Asia, and cut back its TV ads. As Tyco's preschool president, Neil Friedman, put it: no one plans a shortage.",
+  "ideia": true,
+  "item": 4,
+  "nome": null,
+  "palavras": 49,
+  "ini_est": 380.5,
+  "dur_est": 18.3
+ },
+ {
+  "id": "P4",
+  "texto": "But while Elmo only hurt the people who wanted him, the next doll went after the kids who got her.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 20,
+  "ini_est": 398.9,
+  "dur_est": 7.2
+ },
+ {
+  "id": "S1",
+  "texto": "Remember the doll from the riot? Years later, the same Cabbage Patch line came back for Christmas 1996 with a new trick: Snacktime Kids, the dolls that ate.",
+  "ideia": true,
+  "item": 5,
+  "nome": "SNACKTIME KIDS",
+  "palavras": 28,
+  "ini_est": 406.1,
+  "dur_est": 10.5
+ },
+ {
+  "id": "S2",
+  "texto": "You fed them plastic carrots and French fries, and motorized jaws pulled the food in. Adorable, right? Except nothing told the motor to stop, so the jaws couldn't tell a French fry from a kid's hair.",
+  "ideia": false,
+  "item": 5,
+  "nome": null,
+  "palavras": 36,
+  "ini_est": 416.6,
+  "dur_est": 13.1
+ },
+ {
+  "id": "S3",
+  "texto": "By the end of December, the Consumer Product Safety Commission had thirty-five reports of hair or fingers caught in those jaws, on a doll Mattel had been shipping since August.",
+  "ideia": true,
+  "item": 5,
+  "nome": null,
+  "palavras": 30,
+  "ini_est": 429.7,
+  "dur_est": 11.1
+ },
+ {
+  "id": "S4",
+  "texto": "On New Year's Eve, the agency and Mattel announced warning labels. Six days later, Mattel pulled the doll from every store in the country, and offered forty dollars back for each one. By then, about half a million were already sold, which made it a little late for that Christmas morning.",
+  "ideia": false,
+  "item": 5,
+  "nome": null,
+  "palavras": 51,
+  "ini_est": 440.8,
+  "dur_est": 18.4
+ },
+ {
+  "id": "S4b",
+  "texto": "The release that ended it even opened with a brag: more than eighty million Cabbage Patch dolls had been adopted since 1983.",
+  "ideia": false,
+  "item": 5,
+  "nome": null,
+  "palavras": 22,
+  "ini_est": 459.2,
+  "dur_est": 7.9
+ },
+ {
+  "id": "S5",
+  "texto": "The agency's chairman, Ann Brown, said the incidents could be upsetting to children and adults. Which is a very official way to describe a doll eating your hair.",
+  "ideia": false,
+  "item": 5,
+  "nome": null,
+  "palavras": 28,
+  "ini_est": 467.1,
+  "dur_est": 10.2
+ },
+ {
+  "id": "S6",
+  "texto": "So what changed? The doll was gone within a week, and no new safety rule came after it. The official release even said that neither Mattel's testing nor the government's had found a serious safety hazard.",
+  "ideia": true,
+  "item": 5,
+  "nome": null,
+  "palavras": 36,
+  "ini_est": 477.3,
+  "dur_est": 13.5
+ },
+ {
+  "id": "P5",
+  "texto": "And if a doll that eats hair sounds creepy, the next toy spooked the National Security Agency.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 17,
+  "ini_est": 490.8,
+  "dur_est": 6.1
+ },
+ {
+  "id": "F1",
+  "texto": "Furby. A fuzzy robot owl that started out speaking its own language, then slowly switched to English, as if it were learning from you. That was the whole selling point. And in December 1998, that was the problem.",
+  "ideia": true,
+  "item": 6,
+  "nome": "FURBY",
+  "palavras": 38,
+  "ini_est": 496.9,
+  "dur_est": 14.3
+ },
+ {
+  "id": "F2",
+  "texto": "That month, an internal memo went around the NSA. Personal recording equipment was already banned in its spaces, and the memo said that included toys like Furbies, with built-in recorders that repeat the audio.",
+  "ideia": false,
+  "item": 6,
+  "nome": null,
+  "palavras": 34,
+  "ini_est": 511.2,
+  "dur_est": 12.3
+ },
+ {
+  "id": "F3",
+  "texto": "When the story broke in January, the man selling Furby, Roger Shiffman of Tiger Electronics, was blunt: Furby has absolutely no ability to do any recording whatsoever.",
+  "ideia": true,
+  "item": 6,
+  "nome": null,
+  "palavras": 27,
+  "ini_est": 523.5,
+  "dur_est": 10.0
+ },
+ {
+  "id": "F4",
+  "texto": "And he was right. Furby didn't learn a thing. It just unlocked more of the English it already had, on a schedule, so the code-breakers had been outsmarted by a stuffed owl's sales pitch.",
+  "ideia": false,
+  "item": 6,
+  "nome": null,
+  "palavras": 34,
+  "ini_est": 533.5,
+  "dur_est": 12.4
+ },
+ {
+  "id": "F5",
+  "texto": "So what changed? Nothing new. The NSA never wrote a Furby rule. It just applied the recorder ban it already had, to an owl.",
+  "ideia": true,
+  "item": 6,
+  "nome": null,
+  "palavras": 24,
+  "ini_est": 545.9,
+  "dur_est": 9.4
+ },
+ {
+  "id": "P6",
+  "texto": "At least a Furby couldn't hurt anybody. The next big present could start a fire in your garage, and the company knew it.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 23,
+  "ini_est": 555.3,
+  "dur_est": 8.4
+ },
+ {
+  "id": "W1",
+  "texto": "Power Wheels. A little battery car that a kid could actually drive down the driveway, a few miles an hour. The big box under the tree. The kind of gift every parent assumes somebody tested very carefully. Well.",
+  "ideia": true,
+  "item": 7,
+  "nome": "POWER WHEELS",
+  "palavras": 38,
+  "ini_est": 563.7,
+  "dur_est": 14.5
+ },
+ {
+  "id": "W2",
+  "texto": "In October 1998, Fisher-Price recalled up to ten million of them, because wiring and electrical parts could overheat, melt or short out, sometimes while the car was just parked or charging.",
+  "ideia": false,
+  "item": 7,
+  "nome": null,
+  "palavras": 31,
+  "ini_est": 578.2,
+  "dur_est": 11.1
+ },
+ {
+  "id": "W3",
+  "texto": "The recall counted about a hundred and fifty fires, some in homes and garages, and some cars that wouldn't stop when the kid let go of the pedal.",
+  "ideia": true,
+  "item": 7,
+  "nome": null,
+  "palavras": 28,
+  "ini_est": 589.3,
+  "dur_est": 10.4
+ },
+ {
+  "id": "W4",
+  "texto": "Then the government looked at what the company had known. Starting in 1995, Fisher-Price had heard about a hundred and sixteen fires, and hadn't reported them the way the law requires. The first written report reached the government only in 1997, after the agency asked for it. Three years too late.",
+  "ideia": true,
+  "item": 7,
+  "nome": null,
+  "palavras": 51,
+  "ini_est": 599.6,
+  "dur_est": 18.9
+ },
+ {
+  "id": "W5",
+  "texto": "Ann Brown, still running the safety commission, put it this way: Fisher-Price knew about hundreds of problems with Power Wheels, yet did nothing for years.",
+  "ideia": false,
+  "item": 7,
+  "nome": null,
+  "palavras": 25,
+  "ini_est": 618.5,
+  "dur_est": 9.0
+ },
+ {
+  "id": "W6",
+  "texto": "So what changed? In 2001, the company agreed to a one point one million dollar civil penalty, the largest the agency had ever imposed on a toy company, while denying the allegations. It paid in three installments.",
+  "ideia": true,
+  "item": 7,
+  "nome": null,
+  "palavras": 37,
+  "ini_est": 627.5,
+  "dur_est": 13.8
+ },
+ {
+  "id": "P7",
+  "texto": "And if a toy car hiding fires sounds bad, the next toy hid a drug inside a bead, and it was pulled seven weeks before Christmas.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 26,
+  "ini_est": 641.3,
+  "dur_est": 9.3
+ },
+ {
+  "id": "A1",
+  "texto": "Aqua Dots. Tiny colored beads you arranged into a picture, sprayed with water, and they fused together. An arts and crafts kit for ages four and up. What could be more wholesome? Well, that depends on the glue.",
+  "ideia": true,
+  "item": 8,
+  "nome": "AQUA DOTS",
+  "palavras": 38,
+  "ini_est": 650.7,
+  "dur_est": 14.5
+ },
+ {
+  "id": "A2",
+  "texto": "The coating that made the beads stick was supposed to use a chemical called one, five-pentanediol. At a factory in China, a cheaper cousin went in instead: one, four-butanediol.",
+  "ideia": false,
+  "item": 8,
+  "nome": null,
+  "palavras": 29,
+  "ini_est": 665.1,
+  "dur_est": 10.5
+ },
+ {
+  "id": "A3",
+  "texto": "The difference is what that one does inside a body. Swallowed, it turns into G H B, the sedative often called a knockout drug, so a child who ate the beads could pass out, or slip into a coma.",
+  "ideia": true,
+  "item": 8,
+  "nome": null,
+  "palavras": 39,
+  "ini_est": 675.6,
+  "dur_est": 14.4
+ },
+ {
+  "id": "A4",
+  "texto": "In the U.S., a toddler swallowed several dozen beads and fell into a coma, then recovered. Another child spent five days in the hospital. On November 7th, 2007, about four point two million kits were recalled, weeks after the company first heard about sick kids, which is too late by any calendar.",
+  "ideia": false,
+  "item": 8,
+  "nome": null,
+  "palavras": 52,
+  "ini_est": 690.0,
+  "dur_est": 18.8
+ },
+ {
+  "id": "A5",
+  "texto": "Seven weeks before Christmas. Right when they were supposed to be going under the tree.",
+  "ideia": false,
+  "item": 8,
+  "nome": null,
+  "palavras": 15,
+  "ini_est": 708.8,
+  "dur_est": 5.6
+ },
+ {
+  "id": "A6",
+  "texto": "Days later, a safety commission official named Richard O'Brien went to the factory in Shenzhen. According to a diplomatic cable, the customer had asked for beads that stuck better, and the factory found a cheaper way to do it.",
+  "ideia": true,
+  "item": 8,
+  "nome": null,
+  "palavras": 39,
+  "ini_est": 714.4,
+  "dur_est": 14.4
+ },
+ {
+  "id": "A7",
+  "texto": "So what changed? In 2011, the maker, Spin Master, paid a one point three million dollar civil penalty for not reporting fast enough, and denied breaking the law. By then, a much bigger change was already on the books.",
+  "ideia": true,
+  "item": 8,
+  "nome": null,
+  "palavras": 39,
+  "ini_est": 728.8,
+  "dur_est": 14.5
+ },
+ {
+  "id": "P8",
+  "texto": "And Aqua Dots weren't the only toy putting kids in the hospital that year. The next one sent them to surgery, and it was made of magnets.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 27,
+  "ini_est": 743.3,
+  "dur_est": 9.8
+ },
+ {
+  "id": "M1",
+  "texto": "Magnetix. Plastic rods and steel balls that snapped together into towers and bridges. A building set is the most educational gift there is, right? Except these pieces hid tiny, powerful magnets, and the magnets could fall out.",
+  "ideia": true,
+  "item": 9,
+  "nome": "MAGNETIX",
+  "palavras": 37,
+  "ini_est": 753.1,
+  "dur_est": 14.0
+ },
+ {
+  "id": "M2",
+  "texto": "One magnet is no big deal. But two or more, swallowed, can find each other through the walls of the intestines, and pinch them, twist them or tear right through.",
+  "ideia": false,
+  "item": 9,
+  "nome": null,
+  "palavras": 30,
+  "ini_est": 767.1,
+  "dur_est": 10.9
+ },
+ {
+  "id": "M3",
+  "texto": "That's how a twenty-month-old boy near Seattle died, on Thanksgiving Day 2005.",
+  "ideia": true,
+  "item": 9,
+  "nome": null,
+  "palavras": 12,
+  "ini_est": 778.0,
+  "dur_est": 4.7
+ },
+ {
+  "id": "M4",
+  "texto": "In March 2006, the importer, Rose Art, offered to replace millions of sets. Its first explanation, according to the government's later account, was unusually abusive play by older siblings. And by the time it first reported the problem, it already had more than a thousand consumer complaints. Too late, again.",
+  "ideia": false,
+  "item": 9,
+  "nome": null,
+  "palavras": 50,
+  "ini_est": 782.7,
+  "dur_est": 18.2
+ },
+ {
+  "id": "M5",
+  "texto": "By April 2007, the recall had grown past four million, with twenty-seven children hurt inside, and the agency's acting chairman, Nancy Nord, said it was deeply concerned about small, powerful magnets.",
+  "ideia": true,
+  "item": 9,
+  "nome": null,
+  "palavras": 31,
+  "ini_est": 800.9,
+  "dur_est": 11.4
+ },
+ {
+  "id": "M5b",
+  "texto": "At a Senate hearing that summer, Senator Dick Durbin compared the injury to a gunshot wound to the stomach.",
+  "ideia": false,
+  "item": 9,
+  "nome": null,
+  "palavras": 19,
+  "ini_est": 812.3,
+  "dur_est": 6.8
+ },
+ {
+  "id": "M6",
+  "texto": "So what changed? In 2007, the industry's toy standard added a magnet limit for the first time. But it was voluntary, a guideline instead of a law, so nobody actually had to follow it.",
+  "ideia": true,
+  "item": 9,
+  "nome": null,
+  "palavras": 34,
+  "ini_est": 819.2,
+  "dur_est": 12.8
+ },
+ {
+  "id": "M7",
+  "texto": "That was the hole. And that same summer, it got too big to ignore.",
+  "ideia": false,
+  "item": 9,
+  "nome": null,
+  "palavras": 14,
+  "ini_est": 831.9,
+  "dur_est": 5.2
+ },
+ {
+  "id": "P9",
+  "texto": "Because that summer, America's biggest toy company had to admit what was in its paint.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 15,
+  "ini_est": 837.2,
+  "dur_est": 5.4
+ },
+ {
+  "id": "L1",
+  "texto": "Christmas 2007 is where this list has to end, because of what happened that summer. Painted preschool toys. Elmo, Big Bird, Dora, the kind of toys toddlers chew on. Nobody worries about the paint, right? Well.",
+  "ideia": true,
+  "item": 10,
+  "nome": "LEAD PAINT 2007",
+  "palavras": 36,
+  "ini_est": 842.6,
+  "dur_est": 13.8
+ },
+ {
+  "id": "L2",
+  "texto": "On August 2nd, 2007, Fisher-Price recalled almost a million preschool toys, because a contractor in China had used paint with too much lead. Two weeks later came more recalls, including Sarge from the movie Cars.",
+  "ideia": false,
+  "item": 10,
+  "nome": null,
+  "palavras": 35,
+  "ini_est": 856.3,
+  "dur_est": 12.6
+ },
+ {
+  "id": "L3",
+  "texto": "By the end of the year there had been dozens of lead recalls, and parents were going through the toy box, wondering what to throw out, right before Christmas.",
+  "ideia": true,
+  "item": 10,
+  "nome": null,
+  "palavras": 29,
+  "ini_est": 869.0,
+  "dur_est": 10.7
+ },
+ {
+  "id": "L4",
+  "texto": "In September, Mattel's chief executive, Bob Eckert, sat in front of a Senate subcommittee and said he was there as a CEO, but also as a dad.",
+  "ideia": true,
+  "item": 10,
+  "nome": null,
+  "palavras": 27,
+  "ini_est": 879.7,
+  "dur_est": 10.0
+ },
+ {
+  "id": "L4b",
+  "texto": "The lead toys were less than half of one percent of what they made, he said, and that number should be zero.",
+  "ideia": true,
+  "item": 10,
+  "nome": null,
+  "palavras": 22,
+  "ini_est": 889.7,
+  "dur_est": 8.3
+ },
+ {
+  "id": "L5",
+  "texto": "Then the acting head of the safety agency, Nancy Nord, admitted the real gap: there was no existing requirement that importers certify there was no lead paint in their toys.",
+  "ideia": true,
+  "item": 10,
+  "nome": null,
+  "palavras": 30,
+  "ini_est": 898.0,
+  "dur_est": 11.1
+ },
+ {
+  "id": "L6",
+  "texto": "So what changed? On August 14th, 2008, the Consumer Product Safety Improvement Act became law. It cut the lead allowed in toy paint to ninety parts per million, and made independent lab testing mandatory for children's products, that magnet limit included.",
+  "ideia": true,
+  "item": 10,
+  "nome": null,
+  "palavras": 41,
+  "ini_est": 909.1,
+  "dur_est": 15.2
+ },
+ {
+  "id": "L7",
+  "texto": "Remember Gilbert's booklet from the government, sitting in the uranium kit? This time, Washington's paperwork goes behind every box: a test from an accredited lab.",
+  "ideia": false,
+  "item": 10,
+  "nome": null,
+  "palavras": 25,
+  "ini_est": 924.3,
+  "dur_est": 9.1
+ },
+ {
+  "id": "L8",
+  "texto": "So every toy made for kids under your tree this year had to pass one. It only took fifty-eight Christmases.",
+  "ideia": false,
+  "item": 10,
+  "nome": null,
+  "palavras": 20,
+  "ini_est": 933.4,
+  "dur_est": 7.3
+ },
+ {
+  "id": "FC1",
+  "texto": "Almost every fix on this list showed up after the toy was already wrapped.",
+  "ideia": true,
+  "item": null,
+  "nome": null,
+  "palavras": 14,
+  "ini_est": 940.7,
+  "dur_est": 5.4
+ },
+ {
+  "id": "FC2",
+  "texto": "And if you think toys were bad, vintage candy was worse. One of them came with a real copper penny baked inside. That one's right here.",
+  "ideia": false,
+  "item": null,
+  "nome": null,
+  "palavras": 26,
+  "ini_est": 946.2,
+  "dur_est": 9.6
+ }
+]
