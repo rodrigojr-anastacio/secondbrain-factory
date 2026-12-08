@@ -25,8 +25,8 @@ cadencia: "decisão do Rodrigo (NÃO está em ~/.config/fabrica/noturna.env); te
 teto_usd_video: 4               # Fish ~US$ 0,30-1 + Runpod ~US$ 0,05-0,30 + Codex US$ 0; fallback de imagem só pontual
 voz:
   motor: fish
-  voz: 536d3a5e000945adb7038665781a4aca   # "Ethan" (Fish Official, mais grave): voz do canal a partir do 003 (pedido do Rodrigo, 08/12/2026; A/B em pesquisa/ajustes-2026-12-08/)
-  voz_reserva: 8d21b053e2804e2a890e1cf62f267b6f   # "Verity" (biblioteca Fish): voz do 001 e do 002 (teste de 29/11/2026; "um pouco estridente")
+  voz: 8d21b053e2804e2a890e1cf62f267b6f   # "Verity" (biblioteca Fish): voz do 001, 002 e 003. Rodrigo 08/12/2026: o 003 testa o formato novo com a Verity s2.1-pro; depois de postado ele decide Verity × Ethan e s2.1-pro × drama-3 (amostras em pesquisa/ajustes-2026-12-08/)
+  voz_reserva: 536d3a5e000945adb7038665781a4aca   # "Ethan" (Fish Official, mais grave): candidato; aguardando decisão do Rodrigo depois do 003
   modelo: s2.1-pro
   modo: por_frase               # 1 chamada por frase + 0,32 s de pausa (igual à amostra)
   ppm: 158                      # Verity na amostra; Verity a velocidade 1.0 deu ~185 ppm no 002 (usou 0.93). Ethan: medir no teste de 60 s do 003 (biblia/voz.md)
