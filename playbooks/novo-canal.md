@@ -11,6 +11,9 @@ Skill: `skills/novo-canal/SKILL.md`. Papéis: **Tendências** faz as etapas 1–
 - **Dinheiro:** até **US$ 3** em imagens de teste, registradas com `--video <id do piloto>`. Voz e vídeo completo, não.
 - **Execução headless (`claude -p`):** subagentes e comandos **em primeiro plano**. O modo `-p` mata as tarefas de fundo quando o turno acaba (aconteceu em 2026-11-04: o levantamento parou no meio e teve de ser retomado). Salve os dados brutos cedo (`dados.json`) para poder retomar.
 
+## Etapa 0 (padrão desde 08/12/2026): mineração navegada
+Antes de gastar a cota com `search.list`, rode o **`playbooks/mineracao-navegada.md`** (`tools/mineracao/`): navegador de perfil novo, sem login, que busca, **assiste**, coleta relacionados e a home, e fecha com a Data API (canais, medianas) e os critérios da mentoria (VPH > 500, outlier ≥ 3×, lift de palavras, texto da thumb ≤ 3 palavras). Os canais, vídeos e palavras dela alimentam as etapas 1–3b. Complementa as rotinas automáticas (não as substitui). Exemplo: Come Again?, `pesquisa/come-again-palavras-chave-2026-12-08/`.
+
 ## Etapa 1: mapa de concorrência (`pesquisa/<slug>/dados.json`)
 1. Puxe **a lista completa de vídeos** do canal de referência (`channels.list` → `uploads` → `playlistItems` → `videos`): título, data, views, likes, comentários, duração, `licensedContent`.
 2. Faça **buscas por tema × idioma**: os 3–5 temas mais fortes da referência em en, mais 1–2 buscas em pt, es, fr e de (`relevanceLanguage`) e 1 busca pela **fórmula do título traduzida** ("a história INTEIRA … em minutos").

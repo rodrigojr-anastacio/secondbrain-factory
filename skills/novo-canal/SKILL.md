@@ -16,6 +16,7 @@ Procedimento completo: **`playbooks/novo-canal.md`** (etapas 1–6). Exemplo rea
 3. Em `claude -p`: **nada em segundo plano** (subagentes e comandos em primeiro plano). Grave os dados brutos cedo para poder retomar.
 
 ## Passos (resumo do playbook)
+0. **Mineração navegada (padrão desde 08/12/2026):** `playbooks/mineracao-navegada.md` (`tools/mineracao/minerar.py`: busca, assistir, relacionados, home, API, critérios da mentoria; coleta Sonnet → análise Opus com crivo, `--motor api`). Alimenta os passos 1–3b; complementar às rotinas.
 1. **Concorrência** (subagente `tendencias`): lista completa de vídeos da referência + até ~15 buscas por tema × idioma → `pesquisa/<slug>/dados.json`; tabelas de fórmula exata, **clones** e mesmo nicho.
 2. **Anatomia:** `tools/watch.py` em ≥ 6 vídeos de ≥ 3 canais (hits e flops); visão em thumb/hook_sheet/video_sheet; mosaico de thumbs em `pesquisa/<slug>/thumbs/`.
 3. **Escolha de idioma (etapa 3):** en, es, pt, fr e de + exploratórios; demanda × concorrência × RPM × viabilidade (amostra de voz Fish nativa ≤ US$ 0,50) × risco; matriz com pesos padrão, travas, sensibilidade; 1 idioma + 2º → `pesquisa/<slug>/IDIOMA.md`.
