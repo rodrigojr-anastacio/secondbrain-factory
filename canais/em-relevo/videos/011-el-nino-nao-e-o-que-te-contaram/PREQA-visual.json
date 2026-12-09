@@ -1,0 +1,1689 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/em-relevo/videos/011-el-nino-nao-e-o-que-te-contaram/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.4127,
+ "contagem": {
+  "bloqueante": 2,
+  "alto": 23,
+  "medio": 38,
+  "baixo": 26
+ },
+ "bloqueante": true,
+ "problemas": [
+  {
+   "quadro": "Q03",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O rótulo 'ONI +2,73 · RÉGUA TRADICIONAL' está solto sobre o oceano, no canto superior direito, sem ligação com o mapa de chuva do RS que aparece abaixo. O assunto do rótulo (ONI) não combina com a legenda da chuva, o que pode confundir.",
+   "t": 14.0,
+   "arquivo": "420.png"
+  },
+  {
+   "quadro": "Q05",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A régua ONI aparece sozinha, com a metade direita do quadro vazia, e o traço laranja está em cerca de 2,6. O valor pode estar em animação de entrada, mas o quadro fica desbalanceado. Há também uma linha fina escura na borda inferior. Os sinais automáticos de faixa são só o degradê do papel bege, intencional no estilo, e não um defeito.",
+   "t": 26.0,
+   "arquivo": "780.png"
+  },
+  {
+   "quadro": "Q06",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "A caixa de legenda 'A MAIOR CHUVA NO SUL?' cobre a parte de baixo da régua RONI, incluindo a marca de 1,5 e boa parte do tubo. A caixa 'O MAIOR DA HISTÓRIA?' também cobre a parte inferior da régua ONI. Os dois blocos escondem a escala e atrapalham a leitura.",
+   "t": 32.0,
+   "arquivo": "960.png"
+  },
+  {
+   "quadro": "Q06",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "A régua ONI marca cerca de 2,75 e a RONI cerca de 2,15, com um traço cinza em cerca de 2,4. Os números não têm rótulo, então não dá para saber o que cada traço representa. Já em Q03 o ONI era +2,73. Se o valor ainda estiver subindo na animação, vale conferir se o valor final bate.",
+   "t": 32.0,
+   "arquivo": "960.png"
+  },
+  {
+   "quadro": "Q07",
+   "categoria": "fundo/faixa",
+   "severidade": "bloqueante",
+   "descricao": "Faixas navy chapadas no topo e na base do quadro (cerca de 4% cada, RGB ~12,35,71), como letterbox em volta do mapa de calor. Não é vinheta, e sim barra sólida que quebra a continuidade do fundo.",
+   "t": 38.0,
+   "arquivo": "1140.png"
+  },
+  {
+   "quadro": "Q07",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "O mapa de calor do Pacífico aparece muito pixelado, com células grandes e visíveis, e sem rótulo, legenda ou contexto geográfico. Pode ser o estilo do dado, mas a legibilidade e a qualidade ficam fracas em tela cheia.",
+   "t": 38.0,
+   "arquivo": "1140.png"
+  },
+  {
+   "quadro": "Q09",
+   "categoria": "fundo/faixa",
+   "severidade": "alto",
+   "descricao": "Faixas chapadas navy no topo (~4%) e na base (~10%) emolduram o mapa de calor, que não ocupa o quadro inteiro. Há um pixel quadrado escuro isolado à direita (~x1220,y375) que parece artefato.",
+   "t": 50.0,
+   "arquivo": "1500.png"
+  },
+  {
+   "quadro": "Q10",
+   "categoria": "fundo/faixa",
+   "severidade": "alto",
+   "descricao": "Faixas navy chapadas no topo (~8%) e na base (~6%) em volta do mapa; a margem muda de tamanho entre os quadros. A legenda inferior fica sobre a faixa da base.",
+   "t": 56.0,
+   "arquivo": "1680.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "O cartão do termômetro corta o texto 'NIÑO 3.4 · ACIMA DO NORMAL · 01 DEZ ...' na borda direita, deixando a data incompleta. O cartão também invade a faixa da base.",
+   "t": 62.0,
+   "arquivo": "1860.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Faixas navy no topo e na base com altura diferente da do Q10. As bordas do mapa 'respiram', e a legenda inferior se sobrepõe à faixa.",
+   "t": 62.0,
+   "arquivo": "1860.png"
+  },
+  {
+   "quadro": "Q12",
+   "categoria": "texto_cortado",
+   "severidade": "alto",
+   "descricao": "O cartão '+3,80 °C' tem o subtítulo 'NIÑO 3.4 · ACIMA DO NORMAL · 01 DEZ ...' cortado pela borda direita do cartão. A data fica incompleta.",
+   "t": 68.0,
+   "arquivo": "2040.png"
+  },
+  {
+   "quadro": "Q12",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "A legenda de anos mostra 1997: +2,58, 2015: +3,29 e 1982: +2,76, enquanto o Q16 mostra 2015 · 2,59 na régua ONI. Os valores são de métricas diferentes (Niño 3.4 versus ONI) e podem confundir. Além disso, 1997 aparece menor que 1982, o que é estranho para o pico histórico. Convém conferir os dados.",
+   "t": 68.0,
+   "arquivo": "2040.png"
+  },
+  {
+   "quadro": "Q12",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Faixas navy finas no topo e na base do mapa. A legenda de cores no canto superior direito usa uma cor azul-clara para 2015 e outra para 1997 que se confundem com o oceano.",
+   "t": 68.0,
+   "arquivo": "2040.png"
+  },
+  {
+   "quadro": "Q13",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O título 'ONI · MÉDIA DE 3 MESES...' fica quase colado ao subtítulo 'ONI · RÉGUA TRADICIONAL' e parece sobreposto. Os dois são redundantes e desalinhados.",
+   "t": 74.0,
+   "arquivo": "2220.png"
+  },
+  {
+   "quadro": "Q13",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A composição está desequilibrada: a régua fica no centro-esquerda e um terço direito do quadro está vazio. Há uma linha fina cinza na borda inferior. A escala 1–3 sem a unidade °C é fraca.",
+   "t": 74.0,
+   "arquivo": "2220.png"
+  },
+  {
+   "quadro": "Q14",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Quase todo o lado direito do quadro está vazio, e a régua fica sem valor marcado. O título e o subtítulo continuam redundantes. Há uma linha cinza fina na borda inferior.",
+   "t": 80.0,
+   "arquivo": "2400.png"
+  },
+  {
+   "quadro": "Q15",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O título 'ONI · MÉDIA DE 3 MESES...' fica colado ao subtítulo 'ONI · RÉGUA TRADICIONAL'. O rótulo 'O MAIOR DESDE 1950' no canto superior direito está solto.",
+   "t": 86.0,
+   "arquivo": "2580.png"
+  },
+  {
+   "quadro": "Q16",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "Os rótulos '2026 · 2,73' e '2015 · 2,59' ficam muito próximos, quase encostados. O título 'ONI · A RÉGUA TRADICIONAL' repete o subtítulo logo abaixo.",
+   "t": 92.0,
+   "arquivo": "2760.png"
+  },
+  {
+   "quadro": "Q16",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Na régua o marcador de 2015 está em 2,59, mas no Q12 o valor de 2015 aparece como +3,29. A diferença vem de métricas distintas e pode parecer inconsistente ao espectador.",
+   "t": 92.0,
+   "arquivo": "2760.png"
+  },
+  {
+   "quadro": "Q17",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O título 'ONI · A RÉGUA TRADICIONAL' aparece duplicado: um no canto superior esquerdo (grande) e outro menor acima da régua. É um HUD/título duplicado. Além disso, a composição ocupa só a metade esquerda e deixa a direita vazia.",
+   "t": 98.0,
+   "arquivo": "2940.png"
+  },
+  {
+   "quadro": "Q18",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "Mesmo título duplicado: 'ONI · A RÉGUA TRADICIONAL' no canto superior esquerdo e de novo acima da régua. A metade direita do quadro fica vazia.",
+   "t": 104.0,
+   "arquivo": "3120.png"
+  },
+  {
+   "quadro": "Q19",
+   "categoria": "fundo/faixa",
+   "severidade": "bloqueante",
+   "descricao": "Faixa chapada azul-marinho (RGB 12,35,71) na borda direita, cerca de 10% da largura (x>1150). O mapa satélite não preenche o quadro inteiro.",
+   "t": 110.0,
+   "arquivo": "3300.png"
+  },
+  {
+   "quadro": "Q20",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "A caixa 'PRIMAVERA CHUVOSA NO SUL OUT · NOV' quebra a linha de forma estranha: 'SUL OUT · NOV' fica na mesma linha, sem separação entre a frase e o período. Pode ser uma animação de entrada de texto, então só vale conferir.",
+   "t": 116.0,
+   "arquivo": "3480.png"
+  },
+  {
+   "quadro": "Q22",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo '2 · TRÊS PRIMAVERAS NO SUL' no canto superior esquerdo fica colada ao rótulo da fonte 'CHUVA OUT-NOV 2026 × MÉDIA...' e as duas quase se tocam. A legibilidade é boa, mas o espaçamento é apertado.",
+   "t": 128.0,
+   "arquivo": "3840.png"
+  },
+  {
+   "quadro": "Q25",
+   "categoria": "valor_errado",
+   "severidade": "baixo",
+   "descricao": "Quadro quase vazio: só o título, o eixo, a linha tracejada e o rótulo 'RIO GRANDE DO SUL', sem barras. Parece o início da animação, então é provavelmente intencional. As faixas de borda apontadas são o gradiente do fundo creme, que faz parte do estilo.",
+   "t": 146.0,
+   "arquivo": "4380.png"
+  },
+  {
+   "quadro": "Q30",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A linha tracejada 'NORMAL = 100%' e o rótulo sumiram, ao contrário de Q25–Q29 e Q31. O selo 'NASA GPM IMERG · CÁLCULO NOSSO' no topo direito está esmaecido, em cinza. Parece uma transição, mas a referência dos 100% faltando deixa as barras sem base de comparação. Se não for transição, é defeito.",
+   "t": 176.0,
+   "arquivo": "5280.png"
+  },
+  {
+   "quadro": "Q31",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O selo de fonte 'NASA GPM IMERG · CÁLCULO NOSSO' do topo direito sumiu. A linha 'NORMAL = 100%' voltou, mas as barras 2026 de RS e SC passam dela sem ficar claras. O rótulo 'PARANÁ' fica abaixo da barra 2026, deslocado em relação ao grupo, que ainda está em construção.",
+   "t": 182.0,
+   "arquivo": "5460.png"
+  },
+  {
+   "quadro": "Q33",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "Os rótulos '2026 CENTRO DA CHUVA' e '2023 ALTO URUGUAI' ficam muito próximos e a caixa do Alto Uruguai cobre a divisa entre SC e RS. A leitura é possível, mas o conjunto fica apertado.",
+   "t": 194.0,
+   "arquivo": "5820.png"
+  },
+  {
+   "quadro": "Q34",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O recorte do canal no canto superior direito mostra 'ENCOSTOU' sobre um mapa de calor do Pacífico. A legenda tem '1997 e 2015 · NO CANAL' com quebra de linha ruim, e a palavra 'ENCOSTOU' cobre parte da imagem. Estilo possivelmente intencional, mas a legenda quebra de forma estranha ('· NO CANAL' sozinho na segunda linha).",
+   "t": 200.0,
+   "arquivo": "6000.png"
+  },
+  {
+   "quadro": "Q36",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O recorte do canal mostra uma foto real de Brasília, com a legenda 'O CALOR QUE PAROU ANTES DE SÃO PAULO' quebrada em duas linhas e '· NO CANAL' colado no fim. Foto licenciada, mas o 'AQUI, SIM' em amarelo sobre a foto fica apertado, quebrando em duas linhas.",
+   "t": 212.0,
+   "arquivo": "6360.png"
+  },
+  {
+   "quadro": "Q38",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Há dúvida sobre o dado: o rótulo diz '2026: 65% da chuva normal', mas o mapa de anomalia no Amazonas tem em sua maior parte tom bege/marrom e manchas verde-escuras. A legenda inferior tem o selo amarelo à esquerda, o que parece intencional.",
+   "t": 224.0,
+   "arquivo": "6720.png"
+  },
+  {
+   "quadro": "Q40",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A caixa 'PARANÁ: MAIS CHUVOSA DAS TRÊS' está semitransparente, em azul escuro sobre o mar. O texto ciano em três linhas quebra mal ('TRÊS' sozinho) e tem contraste fraco com o fundo azul.",
+   "t": 236.0,
+   "arquivo": "7080.png"
+  },
+  {
+   "quadro": "Q42",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O rótulo do subtítulo de capítulo 'NWS · PUBLIC I…' no canto superior esquerdo fica cortado/escondido atrás da folha do documento, e o texto fica incompleto.",
+   "t": 248.0,
+   "arquivo": "7440.png"
+  },
+  {
+   "quadro": "Q42",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "O documento é cortado pela borda inferior da tela, com texto pela metade na última linha. Pode ser enquadramento normal de scroll, mas há dúvida.",
+   "t": 248.0,
+   "arquivo": "7440.png"
+  },
+  {
+   "quadro": "Q42",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A caixa de destaque rosa cobre a linha 'Subject: Public Information Statement...' e deixa o texto da primeira linha pouco legível, quase apagado.",
+   "t": 248.0,
+   "arquivo": "7440.png"
+  },
+  {
+   "quadro": "Q43",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A primeira linha do 'Subject:' fica quase ilegível sob o destaque rosa; o texto é cortado pela caixa.",
+   "t": 254.0,
+   "arquivo": "7620.png"
+  },
+  {
+   "quadro": "Q44",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "A régua 'ONI' mostra 2026 · 2,73 no topo, mas a escala começa em 1 e a marca está sobre a barra com valor aparentemente deslocado: o traço laranja aparece em ~2,73 enquanto o eixo '3' está bem acima. A régua RONI está vazia, o que é aceitável nesse momento.",
+   "t": 260.0,
+   "arquivo": "7800.png"
+  },
+  {
+   "quadro": "Q45",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "O marcador 'RONI 2026 · 2,15' está posicionado sobre a marca '2' da régua (~2,0), não em 2,15. A curva vermelha também termina antes de tocar o marcador. Valor posicionado errado.",
+   "t": 266.0,
+   "arquivo": "7980.png"
+  },
+  {
+   "quadro": "Q45",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "O título 'O MESMO EL NIÑO, SET-NOV 2026' fica quase colado nos rótulos 'ONI · RÉGUA TRADICIONAL', com espaçamento apertado.",
+   "t": 266.0,
+   "arquivo": "7980.png"
+  },
+  {
+   "quadro": "Q46",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "O título 'AS DUAS RÉGUAS · SET-NOV 2026' encosta nos rótulos 'ONI · RÉGUA TRADICIONAL'; espaçamento apertado.",
+   "t": 272.0,
+   "arquivo": "8160.png"
+  },
+  {
+   "quadro": "Q47",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "A linha de 1983 · 2,40 na RONI está na altura ~2,4, o que é consistente; porém há dúvida se a escala 1–3 com marcas de 2 em 2 está correta, pois os ticks intermediários não estão rotulados.",
+   "t": 278.0,
+   "arquivo": "8340.png"
+  },
+  {
+   "quadro": "Q48",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "Na régua RONI, os marcadores não batem com os rótulos: 1983 · 2,40 e 1997 · 2,28 ficam próximos de 2,4 e 2,3, mas o traço de 2015 está em ~1,7 com rótulo '2,25', claramente fora da escala. Os rótulos de 2015 ficam desalinhados com a linha.",
+   "t": 284.0,
+   "arquivo": "8520.png"
+  },
+  {
+   "quadro": "Q51",
+   "categoria": "moldura",
+   "severidade": "alto",
+   "descricao": "O mapa de satélite não preenche o quadro: faixas navy chapadas em cima e embaixo (~10% cada) e uma faixa à esquerda (~2%). Parece moldura/letterbox sem intenção. O mapa ainda aparece cortado na borda direita.",
+   "t": 302.0,
+   "arquivo": "9060.png"
+  },
+  {
+   "quadro": "Q52",
+   "categoria": "moldura",
+   "severidade": "medio",
+   "descricao": "Faixas navy chapadas em cima (~8%) e embaixo (~6%) em volta do mapa, com linha tracejada branca nas bordas do mapa. Pode ser um enquadramento intencional, mas ainda parece letterbox.",
+   "t": 308.0,
+   "arquivo": "9240.png"
+  },
+  {
+   "quadro": "Q52",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "A legenda 'FAIXA TROPICAL INTEIRA · 20°S–20°N · EM VOLTA DO PLANETA' fica sobre a borda inferior do mapa e a faixa navy, com baixo contraste (texto cinza sobre fundo escuro semitransparente). A caixa da legenda começa um pouco cortada à esquerda.",
+   "t": 308.0,
+   "arquivo": "9240.png"
+  },
+  {
+   "quadro": "Q53",
+   "categoria": "moldura",
+   "severidade": "medio",
+   "descricao": "Faixas navy chapadas em cima (~7%) e embaixo (~6%) com linha tracejada branca nas bordas do mapa. Mesma dúvida de letterbox x estilo intencional.",
+   "t": 314.0,
+   "arquivo": "9420.png"
+  },
+  {
+   "quadro": "Q53",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Pixel quadrado escuro isolado dentro da área amarela, à direita (~x1197,y375), parece artefato de dado/máscara terrestre.",
+   "t": 314.0,
+   "arquivo": "9420.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A comparação 'COMO É' em cima e embaixo mostra o mesmo mapa duplicado sem rótulo no painel inferior, o que confunde. Provavelmente é o início da transição para o painel 'MENOS O PISO DOS TRÓPICOS'.",
+   "t": 320.0,
+   "arquivo": "9600.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Pixels quadrados escuros isolados dentro da área amarela nos dois painéis (~x1167), artefato de dado.",
+   "t": 320.0,
+   "arquivo": "9600.png"
+  },
+  {
+   "quadro": "Q55",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Os dois painéis ainda estão idênticos e o painel inferior está sem título. A comparação não aparece, só mapa duplicado, possivelmente um frame de transição.",
+   "t": 326.0,
+   "arquivo": "9780.png"
+  },
+  {
+   "quadro": "Q56",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Pixel quadrado escuro isolado dentro da área amarela do painel superior (~x1180,y190), artefato de dado.",
+   "t": 332.0,
+   "arquivo": "9960.png"
+  },
+  {
+   "quadro": "Q57",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Só o título e a linha de base aparecem, sem dado. Parece o início da animação, mas o quadro fica quase vazio por vários segundos (Q57 a Q59).",
+   "t": 338.0,
+   "arquivo": "10140.png"
+  },
+  {
+   "quadro": "Q60",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O gráfico de barras ocupa só a parte de baixo do quadro. A metade superior fica vazia, só com o fundo bege. Pode ser o início da animação, mas o enquadramento parece desequilibrado.",
+   "t": 356.0,
+   "arquivo": "10680.png"
+  },
+  {
+   "quadro": "Q63",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "A barra de 2026 ainda não apareceu, mas o rótulo '+3,80' e o ano '2026' já estão visíveis, flutuando sobre a linha de base sem barra. O valor é exibido antes de crescer e o rótulo se sobrepõe à linha.",
+   "t": 374.0,
+   "arquivo": "11220.png"
+  },
+  {
+   "quadro": "Q70",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "A marca '2023 · 1,99' na régua ONI aparece em torno de 1,4 (dentro da faixa Moderado), muito abaixo do 2 da escala. Valor animado começou errado, em posição incompatível com o número.",
+   "t": 416.0,
+   "arquivo": "12480.png"
+  },
+  {
+   "quadro": "Q70",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "Os títulos 'ONI · RÉGUA TRADICIONAL' e 'RONI · RÉGUA OFICIAL' ficam colados abaixo do título '2023: A MESMA ONDA, DUAS LEITURAS', quase encostando nele (y≈100 e y≈124). Leitura apertada.",
+   "t": 416.0,
+   "arquivo": "12480.png"
+  },
+  {
+   "quadro": "Q71",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "Na régua RONI, a marca '2023 · 1,42' está na base (valor 1), não em 1,42. O rótulo '1,42' quase sai da borda direita. Na régua ONI, a linha de 1,99 cobre o número '2' do eixo. Possível mostrador ainda animando, mas a posição está claramente errada.",
+   "t": 422.0,
+   "arquivo": "12660.png"
+  },
+  {
+   "quadro": "Q71",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O selo 'QUASE MUITO FORTE' fica colado na borda inferior (≈ y 636–697) e perto do rótulo '2023 · 1,42', apertado e perto de ser cortado. Não está claro a qual régua ele se refere.",
+   "t": 422.0,
+   "arquivo": "12660.png"
+  },
+  {
+   "quadro": "Q72",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Metade inferior do quadro vazia, com o documento apenas no topo. O parágrafo em cinza claro tem baixo contraste. Pode ser a animação de revelação do texto.",
+   "t": 428.0,
+   "arquivo": "12840.png"
+  },
+  {
+   "quadro": "Q75",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A linha tracejada vermelha de 'HISTÓRICO ≥ 2,5' corta os rótulos 'MUITO FORTE' das duas réguas (ONI e RONI), com o texto riscado e de leitura prejudicada.",
+   "t": 446.0,
+   "arquivo": "13380.png"
+  },
+  {
+   "quadro": "Q76",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O cartão '~60% DE CHANCE…' cobre boa parte da régua ONI, escondendo o rótulo 'MUITO FORTE' e as marcas do eixo (2). A linha tracejada 'MUITO FORTE' continua cortando os rótulos da régua RONI.",
+   "t": 452.0,
+   "arquivo": "13560.png"
+  },
+  {
+   "quadro": "Q77",
+   "categoria": "valor_errado",
+   "severidade": "baixo",
+   "descricao": "A linha de 2026 começa em ~2,2, mas o eixo vai de 0 a 3. Não é erro, só observação: o gráfico está quase vazio no início da animação, o que é esperado.",
+   "t": 458.0,
+   "arquivo": "13740.png"
+  },
+  {
+   "quadro": "Q78",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "O rótulo '2026' sobrepõe a linha laranja e a linha azul de 1982 perto do eixo 2,5, com legibilidade um pouco prejudicada.",
+   "t": 464.0,
+   "arquivo": "13920.png"
+  },
+  {
+   "quadro": "Q79",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O cartão '2,15 → 2,5' cobre o fim da linha tracejada e o rótulo '2,5', além de parte da curva de 1982 por volta de fev. O rótulo '2,5' fica meio escondido atrás do cartão.",
+   "t": 470.0,
+   "arquivo": "14100.png"
+  },
+  {
+   "quadro": "Q80",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O cartão '2,15 → 2,5' está sobre o rótulo '2,5' da linha tracejada e sobre a curva de 1982 (pico em fev), e o rótulo fica cortado atrás da caixa.",
+   "t": 476.0,
+   "arquivo": "14280.png"
+  },
+  {
+   "quadro": "Q81",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "No canto superior esquerdo, a placa do ano (provavelmente '2023') está parcialmente escondida atrás da faixa vermelha '6 · O QUE O NÚMERO NÃO DIZ'. Só aparece um pedaço da placa teal, e o texto fica ilegível.",
+   "t": 482.0,
+   "arquivo": "14460.png"
+  },
+  {
+   "quadro": "Q81",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "Na borda esquerda do painel, o rótulo do satélite ('Flooded area') aparece cortado pela borda, e o crédito minúsculo da imagem no rodapé fica ilegível. Pode ser aceitável como enquadramento do mapa.",
+   "t": 482.0,
+   "arquivo": "14460.png"
+  },
+  {
+   "quadro": "Q82",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "O rótulo 'Flooded area' do mapa satélite fica cortado na borda esquerda e aparece só como 'ed a'. É um texto de mapa embutido que o movimento de câmera deixou ilegível.",
+   "t": 488.0,
+   "arquivo": "14640.png"
+  },
+  {
+   "quadro": "Q84",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A caixa 'CHUVA 81% DO NORMAL' do painel 2026 está mais apagada e translúcida que a 'CHUVA 194%' do painel 2023, e o texto cinza tem contraste fraco. Não fica claro se é estilo ou fade-in.",
+   "t": 500.0,
+   "arquivo": "15000.png"
+  },
+  {
+   "quadro": "Q85",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O quadro tem fundo de papel bege liso, com um gradiente. A metade inferior fica totalmente vazia e o conteúdo está concentrado no topo. Pode ser intencional (régua em papel claro), mas a composição fica desequilibrada e há uma linha escura fina na base.",
+   "t": 506.0,
+   "arquivo": "15180.png"
+  },
+  {
+   "quadro": "Q86",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A caixa de destaque rosa sobre 'higher, though not guaranteed' sai um pouco deslocada em relação ao texto. A placa 'MAIS PROVÁVEIS, MAS NÃO GARANTIDOS' fica solta na parte de baixo, com um grande vazio entre os elementos.",
+   "t": 512.0,
+   "arquivo": "15360.png"
+  },
+  {
+   "quadro": "Q87",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A legenda 'CHUVA OUT-NOV × MÉDIA · MESMA ESCALA · NASA' atravessa as divisões dos painéis 2015 e 2023 e cobre parte do mapa. O texto é cortado pelo traço branco divisor entre os painéis, na altura de 'ESCALA'.",
+   "t": 518.0,
+   "arquivo": "15540.png"
+  },
+  {
+   "quadro": "Q88",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A legenda de rodapé cruza a linha divisória entre os painéis. Os rótulos 'SUL DO RS' e 'ALTO URUGUAI' ficam sobre o mapa e a borda do estado, e o de 'ALTO URUGUAI' encosta na linha do contorno. A legibilidade é boa, mas há sobreposição.",
+   "t": 524.0,
+   "arquivo": "15720.png"
+  },
+  {
+   "quadro": "Q91",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Quadro quase vazio, só com o cabeçalho do painel e o selo das fontes sobre papel bege. Parece o começo de uma animação de entrada. Se durar muito, fica estático. Há uma linha fina e escura na borda inferior.",
+   "t": 542.0,
+   "arquivo": "16260.png"
+  },
+  {
+   "quadro": "Q94",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O selo 'A RESPOSTA' encosta no título 'É O MAIOR EL NIÑO DA HISTÓRIA?' e o título quase toca o rótulo 'ONI · RÉGUA TRADICIONAL'. A composição fica apertada. O resto do quadro é um fundo vazio, com a régua ainda parada e sem valor. Pode ser só o início da animação.",
+   "t": 560.0,
+   "arquivo": "16800.png"
+  },
+  {
+   "quadro": "Q95",
+   "categoria": "valor_errado",
+   "severidade": "alto",
+   "descricao": "O marcador laranja '2026 · 2,73' está sobre a marca do 2 da régua ONI, em torno de 2,0, e não perto de 2,73. No Q96 o mesmo marcador aparece perto de 2,7. O valor animado está claramente errado nesse quadro, ou a régua se desloca durante a animação.",
+   "t": 566.0,
+   "arquivo": "16980.png"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A linha tracejada vermelha 'HISTÓRICO ≥ 2,5' cruza a régua ONI e a régua RONI e passa por cima do rótulo '1983 · 2,40', que fica muito perto. A caixa 'OFICIAL: AINDA NÃO' está entre as réguas, sem cobrir os valores, mas o conjunto fica apertado.",
+   "t": 578.0,
+   "arquivo": "17340.png"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos acusam faixas nas bordas, mas o fundo é um degradê bege liso, intencional (papel claro). Na base há uma linha fina mais escura. Registro só por precaução.",
+   "t": 578.0,
+   "arquivo": "17340.png"
+  },
+  {
+   "quadro": "Q98",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "A caixa '~60% DE VIRAR' cobre parte da régua ONI à esquerda e da régua RONI à direita. A marca '2' da escala RONI fica atrás da caixa e é cortada. O rótulo da régua perde legibilidade.",
+   "t": 584.0,
+   "arquivo": "17520.png"
+  },
+  {
+   "quadro": "Q99",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "Os dois painéis (cima e baixo) mostram praticamente a mesma imagem. O rótulo 'PACÍFICO + PISO' aparece só no painel de cima e o de baixo não tem legenda. Parece um quadro duplicado ou a comparação ainda não carregada.",
+   "t": 590.0,
+   "arquivo": "17700.png"
+  },
+  {
+   "quadro": "Q99",
+   "categoria": "moldura",
+   "severidade": "baixo",
+   "descricao": "Divisória branca grossa entre os painéis e linha escura fina na base do quadro. Isso é provavelmente intencional, só confirmar.",
+   "t": 590.0,
+   "arquivo": "17700.png"
+  },
+  {
+   "quadro": "Q101",
+   "categoria": "moldura",
+   "severidade": "medio",
+   "descricao": "Faixas azul-marinho chapadas no topo e na base (~8% cada), em formato letterbox. Podem ser intencionais por causa da legenda, mas cortam o mapa.",
+   "t": 602.0,
+   "arquivo": "18060.png"
+  },
+  {
+   "quadro": "Q101",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "A legenda 'O TAMANHO DO EL NIÑO: PERGUNTA SOBRE O PACÍFICO' é amarela sobre mapa laranja e fica com contraste fraco. Também parece texto de roteiro/título, não fala.",
+   "t": 602.0,
+   "arquivo": "18060.png"
+  },
+  {
+   "quadro": "Q102",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "O rótulo 'A CHUVA: NO MAPA DA CHUVA' é redundante e fica sobre o oceano, com fundo semitransparente. É legível, mas o texto soa estranho.",
+   "t": 608.0,
+   "arquivo": "18240.png"
+  },
+  {
+   "quadro": "Q103",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A legenda tem 'PAINEL EL NIÑO' em laranja, mas nenhum elemento laranja aparece no mapa. O texto do rótulo ('A CHUVA: NO MAPA DA CHUVA') também parece um placeholder.",
+   "t": 614.0,
+   "arquivo": "18420.png"
+  },
+  {
+   "quadro": "Q104",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "O painel esquerdo 'RS · 2023' usa mapa de chuva com o recorte do RS, mas o '194% DO NORMAL' fica colado no canto inferior esquerdo e sobre a borda do quadro. O painel direito (PR · 2026) não tem valor. A comparação fica assimétrica.",
+   "t": 620.0,
+   "arquivo": "18600.png"
+  },
+  {
+   "quadro": "Q105",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A caixa 'SMS 40199' cobre o topo do RS e parte do PR no centro do mapa. A segunda linha do subtítulo quebra deixando 'CIVIL' sozinha, o que é uma quebra feia. Pode ser intencional como CTA sobre o mapa, por isso a severidade é média.",
+   "t": 626.0,
+   "arquivo": "18780.png"
+  },
+  {
+   "quadro": "Q105",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "A sobreposição de chuva do PR vaza do contorno do estado para o sul, com borda retangular/recortada, e o RS tem um corte reto na camada. Fica estranho, mas pode vir do dado.",
+   "t": 626.0,
+   "arquivo": "18780.png"
+  },
+  {
+   "quadro": "Q106",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A caixa 'SMS 40199' continua cobrindo o topo do RS e parte do PR. 'CIVIL' fica órfã na segunda linha do subtítulo.",
+   "t": 632.0,
+   "arquivo": "18960.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 2.0,
+   "nome": "60.png",
+   "sinais": []
+  },
+  {
+   "id": "Q02",
+   "t": 8.0,
+   "nome": "240.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 14.0,
+   "nome": "420.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 20.0,
+   "nome": "600.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 26.0,
+   "nome": "780.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q06",
+   "t": 32.0,
+   "nome": "960.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 4% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q07",
+   "t": 38.0,
+   "nome": "1140.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(12,35,71)",
+    "faixa uniforme na borda base: 4% do quadro, cor RGB(12,34,69)"
+   ]
+  },
+  {
+   "id": "Q08",
+   "t": 44.0,
+   "nome": "1320.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 50.0,
+   "nome": "1500.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(12,35,71)",
+    "faixa uniforme na borda base: 10% do quadro, cor RGB(12,34,69)"
+   ]
+  },
+  {
+   "id": "Q10",
+   "t": 56.0,
+   "nome": "1680.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 8% do quadro, cor RGB(12,35,71)",
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(12,34,69)"
+   ]
+  },
+  {
+   "id": "Q11",
+   "t": 62.0,
+   "nome": "1860.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(12,35,71)",
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(12,34,69)"
+   ]
+  },
+  {
+   "id": "Q12",
+   "t": 68.0,
+   "nome": "2040.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(12,35,71)",
+    "faixa uniforme na borda base: 4% do quadro, cor RGB(12,34,69)"
+   ]
+  },
+  {
+   "id": "Q13",
+   "t": 74.0,
+   "nome": "2220.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q14",
+   "t": 80.0,
+   "nome": "2400.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 5% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q15",
+   "t": 86.0,
+   "nome": "2580.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q16",
+   "t": 92.0,
+   "nome": "2760.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q17",
+   "t": 98.0,
+   "nome": "2940.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q18",
+   "t": 104.0,
+   "nome": "3120.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q19",
+   "t": 110.0,
+   "nome": "3300.png",
+   "sinais": [
+    "faixa uniforme na borda direita: 10% do quadro, cor RGB(12,35,71)"
+   ]
+  },
+  {
+   "id": "Q20",
+   "t": 116.0,
+   "nome": "3480.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 122.0,
+   "nome": "3660.png",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 128.0,
+   "nome": "3840.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 134.0,
+   "nome": "4020.png",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 140.0,
+   "nome": "4200.png",
+   "sinais": []
+  },
+  {
+   "id": "Q25",
+   "t": 146.0,
+   "nome": "4380.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 14% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q26",
+   "t": 152.0,
+   "nome": "4560.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 14% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q27",
+   "t": 158.0,
+   "nome": "4740.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 14% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q28",
+   "t": 164.0,
+   "nome": "4920.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 14% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q29",
+   "t": 170.0,
+   "nome": "5100.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 14% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q30",
+   "t": 176.0,
+   "nome": "5280.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 25% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q31",
+   "t": 182.0,
+   "nome": "5460.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 14% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 12% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q32",
+   "t": 188.0,
+   "nome": "5640.png",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 194.0,
+   "nome": "5820.png",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 200.0,
+   "nome": "6000.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 206.0,
+   "nome": "6180.png",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 212.0,
+   "nome": "6360.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 218.0,
+   "nome": "6540.png",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 224.0,
+   "nome": "6720.png",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 230.0,
+   "nome": "6900.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 236.0,
+   "nome": "7080.png",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 242.0,
+   "nome": "7260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 248.0,
+   "nome": "7440.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(249,246,241)",
+    "faixa uniforme na borda direita: 10% do quadro, cor RGB(236,225,204)"
+   ]
+  },
+  {
+   "id": "Q43",
+   "t": 254.0,
+   "nome": "7620.png",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 260.0,
+   "nome": "7800.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 14% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q45",
+   "t": 266.0,
+   "nome": "7980.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 7% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 3% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q46",
+   "t": 272.0,
+   "nome": "8160.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 17% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q47",
+   "t": 278.0,
+   "nome": "8340.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 7% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q48",
+   "t": 284.0,
+   "nome": "8520.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 7% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q49",
+   "t": 290.0,
+   "nome": "8700.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 3% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q50",
+   "t": 296.0,
+   "nome": "8880.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 3% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q51",
+   "t": 302.0,
+   "nome": "9060.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 10% do quadro, cor RGB(12,35,71)",
+    "faixa uniforme na borda base: 10% do quadro, cor RGB(12,34,69)"
+   ]
+  },
+  {
+   "id": "Q52",
+   "t": 308.0,
+   "nome": "9240.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 8% do quadro, cor RGB(12,35,71)",
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(12,34,69)"
+   ]
+  },
+  {
+   "id": "Q53",
+   "t": 314.0,
+   "nome": "9420.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 7% do quadro, cor RGB(12,35,71)",
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(12,34,69)"
+   ]
+  },
+  {
+   "id": "Q54",
+   "t": 320.0,
+   "nome": "9600.png",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 326.0,
+   "nome": "9780.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 332.0,
+   "nome": "9960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 338.0,
+   "nome": "10140.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q58",
+   "t": 344.0,
+   "nome": "10320.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q59",
+   "t": 350.0,
+   "nome": "10500.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q60",
+   "t": 356.0,
+   "nome": "10680.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 9% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q61",
+   "t": 362.0,
+   "nome": "10860.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 9% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q62",
+   "t": 368.0,
+   "nome": "11040.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 9% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q63",
+   "t": 374.0,
+   "nome": "11220.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 16% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q64",
+   "t": 380.0,
+   "nome": "11400.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q65",
+   "t": 386.0,
+   "nome": "11580.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(39,54,87)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(32,44,71)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(38,52,84)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(33,45,74)"
+   ]
+  },
+  {
+   "id": "Q66",
+   "t": 392.0,
+   "nome": "11760.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(39,54,87)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(32,44,71)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(38,52,84)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(33,45,74)"
+   ]
+  },
+  {
+   "id": "Q67",
+   "t": 398.0,
+   "nome": "11940.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(39,54,87)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(32,44,71)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(38,52,84)",
+    "faixa uniforme na borda direita: 9% do quadro, cor RGB(33,45,74)"
+   ]
+  },
+  {
+   "id": "Q68",
+   "t": 404.0,
+   "nome": "12120.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(39,54,87)",
+    "faixa uniforme na borda base: 18% do quadro, cor RGB(31,42,68)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(38,52,84)",
+    "faixa uniforme na borda direita: 9% do quadro, cor RGB(33,46,74)"
+   ]
+  },
+  {
+   "id": "Q69",
+   "t": 410.0,
+   "nome": "12300.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(39,54,87)",
+    "faixa uniforme na borda base: 18% do quadro, cor RGB(32,44,71)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(38,52,84)",
+    "faixa uniforme na borda direita: 9% do quadro, cor RGB(33,45,74)"
+   ]
+  },
+  {
+   "id": "Q70",
+   "t": 416.0,
+   "nome": "12480.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 15% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q71",
+   "t": 422.0,
+   "nome": "12660.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 3% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q72",
+   "t": 428.0,
+   "nome": "12840.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 24% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q73",
+   "t": 434.0,
+   "nome": "13020.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 12% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)"
+   ]
+  },
+  {
+   "id": "Q74",
+   "t": 440.0,
+   "nome": "13200.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 12% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)"
+   ]
+  },
+  {
+   "id": "Q75",
+   "t": 446.0,
+   "nome": "13380.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 3% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q76",
+   "t": 452.0,
+   "nome": "13560.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 3% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q77",
+   "t": 458.0,
+   "nome": "13740.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 17% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q78",
+   "t": 464.0,
+   "nome": "13920.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 17% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q79",
+   "t": 470.0,
+   "nome": "14100.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 17% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q80",
+   "t": 476.0,
+   "nome": "14280.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 17% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q81",
+   "t": 482.0,
+   "nome": "14460.png",
+   "sinais": []
+  },
+  {
+   "id": "Q82",
+   "t": 488.0,
+   "nome": "14640.png",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 494.0,
+   "nome": "14820.png",
+   "sinais": []
+  },
+  {
+   "id": "Q84",
+   "t": 500.0,
+   "nome": "15000.png",
+   "sinais": []
+  },
+  {
+   "id": "Q85",
+   "t": 506.0,
+   "nome": "15180.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 24% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q86",
+   "t": 512.0,
+   "nome": "15360.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 19% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q87",
+   "t": 518.0,
+   "nome": "15540.png",
+   "sinais": []
+  },
+  {
+   "id": "Q88",
+   "t": 524.0,
+   "nome": "15720.png",
+   "sinais": []
+  },
+  {
+   "id": "Q89",
+   "t": 530.0,
+   "nome": "15900.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 23% do quadro, cor RGB(202,206,209)"
+   ]
+  },
+  {
+   "id": "Q90",
+   "t": 536.0,
+   "nome": "16080.png",
+   "sinais": []
+  },
+  {
+   "id": "Q91",
+   "t": 542.0,
+   "nome": "16260.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 24% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q92",
+   "t": 548.0,
+   "nome": "16440.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 24% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q93",
+   "t": 554.0,
+   "nome": "16620.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 9% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q94",
+   "t": 560.0,
+   "nome": "16800.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q95",
+   "t": 566.0,
+   "nome": "16980.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q96",
+   "t": 572.0,
+   "nome": "17160.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 17% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q97",
+   "t": 578.0,
+   "nome": "17340.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 3% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q98",
+   "t": 584.0,
+   "nome": "17520.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(244,237,224)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(226,215,195)",
+    "faixa uniforme na borda esquerda: 5% do quadro, cor RGB(242,235,220)",
+    "faixa uniforme na borda direita: 3% do quadro, cor RGB(236,225,203)"
+   ]
+  },
+  {
+   "id": "Q99",
+   "t": 590.0,
+   "nome": "17700.png",
+   "sinais": []
+  },
+  {
+   "id": "Q100",
+   "t": 596.0,
+   "nome": "17880.png",
+   "sinais": []
+  },
+  {
+   "id": "Q101",
+   "t": 602.0,
+   "nome": "18060.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 8% do quadro, cor RGB(12,35,71)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(12,34,69)"
+   ]
+  },
+  {
+   "id": "Q102",
+   "t": 608.0,
+   "nome": "18240.png",
+   "sinais": []
+  },
+  {
+   "id": "Q103",
+   "t": 614.0,
+   "nome": "18420.png",
+   "sinais": []
+  },
+  {
+   "id": "Q104",
+   "t": 620.0,
+   "nome": "18600.png",
+   "sinais": []
+  },
+  {
+   "id": "Q105",
+   "t": 626.0,
+   "nome": "18780.png",
+   "sinais": []
+  },
+  {
+   "id": "Q106",
+   "t": 632.0,
+   "nome": "18960.png",
+   "sinais": []
+  },
+  {
+   "id": "Q107",
+   "t": 638.0,
+   "nome": "19140.png",
+   "sinais": []
+  },
+  {
+   "id": "Q108",
+   "t": 644.0,
+   "nome": "19320.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 11% do quadro, cor RGB(39,54,87)",
+    "faixa uniforme na borda base: 11% do quadro, cor RGB(32,44,71)",
+    "faixa uniforme na borda esquerda: 8% do quadro, cor RGB(38,52,84)",
+    "faixa uniforme na borda direita: 6% do quadro, cor RGB(33,45,74)"
+   ]
+  }
+ ]
+}

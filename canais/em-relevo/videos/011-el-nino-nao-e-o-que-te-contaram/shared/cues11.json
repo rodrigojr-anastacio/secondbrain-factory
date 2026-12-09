@@ -1,0 +1,2319 @@
+{
+ "fps": 30,
+ "duracao": 648.202,
+ "tf": 639.202,
+ "fim_fala": 638.002,
+ "cenas": [
+  {
+   "t0": 0,
+   "kind": "foto",
+   "src": "m11/s2.jpg",
+   "z": [
+    1.0,
+    2.3
+   ],
+   "ori": "28% 76%",
+   "pan": [
+    -30,
+    0
+   ],
+   "t1": 5.3
+  },
+  {
+   "t0": 5.3,
+   "kind": "foto",
+   "src": "m11/s2.jpg",
+   "z": [
+    2.9,
+    3.5
+   ],
+   "ori": "30% 74%",
+   "pan": [
+    -40,
+    10
+   ],
+   "t1": 9.306
+  },
+  {
+   "t0": 9.306,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -53.4,
+     "lat": -29.6,
+     "z": 1.0
+    },
+    {
+     "t": 13.649,
+     "lon": -53.9,
+     "lat": -29.200000000000003,
+     "z": 1.18
+    }
+   ],
+   "imerg": [
+    {
+     "k": "RS-2026",
+     "t0": 9.905999999999999,
+     "op": 0.92,
+     "fi": 1.6,
+     "wipe": 2.0,
+     "t1": 21.106
+    },
+    {
+     "k": "RS-2023",
+     "t0": 21.306,
+     "op": 0.92,
+     "fi": 0.8,
+     "t1": 1000000000.0
+    }
+   ],
+   "ufs": [
+    {
+     "uf": "RS",
+     "t0": 9.306,
+     "cor": "#fff",
+     "w": 4
+    }
+   ],
+   "fx": 0.4,
+   "t1": 24.305
+  },
+  {
+   "t0": 24.305,
+   "kind": "reguas",
+   "titulo": "DUAS RÉGUAS, UMA PERGUNTA",
+   "esq": true,
+   "dir": true,
+   "dirT": 27.305,
+   "marks": [
+    {
+     "side": "L",
+     "lab": "",
+     "val": 2.73,
+     "t": 25.305,
+     "big": true,
+     "cor": "#FF8A1E"
+    },
+    {
+     "side": "R",
+     "lab": "",
+     "val": 2.4,
+     "t": 28.305,
+     "cor": "#7C899E"
+    },
+    {
+     "side": "R",
+     "lab": "",
+     "val": 2.15,
+     "t": 28.905,
+     "big": true,
+     "cor": "#FF8A1E"
+    }
+   ],
+   "t1": 34.113
+  },
+  {
+   "t0": 34.113,
+   "kind": "pac",
+   "img": "pac_como",
+   "x": [
+    0.32,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.1
+   ],
+   "t1": 39.413
+  },
+  {
+   "t0": 39.413,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -52.5,
+     "lat": -27.6,
+     "z": 0.62
+    },
+    {
+     "t": 7.365000000000006,
+     "lon": -53.4,
+     "lat": -29.6,
+     "z": 0.95
+    }
+   ],
+   "imerg": [
+    {
+     "k": "RS-2026",
+     "t0": 40.713,
+     "t1": 42.713,
+     "op": 0.92,
+     "fi": 0.4,
+     "fo": 0.5
+    }
+   ],
+   "ufs": [
+    {
+     "uf": "RS",
+     "t0": 39.413,
+     "cor": "#fff"
+    }
+   ],
+   "fx": 0.4,
+   "t1": 46.928
+  },
+  {
+   "t0": 46.928,
+   "kind": "foto",
+   "src": "fotos/boia2.jpg",
+   "z": [
+    1.0,
+    1.12
+   ],
+   "ori": "50% 60%",
+   "pan": [
+    -20,
+    0
+   ],
+   "t1": 49.928
+  },
+  {
+   "t0": 49.928,
+   "kind": "pac",
+   "img": "pac_como",
+   "x": [
+    0.45,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.1
+   ],
+   "caixa": {
+    "t": 50.928
+   },
+   "t1": 70.05
+  },
+  {
+   "t0": 70.05,
+   "kind": "reguas",
+   "titulo": "MÉDIA DE 3 MESES DO TERMÔMETRO DO PACÍFICO · SET–NOV 2026",
+   "esq": true,
+   "marks": [
+    {
+     "side": "L",
+     "lab": "2026 · 2,73",
+     "val": 2.73,
+     "t": 82.35,
+     "big": true,
+     "cor": "#FF8A1E",
+     "dur": 1.8
+    }
+   ],
+   "t1": 89.5
+  },
+  {
+   "t0": 89.5,
+   "kind": "reguas",
+   "titulo": "O MESMO TRIMESTRE EM EL NIÑOS ANTERIORES",
+   "esq": true,
+   "marks": [
+    {
+     "side": "L",
+     "lab": "2026 · 2,73",
+     "val": 2.73,
+     "t": 0,
+     "big": true,
+     "cor": "#FF8A1E",
+     "dur": 0.01
+    },
+    {
+     "side": "L",
+     "lab": "2015 · 2,59",
+     "val": 2.59,
+     "t": 91.0,
+     "cor": "#1F2A44"
+    },
+    {
+     "side": "L",
+     "lab": "1997 · 2,37",
+     "val": 2.37,
+     "t": 95.2,
+     "cor": "#1F2A44"
+    },
+    {
+     "side": "L",
+     "lab": "1982 · 2,14",
+     "val": 2.14,
+     "t": 99.4,
+     "cor": "#1F2A44"
+    }
+   ],
+   "t1": 108.041
+  },
+  {
+   "t0": 108.041,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -46,
+     "lat": -22.0,
+     "z": 0.45
+    },
+    {
+     "t": 7,
+     "lon": -52.5,
+     "lat": -27.6,
+     "z": 0.78
+    },
+    {
+     "t": 14.936999999999998,
+     "lon": -53.4,
+     "lat": -29.6,
+     "z": 0.95
+    }
+   ],
+   "imerg": [],
+   "ufs": [
+    {
+     "uf": "RS",
+     "t0": 112.041,
+     "cor": "#fff"
+    },
+    {
+     "uf": "SC",
+     "t0": 112.041,
+     "cor": "#fff"
+    },
+    {
+     "uf": "PR",
+     "t0": 112.041,
+     "cor": "#fff"
+    }
+   ],
+   "fx": 0.4,
+   "t1": 124.328
+  },
+  {
+   "t0": 124.328,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -52.9,
+     "lat": -31.1,
+     "z": 1.1
+    },
+    {
+     "t": 9,
+     "lon": -53.6,
+     "lat": -29.3,
+     "z": 1.05
+    },
+    {
+     "t": 18.66900000000001,
+     "lon": -53.8,
+     "lat": -27.6,
+     "z": 1.1
+    }
+   ],
+   "imerg": [
+    {
+     "k": "RS-2026",
+     "t0": 124.628,
+     "op": 0.95,
+     "fi": 1.4,
+     "wipe": 3.0
+    }
+   ],
+   "ufs": [
+    {
+     "uf": "RS",
+     "t0": 124.328,
+     "cor": "#fff",
+     "w": 4.5
+    }
+   ],
+   "fx": 0.4,
+   "t1": 143.697
+  },
+  {
+   "t0": 143.697,
+   "kind": "barras",
+   "titulo": "CHUVA OUT–NOV · % DO NORMAL",
+   "rows": [
+    {
+     "lab": "RIO GRANDE DO SUL",
+     "y": 440,
+     "t": 143.697,
+     "items": [
+      {
+       "ano": "2026",
+       "val": 81,
+       "cor": "#8A5A2B",
+       "t": 146.497
+      },
+      {
+       "ano": "2023",
+       "val": 194,
+       "cor": "#1FA39A",
+       "t": 152.897
+      },
+      {
+       "ano": "2015",
+       "val": 156,
+       "cor": "#5CA7C9",
+       "t": 158.297
+      }
+     ]
+    }
+   ],
+   "t1": 160.87
+  },
+  {
+   "t0": 160.87,
+   "kind": "barras",
+   "titulo": "CHUVA OUT–NOV · % DO NORMAL",
+   "rows": [
+    {
+     "lab": "RIO GRANDE DO SUL",
+     "y": 250,
+     "t": 0,
+     "items": [
+      {
+       "ano": "2026",
+       "val": 81,
+       "cor": "#8A5A2B",
+       "t": 0
+      },
+      {
+       "ano": "2023",
+       "val": 194,
+       "cor": "#1FA39A",
+       "t": 0
+      },
+      {
+       "ano": "2015",
+       "val": 156,
+       "cor": "#5CA7C9",
+       "t": 0
+      }
+     ]
+    },
+    {
+     "lab": "SANTA CATARINA",
+     "y": 560,
+     "t": 161.07,
+     "items": [
+      {
+       "ano": "2026",
+       "val": 126,
+       "cor": "#8A5A2B",
+       "t": 166.67
+      },
+      {
+       "ano": "2023",
+       "val": 223,
+       "cor": "#1FA39A",
+       "t": 169.07
+      },
+      {
+       "ano": "2015",
+       "val": 148,
+       "cor": "#5CA7C9",
+       "t": 172.37
+      }
+     ]
+    }
+   ],
+   "t1": 175.887
+  },
+  {
+   "t0": 175.887,
+   "kind": "barras",
+   "titulo": "CHUVA OUT–NOV · % DO NORMAL",
+   "rows": [
+    {
+     "lab": "RIO GRANDE DO SUL",
+     "y": 230,
+     "t": 0,
+     "items": [
+      {
+       "ano": "2026",
+       "val": 81,
+       "cor": "#8A5A2B",
+       "t": 0
+      },
+      {
+       "ano": "2023",
+       "val": 194,
+       "cor": "#1FA39A",
+       "t": 0
+      },
+      {
+       "ano": "2015",
+       "val": 156,
+       "cor": "#5CA7C9",
+       "t": 0
+      }
+     ]
+    },
+    {
+     "lab": "SANTA CATARINA",
+     "y": 480,
+     "t": 0,
+     "items": [
+      {
+       "ano": "2026",
+       "val": 126,
+       "cor": "#8A5A2B",
+       "t": 0
+      },
+      {
+       "ano": "2023",
+       "val": 223,
+       "cor": "#1FA39A",
+       "t": 0
+      },
+      {
+       "ano": "2015",
+       "val": 148,
+       "cor": "#5CA7C9",
+       "t": 0
+      }
+     ]
+    },
+    {
+     "lab": "PARANÁ",
+     "y": 730,
+     "t": 176.387,
+     "items": [
+      {
+       "ano": "2026",
+       "val": 172,
+       "cor": "#1FA39A",
+       "t": 181.087
+      },
+      {
+       "ano": "2023",
+       "val": 158,
+       "cor": "#5CA7C9",
+       "t": 184.087
+      },
+      {
+       "ano": "2015",
+       "val": 154,
+       "cor": "#5CA7C9",
+       "t": 185.487
+      }
+     ]
+    }
+   ],
+   "t1": 186.987
+  },
+  {
+   "t0": 186.987,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -52.0,
+     "lat": -26.5,
+     "z": 0.7
+    },
+    {
+     "t": 9.627000000000015,
+     "lon": -51.8,
+     "lat": -26.0,
+     "z": 0.85
+    }
+   ],
+   "imerg": [
+    {
+     "k": "SUL-2026",
+     "t0": 187.087,
+     "op": 0.92,
+     "fi": 1.0
+    }
+   ],
+   "ufs": [
+    {
+     "uf": "RS",
+     "t0": 187.087,
+     "cor": "#fff"
+    },
+    {
+     "uf": "SC",
+     "t0": 187.087,
+     "cor": "#fff"
+    },
+    {
+     "uf": "PR",
+     "t0": 187.087,
+     "cor": "#fff"
+    }
+   ],
+   "pinos": [
+    {
+     "lon": -51.4,
+     "lat": -25.4,
+     "text": "2026",
+     "val": "CENTRO DA CHUVA",
+     "cor": "#1FA39A",
+     "t0": 188.887,
+     "t1": 1000000000.0,
+     "sz": 0.9
+    },
+    {
+     "lon": -52.9,
+     "lat": -27.3,
+     "text": "2023",
+     "val": "ALTO URUGUAI",
+     "cor": "#9ADBD2",
+     "t0": 191.887,
+     "t1": 1000000000.0,
+     "sz": 0.9
+    }
+   ],
+   "fx": 0.4,
+   "t1": 197.314
+  },
+  {
+   "t0": 197.314,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -50.5,
+     "lat": -25.8,
+     "z": 0.62
+    },
+    {
+     "t": 18.67700000000002,
+     "lon": -52.5,
+     "lat": -27.0,
+     "z": 0.72
+    }
+   ],
+   "imerg": [
+    {
+     "k": "SUL-2026",
+     "t0": 197.314,
+     "op": 0.8,
+     "fi": 0.01
+    }
+   ],
+   "ufs": [
+    {
+     "uf": "RS",
+     "t0": 197.314,
+     "cor": "#fff"
+    },
+    {
+     "uf": "SC",
+     "t0": 197.314,
+     "cor": "#fff"
+    },
+    {
+     "uf": "PR",
+     "t0": 197.314,
+     "cor": "#fff"
+    }
+   ],
+   "fx": 0.36,
+   "t1": 216.691
+  },
+  {
+   "t0": 216.691,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -60.0,
+     "lat": -6.0,
+     "z": 0.5
+    },
+    {
+     "t": 13.044000000000011,
+     "lon": -63.5,
+     "lat": -4.5,
+     "z": 0.72
+    }
+   ],
+   "imerg": [
+    {
+     "k": "AM-2026",
+     "t0": 218.191,
+     "op": 0.92,
+     "fi": 1.4,
+     "wipe": 2.5
+    }
+   ],
+   "ufs": [
+    {
+     "uf": "AM",
+     "t0": 216.691,
+     "cor": "#fff",
+     "w": 4
+    }
+   ],
+   "fx": 0.4,
+   "t1": 230.435
+  },
+  {
+   "t0": 230.435,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -53.0,
+     "lat": -27.0,
+     "z": 0.68
+    },
+    {
+     "t": 13.469999999999999,
+     "lon": -52.0,
+     "lat": -27.0,
+     "z": 0.74
+    }
+   ],
+   "imerg": [
+    {
+     "k": "SUL-2026",
+     "t0": 230.435,
+     "op": 0.92,
+     "fi": 0.8
+    }
+   ],
+   "ufs": [
+    {
+     "uf": "RS",
+     "t0": 230.435,
+     "cor": "#fff"
+    },
+    {
+     "uf": "SC",
+     "t0": 230.435,
+     "cor": "#fff"
+    },
+    {
+     "uf": "PR",
+     "t0": 230.435,
+     "cor": "#fff"
+    }
+   ],
+   "fx": 0.4,
+   "t1": 245.255
+  },
+  {
+   "t0": 245.255,
+   "kind": "doc",
+   "titulo": "NWS · PUBLIC INFORMATION STATEMENT 26-05 · 13 JAN 2026",
+   "src": "fotos/pns1.jpg",
+   "ratio": 1.2941,
+   "z": [
+    1.0,
+    1.9
+   ],
+   "ori": "50% 33%",
+   "dy": 0,
+   "hl": [
+    {
+     "x": 0.1,
+     "y": 0.318,
+     "w": 0.8,
+     "h": 0.045,
+     "t": 246.255
+    }
+   ],
+   "t1": 254.855
+  },
+  {
+   "t0": 254.855,
+   "kind": "reguas",
+   "titulo": "DUAS RÉGUAS",
+   "esq": true,
+   "dir": true,
+   "dirT": 255.05499999999998,
+   "marks": [
+    {
+     "side": "L",
+     "lab": "2026 · 2,73",
+     "val": 2.73,
+     "t": 0,
+     "big": true,
+     "cor": "#FF8A1E",
+     "dur": 0.01
+    }
+   ],
+   "t1": 261.58
+  },
+  {
+   "t0": 261.58,
+   "kind": "reguas",
+   "titulo": "O MESMO EL NIÑO, SET–NOV 2026",
+   "esq": true,
+   "dir": true,
+   "dirT": 0,
+   "marks": [
+    {
+     "side": "L",
+     "lab": "2026 · 2,73",
+     "val": 2.73,
+     "t": 0,
+     "big": true,
+     "cor": "#FF8A1E",
+     "dur": 0.01
+    },
+    {
+     "side": "R",
+     "lab": "2026 · 2,15",
+     "val": 2.15,
+     "t": 265.18,
+     "big": true,
+     "cor": "#FF8A1E",
+     "dur": 1.4
+    }
+   ],
+   "seta": {
+    "t": 265.18,
+    "v0": 2.73,
+    "v1": 2.15
+   },
+   "t1": 269.546
+  },
+  {
+   "t0": 269.546,
+   "kind": "reguas",
+   "titulo": "AS DUAS RÉGUAS · SET–NOV 2026",
+   "esq": true,
+   "dir": true,
+   "dirT": 0,
+   "hist": 1000000000.0,
+   "marks": [
+    {
+     "side": "L",
+     "lab": "2026 · 2,73",
+     "val": 2.73,
+     "t": 0,
+     "big": true,
+     "cor": "#FF8A1E",
+     "dur": 0.01
+    },
+    {
+     "side": "L",
+     "lab": "2015 · 2,59",
+     "val": 2.59,
+     "t": 0,
+     "cor": "#1F2A44",
+     "dur": 0.01
+    },
+    {
+     "side": "L",
+     "lab": "1997 · 2,37",
+     "val": 2.37,
+     "t": 0,
+     "cor": "#1F2A44",
+     "dur": 0.01
+    },
+    {
+     "side": "L",
+     "lab": "1982 · 2,14",
+     "val": 2.14,
+     "t": 0,
+     "cor": "#1F2A44",
+     "dur": 0.01
+    },
+    {
+     "side": "R",
+     "lab": "1983 · 2,40",
+     "val": 2.4,
+     "t": 275.546,
+     "cor": "#1F2A44"
+    },
+    {
+     "side": "R",
+     "lab": "1997 · 2,28",
+     "val": 2.28,
+     "t": 279.946,
+     "cor": "#1F2A44"
+    },
+    {
+     "side": "R",
+     "lab": "2015 · 2,25",
+     "val": 2.25,
+     "t": 283.546,
+     "cor": "#1F2A44"
+    },
+    {
+     "side": "R",
+     "lab": "2026 · 2,15",
+     "val": 2.15,
+     "t": 287.546,
+     "big": true,
+     "cor": "#FF8A1E"
+    }
+   ],
+   "t1": 301.642
+  },
+  {
+   "t0": 301.642,
+   "kind": "pac",
+   "img": "pac_como",
+   "x": [
+    0.33,
+    0.62
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "faixa": {
+    "t": 307.642
+   },
+   "t1": 314.654
+  },
+  {
+   "t0": 314.654,
+   "kind": "pac2",
+   "tdesc": 328.174,
+   "rotulos": [
+    {
+     "y": 40,
+     "t": 317.654,
+     "text": "COMO É"
+    },
+    {
+     "y": 580,
+     "t": 328.174,
+     "text": "MENOS O PISO DOS TRÓPICOS"
+    }
+   ],
+   "t1": 335.714
+  },
+  {
+   "t0": 335.714,
+   "kind": "escada",
+   "titulo": "PISO DOS TRÓPICOS NO PICO DE CADA EL NIÑO (°C ACIMA DO NORMAL)",
+   "degraus": [
+    {
+     "lab": "1982",
+     "val": 0.22,
+     "t": 350.514,
+     "cor": "#7C899E"
+    },
+    {
+     "lab": "1997",
+     "val": 0.5,
+     "t": 356.514,
+     "cor": "#7C899E"
+    },
+    {
+     "lab": "2015",
+     "val": 0.79,
+     "t": 359.914,
+     "cor": "#7C899E"
+    },
+    {
+     "lab": "2023",
+     "val": 0.94,
+     "t": 363.714,
+     "cor": "#7C899E"
+    },
+    {
+     "lab": "2026",
+     "val": 1.53,
+     "t": 366.714,
+     "cor": "#FF8A1E"
+    }
+   ],
+   "notas": [
+    {
+     "x": 120,
+     "y": 200,
+     "t": 336.714,
+     "text": "PISO = MÉDIA DA FAIXA 20°S–20°N, EM VOLTA DO PLANETA",
+     "size": 30,
+     "maxw": 1100
+    },
+    {
+     "x": 120,
+     "y": 250,
+     "t": 345.314,
+     "text": "CÁLCULO NOSSO · NOAA OISST",
+     "size": 26
+    }
+   ],
+   "t1": 369.421
+  },
+  {
+   "t0": 369.421,
+   "kind": "empilhada",
+   "titulo": "TERMÔMETRO ANTIGO = EL NIÑO + PISO (°C, NO PICO)",
+   "t1a": 374.421,
+   "t1": 384.755
+  },
+  {
+   "t0": 384.755,
+   "kind": "cartoes",
+   "escuro": true,
+   "titulo": "POR QUE A NOAA MUDOU",
+   "itens": [
+    {
+     "x": 560,
+     "y": 420,
+     "w": 760,
+     "h": 260,
+     "text": "VAN OLDENBORGH ET AL.",
+     "size": 54,
+     "sub": "2021 · ENVIRONMENTAL RESEARCH LETTERS",
+     "subsize": 26,
+     "cor": "#3FD8FF",
+     "fundo": "rgba(251,248,241,.96)",
+     "corTexto": "#1F2A44",
+     "t": 388.755
+    },
+    {
+     "x": 1360,
+     "y": 420,
+     "w": 760,
+     "h": 260,
+     "text": "L'HEUREUX ET AL.",
+     "size": 54,
+     "sub": "2024 · JOURNAL OF CLIMATE",
+     "subsize": 26,
+     "cor": "#3FD8FF",
+     "fundo": "rgba(251,248,241,.96)",
+     "corTexto": "#1F2A44",
+     "t": 392.755
+    },
+    {
+     "x": 960,
+     "y": 780,
+     "w": 1500,
+     "h": 200,
+     "text": "A CHUVA TROPICAL SEGUE O CONTRASTE",
+     "size": 62,
+     "sub": "PACÍFICO MAIS QUENTE QUE O RESTO DA FAIXA TROPICAL",
+     "subsize": 28,
+     "cor": "#FF8A1E",
+     "fundo": "rgba(251,248,241,.96)",
+     "corTexto": "#1F2A44",
+     "t": 401.755
+    }
+   ],
+   "t1": 410.532
+  },
+  {
+   "t0": 410.532,
+   "kind": "reguas",
+   "titulo": "2023: A MESMA ONDA, DUAS LEITURAS",
+   "esq": true,
+   "dir": true,
+   "dirT": 0,
+   "faixas": 410.93199999999996,
+   "marks": [
+    {
+     "side": "L",
+     "lab": "2023 · 1,99",
+     "val": 1.99,
+     "t": 415.532,
+     "big": true,
+     "cor": "#2F7FD8",
+     "dur": 1.4
+    },
+    {
+     "side": "R",
+     "lab": "2023 · 1,42",
+     "val": 1.42,
+     "t": 421.532,
+     "big": true,
+     "cor": "#2F7FD8",
+     "dur": 1.4
+    }
+   ],
+   "t1": 425.824
+  },
+  {
+   "t0": 425.824,
+   "kind": "boletim",
+   "titulo": "O BOLETIM DA NOAA DE 12 DE NOVEMBRO",
+   "lupa": 430.324,
+   "trechos": [
+    {
+     "t": 426.124,
+     "partes": [
+      "Synopsis: El Niño continues to strengthen, with a ",
+      {
+       "txt": "strong-to-very strong El Niño",
+       "t": 434.424
+      },
+      " likely through January-March 2027 (remaining greater than a ",
+      {
+       "txt": "79% chance",
+       "t": 437.824
+      },
+      ")."
+     ]
+    },
+    {
+     "t": 427.824,
+     "partes": [
+      "Compared to last month, El Niño strengthened as sea surface temperature anomalies exceeded 4.0°C, extending farther westward across the eastern equatorial Pacific Ocean."
+     ]
+    }
+   ],
+   "t1": 441.251
+  },
+  {
+   "t0": 441.251,
+   "kind": "reguas",
+   "titulo": "O QUE SERIA UM EVENTO HISTÓRICO",
+   "esq": false,
+   "dir": true,
+   "dirT": 0,
+   "hist": 441.851,
+   "faixas": 441.551,
+   "marks": [
+    {
+     "side": "R",
+     "lab": "2026 · 2,15",
+     "val": 2.15,
+     "t": 441.551,
+     "big": true,
+     "cor": "#FF8A1E",
+     "dur": 1.0
+    }
+   ],
+   "t1": 452.915
+  },
+  {
+   "t0": 452.915,
+   "kind": "linhas",
+   "titulo": "NOSSA CONTA DIÁRIA: ANOMALIA RELATIVA (SEM AJUSTE OFICIAL)",
+   "series": [
+    {
+     "ano": "1997",
+     "t": 458.115,
+     "dur": 1.6,
+     "op": 0.95
+    },
+    {
+     "ano": "2026",
+     "t": 457.915,
+     "dur": 2.4
+    },
+    {
+     "ano": "1982",
+     "t": 462.115,
+     "dur": 1.6
+    },
+    {
+     "ano": "2015",
+     "t": 464.315,
+     "dur": 1.6
+    }
+   ],
+   "t1": 479.675
+  },
+  {
+   "t0": 479.675,
+   "kind": "mapas",
+   "paineis": [
+    {
+     "x": 0,
+     "w": 958,
+     "h": 1080,
+     "src": "m11/s2.jpg",
+     "z": [
+      1.0,
+      1.6
+     ],
+     "ori": "28% 76%",
+     "titulo": "2023",
+     "cor": "#1FA39A",
+     "tsize": 70,
+     "ty": 120,
+     "fichas": [
+      {
+       "text": "CHUVA 194% DO NORMAL",
+       "t": 491.675,
+       "cor": "#1FA39A"
+      },
+      {
+       "text": "ONI 1,99 · RONI 1,42",
+       "t": 484.675,
+       "cor": "#2F7FD8"
+      }
+     ]
+    },
+    {
+     "x": 962,
+     "w": 958,
+     "h": 1080,
+     "K": [
+      {
+       "t": 0,
+       "lon": -53.4,
+       "lat": -29.6,
+       "z": 0.95
+      },
+      {
+       "t": 21.189999999999998,
+       "lon": -53.699999999999996,
+       "lat": -29.3,
+       "z": 1.05
+      }
+     ],
+     "imerg": [
+      {
+       "k": "RS-2026",
+       "t0": 480.175,
+       "op": 0.95
+      }
+     ],
+     "ufs": [
+      {
+       "uf": "RS",
+       "t0": 479.675,
+       "cor": "#fff"
+      }
+     ],
+     "titulo": "2026",
+     "cor": "#8A5A2B",
+     "tsize": 70,
+     "ty": 120,
+     "fichas": [
+      {
+       "text": "CHUVA 81% DO NORMAL",
+       "t": 499.675,
+       "cor": "#8A5A2B"
+      },
+      {
+       "text": "ONI 2,73 · RONI 2,15",
+       "t": 495.675,
+       "cor": "#FF8A1E"
+      }
+     ]
+    }
+   ],
+   "t1": 501.565
+  },
+  {
+   "t0": 501.565,
+   "kind": "boletim",
+   "titulo": "O MESMO BOLETIM",
+   "trechos": [
+    {
+     "t": 501.765,
+     "partes": [
+      "Even with a very strong El Niño, the chances of experiencing impacts consistent with El Niño are ",
+      {
+       "txt": "higher, though not guaranteed",
+       "t": 506.565
+      },
+      " (see CPC outlooks for probabilities of seasonal anomalies)."
+     ]
+    }
+   ],
+   "t1": 512.189
+  },
+  {
+   "t0": 512.189,
+   "kind": "mapas",
+   "paineis": [
+    {
+     "x": 0,
+     "w": 640,
+     "h": 1080,
+     "K": [
+      {
+       "t": 0,
+       "lon": -52.0,
+       "lat": -26.5,
+       "z": 0.62
+      },
+      {
+       "t": 15.705000000000041,
+       "lon": -52.0,
+       "lat": -27.5,
+       "z": 0.7
+      }
+     ],
+     "imerg": [
+      {
+       "k": "SUL-2015",
+       "t0": 512.189,
+       "op": 0.95,
+       "fi": 0.3
+      }
+     ],
+     "ufs": [
+      {
+       "uf": "RS",
+       "t0": 512.189,
+       "cor": "#fff"
+      },
+      {
+       "uf": "SC",
+       "t0": 512.189,
+       "cor": "#fff"
+      },
+      {
+       "uf": "PR",
+       "t0": 512.189,
+       "cor": "#fff"
+      }
+     ],
+     "titulo": "2015",
+     "cor": "#2F7FD8",
+     "tsize": 60,
+     "pinos": [
+      {
+       "lon": -53.5,
+       "lat": -30.0,
+       "text": "SUL DO RS",
+       "cor": "#3FD8FF",
+       "t0": 520.789,
+       "t1": 1000000000.0,
+       "sz": 0.7
+      }
+     ]
+    },
+    {
+     "x": 640,
+     "w": 640,
+     "h": 1080,
+     "K": [
+      {
+       "t": 0,
+       "lon": -52.0,
+       "lat": -26.5,
+       "z": 0.62
+      },
+      {
+       "t": 15.705000000000041,
+       "lon": -52.0,
+       "lat": -27.5,
+       "z": 0.7
+      }
+     ],
+     "imerg": [
+      {
+       "k": "SUL-2023",
+       "t0": 512.189,
+       "op": 0.95,
+       "fi": 0.3
+      }
+     ],
+     "ufs": [
+      {
+       "uf": "RS",
+       "t0": 512.189,
+       "cor": "#fff"
+      },
+      {
+       "uf": "SC",
+       "t0": 512.189,
+       "cor": "#fff"
+      },
+      {
+       "uf": "PR",
+       "t0": 512.189,
+       "cor": "#fff"
+      }
+     ],
+     "titulo": "2023",
+     "cor": "#1FA39A",
+     "tsize": 60,
+     "pinos": [
+      {
+       "lon": -52.9,
+       "lat": -27.3,
+       "text": "ALTO URUGUAI",
+       "cor": "#3FD8FF",
+       "t0": 523.589,
+       "t1": 1000000000.0,
+       "sz": 0.7
+      }
+     ]
+    },
+    {
+     "x": 1280,
+     "w": 640,
+     "h": 1080,
+     "K": [
+      {
+       "t": 0,
+       "lon": -52.0,
+       "lat": -26.5,
+       "z": 0.62
+      },
+      {
+       "t": 15.705000000000041,
+       "lon": -52.0,
+       "lat": -27.5,
+       "z": 0.7
+      }
+     ],
+     "imerg": [
+      {
+       "k": "SUL-2026",
+       "t0": 512.189,
+       "op": 0.95,
+       "fi": 0.3
+      }
+     ],
+     "ufs": [
+      {
+       "uf": "RS",
+       "t0": 512.189,
+       "cor": "#fff"
+      },
+      {
+       "uf": "SC",
+       "t0": 512.189,
+       "cor": "#fff"
+      },
+      {
+       "uf": "PR",
+       "t0": 512.189,
+       "cor": "#fff"
+      }
+     ],
+     "titulo": "2026",
+     "cor": "#8A5A2B",
+     "tsize": 60,
+     "pinos": [
+      {
+       "lon": -51.4,
+       "lat": -25.4,
+       "text": "CENTRO-SUL DO PR",
+       "cor": "#3FD8FF",
+       "t0": 526.389,
+       "t1": 1000000000.0,
+       "sz": 0.7
+      }
+     ]
+    }
+   ],
+   "t1": 528.594
+  },
+  {
+   "t0": 528.594,
+   "kind": "foto",
+   "src": "fotos/pit2.jpg",
+   "z": [
+    1.0,
+    1.15
+   ],
+   "ori": "50% 50%",
+   "pan": [
+    -30,
+    0
+   ],
+   "t1": 535.094
+  },
+  {
+   "t0": 535.094,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -53.4,
+     "lat": -29.6,
+     "z": 0.9
+    },
+    {
+     "t": 5.829999999999996,
+     "lon": -53.8,
+     "lat": -29.1,
+     "z": 1.0
+    }
+   ],
+   "imerg": [
+    {
+     "k": "RS-2026",
+     "t0": 535.194,
+     "op": 0.95,
+     "fi": 0.6
+    }
+   ],
+   "ufs": [
+    {
+     "uf": "RS",
+     "t0": 535.094,
+     "cor": "#fff"
+    }
+   ],
+   "fx": 0.4,
+   "t1": 540.424
+  },
+  {
+   "t0": 540.424,
+   "kind": "cartoes",
+   "escuro": false,
+   "titulo": "PAINEL EL NIÑO · BOLETIM Nº 6 · NOV 2026",
+   "itens": [
+    {
+     "x": 960,
+     "y": 380,
+     "w": 1500,
+     "h": 260,
+     "text": "DEZ–FEV: CHUVA NORMAL A ACIMA DA MÉDIA",
+     "size": 62,
+     "sub": "EM ÁREAS DO SUL E NO SUDESTE",
+     "subsize": 34,
+     "cor": "#1FA39A",
+     "t": 543.424
+    },
+    {
+     "x": 960,
+     "y": 650,
+     "w": 1500,
+     "h": 200,
+     "text": "ABAIXO DA MÉDIA NO NORTE",
+     "size": 62,
+     "cor": "#8A5A2B",
+     "t": 549.424
+    },
+    {
+     "x": 960,
+     "y": 900,
+     "w": 1500,
+     "h": 150,
+     "text": "PROBABILIDADE PARA A ESTAÇÃO INTEIRA, NÃO PARA UM DIA OU UMA CIDADE",
+     "size": 36,
+     "font": "mono",
+     "cor": "#1F2A44",
+     "t": 553.424
+    }
+   ],
+   "t1": 559.616
+  },
+  {
+   "t0": 559.616,
+   "kind": "reguas",
+   "titulo": "É O MAIOR EL NIÑO DA HISTÓRIA?",
+   "esq": true,
+   "dir": true,
+   "dirT": 569.416,
+   "hist": 577.116,
+   "marks": [
+    {
+     "side": "L",
+     "lab": "2026 · 2,73",
+     "val": 2.73,
+     "t": 565.416,
+     "big": true,
+     "cor": "#FF8A1E",
+     "dur": 1.6
+    },
+    {
+     "side": "R",
+     "lab": "1983 · 2,40",
+     "val": 2.4,
+     "t": 576.016,
+     "cor": "#1F2A44"
+    },
+    {
+     "side": "R",
+     "lab": "2026 · 2,15",
+     "val": 2.15,
+     "t": 574.016,
+     "big": true,
+     "cor": "#FF8A1E",
+     "dur": 1.4
+    }
+   ],
+   "t1": 585.396
+  },
+  {
+   "t0": 585.396,
+   "kind": "pac2",
+   "tdesc": 591.396,
+   "rotulos": [
+    {
+     "y": 40,
+     "t": 585.6959999999999,
+     "text": "PACÍFICO + PISO"
+    },
+    {
+     "y": 580,
+     "t": 591.396,
+     "text": "SÓ O DESTAQUE DO PACÍFICO"
+    }
+   ],
+   "t1": 599.059
+  },
+  {
+   "t0": 599.059,
+   "kind": "pac",
+   "img": "pac_como",
+   "x": [
+    0.4,
+    0.62
+   ],
+   "z": [
+    1.0,
+    1.08
+   ],
+   "t1": 606.059
+  },
+  {
+   "t0": 606.059,
+   "kind": "mapa",
+   "K": [
+    {
+     "t": 0,
+     "lon": -50.0,
+     "lat": -22.0,
+     "z": 0.55
+    },
+    {
+     "t": 10.73800000000001,
+     "lon": -52.5,
+     "lat": -27.6,
+     "z": 0.8
+    }
+   ],
+   "imerg": [
+    {
+     "k": "SUL-2026",
+     "t0": 606.8589999999999,
+     "op": 0.92,
+     "fi": 1.0
+    }
+   ],
+   "ufs": [
+    {
+     "uf": "RS",
+     "t0": 606.059,
+     "cor": "#fff"
+    },
+    {
+     "uf": "SC",
+     "t0": 606.059,
+     "cor": "#fff"
+    },
+    {
+     "uf": "PR",
+     "t0": 606.059,
+     "cor": "#fff"
+    }
+   ],
+   "fx": 0.4,
+   "t1": 616.297
+  },
+  {
+   "t0": 616.297,
+   "kind": "mapas",
+   "paineis": [
+    {
+     "x": 0,
+     "w": 958,
+     "h": 1080,
+     "K": [
+      {
+       "t": 0,
+       "lon": -53.4,
+       "lat": -29.6,
+       "z": 0.95
+      },
+      {
+       "t": 21.704999999999927,
+       "lon": -53.699999999999996,
+       "lat": -29.3,
+       "z": 1.05
+      }
+     ],
+     "imerg": [
+      {
+       "k": "RS-2023",
+       "t0": 616.297,
+       "op": 0.95,
+       "fi": 0.4
+      }
+     ],
+     "ufs": [
+      {
+       "uf": "RS",
+       "t0": 616.297,
+       "cor": "#fff"
+      }
+     ],
+     "titulo": "RS · 2023",
+     "cor": "#1FA39A",
+     "tsize": 64,
+     "fichas": [
+      {
+       "text": "194% DO NORMAL",
+       "t": 617.297,
+       "cor": "#1FA39A"
+      }
+     ]
+    },
+    {
+     "x": 962,
+     "w": 958,
+     "h": 1080,
+     "K": [
+      {
+       "t": 0,
+       "lon": -51.5,
+       "lat": -25.5,
+       "z": 1.0
+      },
+      {
+       "t": 21.704999999999927,
+       "lon": -51.5,
+       "lat": -25.5,
+       "z": 1.1
+      }
+     ],
+     "imerg": [
+      {
+       "k": "SUL-2026",
+       "t0": 616.297,
+       "op": 0.95,
+       "fi": 0.4
+      }
+     ],
+     "ufs": [
+      {
+       "uf": "PR",
+       "t0": 616.297,
+       "cor": "#fff"
+      }
+     ],
+     "titulo": "PR · 2026",
+     "cor": "#1FA39A",
+     "tsize": 64,
+     "fichas": [
+      {
+       "text": "172% DO NORMAL",
+       "t": 621.297,
+       "cor": "#1FA39A"
+      }
+     ]
+    }
+   ],
+   "t1": 639.202
+  },
+  {
+   "t0": 639.202,
+   "kind": "final",
+   "t1": 648.202
+  }
+ ],
+ "hud": [
+  {
+   "k": "rotulo",
+   "t0": 0.45,
+   "t1": 9.156,
+   "text": "PORTO ALEGRE · 20 NOV 2023 · SATÉLITE EUROPEU SENTINEL-2"
+  },
+  {
+   "k": "rotulo",
+   "t0": 9.606,
+   "t1": 21.106,
+   "text": "RIO GRANDE DO SUL · CHUVA OUT–NOV 2026 × MÉDIA · NASA"
+  },
+  {
+   "k": "rotulo",
+   "t0": 21.306,
+   "t1": 23.955,
+   "text": "RIO GRANDE DO SUL · CHUVA OUT–NOV 2023 × MÉDIA · NASA"
+  },
+  {
+   "k": "texto",
+   "t0": 10.366,
+   "t1": 16.506,
+   "x": 1560,
+   "y": 170,
+   "text": "ONI +2,73 · RÉGUA TRADICIONAL",
+   "size": 32,
+   "cor": "#FFD23F"
+  },
+  {
+   "k": "ficha",
+   "t0": 17.306,
+   "t1": 21.106,
+   "x": 1560,
+   "y": 330,
+   "big": "2026: 81%",
+   "sub": "DA CHUVA NORMAL · OUT–NOV",
+   "cor": "#8A5A2B",
+   "size": 96,
+   "subsize": 24
+  },
+  {
+   "k": "ficha",
+   "t0": 21.906,
+   "t1": 23.955,
+   "x": 1560,
+   "y": 330,
+   "big": "2023: 194%",
+   "sub": "DA CHUVA NORMAL · OUT–NOV",
+   "cor": "#1FA39A",
+   "size": 96,
+   "subsize": 24
+  },
+  {
+   "k": "selo",
+   "t0": 24.705,
+   "t1": 34.193,
+   "text": "NOAA · ONI × RONI"
+  },
+  {
+   "k": "texto",
+   "t0": 28.085,
+   "t1": 34.293,
+   "x": 560,
+   "y": 1015,
+   "text": "O MAIOR DA HISTÓRIA?",
+   "size": 40,
+   "cor": "#FFD23F",
+   "maxw": 700
+  },
+  {
+   "k": "texto",
+   "t0": 31.385,
+   "t1": 34.293,
+   "x": 1360,
+   "y": 1015,
+   "text": "A MAIOR CHUVA NO SUL?",
+   "size": 40,
+   "cor": "#3FD8FF",
+   "maxw": 700
+  },
+  {
+   "k": "pergunta",
+   "t0": 34.313,
+   "t1": 36.833,
+   "text": "É OU NÃO É O MAIOR?",
+   "y": 120
+  },
+  {
+   "k": "texto",
+   "t0": 38.613,
+   "t1": 40.613,
+   "x": 960,
+   "y": 900,
+   "text": "DUAS RÉGUAS · MESMO EL NIÑO",
+   "size": 40,
+   "cor": "#FFD23F"
+  },
+  {
+   "k": "aba",
+   "t0": 47.128,
+   "t1": 50.928,
+   "text": "1 · O TERMÔMETRO ANTIGO"
+  },
+  {
+   "k": "rotulo",
+   "t0": 47.328,
+   "t1": 49.928,
+   "text": "BOIA DA NOAA NO PACÍFICO (NOAA PHOTO LIBRARY)"
+  },
+  {
+   "k": "rotulo",
+   "t0": 50.128,
+   "t1": 70.63,
+   "text": "CAIXA NIÑO 3.4 · PACÍFICO EQUATORIAL · NOAA OISST"
+  },
+  {
+   "k": "termometro",
+   "t0": 58.208,
+   "t1": 70.63,
+   "x": 1430,
+   "y": 860,
+   "de": 0.0,
+   "para": 3.8,
+   "label": "NIÑO 3.4 · 01 DEZ 2026",
+   "size": 110
+  },
+  {
+   "k": "legenda",
+   "t0": 63.028,
+   "t1": 70.63,
+   "y": 150,
+   "itens": [
+    {
+     "cor": "#FFFFFF00",
+     "text": "PICO DIÁRIO · NIÑO 3.4"
+    },
+    {
+     "cor": "#FF8A1E",
+     "text": "1982: +2,76"
+    },
+    {
+     "cor": "#2F7FD8",
+     "text": "1997: +2,58"
+    },
+    {
+     "cor": "#9ADBD2",
+     "text": "2015: +3,29"
+    }
+   ]
+  },
+  {
+   "k": "selo",
+   "t0": 84.75,
+   "t1": 89.8,
+   "text": "O MAIOR DESDE 1950 · SET–NOV 2026"
+  },
+  {
+   "k": "rotulo",
+   "t0": 77.25,
+   "t1": 83.05,
+   "text": "ONI: A RÉGUA TRADICIONAL DA NOAA"
+  },
+  {
+   "k": "selo",
+   "t0": 104.0,
+   "t1": 108.341,
+   "text": "PELA RÉGUA TRADICIONAL: O MAIOR DESDE 1950"
+  },
+  {
+   "k": "texto",
+   "t0": 110.541,
+   "t1": 117.041,
+   "x": 1520,
+   "y": 240,
+   "text": "PRIMAVERA CHUVOSA NO SUL\nOUT · NOV",
+   "size": 40,
+   "cor": "#FFD23F",
+   "maxw": 640
+  },
+  {
+   "k": "pergunta",
+   "t0": 122.301,
+   "t1": 123.978,
+   "text": "FOI?",
+   "y": 150,
+   "size": 150
+  },
+  {
+   "k": "aba",
+   "t0": 124.528,
+   "t1": 128.328,
+   "text": "2 · TRÊS PRIMAVERAS NO SUL"
+  },
+  {
+   "k": "selo",
+   "t0": 124.928,
+   "t1": 143.997,
+   "text": "CHUVA OUT–NOV 2026 × MÉDIA 2001–2020 · NASA · CÁLCULO NOSSO"
+  },
+  {
+   "k": "legenda",
+   "t0": 135.088,
+   "t1": 143.997,
+   "y": 150,
+   "itens": [
+    {
+     "cor": "#8A5A2B",
+     "text": "ABAIXO DA MÉDIA"
+    },
+    {
+     "cor": "#1FA39A",
+     "text": "ACIMA DA MÉDIA"
+    }
+   ]
+  },
+  {
+   "k": "selo",
+   "t0": 144.197,
+   "t1": 161.17,
+   "text": "NASA GPM IMERG · CÁLCULO NOSSO"
+  },
+  {
+   "k": "selo",
+   "t0": 161.37,
+   "t1": 176.187,
+   "text": "NASA GPM IMERG · CÁLCULO NOSSO"
+  },
+  {
+   "k": "selo",
+   "t0": 187.087,
+   "t1": 197.614,
+   "text": "CHUVA OUT–NOV 2026 × MÉDIA · NASA"
+  },
+  {
+   "k": "cardvid",
+   "t0": 197.914,
+   "t1": 206.814,
+   "src": "fotos/card008.jpg",
+   "text": "O PACÍFICO QUE PASSOU 1997 E 2015 · NO CANAL"
+  },
+  {
+   "k": "cardvid",
+   "t0": 207.314,
+   "t1": 216.791,
+   "src": "fotos/card010.jpg",
+   "text": "O CALOR QUE PAROU ANTES DE SÃO PAULO · NO CANAL"
+  },
+  {
+   "k": "rotulo",
+   "t0": 217.091,
+   "t1": 230.735,
+   "text": "AMAZONAS · CHUVA OUT–NOV 2026 × MÉDIA · NASA"
+  },
+  {
+   "k": "ficha",
+   "t0": 221.691,
+   "t1": 225.291,
+   "x": 1560,
+   "y": 330,
+   "big": "2026: 65%",
+   "sub": "DA CHUVA NORMAL · OUT–NOV",
+   "cor": "#8A5A2B",
+   "size": 100,
+   "subsize": 24
+  },
+  {
+   "k": "ficha",
+   "t0": 225.391,
+   "t1": 230.735,
+   "x": 1560,
+   "y": 330,
+   "big": "2015: 66%",
+   "sub": "QUASE IGUAL",
+   "cor": "#8A5A2B",
+   "size": 100,
+   "subsize": 24
+  },
+  {
+   "k": "texto",
+   "t0": 233.435,
+   "t1": 239.435,
+   "x": 1540,
+   "y": 250,
+   "text": "PARANÁ: MAIS CHUVOSA DAS TRÊS",
+   "size": 36,
+   "cor": "#3FD8FF",
+   "maxw": 660
+  },
+  {
+   "k": "texto",
+   "t0": 236.435,
+   "t1": 239.935,
+   "x": 1540,
+   "y": 380,
+   "text": "RS: ABAIXO DO NORMAL",
+   "size": 36,
+   "cor": "#FFD23F",
+   "maxw": 660
+  },
+  {
+   "k": "texto",
+   "t0": 240.295,
+   "t1": 244.905,
+   "x": 960,
+   "y": 900,
+   "text": "PELA RÉGUA OFICIAL, NEM É O MAIOR",
+   "size": 44,
+   "cor": "#FBF8F1"
+  },
+  {
+   "k": "aba",
+   "t0": 245.455,
+   "t1": 249.255,
+   "text": "3 · A RÉGUA DA NOAA"
+  },
+  {
+   "k": "carimbo",
+   "t0": 246.055,
+   "t1": 252.255,
+   "x": 1500,
+   "y": 300,
+   "text": "1º FEV 2026",
+   "size": 84,
+   "cor": "#E8505B",
+   "rot": -5
+  },
+  {
+   "k": "ficha",
+   "t0": 255.455,
+   "t1": 261.88,
+   "x": 1260,
+   "y": 1000,
+   "big": "RONI = CAIXA DO PACÍFICO − FAIXA TROPICAL",
+   "size": 44,
+   "cor": "#E8505B",
+   "claro": true,
+   "maxw": 1500
+  },
+  {
+   "k": "ficha",
+   "t0": 265.58,
+   "t1": 269.846,
+   "x": 960,
+   "y": 930,
+   "big": "2,73 → 2,15",
+   "size": 100,
+   "cor": "#E8505B",
+   "claro": true
+  },
+  {
+   "k": "selo",
+   "t0": 288.046,
+   "t1": 301.942,
+   "text": "2026: 4º LUGAR DESDE 1950 · POR ENQUANTO"
+  },
+  {
+   "k": "ficha",
+   "t0": 293.426,
+   "t1": 299.046,
+   "x": 1560,
+   "y": 900,
+   "big": "AUSTRÁLIA (BoM)",
+   "sub": "24 NOV: ABAIXO DE 1982–83 TAMBÉM",
+   "size": 56,
+   "subsize": 24,
+   "cor": "#2F7FD8",
+   "claro": true
+  },
+  {
+   "k": "botao",
+   "t0": 304.142,
+   "t1": 306.942,
+   "text": ""
+  },
+  {
+   "k": "rotulo",
+   "t0": 307.842,
+   "t1": 314.304,
+   "text": "FAIXA TROPICAL INTEIRA · 20°S–20°N · EM VOLTA DO PLANETA"
+  },
+  {
+   "k": "aba",
+   "t0": 314.854,
+   "t1": 318.654,
+   "text": "4 · O PISO DOS TRÓPICOS"
+  },
+  {
+   "k": "rotulo",
+   "t0": 315.054,
+   "t1": 336.014,
+   "text": "PACÍFICO · 07 DEZ 2026 · NOAA OISST · ANOMALIA ≥ 2 °C EM LARANJA/VERMELHO"
+  },
+  {
+   "k": "selo",
+   "t0": 376.421,
+   "t1": 385.055,
+   "text": "O PISO DE 2026 É O MAIS ALTO DOS CINCO PICOS"
+  },
+  {
+   "k": "ficha",
+   "t0": 418.332,
+   "t1": 423.532,
+   "x": 960,
+   "y": 1000,
+   "big": "QUASE MUITO FORTE",
+   "size": 56,
+   "cor": "#2F7FD8",
+   "claro": true
+  },
+  {
+   "k": "ficha",
+   "t0": 423.332,
+   "t1": 425.474,
+   "x": 960,
+   "y": 1000,
+   "big": "MODERADO",
+   "size": 56,
+   "cor": "#2F7FD8",
+   "claro": true
+  },
+  {
+   "k": "aba",
+   "t0": 426.024,
+   "t1": 429.824,
+   "text": "5 · SUPER?"
+  },
+  {
+   "k": "ficha",
+   "t0": 447.251,
+   "t1": 453.215,
+   "x": 720,
+   "y": 640,
+   "big": "~60%",
+   "sub": "DE CHANCE · OUT–DEZ E NOV–JAN · NOAA 12/11",
+   "size": 110,
+   "subsize": 22,
+   "cor": "#E8505B",
+   "claro": true
+  },
+  {
+   "k": "selo",
+   "t0": 453.915,
+   "t1": 479.325,
+   "text": "PICOS: 1982 2,57 · 2015 2,50 · 2026 2,33 · 1997 2,13"
+  },
+  {
+   "k": "ficha",
+   "t0": 466.915,
+   "t1": 479.325,
+   "x": 960,
+   "y": 990,
+   "big": "2,15 → 2,5 · A DISTÂNCIA NA RÉGUA OFICIAL",
+   "size": 52,
+   "subsize": 24,
+   "maxw": 1500,
+   "cor": "#E8505B",
+   "claro": true
+  },
+  {
+   "k": "aba",
+   "t0": 479.875,
+   "t1": 483.675,
+   "text": "6 · O QUE O NÚMERO NÃO DIZ"
+  },
+  {
+   "k": "ficha",
+   "t0": 507.565,
+   "t1": 512.489,
+   "x": 960,
+   "y": 800,
+   "big": "MAIS PROVÁVEIS, MAS NÃO GARANTIDOS",
+   "sub": "NOAA 12/11",
+   "size": 60,
+   "subsize": 26,
+   "cor": "#E8505B",
+   "claro": true,
+   "maxw": 1600
+  },
+  {
+   "k": "rotulo",
+   "t0": 512.589,
+   "t1": 528.894,
+   "text": "CHUVA OUT–NOV × MÉDIA · MESMA ESCALA · NASA"
+  },
+  {
+   "k": "rotulo",
+   "t0": 528.894,
+   "t1": 534.994,
+   "text": "PITANGA (PR) · 05 NOV 2026"
+  },
+  {
+   "k": "texto",
+   "t0": 535.594,
+   "t1": 540.724,
+   "x": 1500,
+   "y": 300,
+   "text": "O TAMANHO NÃO DIZ ONDE",
+   "size": 48,
+   "cor": "#FFD23F",
+   "maxw": 700
+  },
+  {
+   "k": "selo",
+   "t0": 540.924,
+   "t1": 559.266,
+   "text": "GOVERNO FEDERAL · INMET · INPE · ANA · CEMADEN"
+  },
+  {
+   "k": "aba",
+   "t0": 559.816,
+   "t1": 563.616,
+   "text": "A RESPOSTA"
+  },
+  {
+   "k": "ficha",
+   "t0": 564.616,
+   "t1": 569.216,
+   "x": 960,
+   "y": 520,
+   "big": "TRADICIONAL: SIM",
+   "sub": "2,73 · O MAIOR DESDE 1950",
+   "size": 64,
+   "subsize": 26,
+   "cor": "#FF8A1E",
+   "claro": true
+  },
+  {
+   "k": "ficha",
+   "t0": 572.616,
+   "t1": 579.016,
+   "x": 960,
+   "y": 520,
+   "big": "OFICIAL: AINDA NÃO",
+   "sub": "2,15 × 2,40 DE 1983",
+   "size": 64,
+   "subsize": 26,
+   "cor": "#E8505B",
+   "claro": true
+  },
+  {
+   "k": "ficha",
+   "t0": 579.616,
+   "t1": 585.696,
+   "x": 960,
+   "y": 520,
+   "big": "~60% DE VIRAR",
+   "sub": "NA RÉGUA OFICIAL · NOAA, NOV",
+   "size": 64,
+   "subsize": 24,
+   "cor": "#2F7FD8",
+   "claro": true
+  },
+  {
+   "k": "texto",
+   "t0": 601.059,
+   "t1": 606.059,
+   "x": 960,
+   "y": 900,
+   "text": "O TAMANHO DO EL NIÑO: PERGUNTA SOBRE O PACÍFICO",
+   "size": 40,
+   "cor": "#FFD23F"
+  },
+  {
+   "k": "texto",
+   "t0": 606.459,
+   "t1": 616.597,
+   "x": 1500,
+   "y": 250,
+   "text": "A CHUVA: NO MAPA DA CHUVA",
+   "size": 44,
+   "cor": "#3FD8FF",
+   "maxw": 700
+  },
+  {
+   "k": "legenda",
+   "t0": 609.679,
+   "t1": 616.597,
+   "y": 380,
+   "itens": [
+    {
+     "cor": "#1FA39A",
+     "text": "SATÉLITE DA NASA"
+    },
+    {
+     "cor": "#2F7FD8",
+     "text": "ESTAÇÕES DO INMET"
+    },
+    {
+     "cor": "#FF8A1E",
+     "text": "PAINEL EL NIÑO"
+    }
+   ]
+  },
+  {
+   "k": "ficha",
+   "t0": 624.897,
+   "t1": 633.297,
+   "x": 960,
+   "y": 300,
+   "big": "SMS 40199",
+   "sub": "CADASTRE O SEU CEP · ALERTAS DA DEFESA CIVIL",
+   "size": 84,
+   "subsize": 30,
+   "cor": "#FFD23F"
+  }
+ ]
+}
