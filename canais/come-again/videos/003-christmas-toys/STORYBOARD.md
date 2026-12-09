@@ -6,387 +6,387 @@ Gerado por `roteiro.py` + `storyboard_plan.py` (não edite à mão). Tempos **es
 
 | | valor |
 |---|---|
-| duracao_est_s | 957.0 |
+| duracao_est_s | 994.0 |
 | planos | 351 |
-| trocas_por_min | 22.0 |
+| trocas_por_min | 21.2 |
 | trocas_minuto_0 | 34 |
-| planos_10s_iniciais_item | {1: 5, 2: 5, 3: 4, 4: 4, 5: 4, 6: 4, 7: 4, 8: 4, 9: 4, 10: 4} |
+| planos_10s_iniciais_item | {1: 5, 2: 4, 3: 4, 4: 4, 5: 4, 6: 4, 7: 4, 8: 4, 9: 4, 10: 3} |
 | assets_distintos | 347 |
-| assets_distintos_min | 21.8 |
+| assets_distintos_min | 20.9 |
 | callbacks | 1 |
 | pct_planos_midia_cheia | 85.2 |
-| pct_tempo_com_midia | 89.0 |
+| pct_tempo_com_midia | 89.1 |
 | molduras_por_item | {2: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1} |
 | stills_codex_cartoon | 121 |
 | objetos_codex | 42 |
 | stills_codex_foto | 48 |
 | reserva_codex | 5 |
 | docs_pendentes | {'doc_cpsc_1979_battlestar_cap.png': 'CPSC release #79-001 (11/01/1979)', 'doc_fr_1979_smallparts_cap.png': '44 FR 34892 (13/06/1979), regra de peças pequenas (16 CFR 1501)', 'doc_cpsc_1996_snacktime_cap.png': 'Aviso conjunto CPSC + Mattel de 31/12/1996 (etiquetas de alerta)', 'doc_fr_2001_powerwheels_cap.png': '66 FR 32328 (14/06/2001), acordo da multa de US$ 1,1 mi', 'doc_fr_2011_spinmaster_cap.png': '76 FR 68167 (03/11/2011), multa de US$ 1,3 mi da Spin Master'} |
-| segundos_por_fonte | {'terceiro': 101.3, 'liberado': 159.5, 'Remotion': 111.4, 'Codex+Remotion': 499.8, 'foto-arquivo': 15.7, 'documento': 69.2} |
-| terceiros_s | 101.3 |
-| terceiros_pct | 10.6 |
+| segundos_por_fonte | {'terceiro': 103.8, 'liberado': 159.7, 'Remotion': 114.5, 'Codex+Remotion': 525.7, 'foto-arquivo': 15.2, 'documento': 74.9} |
+| terceiros_s | 103.8 |
+| terceiros_pct | 10.4 |
 | maior_terceiro_s | 2.95 |
 | clipes_usados | 112 |
 | clipes_nao_usados | ['rv_gilbert_10.mp4', 'rv_gilbert_11.mp4', 'rv_gilbert_12.mp4', 'rv_gilbert_13.mp4', 'rv_gilbert_14.mp4', 'rv_gilbert_16.mp4', 'rv_gilbert_23.mp4', 'rv_natal_15.mp4'] |
 | planos_acima_4s | [] |
 | planos_abaixo_0_9s | [] |
-| avisos | [] |
+| avisos | ['P1: faltam 0.1 s de planos (todos no limite)', 'K2: faltam 0.6 s de planos (todos no limite)', 'K4: faltam 0.6 s de planos (todos no limite)', 'E1: faltam 1.5 s de planos (todos no limite)', 'E6: faltam 0.4 s de planos (todos no limite)', 'S4b: faltam 1.3 s de planos (todos no limite)', 'F3: faltam 1.7 s de planos (todos no limite)', 'M1: faltam 0.9 s de planos (todos no limite)', 'L2: faltam 1.9 s de planos (todos no limite)'] |
 
 ## Planos
 
 | # | tempo | tipo | conteúdo | rótulos | fonte |
 |---|---|---|---|---|---|
-| H1-1 | 0.0–1.6 | VideoCheio | clip=rv_gilbert_1.mp4; cred=Source: The National WWII Museum | REAL URANIUM | terceiro |
-| H1-2 | 1.6–2.7 | VideoCheio | clip=rv_gilbert_15.mp4; cred=Source: Universal Newsreel, 1946 (public domain) |  | liberado |
-| H1-3 | 2.7–4.2 | VideoCheio | clip=rv_aqua_3.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) | KNOCKOUT DRUG | liberado |
-| H1-4 | 4.2–5.3 | VideoCheio | clip=rv_cpk83_3.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
-| H1-5 | 5.3–6.2 | VideoCheio | clip=rv_pw_2.mp4; cred=Source: Power Wheels TV ad, 1992 |  | terceiro |
-| H1-6 | 6.2–7.1 | VideoCheio | clip=rv_mag_2.mp4; cred=Source: RoseArt TV ad, 2005 |  | terceiro |
-| H1-7 | 7.1–8.4 | VideoCheio | clip=rv_natal_1.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) | NAUGHTY LIST | liberado |
-| H1-8 | 8.4–10.2 | TituloVideo | texto=THE MOST CONTROVERSIAL CHRISTMAS TOYS EVER MADE |  | Remotion |
-| G1-1 | 10.2–12.4 | CartaoItem | nome=U-238 ATOMIC ENERGY LAB; img=O01.png; fundo=C01.png |  | Codex+Remotion |
-| G1-2 | 12.4–14.4 | VideoCheio | clip=rv_natal_11.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
-| G1-3 | 14.4–16.4 | VideoCheio | clip=rv_natal_13.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
-| G1-4 | 16.4–18.4 | StillParallax | img=F01.png |  | Codex+Remotion |
-| G1-5 | 18.4–20.4 | Datilo | linhas=['CHRISTMAS, 1950.']; fundo=C02.png |  | Codex+Remotion |
-| G1-6 | 20.4–22.4 | VideoCheio | clip=rv_gilbert_27.mp4; cred=Source: United World Films, 1960 (public domain) | GEIGER COUNTER | liberado |
-| G1-7 | 22.4–24.4 | VideoCheio | clip=rv_gilbert_5.mp4; cred=Source: The National WWII Museum | 4 JARS OF ORE | terceiro |
-| G1-8 | 24.4–26.4 | ObjetoAnimado | objeto=O02.png; fundo=C03.png |  | Codex+Remotion |
-| G2-1 | 26.4–28.4 | KenBurns | img=foto_gilbert_kit_pd.png; cred=Photo: Tiia Monto (public domain) | U-238 ATOMIC ENERGY LAB | foto-arquivo |
-| G2-2 | 28.4–30.4 | VideoCheio | clip=rv_gilbert_2.mp4; cred=Source: The National WWII Museum |  | terceiro |
-| G2-3 | 30.4–32.4 | Datilo | linhas=['ALFRED CARLTON GILBERT', 'NEW HAVEN, CONN.']; fundo=C04.png |  | Codex+Remotion |
-| G2-4 | 32.4–34.4 | ObjetoAnimado | objeto=O03.png; fundo=C05.png | THE ERECTOR SET GUY | Codex+Remotion |
-| G2-5 | 34.4–36.4 | VideoCheio | clip=rv_gilbert_3.mp4; cred=Source: The National WWII Museum |  | terceiro |
-| G3-1 | 36.4–38.2 | VideoCheio | clip=rv_gilbert_4.mp4; cred=Source: The National WWII Museum |  | terceiro |
-| G3-2 | 38.2–40.0 | KenBurns | img=foto_gilbert_kit_open.png; cred=Photo: Brstein, CC BY-SA 4.0 | RADIOACTIVE SOURCES | foto-arquivo |
-| G3-3 | 40.0–41.7 | KenBurns | img=C06.png; cred=Illustration | CLOUD CHAMBER | Codex+Remotion |
-| G3-4 | 41.7–43.5 | VideoCheio | clip=rv_gilbert_7.mp4; cred=Source: 'A Is for Atom', 1953 (public domain) |  | liberado |
-| G3-5 | 43.5–45.3 | VideoCheio | clip=rv_gilbert_20.mp4; cred=Source: U.S. Atomic Energy Commission, 1949 (public domain) |  | liberado |
-| G3-6 | 45.3–47.1 | KenBurns | img=C07.png; cred=Illustration |  | Codex+Remotion |
-| G3-7 | 47.1–48.9 | VideoCheio | clip=rv_gilbert_17.mp4; cred=Source: U.S. Atomic Energy Commission, 1949 (public domain) |  | liberado |
-| G3-8 | 48.9–50.8 | Datilo | linhas=['“THE CLOSEST MAN', 'HAS COME TO', 'WATCHING THE ATOM”']; fundo=#FFD23F |  | Remotion |
-| G3-9 | 50.8–52.6 | VideoCheio | clip=rv_gilbert_8.mp4; cred=Source: 'A Is for Atom', 1953 (public domain) |  | liberado |
-| G4-1 | 52.6–54.9 | VideoCheio | clip=rv_gilbert_6.mp4; cred=Source: The National WWII Museum | PROSPECTING FOR URANIUM | terceiro |
-| G4-2 | 54.9–57.2 | KenBurns | img=foto_gilbert_kit_wwii.png; cred=Photo: Daniel Hartwig, CC BY 2.0 |  | foto-arquivo |
-| G4-3 | 57.2–59.6 | VideoCheio | clip=rv_gilbert_21.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
-| G4-4 | 59.6–61.9 | KenBurns | img=C08.png; cred=Illustration | STANDARD EQUIPMENT | Codex+Remotion |
-| G4-5 | 61.9–64.2 | VideoCheio | clip=rv_gilbert_22.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
-| G5-1 | 64.2–66.9 | Datilo | linhas=["“DON'T OPEN", 'THE ORE JARS.”']; fundo=C09.png |  | Codex+Remotion |
-| G5-2 | 66.9–69.5 | ObjetoAnimado | objeto=O04.png; fundo=C10.png | FLAKES & CRUMBLES | Codex+Remotion |
-| G5-3 | 69.5–72.0 | VideoCheio | clip=rv_gilbert_28.mp4; cred=Source: United World Films, 1960 (public domain) |  | liberado |
-| G5-4 | 72.0–74.6 | VideoCheio | clip=rv_gilbert_18.mp4; cred=Source: U.S. Atomic Energy Commission, 1949 (public domain) |  | liberado |
-| G5-5 | 74.6–77.3 | VideoCheio | clip=rv_gilbert_24.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) | IN A KID'S BEDROOM | liberado |
-| G6-1 | 77.3–80.6 | Datilo | linhas=['$49.50', 'IN 1950.']; fundo=C11.png | A LOT OF CHRISTMAS | Codex+Remotion |
-| G6-2 | 80.6–83.9 | KenBurns | img=foto_gilbert_kit_bysa.png; cred=Photo: Atomicdragon136, CC BY-SA 4.0 | FEWER THAN 5,000 SOLD | foto-arquivo |
-| G6-3 | 83.9–86.8 | VideoCheio | clip=rv_gilbert_9.mp4; cred=Source: 'A Is for Atom', 1953 (public domain) |  | liberado |
-| G6-4 | 86.8–90.1 | KenBurns | img=C12.png; cred=Illustration | “HIGH PRICE” | Codex+Remotion |
-| G7-1 | 90.1–93.4 | CheckX | titulo=AFTER 1950; fundo=C13.png; itens=[['LAW', False], ['RECALL', False]] |  | Codex+Remotion |
-| G7-2 | 93.4–96.4 | VideoCheio | clip=rv_gilbert_19.mp4; cred=Source: U.S. Atomic Energy Commission, 1949 (public domain) |  | liberado |
-| G7-3 | 96.4–99.7 | LinhaTempo | fundo=#15121C; marcos=[['1950', 'IN THE CATALOG'], ['1951', 'GONE']] |  | Remotion |
-| G8-1 | 99.7–102.5 | VideoCheio | clip=rv_gilbert_25.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
-| G8-2 | 102.5–105.3 | ObjetoAnimado | objeto=O05.png; fundo=C14.png | REMEMBER THIS | Codex+Remotion |
-| G8-3 | 105.3–108.1 | VideoCheio | clip=rv_cpsc_4.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) | RULES | liberado |
-| P1-1 | 108.1–110.4 | VideoCheio | clip=rv_gilbert_26.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
-| P1-2 | 110.5–112.2 | VideoCheio | clip=rv_gilbert_31.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) |  | liberado |
-| P1-3 | 112.2–114.5 | VideoCheio | clip=rv_gilbert_30.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) |  | liberado |
-| P1-4 | 114.5–115.8 | NextUp | texto=NEXT UP; img=O06.png; palavra=CRUSHED. |  | Codex+Remotion |
-| K1-1 | 115.8–118.4 | CartaoItem | nome=CABBAGE PATCH KIDS; img=O07.png; fundo=C15.png |  | Codex+Remotion |
-| K1-2 | 118.4–120.8 | TVRetro | clip=rv_cpk83_7.mp4; cred=Source: Coleco TV ad, 1983 |  | terceiro |
-| K1-3 | 120.8–123.2 | VideoCheio | clip=rv_cpk83_5.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
-| K1-4 | 123.2–125.6 | StillParallax | img=F02.png |  | Codex+Remotion |
-| K1-5 | 125.6–128.0 | Datilo | linhas=['NOVEMBER 1983.']; fundo=C16.png |  | Codex+Remotion |
-| K2-1 | 128.0–130.4 | VideoCheio | clip=rv_cpk83_8.mp4; cred=Source: Coleco TV ad, 1983 |  | terceiro |
-| K2-2 | 130.4–133.2 | KenBurns | img=C17.png; cred=Illustration |  | Codex+Remotion |
-| K2-3 | 133.2–136.8 | Datilo | linhas=['ARNOLD GREENBERG · COLECO:', '“WE CREATE', 'THE DEMAND ITSELF.”']; fundo=#FFD23F |  | Remotion |
-| K2-4 | 136.8–139.6 | KenBurns | img=C18.png; cred=Illustration | NO DOLLS | Codex+Remotion |
-| K3-1 | 139.6–143.4 | Datilo | linhas=['WILKES-BARRE, PA.']; fundo=C19.png |  | Codex+Remotion |
-| K3-2 | 143.4–146.3 | VideoCheio | clip=rv_cpk83_4.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
-| K3-3 | 146.3–150.1 | Numero | fundo=F03.png; ate=1000; rotulo=PEOPLE |  | Codex+Remotion |
-| K3-4 | 150.1–151.5 | VideoCheio | clip=rv_cpk83_3.mp4; cred=Source: local TV news, Dec. 1983 | THE CRUSH | terceiro |
-| K4-1 | 151.5–154.4 | VideoCheio | clip=rv_cpk83_6.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
-| K4-2 | 154.4–157.7 | ObjetoAnimado | objeto=O08.png; fundo=C20.png | WILLIAM SHIGO | Codex+Remotion |
-| K4-3 | 157.7–161.3 | Datilo | linhas=['“GET BACK,', "YOU'RE BREAKING", 'MY LEGS.”']; fundo=#15121C |  | Remotion |
-| K5-1 | 161.3–164.5 | KenBurns | img=C21.png; cred=Illustration | BROKEN LEG | Codex+Remotion |
-| K5-2 | 164.5–167.5 | VideoCheio | clip=rv_cpk83_1.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
-| K5-3 | 167.5–170.7 | Datilo | linhas=['CHARLESTON, W.VA.']; fundo=F04.png |  | Codex+Remotion |
-| K5-4 | 170.7–173.9 | Datilo | linhas=['“IT GOT UGLY.”']; fundo=#FFD23F |  | Remotion |
-| K6-1 | 173.9–176.9 | KenBurns | img=C22.png; cred=Illustration |  | Codex+Remotion |
-| K6-2 | 176.9–179.9 | StillParallax | img=F05.png |  | Codex+Remotion |
-| K6-3 | 179.9–183.0 | KenBurns | img=C23.png; cred=Illustration | A RADIO JOKE | Codex+Remotion |
-| K6-4 | 183.0–186.0 | KenBurns | img=C24.png; cred=Illustration |  | Codex+Remotion |
-| K7-1 | 186.0–189.0 | KenBurns | img=C25.png; cred=Illustration |  | Codex+Remotion |
-| K7-2 | 189.0–192.0 | Datilo | linhas=['JAMES PICKEN', 'NASSAU COUNTY', 'CONSUMER AFFAIRS']; fundo=#15121C |  | Remotion |
-| K7-3 | 192.0–194.9 | VideoCheio | clip=rv_cpk83_2.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
-| K7-4 | 194.9–197.9 | ObjetoAnimado | objeto=O09.png; fundo=C26.png | ADS: SUSPENDED | Codex+Remotion |
-| K7-5 | 197.9–200.9 | CheckX | fundo=#FFD23F; itens=[['FALSE ADVERTISING?', True]] |  | Remotion |
-| K8-1 | 200.9–204.2 | CheckX | fundo=C27.png; itens=[['NEW LAW', False]] |  | Codex+Remotion |
-| K8-2 | 204.2–207.2 | VideoCheio | clip=rv_natal_12.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
-| P2-1 | 207.2–211.2 | KenBurns | img=C28.png; cred=Illustration |  | Codex+Remotion |
-| P2-2 | 211.2–213.9 | VideoCheio | clip=rv_natal_14.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
-| P2-3 | 213.9–215.9 | NextUp | texto=NEXT UP; img=O10.png; palavra=SWALLOWED. |  | Codex+Remotion |
-| B1-1 | 215.9–218.8 | CartaoItem | nome=BATTLESTAR GALACTICA TOYS; img=O11.png; fundo=C29.png |  | Codex+Remotion |
-| B1-2 | 218.8–221.4 | KenBurns | img=C30.png; cred=Illustration |  | Codex+Remotion |
-| B1-3 | 221.4–224.0 | VideoCheio | clip=rv_natal_5.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
-| B1-4 | 224.0–226.6 | ObjetoAnimado | objeto=O12.png; fundo=C31.png |  | Codex+Remotion |
-| B1-5 | 226.6–229.2 | StillParallax | img=F06.png |  | Codex+Remotion |
-| B2-1 | 229.2–232.3 | Blueprint | cotas=['1¼ INCH'] |  | Remotion |
-| B2-2 | 232.3–235.4 | ObjetoAnimado | objeto=O13.png; fundo=F07.png | 1¼ INCH | Codex+Remotion |
-| B2-3 | 235.4–238.5 | KenBurns | img=C32.png; cred=Illustration |  | Codex+Remotion |
-| B2-4 | 238.5–242.5 | Datilo | linhas=['“DO NOT POINT OR FIRE', 'RED MISSILES INTO MOUTH', 'OR TOWARD FACE.”']; fundo=#FFD23F |  | Remotion |
-| B2-5 | 242.5–245.4 | VideoCheio | clip=rv_cpsc_7.mp4; cred=Source: U.S. CPSC, c. 1974 (CC BY) | ACCIDENTS | liberado |
-| B3-1 | 245.4–248.9 | DocGrifo | img=doc_cpsc_1979_battlestar_cap.png; carimbo=RECALL · JAN 1979; cred=Source: U.S. CPSC, 1979 (public domain) |  | documento |
-| B3-2 | 248.9–251.8 | VideoCheio | clip=rv_cpsc_1.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) |  | liberado |
-| B3-3 | 251.8–254.6 | KenBurns | img=C33.png; cred=Illustration |  | Codex+Remotion |
-| B3-4 | 254.6–257.1 | VideoCheio | clip=rv_cpsc_2.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) |  | liberado |
-| B4-1 | 257.1–260.9 | ObjetoAnimado | objeto=O14.png; fundo=C34.png |  | Codex+Remotion |
-| B4-2 | 260.9–264.8 | ObjetoAnimado | objeto=O15.png; fundo=F08.png | FREE CAR | Codex+Remotion |
-| B4-3 | 264.8–268.6 | CheckX | titulo=1979 MODEL; fundo=C35.png; itens=[['FIRES MISSILES', False]] |  | Codex+Remotion |
-| B4-4 | 268.6–270.6 | VideoCheio | clip=rv_cpsc_3.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) |  | liberado |
-| B5-1 | 270.6–273.4 | Datilo | linhas=["IT'S A GOOD STORY."]; fundo=C36.png |  | Codex+Remotion |
-| B5-2 | 273.4–276.2 | VideoCheio | clip=rv_cpsc_9.mp4; cred=Source: U.S. CPSC, c. 1974 (CC BY) |  | liberado |
-| B5-3 | 276.2–279.1 | KenBurns | img=C37.png; cred=Illustration | THE PAPERWORK | Codex+Remotion |
-| B6-1 | 279.1–282.3 | DocGrifo | img=doc_fr_1979_smallparts_cap.png; carimbo=SMALL PARTS RULE · 1979; cred=Source: Federal Register, 1979 (public domain) |  | documento |
-| B6-2 | 282.3–285.0 | LinhaTempo | fundo=F09.png; marcos=[['1973', 'PROPOSED'], ['1979', 'FINAL']] |  | Codex+Remotion |
-| B6-3 | 285.0–287.7 | VideoCheio | clip=rv_cpsc_8.mp4; cred=Source: U.S. CPSC, c. 1974 (CC BY) |  | liberado |
-| B6-4 | 287.7–290.4 | ObjetoAnimado | objeto=O16.png; fundo=C38.png | UNDER 3 ONLY | Codex+Remotion |
-| B6-5 | 290.4–293.1 | VideoCheio | clip=rv_cpsc_5.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) |  | liberado |
-| B7-1 | 293.1–296.0 | CheckX | fundo=#15121C; itens=[['RECALL', True], ['REDESIGN', True], ['NEW RULE', False]] |  | Remotion |
-| B7-2 | 296.0–299.0 | VideoCheio | clip=rv_cpsc_6.mp4; cred=Source: U.S. CPSC, c. 1974 (CC BY) |  | liberado |
-| B7-3 | 299.0–301.9 | StillParallax | img=F10.png | AIMED AT BABIES | Codex+Remotion |
-| P3-1 | 301.9–305.1 | KenBurns | img=C39.png; cred=Illustration |  | Codex+Remotion |
-| P3-2 | 305.1–307.1 | VideoCheio | clip=rv_natal_7.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
-| P3-3 | 307.1–309.2 | VideoCheio | clip=rv_natal_6.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
-| P3-4 | 309.2–310.9 | NextUp | texto=NEXT UP; img=O17.png; palavra=TRAMPLED. |  | Codex+Remotion |
-| E1-1 | 310.9–314.8 | CartaoItem | nome=TICKLE ME ELMO; img=O18.png; fundo=C40.png |  | Codex+Remotion |
-| E1-2 | 314.8–317.2 | TVRetro | clip=rv_elmo_1.mp4; cred=Source: Tyco TV ad, 1996 |  | terceiro |
-| E1-3 | 317.2–319.1 | VideoCheio | clip=rv_elmo_2.mp4; cred=Source: Tyco TV ad, 1996 |  | terceiro |
-| E1-4 | 319.1–322.6 | Datilo | linhas=['DECEMBER 1996.']; fundo=F11.png |  | Codex+Remotion |
-| E1-5 | 322.6–325.1 | VideoCheio | clip=rv_elmo_3.mp4; cred=Source: Tyco TV ad, 1996 |  | terceiro |
-| E2-1 | 325.1–328.5 | Numero | fundo=C41.png; ate=100000; rotulo=THE FORECAST |  | Codex+Remotion |
-| E2-2 | 328.5–332.0 | KenBurns | img=C42.png; cred=Illustration |  | Codex+Remotion |
-| E2-3 | 332.0–335.4 | Numero | fundo=F12.png; ate=1000000; rotulo=NEW FORECAST |  | Codex+Remotion |
-| E2-4 | 335.4–338.4 | VideoCheio | clip=rv_elmo_8.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
-| E2b-1 | 338.4–341.4 | ObjetoAnimado | objeto=O19.png; fundo=C43.png | A TICKLING CHIMP | Codex+Remotion |
-| E2b-2 | 341.4–344.4 | Grade | fundo=C44.png | 12 COMPANIES: NO | Codex+Remotion |
-| E2b-3 | 344.4–347.5 | KenBurns | img=C45.png; cred=Illustration |  | Codex+Remotion |
-| E2b-4 | 347.5–349.9 | VideoCheio | clip=rv_elmo_9.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
-| E3-1 | 349.9–353.0 | Datilo | linhas=['FREDERICTON, N.B.']; fundo=C46.png |  | Codex+Remotion |
-| E3-2 | 353.0–355.9 | VideoCheio | clip=rv_elmo_4.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
-| E3-3 | 355.9–358.9 | Numero | fundo=F13.png; ate=48; rotulo=ELMOS |  | Codex+Remotion |
-| E4-1 | 358.9–361.9 | VideoCheio | clip=rv_elmo_5.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
-| E4-2 | 361.9–365.3 | KenBurns | img=C47.png; cred=Illustration | ROBERT WALLER, CLERK | Codex+Remotion |
-| E4-3 | 365.3–368.8 | Datilo | linhas=['“THEY', 'RUSHED US.”']; fundo=#FFD23F |  | Remotion |
-| E5-1 | 368.8–371.7 | VideoCheio | clip=rv_elmo_6.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
-| E5-2 | 371.7–374.6 | KenBurns | img=C48.png; cred=Illustration |  | Codex+Remotion |
-| E6-1 | 374.6–378.4 | StillParallax | img=F14.png | UP TO ~30× | Codex+Remotion |
-| E6-2 | 378.4–382.1 | Numero | fundo=C49.png; ate=30; rotulo=THE STORE PRICE |  | Codex+Remotion |
-| E7-1 | 382.1–384.2 | CheckX | fundo=C50.png; itens=[['RECALL', False], ['FINE', False], ['LAW', False]] |  | Codex+Remotion |
-| E7-2 | 384.2–386.2 | VideoCheio | clip=rv_natal_8.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
-| E7-3 | 386.1–387.9 | VideoCheio | clip=rv_natal_9.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
-| E7-4 | 387.9–389.9 | VideoCheio | clip=rv_elmo_7.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
-| E7b-1 | 389.9–392.6 | KenBurns | img=C51.png; cred=Illustration |  | Codex+Remotion |
-| E7b-2 | 392.6–395.2 | StillParallax | img=F15.png |  | Codex+Remotion |
-| E7b-3 | 395.1–397.7 | KenBurns | img=C52.png; cred=Illustration |  | Codex+Remotion |
-| E7b-4 | 397.7–400.9 | Datilo | linhas=['NEIL FRIEDMAN · TYCO:', '“NO ONE PLANS', 'A SHORTAGE.”']; fundo=#FFD23F |  | Remotion |
-| P4-1 | 400.9–404.3 | KenBurns | img=C53.png; cred=Illustration |  | Codex+Remotion |
-| P4-2 | 404.3–406.2 | VideoCheio | clip=rv_natal_4.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) |  | liberado |
-| P4-3 | 406.2–408.1 | NextUp | texto=NEXT UP; img=O20.png; palavra=HAIR. |  | Codex+Remotion |
-| S1-1 | 408.1–410.9 | CartaoItem | nome=SNACKTIME KIDS; img=O21.png; fundo=C54.png |  | Codex+Remotion |
-| S1-2 | 410.9–413.4 | VideoCheio | clip=rv_snack_3.mp4; cred=Source: Mattel TV ad, 1996 |  | terceiro |
-| S1-3 | 413.4–416.0 | TVRetro | clip=rv_snack_1.mp4; cred=Source: Mattel TV ad, 1996 |  | terceiro |
-| S1-4 | 416.0–418.6 | StillParallax | img=F16.png | THE DOLL THAT ATE | Codex+Remotion |
-| S2-1 | 418.6–420.0 | VideoCheio | clip=rv_snack_2.mp4; cred=Source: Mattel TV ad, 1996 |  | terceiro |
-| S2-2 | 420.0–423.9 | ObjetoAnimado | objeto=O22.png; fundo=C55.png | THE OFF SWITCH | Codex+Remotion |
-| S2-3 | 423.9–427.9 | Blueprint | cotas=['MOTORIZED JAWS', 'NO STOP'] |  | Remotion |
-| S2-4 | 427.9–431.8 | KenBurns | img=C56.png; cred=Illustration | CHOMP. | Codex+Remotion |
-| S3-1 | 431.9–434.8 | KenBurns | img=C57.png; cred=Illustration |  | Codex+Remotion |
-| S3-2 | 434.8–437.8 | StillParallax | img=F17.png |  | Codex+Remotion |
-| S3-3 | 437.8–440.7 | Numero | fundo=C58.png; ate=35; rotulo=REPORTS |  | Codex+Remotion |
-| S3-4 | 440.7–443.6 | LinhaTempo | fundo=#15121C; marcos=[['AUG', 'SHIPPING'], ['DEC', 'REPORTS']] |  | Remotion |
-| S4-1 | 443.6–446.8 | DocGrifo | img=doc_cpsc_1996_snacktime_cap.png; carimbo=WARNING LABELS · DEC 31, 1996; cred=Source: U.S. CPSC, 1996 (public domain) |  | documento |
-| S4-2 | 446.8–450.0 | DocGrifo | img=doc_cpsc_1997_snacktime.png; carimbo=PULLED · JAN 6, 1997; cred=Source: U.S. CPSC (public domain) |  | documento |
-| S4-3 | 450.0–452.6 | KenBurns | img=doc_cpsc_1997_snacktime_refund.png; cred=Source: U.S. CPSC, 1997 (public domain) | $40 BACK | documento |
-| S4-4 | 452.6–455.2 | KenBurns | img=C59.png; cred=Illustration |  | Codex+Remotion |
-| S4a-1 | 455.2–458.5 | Numero | fundo=F18.png; ate=500000; rotulo=ALREADY SOLD |  | Codex+Remotion |
-| S4a-2 | 458.5–461.8 | Datilo | linhas=['“JUST MAKING', 'IT OFFICIAL.”']; fundo=#15121C |  | Remotion |
-| S4b-1 | 461.8–465.7 | Numero | fundo=C60.png; ate=80000000; rotulo=ADOPTED |  | Codex+Remotion |
-| S4b-2 | 465.7–469.6 | ObjetoAnimado | objeto=O23.png; fundo=F19.png |  | Codex+Remotion |
-| S5-1 | 469.6–472.1 | VideoCheio | clip=rv_snack_4.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
-| S5-2 | 472.1–476.0 | Datilo | linhas=['ANN BROWN', 'CPSC CHAIRMAN']; fundo=C61.png |  | Codex+Remotion |
-| S5-3 | 476.0–479.8 | Datilo | linhas=['“UPSETTING TO', 'CHILDREN AND ADULTS.”']; fundo=#FFD23F |  | Remotion |
-| S6-1 | 479.9–483.5 | CheckX | fundo=C62.png; itens=[['NEW RULE', False]] |  | Codex+Remotion |
-| S6-2 | 483.5–485.4 | VideoCheio | clip=rv_cpsc_12.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
-| S6-3 | 485.4–489.1 | Datilo | linhas=['“NO SERIOUS', 'SAFETY HAZARD.”']; fundo=F20.png |  | Codex+Remotion |
-| S6-4 | 489.1–492.8 | LinhaTempo | fundo=#15121C; marcos=[['DEC 31', 'LABELS'], ['JAN 6', 'GONE']] |  | Remotion |
-| P5-1 | 492.8–494.2 | VideoCheio | clip=rv_furby_3.mp4; cred=Source: Tiger Electronics TV ad, 1998 |  | terceiro |
-| P5-2 | 494.2–497.2 | KenBurns | img=C63.png; cred=Illustration |  | Codex+Remotion |
-| P5-3 | 497.2–498.8 | NextUp | texto=NEXT UP; img=O24.png; palavra=SPY? |  | Codex+Remotion |
-| F1-1 | 498.9–502.4 | CartaoItem | nome=FURBY; img=O25.png; fundo=C64.png |  | Codex+Remotion |
-| F1-2 | 502.4–505.3 | TVRetro | clip=rv_furby_1.mp4; cred=Source: Tiger Electronics TV ad, 1998 |  | terceiro |
-| F1-3 | 505.3–506.8 | VideoCheio | clip=rv_furby_2.mp4; cred=Source: Tiger Electronics TV ad, 1998 |  | terceiro |
-| F1-4 | 506.8–509.9 | StillParallax | img=F21.png |  | Codex+Remotion |
-| F1-5 | 510.0–513.1 | Datilo | linhas=['DECEMBER 1998.']; fundo=C65.png |  | Codex+Remotion |
-| F2-1 | 513.1–516.3 | KenBurns | img=foto_nsa_hq.png; cred=Photo: National Security Agency (public domain) | NSA | foto-arquivo |
-| F2-2 | 516.3–519.1 | VideoCheio | clip=rv_furby_4.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
-| F2-3 | 519.1–522.3 | ObjetoAnimado | objeto=O26.png; fundo=C66.png | RECORDERS: BANNED | Codex+Remotion |
-| F2-4 | 522.3–525.4 | Datilo | linhas=['“TOYS LIKE', 'FURBIES”']; fundo=F22.png |  | Codex+Remotion |
-| F3-1 | 525.5–529.0 | Datilo | linhas=['ROGER SHIFFMAN', 'TIGER ELECTRONICS']; fundo=C67.png |  | Codex+Remotion |
-| F3-2 | 529.0–533.0 | Datilo | linhas=['“ABSOLUTELY NO ABILITY', 'TO DO ANY RECORDING', 'WHATSOEVER.”']; fundo=#FFD23F |  | Remotion |
-| F3-3 | 533.0–535.5 | VideoCheio | clip=rv_furby_5.mp4; cred=Source: KFMB News 8 San Diego, 1999 |  | terceiro |
-| F4-1 | 535.5–538.6 | KenBurns | img=foto_furbies_2006.png; cred=Photo: danieljordahl, CC BY 2.0 | NO MICROPHONE MEMORY | foto-arquivo |
-| F4-2 | 538.5–541.6 | Blueprint | cotas=['WORDS PRE-LOADED', 'UNLOCKED ON A TIMER'] |  | Remotion |
-| F4-3 | 541.6–544.8 | ObjetoAnimado | objeto=O27.png; fundo=C68.png |  | Codex+Remotion |
-| F4-4 | 544.8–547.9 | KenBurns | img=C69.png; cred=Illustration | ON A SCHEDULE | Codex+Remotion |
-| F5-1 | 547.9–550.9 | CheckX | fundo=C70.png; itens=[['FURBY RULE', False]] |  | Codex+Remotion |
-| F5-2 | 550.9–553.9 | StillParallax | img=F23.png |  | Codex+Remotion |
-| F5-3 | 553.9–556.9 | Datilo | linhas=['SAME OLD', 'RECORDER BAN.']; fundo=#15121C |  | Remotion |
-| P6-1 | 556.9–560.8 | KenBurns | img=C71.png; cred=Illustration |  | Codex+Remotion |
-| P6-2 | 560.8–563.2 | VideoCheio | clip=rv_pw_8.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
-| P6-3 | 563.2–565.2 | NextUp | texto=NEXT UP; img=O28.png; palavra=FIRE. |  | Codex+Remotion |
-| W1-1 | 565.2–568.4 | CartaoItem | nome=POWER WHEELS; img=O29.png; fundo=C72.png |  | Codex+Remotion |
-| W1-2 | 568.4–571.2 | TVRetro | clip=rv_pw_1.mp4; cred=Source: Power Wheels TV ad, 1992 |  | terceiro |
-| W1-3 | 571.2–574.1 | VideoCheio | clip=rv_pw_4.mp4; cred=Source: Power Wheels TV ad, 1992 |  | terceiro |
-| W1-4 | 574.1–576.9 | VideoCheio | clip=rv_pw_5.mp4; cred=Source: Power Wheels TV ad, 1999 |  | terceiro |
-| W1-5 | 576.9–579.8 | StillParallax | img=F24.png |  | Codex+Remotion |
-| W2-1 | 579.8–583.0 | DocGrifo | img=doc_cpsc_1998_powerwheels.png; carimbo=RECALL · OCT 22, 1998; cred=Source: U.S. CPSC (public domain) |  | documento |
-| W2-2 | 583.0–585.7 | Numero | fundo=C73.png; ate=10000000; rotulo=VEHICLES |  | Codex+Remotion |
-| W2-3 | 585.7–588.2 | VideoCheio | clip=rv_pw_3.mp4; cred=Source: Power Wheels TV ad, 1992 |  | terceiro |
-| W2-4 | 588.1–590.9 | ObjetoAnimado | objeto=O30.png; fundo=F25.png | OVERHEAT | Codex+Remotion |
-| W3-1 | 590.9–594.2 | DocGrifo | img=doc_cpsc_1998_powerwheels_fires.png; carimbo=~150 FIRES; cred=Source: U.S. CPSC (public domain) |  | documento |
-| W3-2 | 594.2–597.0 | KenBurns | img=C74.png; cred=Illustration |  | Codex+Remotion |
-| W3-3 | 597.0–598.5 | VideoCheio | clip=rv_pw_6.mp4; cred=Source: Power Wheels TV ad, 1999 |  | terceiro |
-| W3-4 | 598.5–601.2 | StillParallax | img=F26.png |  | Codex+Remotion |
-| W4-1 | 601.2–604.1 | Numero | fundo=C75.png; ate=116; rotulo=FIRES IT HEARD ABOUT |  | Codex+Remotion |
-| W4-2 | 604.1–607.0 | StillParallax | img=F27.png |  | Codex+Remotion |
-| W4-3 | 607.0–609.9 | VideoCheio | clip=rv_pw_7.mp4; cred=Source: KFMB News 8 San Diego, 1999 |  | terceiro |
-| W4-4 | 610.0–612.9 | LinhaTempo | fundo=C76.png; marcos=[['1995', 'FIRST FIRES'], ['1998', 'RECALL']] |  | Codex+Remotion |
-| W4b-1 | 612.9–615.4 | KenBurns | img=C77.png; cred=Illustration |  | Codex+Remotion |
-| W4b-2 | 615.4–617.9 | Datilo | linhas=['ONLY AFTER', 'THE AGENCY ASKED.']; fundo=#15121C |  | Remotion |
-| W5-1 | 618.0–620.8 | Datilo | linhas=['ANN BROWN', 'CPSC CHAIRMAN']; fundo=F28.png |  | Codex+Remotion |
-| W5-2 | 620.8–624.1 | Datilo | linhas=['“KNEW ABOUT HUNDREDS', 'OF PROBLEMS… YET DID', 'NOTHING FOR YEARS.”']; fundo=#FFD23F |  | Remotion |
-| W5-3 | 624.1–626.9 | KenBurns | img=C78.png; cred=Illustration |  | Codex+Remotion |
-| W6-1 | 627.0–630.1 | DocGrifo | img=doc_fr_2001_powerwheels_cap.png; carimbo=$1.1M · 2001; cred=Source: Federal Register, 2001 (public domain) |  | documento |
-| W6-2 | 630.1–632.8 | Numero | fundo=F29.png; ate=1100000; rotulo=CIVIL PENALTY |  | Codex+Remotion |
-| W6-3 | 632.8–635.4 | Datilo | linhas=['“DENYING THE', 'ALLEGATIONS.”']; fundo=#15121C |  | Remotion |
-| W6-4 | 635.4–638.1 | Grade | fundo=C79.png | 3 INSTALLMENTS | Codex+Remotion |
-| W6-5 | 638.1–640.8 | ObjetoAnimado | objeto=O31.png; fundo=C80.png |  | Codex+Remotion |
-| P7-1 | 640.8–644.4 | KenBurns | img=C81.png; cred=Illustration |  | Codex+Remotion |
-| P7-2 | 644.4–648.0 | StillParallax | img=F30.png |  | Codex+Remotion |
-| P7-3 | 648.0–650.0 | NextUp | texto=NEXT UP; img=O32.png; palavra=COMA. |  | Codex+Remotion |
-| A1-1 | 650.0–653.2 | CartaoItem | nome=AQUA DOTS; img=O33.png; fundo=C82.png |  | Codex+Remotion |
-| A1-2 | 653.2–656.0 | TVRetro | clip=rv_aqua_4.mp4; cred=Source: Aqua Dots TV ad, 2007 |  | terceiro |
-| A1-3 | 656.0–658.9 | VideoCheio | clip=rv_aqua_5.mp4; cred=Source: Aqua Dots TV ad, 2007 |  | terceiro |
-| A1-4 | 658.9–661.7 | VideoCheio | clip=rv_aqua_6.mp4; cred=Source: Aqua Dots TV ad, 2007 |  | terceiro |
-| A1-5 | 661.7–664.6 | VideoCheio | clip=rv_aqua_2.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) | “ARTS & CRAFTS” | liberado |
-| A2-1 | 664.5–667.2 | ObjetoAnimado | objeto=O34.png; fundo=C83.png | 1,5-PENTANEDIOL | Codex+Remotion |
-| A2-2 | 667.2–669.8 | KenBurns | img=C84.png; cred=Illustration |  | Codex+Remotion |
-| A2-3 | 669.8–672.4 | ObjetoAnimado | objeto=O35.png; fundo=F31.png | 1,4-BUTANEDIOL | Codex+Remotion |
-| A2-4 | 672.4–675.0 | VideoCheio | clip=rv_aqua_1.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
-| A3-1 | 675.0–677.8 | Blueprint | cotas=['1,4-BUTANEDIOL', '→ GHB IN THE BODY'] |  | Remotion |
-| A3-2 | 677.8–681.1 | DocGrifo | img=doc_cpsc_2007_aquadots_coma.png; carimbo=COMA · 2007; cred=Source: U.S. CPSC (public domain) |  | documento |
-| A3-3 | 681.1–683.9 | KenBurns | img=C85.png; cred=Illustration |  | Codex+Remotion |
-| A3-4 | 683.9–686.7 | StillParallax | img=F32.png |  | Codex+Remotion |
-| A3-5 | 686.7–689.4 | Datilo | linhas=['GHB:', 'THE “KNOCKOUT DRUG”']; fundo=#FFD23F |  | Remotion |
-| A4-1 | 689.5–692.9 | KenBurns | img=C86.png; cred=Illustration |  | Codex+Remotion |
-| A4-2 | 692.9–696.3 | Numero | fundo=F33.png; ate=5; rotulo=DAYS IN HOSPITAL |  | Codex+Remotion |
-| A4-3 | 696.3–698.2 | VideoCheio | clip=rv_cpsc_11.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
-| A4b-1 | 698.2–700.8 | KenBurns | img=C87.png; cred=Illustration | RECALL · NOV 7, 2007 | Codex+Remotion |
-| A4b-2 | 700.8–703.3 | Numero | fundo=C88.png; ate=4200000; rotulo=KITS RECALLED |  | Codex+Remotion |
-| A4b-3 | 703.3–705.9 | StillParallax | img=F34.png |  | Codex+Remotion |
-| A5-1 | 705.9–708.6 | LinhaTempo | fundo=F35.png; marcos=[['NOV 7', 'RECALL'], ['DEC 25', 'CHRISTMAS']] |  | Codex+Remotion |
-| A5-2 | 708.6–711.4 | KenBurns | img=C89.png; cred=Illustration |  | Codex+Remotion |
-| A6-1 | 711.5–714.3 | Datilo | linhas=["RICHARD O'BRIEN", 'CPSC']; fundo=C90.png |  | Codex+Remotion |
-| A6-2 | 714.3–717.2 | KenBurns | img=C91.png; cred=Illustration |  | Codex+Remotion |
-| A6-3 | 717.2–720.1 | StillParallax | img=F36.png |  | Codex+Remotion |
-| A6-4 | 720.1–723.0 | Datilo | linhas=['“BEADS THAT', 'STUCK BETTER”']; fundo=#15121C |  | Remotion |
-| A6-5 | 723.0–725.9 | KenBurns | img=C92.png; cred=Illustration |  | Codex+Remotion |
-| A7-1 | 725.9–729.2 | DocGrifo | img=doc_fr_2011_spinmaster_cap.png; carimbo=$1.3M · 2011; cred=Source: Federal Register, 2011 (public domain) |  | documento |
-| A7-2 | 729.2–732.0 | Numero | fundo=F37.png; ate=1300000; rotulo=CIVIL PENALTY |  | Codex+Remotion |
-| A7-3 | 732.0–734.8 | CheckX | fundo=C93.png; itens=[['REPORTED IN TIME', False]] |  | Codex+Remotion |
-| A7-4 | 734.8–737.6 | KenBurns | img=C94.png; cred=Illustration | A BIGGER CHANGE | Codex+Remotion |
-| A7-5 | 737.6–740.3 | StillParallax | img=F38.png |  | Codex+Remotion |
-| P8-1 | 740.4–743.4 | KenBurns | img=C95.png; cred=Illustration |  | Codex+Remotion |
-| P8-2 | 743.4–746.5 | VideoCheio | clip=rv_mag_5.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
-| P8-3 | 746.5–748.4 | VideoCheio | clip=rv_natal_10.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
-| P8-4 | 748.5–750.2 | NextUp | texto=NEXT UP; img=O36.png; palavra=SURGERY. |  | Codex+Remotion |
-| M1-1 | 750.1–753.9 | CartaoItem | nome=MAGNETIX; img=O37.png; fundo=C96.png |  | Codex+Remotion |
-| M1-2 | 753.9–756.4 | TVRetro | clip=rv_mag_1.mp4; cred=Source: RoseArt TV ad, 2005 |  | terceiro |
-| M1-3 | 756.4–757.8 | VideoCheio | clip=rv_mag_2.mp4; cred=Source: RoseArt TV ad, 2005 |  | terceiro |
-| M1-4 | 757.8–760.8 | VideoCheio | clip=rv_mag_3.mp4; cred=Source: RoseArt TV ad, 2005 |  | terceiro |
-| M1-5 | 760.8–764.1 | ObjetoAnimado | objeto=O38.png; fundo=F39.png | IT FALLS OUT | Codex+Remotion |
-| M2-1 | 764.1–766.9 | Blueprint | cotas=['2+ MAGNETS', 'PINCH THROUGH THE WALLS'] |  | Remotion |
-| M2-2 | 766.9–769.6 | KenBurns | img=C97.png; cred=Illustration |  | Codex+Remotion |
-| M2-3 | 769.6–772.3 | VideoCheio | clip=rv_mag_4.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) | SMALL MAGNETS | liberado |
-| M2-4 | 772.3–775.1 | ObjetoAnimado | objeto=O39.png; fundo=C98.png |  | Codex+Remotion |
-| M3-1 | 775.0–777.4 | KenBurns | img=C99.png; cred=Illustration |  | Codex+Remotion |
-| M3-2 | 777.4–779.8 | Datilo | linhas=['THANKSGIVING', '2005.']; fundo=F40.png |  | Codex+Remotion |
-| M4-1 | 779.8–782.8 | DocGrifo | img=doc_cpsc_2006_magnetix.png; carimbo=RECALL · MARCH 2006; cred=Source: U.S. CPSC (public domain) |  | documento |
-| M4-2 | 782.8–785.3 | Numero | fundo=C100.png; ate=3800000; rotulo=SETS |  | Codex+Remotion |
-| M4-3 | 785.3–787.8 | Datilo | linhas=['“UNUSUALLY', 'ABUSIVE PLAY”']; fundo=F41.png |  | Codex+Remotion |
-| M4-4 | 787.8–790.2 | VideoCheio | clip=rv_mag_6.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
-| M4b-1 | 790.2–793.1 | Numero | fundo=C101.png; ate=1000; rotulo=COMPLAINTS |  | Codex+Remotion |
-| M4b-2 | 793.1–795.9 | StillParallax | img=F42.png |  | Codex+Remotion |
-| M4b-3 | 795.9–797.9 | VideoCheio | clip=rv_cpsc_10.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
-| M5-1 | 797.9–801.1 | DocGrifo | img=doc_cpsc_2007_magnetix_expanded.png; carimbo=APRIL 2007 · 4M+; cred=Source: U.S. CPSC (public domain) |  | documento |
-| M5-2 | 801.1–803.8 | Numero | fundo=C102.png; ate=27; rotulo=CHILDREN HURT |  | Codex+Remotion |
-| M5-3 | 803.8–806.5 | Datilo | linhas=['NANCY NORD', 'ACTING CPSC CHAIRMAN']; fundo=F43.png |  | Codex+Remotion |
-| M5-4 | 806.5–809.2 | Datilo | linhas=['“DEEPLY CONCERNED”']; fundo=#FFD23F |  | Remotion |
-| M5b-1 | 809.2–812.8 | DocGrifo | img=doc_hearing_2007_magnetix.png; carimbo=SENATE · 2007; cred=Source: U.S. Congress hearing record, 2007 (public domain) |  | documento |
-| M5b-2 | 812.8–816.0 | Datilo | linhas=['SEN. DICK DURBIN:', '“A GUNSHOT WOUND', 'TO THE STOMACH”']; fundo=#15121C |  | Remotion |
-| M6-1 | 816.0–819.2 | KenBurns | img=C103.png; cred=Illustration |  | Codex+Remotion |
-| M6-2 | 819.2–822.5 | Datilo | linhas=['ASTM F963-07', 'FIRST MAGNET LIMIT']; fundo=F44.png |  | Codex+Remotion |
-| M6-3 | 822.5–825.7 | CheckX | fundo=C104.png; itens=[['VOLUNTARY', True], ['LAW', False]] |  | Codex+Remotion |
-| M6-4 | 825.6–828.9 | Datilo | linhas=['A GUIDELINE,', 'NOT A LAW.']; fundo=#FFD23F |  | Remotion |
-| M7-1 | 828.9–831.5 | KenBurns | img=C105.png; cred=Illustration |  | Codex+Remotion |
-| M7-2 | 831.5–834.1 | Datilo | linhas=['THE HOLE.']; fundo=#15121C |  | Remotion |
-| P9-1 | 834.0–836.3 | VideoCheio | clip=rv_chumbo_1.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
-| P9-2 | 836.3–838.2 | VideoCheio | clip=rv_natal_3.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) | LEAD SOLDIER | liberado |
-| P9-3 | 838.2–839.5 | NextUp | texto=NEXT UP; img=O40.png; palavra=LEAD. |  | Codex+Remotion |
-| L1-1 | 839.5–842.4 | CartaoItem | nome=LEAD-PAINT TOYS; img=O41.png; fundo=C106.png |  | Codex+Remotion |
-| L1-2 | 842.4–845.1 | KenBurns | img=C107.png; cred=Illustration |  | Codex+Remotion |
-| L1-3 | 845.1–847.8 | StillParallax | img=F45.png |  | Codex+Remotion |
-| L1-4 | 847.8–850.6 | VideoCheio | clip=rv_chumbo_12.mp4; cred=Source: U.S. CPSC, 2011 (CC BY) |  | liberado |
-| L1-5 | 850.5–853.2 | Datilo | linhas=['SUMMER 2007.']; fundo=C108.png |  | Codex+Remotion |
-| L2-1 | 853.2–857.0 | DocGrifo | img=doc_cpsc_2007_fisherprice.png; carimbo=RECALL · AUG 2, 2007; cred=Source: U.S. CPSC (public domain) |  | documento |
-| L2-2 | 857.0–860.1 | Numero | fundo=C109.png; ate=967000; rotulo=TOYS |  | Codex+Remotion |
-| L2-3 | 860.1–863.9 | DocGrifo | img=doc_cpsc_2007_sarge.png; carimbo=SARGE · AUG 2007; cred=Source: U.S. CPSC (public domain) |  | documento |
-| L2-4 | 863.9–865.9 | VideoCheio | clip=rv_chumbo_2.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
-| L3-1 | 865.9–868.0 | VideoCheio | clip=rv_chumbo_3.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
-| L3-2 | 868.0–870.9 | KenBurns | img=C110.png; cred=Illustration |  | Codex+Remotion |
-| L3-3 | 870.9–873.6 | VideoCheio | clip=rv_chumbo_4.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
-| L3-4 | 873.6–876.5 | StillParallax | img=F46.png |  | Codex+Remotion |
-| L4-1 | 876.5–880.3 | DocGrifo | img=doc_hearing_2007_senado.png; carimbo=SENATE · SEPT 2007; cred=Source: U.S. Congress hearing record, 2007 (public domain) |  | documento |
-| L4-2 | 880.3–883.4 | Datilo | linhas=['BOB ECKERT', 'MATTEL CEO']; fundo=C111.png |  | Codex+Remotion |
-| L4-3 | 883.4–886.5 | Datilo | linhas=['“AS A DAD.”']; fundo=#FFD23F |  | Remotion |
-| L4b-1 | 886.5–889.1 | Datilo | linhas=['< ½ OF 1%']; fundo=F47.png |  | Codex+Remotion |
-| L4b-2 | 889.1–891.7 | Datilo | linhas=['“THAT NUMBER', 'SHOULD BE ZERO.”']; fundo=#15121C |  | Remotion |
-| L4b-3 | 891.7–894.9 | DocGrifo | img=doc_hearing_2007_sarge.png; carimbo=HEARING · 2007; cred=Source: U.S. Congress hearing record, 2007 (public domain) |  | documento |
-| L5-1 | 894.9–898.5 | DocGrifo | img=doc_hearing_2007_camara.png; carimbo=HOUSE · SEPT 2007; cred=Source: U.S. Congress hearing record, 2007 (public domain) |  | documento |
-| L5-2 | 898.5–901.6 | KenBurns | img=C112.png; cred=Illustration | NO REQUIREMENT | Codex+Remotion |
-| L5-3 | 901.6–903.5 | VideoCheio | clip=rv_chumbo_5.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
-| L5-4 | 903.5–905.9 | VideoCheio | clip=rv_chumbo_6.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
-| L6-1 | 906.0–908.4 | DocGrifo | img=doc_cpsia_2008_titulo.png; carimbo=LAW · AUG 14, 2008; cred=Source: Pub. L. 110-314, 2008 (public domain) |  | documento |
-| L6-2 | 908.4–910.4 | VideoCheio | clip=rv_cpsia_1.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
-| L6-3 | 910.4–912.8 | DocGrifo | img=doc_cpsia_2008_600ppm.png; carimbo=LEAD LIMITS; cred=Source: Pub. L. 110-314, 2008 (public domain) |  | documento |
-| L6-4 | 912.8–914.8 | Numero | fundo=C113.png; ate=90; rotulo=PPM IN TOY PAINT |  | Codex+Remotion |
-| L6-5 | 914.8–917.2 | DocGrifo | img=doc_cpsia_2008_100ppm.png; carimbo=THIRD-PARTY TESTING; cred=Source: Pub. L. 110-314, 2008 (public domain) |  | documento |
-| L6-6 | 917.2–919.1 | VideoCheio | clip=rv_chumbo_7.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
-| L6-7 | 919.1–921.1 | KenBurns | img=doc_fr_1977_leadpaint_ban.png; cred=Source: Federal Register, 1977 (public domain) | 1977: 600 PPM | documento |
-| L7-1 | 921.1–923.4 | VideoCheio | clip=rv_gilbert_6.mp4 | REMEMBER? | Remotion |
-| L7-2 | 923.4–925.7 | VideoCheio | clip=rv_chumbo_8.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
-| L7-3 | 925.7–928.0 | VideoCheio | clip=rv_chumbo_10.mp4; cred=Source: U.S. CPSC, 2011 (CC BY) |  | liberado |
-| L7-4 | 928.0–930.2 | KenBurns | img=C114.png; cred=Illustration |  | Codex+Remotion |
-| L8-1 | 930.2–933.0 | VideoCheio | clip=rv_chumbo_11.mp4; cred=Source: U.S. CPSC, 2011 (CC BY) |  | liberado |
-| L8-2 | 933.0–935.8 | VideoCheio | clip=rv_cpsia_2.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
-| L8-3 | 935.8–937.5 | VideoCheio | clip=rv_chumbo_9.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
-| FC1-1 | 937.5–939.4 | VideoCheio | clip=rv_cpsia_3.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
-| FC1-2 | 939.5–941.4 | VideoCheio | clip=rv_natal_2.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) |  | liberado |
-| FC1-3 | 941.4–943.3 | KenBurns | img=C115.png; cred=Illustration |  | Codex+Remotion |
-| FC1-4 | 943.3–945.2 | VideoCheio | clip=rv_cpsia_4.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
-| FC1-5 | 945.2–947.4 | Datilo | linhas=['NAUGHTIEST NAME', 'ON THE LIST:', 'THE RULEBOOK.']; fundo=F48.png |  | Codex+Remotion |
-| FC2-1 | 947.5–949.4 | VideoCheio | clip=rv_cpsia_5.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
-| FC2-2 | 949.4–953.0 | ObjetoAnimado | objeto=O42.png; fundo=C116.png |  | Codex+Remotion |
-| FC2-3 | 953.0–957.0 | CartaoVideo | texto=WATCH NEXT; titulo=THE MOST DANGEROUS VINTAGE CANDY EVER SOLD; img=thumb_002_A.jpg |  | Remotion |
+| H1-1 | 0.0–1.7 | VideoCheio | clip=rv_gilbert_1.mp4; cred=Source: The National WWII Museum | REAL URANIUM | terceiro |
+| H1-2 | 1.7–2.8 | VideoCheio | clip=rv_gilbert_15.mp4; cred=Source: Universal Newsreel, 1946 (public domain) |  | liberado |
+| H1-3 | 2.8–4.3 | VideoCheio | clip=rv_aqua_3.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) | KNOCKOUT DRUG | liberado |
+| H1-4 | 4.3–5.4 | VideoCheio | clip=rv_cpk83_3.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
+| H1-5 | 5.4–6.3 | VideoCheio | clip=rv_pw_2.mp4; cred=Source: Power Wheels TV ad, 1992 |  | terceiro |
+| H1-6 | 6.3–7.2 | VideoCheio | clip=rv_mag_2.mp4; cred=Source: RoseArt TV ad, 2005 |  | terceiro |
+| H1-7 | 7.2–8.5 | VideoCheio | clip=rv_natal_1.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) | NAUGHTY LIST | liberado |
+| H1-8 | 8.5–10.4 | TituloVideo | texto=THE MOST CONTROVERSIAL CHRISTMAS TOYS EVER MADE |  | Remotion |
+| G1-1 | 10.4–12.7 | CartaoItem | nome=U-238 ATOMIC ENERGY LAB; img=O01.png; fundo=C01.png |  | Codex+Remotion |
+| G1-2 | 12.7–14.8 | VideoCheio | clip=rv_natal_11.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
+| G1-3 | 14.8–16.8 | VideoCheio | clip=rv_natal_13.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
+| G1-4 | 16.8–18.9 | StillParallax | img=F01.png |  | Codex+Remotion |
+| G1-5 | 18.9–21.0 | Datilo | linhas=['CHRISTMAS, 1950.']; fundo=C02.png |  | Codex+Remotion |
+| G1-6 | 21.0–23.1 | VideoCheio | clip=rv_gilbert_27.mp4; cred=Source: United World Films, 1960 (public domain) | GEIGER COUNTER | liberado |
+| G1-7 | 23.1–25.1 | VideoCheio | clip=rv_gilbert_5.mp4; cred=Source: The National WWII Museum | 4 JARS OF ORE | terceiro |
+| G1-8 | 25.1–27.2 | ObjetoAnimado | objeto=O02.png; fundo=C03.png |  | Codex+Remotion |
+| G2-1 | 27.2–29.4 | KenBurns | img=foto_gilbert_kit_pd.png; cred=Photo: Tiia Monto (public domain) | U-238 ATOMIC ENERGY LAB | foto-arquivo |
+| G2-2 | 29.4–31.6 | VideoCheio | clip=rv_gilbert_2.mp4; cred=Source: The National WWII Museum |  | terceiro |
+| G2-3 | 31.6–33.8 | Datilo | linhas=['ALFRED CARLTON GILBERT', 'NEW HAVEN, CONN.']; fundo=C04.png |  | Codex+Remotion |
+| G2-4 | 33.8–36.0 | ObjetoAnimado | objeto=O03.png; fundo=C05.png | THE ERECTOR SET GUY | Codex+Remotion |
+| G2-5 | 36.0–38.2 | VideoCheio | clip=rv_gilbert_3.mp4; cred=Source: The National WWII Museum |  | terceiro |
+| G3-1 | 38.2–39.9 | VideoCheio | clip=rv_gilbert_4.mp4; cred=Source: The National WWII Museum |  | terceiro |
+| G3-2 | 39.9–41.5 | KenBurns | img=foto_gilbert_kit_open.png; cred=Photo: Brstein, CC BY-SA 4.0 | RADIOACTIVE SOURCES | foto-arquivo |
+| G3-3 | 41.5–43.2 | KenBurns | img=C06.png; cred=Illustration | CLOUD CHAMBER | Codex+Remotion |
+| G3-4 | 43.2–44.8 | VideoCheio | clip=rv_gilbert_7.mp4; cred=Source: 'A Is for Atom', 1953 (public domain) |  | liberado |
+| G3-5 | 44.8–46.5 | VideoCheio | clip=rv_gilbert_20.mp4; cred=Source: U.S. Atomic Energy Commission, 1949 (public domain) |  | liberado |
+| G3-6 | 46.5–48.2 | KenBurns | img=C07.png; cred=Illustration |  | Codex+Remotion |
+| G3-7 | 48.2–49.8 | VideoCheio | clip=rv_gilbert_17.mp4; cred=Source: U.S. Atomic Energy Commission, 1949 (public domain) |  | liberado |
+| G3-8 | 49.8–51.6 | Datilo | linhas=['“THE CLOSEST MAN', 'HAS COME TO', 'WATCHING THE ATOM”']; fundo=#FFD23F |  | Remotion |
+| G3-9 | 51.6–53.3 | VideoCheio | clip=rv_gilbert_8.mp4; cred=Source: 'A Is for Atom', 1953 (public domain) |  | liberado |
+| G4-1 | 53.3–55.4 | VideoCheio | clip=rv_gilbert_6.mp4; cred=Source: The National WWII Museum | PROSPECTING FOR URANIUM | terceiro |
+| G4-2 | 55.4–57.4 | KenBurns | img=foto_gilbert_kit_wwii.png; cred=Photo: Daniel Hartwig, CC BY 2.0 |  | foto-arquivo |
+| G4-3 | 57.4–59.5 | VideoCheio | clip=rv_gilbert_21.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
+| G4-4 | 59.5–61.5 | KenBurns | img=C08.png; cred=Illustration | STANDARD EQUIPMENT | Codex+Remotion |
+| G4-5 | 61.5–63.6 | VideoCheio | clip=rv_gilbert_22.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
+| G5-1 | 63.6–66.3 | Datilo | linhas=["“DON'T OPEN", 'THE ORE JARS.”']; fundo=C09.png |  | Codex+Remotion |
+| G5-2 | 66.3–69.0 | ObjetoAnimado | objeto=O04.png; fundo=C10.png | FLAKES & CRUMBLES | Codex+Remotion |
+| G5-3 | 69.0–71.5 | VideoCheio | clip=rv_gilbert_28.mp4; cred=Source: United World Films, 1960 (public domain) |  | liberado |
+| G5-4 | 71.5–74.2 | VideoCheio | clip=rv_gilbert_18.mp4; cred=Source: U.S. Atomic Energy Commission, 1949 (public domain) |  | liberado |
+| G5-5 | 74.2–76.9 | VideoCheio | clip=rv_gilbert_24.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) | IN A KID'S BEDROOM | liberado |
+| G6-1 | 76.9–79.8 | Datilo | linhas=['$49.50', 'IN 1950.']; fundo=C11.png | A LOT OF CHRISTMAS | Codex+Remotion |
+| G6-2 | 79.8–82.7 | KenBurns | img=foto_gilbert_kit_bysa.png; cred=Photo: Atomicdragon136, CC BY-SA 4.0 | FEWER THAN 5,000 SOLD | foto-arquivo |
+| G6-3 | 82.7–85.5 | VideoCheio | clip=rv_gilbert_9.mp4; cred=Source: 'A Is for Atom', 1953 (public domain) |  | liberado |
+| G6-4 | 85.5–88.4 | KenBurns | img=C12.png; cred=Illustration | “HIGH PRICE” | Codex+Remotion |
+| G7-1 | 88.4–92.3 | CheckX | titulo=AFTER 1950; fundo=C13.png; itens=[['LAW', False], ['RECALL', False]] |  | Codex+Remotion |
+| G7-2 | 92.3–95.3 | VideoCheio | clip=rv_gilbert_19.mp4; cred=Source: U.S. Atomic Energy Commission, 1949 (public domain) |  | liberado |
+| G7-3 | 95.3–99.2 | LinhaTempo | fundo=#15121C; marcos=[['1950', 'IN THE CATALOG'], ['1951', 'GONE']] |  | Remotion |
+| G8-1 | 99.2–101.8 | VideoCheio | clip=rv_gilbert_25.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
+| G8-2 | 101.8–104.4 | ObjetoAnimado | objeto=O05.png; fundo=C14.png | REMEMBER THIS | Codex+Remotion |
+| G8-3 | 104.4–107.0 | VideoCheio | clip=rv_cpsc_4.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) | RULES | liberado |
+| P1-1 | 107.0–110.0 | VideoCheio | clip=rv_gilbert_26.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
+| P1-2 | 110.0–111.7 | VideoCheio | clip=rv_gilbert_31.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) |  | liberado |
+| P1-3 | 111.7–114.1 | VideoCheio | clip=rv_gilbert_30.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) |  | liberado |
+| P1-4 | 114.1–116.1 | NextUp | texto=NEXT UP; img=O06.png; palavra=CRUSHED. |  | Codex+Remotion |
+| K1-1 | 116.1–119.2 | CartaoItem | nome=CABBAGE PATCH KIDS; img=O07.png; fundo=C15.png |  | Codex+Remotion |
+| K1-2 | 119.2–121.9 | TVRetro | clip=rv_cpk83_7.mp4; cred=Source: Coleco TV ad, 1983 |  | terceiro |
+| K1-3 | 121.9–124.7 | VideoCheio | clip=rv_cpk83_5.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
+| K1-4 | 124.7–127.5 | StillParallax | img=F02.png |  | Codex+Remotion |
+| K1-5 | 127.5–130.3 | Datilo | linhas=['NOVEMBER 1983.']; fundo=C16.png |  | Codex+Remotion |
+| K2-1 | 130.3–132.7 | VideoCheio | clip=rv_cpk83_8.mp4; cred=Source: Coleco TV ad, 1983 |  | terceiro |
+| K2-2 | 132.7–136.7 | KenBurns | img=C17.png; cred=Illustration |  | Codex+Remotion |
+| K2-3 | 136.7–140.7 | Datilo | linhas=['ARNOLD GREENBERG · COLECO:', '“WE CREATE', 'THE DEMAND ITSELF.”']; fundo=#FFD23F |  | Remotion |
+| K2-4 | 140.7–144.7 | KenBurns | img=C18.png; cred=Illustration | NO DOLLS | Codex+Remotion |
+| K3-1 | 144.7–148.7 | Datilo | linhas=['WILKES-BARRE, PA.']; fundo=C19.png |  | Codex+Remotion |
+| K3-2 | 148.7–151.6 | VideoCheio | clip=rv_cpk83_4.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
+| K3-3 | 151.6–155.6 | Numero | fundo=F03.png; ate=1000; rotulo=PEOPLE |  | Codex+Remotion |
+| K3-4 | 155.6–157.0 | VideoCheio | clip=rv_cpk83_3.mp4; cred=Source: local TV news, Dec. 1983 | THE CRUSH | terceiro |
+| K4-1 | 157.0–160.0 | VideoCheio | clip=rv_cpk83_6.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
+| K4-2 | 160.0–164.0 | ObjetoAnimado | objeto=O08.png; fundo=C20.png | WILLIAM SHIGO | Codex+Remotion |
+| K4-3 | 164.0–168.0 | Datilo | linhas=['“GET BACK,', "YOU'RE BREAKING", 'MY LEGS.”']; fundo=#15121C |  | Remotion |
+| K5-1 | 168.0–171.2 | KenBurns | img=C21.png; cred=Illustration | BROKEN LEG | Codex+Remotion |
+| K5-2 | 171.2–174.2 | VideoCheio | clip=rv_cpk83_1.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
+| K5-3 | 174.2–177.5 | Datilo | linhas=['CHARLESTON, W.VA.']; fundo=F04.png |  | Codex+Remotion |
+| K5-4 | 177.5–180.8 | Datilo | linhas=['“IT GOT UGLY.”']; fundo=#FFD23F |  | Remotion |
+| K6-1 | 180.8–183.7 | KenBurns | img=C22.png; cred=Illustration |  | Codex+Remotion |
+| K6-2 | 183.7–186.7 | StillParallax | img=F05.png |  | Codex+Remotion |
+| K6-3 | 186.7–189.7 | KenBurns | img=C23.png; cred=Illustration | A RADIO JOKE | Codex+Remotion |
+| K6-4 | 189.7–192.7 | KenBurns | img=C24.png; cred=Illustration |  | Codex+Remotion |
+| K7-1 | 192.7–196.2 | KenBurns | img=C25.png; cred=Illustration |  | Codex+Remotion |
+| K7-2 | 196.2–199.8 | Datilo | linhas=['JAMES PICKEN', 'NASSAU COUNTY', 'CONSUMER AFFAIRS']; fundo=#15121C |  | Remotion |
+| K7-3 | 199.8–202.8 | VideoCheio | clip=rv_cpk83_2.mp4; cred=Source: local TV news, Dec. 1983 |  | terceiro |
+| K7-4 | 202.8–206.4 | ObjetoAnimado | objeto=O09.png; fundo=C26.png | ADS: SUSPENDED | Codex+Remotion |
+| K7-5 | 206.4–210.0 | CheckX | fundo=#FFD23F; itens=[['FALSE ADVERTISING?', True]] |  | Remotion |
+| K8-1 | 210.0–213.1 | CheckX | fundo=C27.png; itens=[['NEW LAW', False]] |  | Codex+Remotion |
+| K8-2 | 213.1–216.1 | VideoCheio | clip=rv_natal_12.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
+| P2-1 | 216.1–219.8 | KenBurns | img=C28.png; cred=Illustration |  | Codex+Remotion |
+| P2-2 | 219.8–222.6 | VideoCheio | clip=rv_natal_14.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
+| P2-3 | 222.6–224.6 | NextUp | texto=NEXT UP; img=O10.png; palavra=SWALLOWED. |  | Codex+Remotion |
+| B1-1 | 224.6–228.3 | CartaoItem | nome=BATTLESTAR GALACTICA TOYS; img=O11.png; fundo=C29.png |  | Codex+Remotion |
+| B1-2 | 228.3–231.6 | KenBurns | img=C30.png; cred=Illustration |  | Codex+Remotion |
+| B1-3 | 231.6–234.5 | VideoCheio | clip=rv_natal_5.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
+| B1-4 | 234.5–237.9 | ObjetoAnimado | objeto=O12.png; fundo=C31.png |  | Codex+Remotion |
+| B1-5 | 237.9–241.3 | StillParallax | img=F06.png |  | Codex+Remotion |
+| B2-1 | 241.3–244.0 | Blueprint | cotas=['1¼ INCH'] |  | Remotion |
+| B2-2 | 244.0–246.8 | ObjetoAnimado | objeto=O13.png; fundo=F07.png | 1¼ INCH | Codex+Remotion |
+| B2-3 | 246.8–249.6 | KenBurns | img=C32.png; cred=Illustration |  | Codex+Remotion |
+| B2-4 | 249.6–253.2 | Datilo | linhas=['“DO NOT POINT OR FIRE', 'RED MISSILES INTO MOUTH', 'OR TOWARD FACE.”']; fundo=#FFD23F |  | Remotion |
+| B2-5 | 253.2–256.0 | VideoCheio | clip=rv_cpsc_7.mp4; cred=Source: U.S. CPSC, c. 1974 (CC BY) | ACCIDENTS | liberado |
+| B3-1 | 256.0–260.0 | DocGrifo | img=doc_cpsc_1979_battlestar_cap.png; carimbo=RECALL · JAN 1979; cred=Source: U.S. CPSC, 1979 (public domain) |  | documento |
+| B3-2 | 260.0–262.9 | VideoCheio | clip=rv_cpsc_1.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) |  | liberado |
+| B3-3 | 262.9–266.7 | KenBurns | img=C33.png; cred=Illustration |  | Codex+Remotion |
+| B3-4 | 266.7–269.2 | VideoCheio | clip=rv_cpsc_2.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) |  | liberado |
+| B4-1 | 269.2–273.0 | ObjetoAnimado | objeto=O14.png; fundo=C34.png |  | Codex+Remotion |
+| B4-2 | 273.0–276.9 | ObjetoAnimado | objeto=O15.png; fundo=F08.png | FREE CAR | Codex+Remotion |
+| B4-3 | 276.9–280.7 | CheckX | titulo=1979 MODEL; fundo=C35.png; itens=[['FIRES MISSILES', False]] |  | Codex+Remotion |
+| B4-4 | 280.7–282.7 | VideoCheio | clip=rv_cpsc_3.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) |  | liberado |
+| B5-1 | 282.7–285.6 | Datilo | linhas=["IT'S A GOOD STORY."]; fundo=C36.png |  | Codex+Remotion |
+| B5-2 | 285.6–288.5 | VideoCheio | clip=rv_cpsc_9.mp4; cred=Source: U.S. CPSC, c. 1974 (CC BY) |  | liberado |
+| B5-3 | 288.5–291.4 | KenBurns | img=C37.png; cred=Illustration | THE PAPERWORK | Codex+Remotion |
+| B6-1 | 291.4–294.6 | DocGrifo | img=doc_fr_1979_smallparts_cap.png; carimbo=SMALL PARTS RULE · 1979; cred=Source: Federal Register, 1979 (public domain) |  | documento |
+| B6-2 | 294.6–297.4 | LinhaTempo | fundo=F09.png; marcos=[['1973', 'PROPOSED'], ['1979', 'FINAL']] |  | Codex+Remotion |
+| B6-3 | 297.4–300.1 | VideoCheio | clip=rv_cpsc_8.mp4; cred=Source: U.S. CPSC, c. 1974 (CC BY) |  | liberado |
+| B6-4 | 300.1–302.8 | ObjetoAnimado | objeto=O16.png; fundo=C38.png | UNDER 3 ONLY | Codex+Remotion |
+| B6-5 | 302.8–305.6 | VideoCheio | clip=rv_cpsc_5.mp4; cred=Source: U.S. CPSC, c. 1978 (CC BY) |  | liberado |
+| B7-1 | 305.6–308.6 | CheckX | fundo=#15121C; itens=[['RECALL', True], ['REDESIGN', True], ['NEW RULE', False]] |  | Remotion |
+| B7-2 | 308.6–311.6 | VideoCheio | clip=rv_cpsc_6.mp4; cred=Source: U.S. CPSC, c. 1974 (CC BY) |  | liberado |
+| B7-3 | 311.6–314.7 | StillParallax | img=F10.png | AIMED AT BABIES | Codex+Remotion |
+| P3-1 | 314.7–317.0 | KenBurns | img=C39.png; cred=Illustration |  | Codex+Remotion |
+| P3-2 | 317.0–318.9 | VideoCheio | clip=rv_natal_7.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
+| P3-3 | 318.9–321.0 | VideoCheio | clip=rv_natal_6.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
+| P3-4 | 321.0–322.3 | NextUp | texto=NEXT UP; img=O17.png; palavra=TRAMPLED. |  | Codex+Remotion |
+| E1-1 | 322.3–326.3 | CartaoItem | nome=TICKLE ME ELMO; img=O18.png; fundo=C40.png |  | Codex+Remotion |
+| E1-2 | 326.3–328.7 | TVRetro | clip=rv_elmo_1.mp4; cred=Source: Tyco TV ad, 1996 |  | terceiro |
+| E1-3 | 328.7–330.7 | VideoCheio | clip=rv_elmo_2.mp4; cred=Source: Tyco TV ad, 1996 |  | terceiro |
+| E1-4 | 330.7–334.7 | Datilo | linhas=['DECEMBER 1996.']; fundo=F11.png |  | Codex+Remotion |
+| E1-5 | 334.7–337.1 | VideoCheio | clip=rv_elmo_3.mp4; cred=Source: Tyco TV ad, 1996 |  | terceiro |
+| E2-1 | 337.1–340.6 | Numero | fundo=C41.png; ate=100000; rotulo=THE FORECAST |  | Codex+Remotion |
+| E2-2 | 340.6–344.1 | KenBurns | img=C42.png; cred=Illustration |  | Codex+Remotion |
+| E2-3 | 344.1–347.6 | Numero | fundo=F12.png; ate=1000000; rotulo=NEW FORECAST |  | Codex+Remotion |
+| E2-4 | 347.6–350.5 | VideoCheio | clip=rv_elmo_8.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
+| E2b-1 | 350.5–353.7 | ObjetoAnimado | objeto=O19.png; fundo=C43.png | A TICKLING CHIMP | Codex+Remotion |
+| E2b-2 | 353.7–356.9 | Grade | fundo=C44.png | 12 COMPANIES: NO | Codex+Remotion |
+| E2b-3 | 356.9–360.1 | KenBurns | img=C45.png; cred=Illustration |  | Codex+Remotion |
+| E2b-4 | 360.1–362.5 | VideoCheio | clip=rv_elmo_9.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
+| E3-1 | 362.5–365.8 | Datilo | linhas=['FREDERICTON, N.B.']; fundo=C46.png |  | Codex+Remotion |
+| E3-2 | 365.8–368.7 | VideoCheio | clip=rv_elmo_4.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
+| E3-3 | 368.7–372.0 | Numero | fundo=F13.png; ate=48; rotulo=ELMOS |  | Codex+Remotion |
+| E4-1 | 372.0–375.0 | VideoCheio | clip=rv_elmo_5.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
+| E4-2 | 375.0–378.0 | KenBurns | img=C47.png; cred=Illustration | ROBERT WALLER, CLERK | Codex+Remotion |
+| E4-3 | 378.0–381.0 | Datilo | linhas=['“THEY', 'RUSHED US.”']; fundo=#FFD23F |  | Remotion |
+| E5-1 | 381.0–384.0 | VideoCheio | clip=rv_elmo_6.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
+| E5-2 | 384.0–387.3 | KenBurns | img=C48.png; cred=Illustration |  | Codex+Remotion |
+| E6-1 | 387.3–391.3 | StillParallax | img=F14.png | UP TO ~30× | Codex+Remotion |
+| E6-2 | 391.3–395.3 | Numero | fundo=C49.png; ate=30; rotulo=THE STORE PRICE |  | Codex+Remotion |
+| E7-1 | 395.3–398.6 | CheckX | fundo=C50.png; itens=[['RECALL', False], ['FINE', False], ['LAW', False]] |  | Codex+Remotion |
+| E7-2 | 398.6–400.6 | VideoCheio | clip=rv_natal_8.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
+| E7-3 | 400.6–402.3 | VideoCheio | clip=rv_natal_9.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
+| E7-4 | 402.3–405.2 | VideoCheio | clip=rv_elmo_7.mp4; cred=Source: WTOL 11, 1996 |  | terceiro |
+| E7b-1 | 405.2–408.1 | KenBurns | img=C51.png; cred=Illustration |  | Codex+Remotion |
+| E7b-2 | 408.1–411.0 | StillParallax | img=F15.png |  | Codex+Remotion |
+| E7b-3 | 411.0–413.9 | KenBurns | img=C52.png; cred=Illustration |  | Codex+Remotion |
+| E7b-4 | 413.9–417.4 | Datilo | linhas=['NEIL FRIEDMAN · TYCO:', '“NO ONE PLANS', 'A SHORTAGE.”']; fundo=#FFD23F |  | Remotion |
+| P4-1 | 417.4–420.0 | KenBurns | img=C53.png; cred=Illustration |  | Codex+Remotion |
+| P4-2 | 420.0–422.0 | VideoCheio | clip=rv_natal_4.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) |  | liberado |
+| P4-3 | 422.0–423.4 | NextUp | texto=NEXT UP; img=O20.png; palavra=HAIR. |  | Codex+Remotion |
+| S1-1 | 423.4–426.6 | CartaoItem | nome=SNACKTIME KIDS; img=O21.png; fundo=C54.png |  | Codex+Remotion |
+| S1-2 | 426.6–429.5 | VideoCheio | clip=rv_snack_3.mp4; cred=Source: Mattel TV ad, 1996 |  | terceiro |
+| S1-3 | 429.5–432.4 | TVRetro | clip=rv_snack_1.mp4; cred=Source: Mattel TV ad, 1996 |  | terceiro |
+| S1-4 | 432.4–435.3 | StillParallax | img=F16.png | THE DOLL THAT ATE | Codex+Remotion |
+| S2-1 | 435.3–436.8 | VideoCheio | clip=rv_snack_2.mp4; cred=Source: Mattel TV ad, 1996 |  | terceiro |
+| S2-2 | 436.8–440.3 | ObjetoAnimado | objeto=O22.png; fundo=C55.png | THE OFF SWITCH | Codex+Remotion |
+| S2-3 | 440.3–443.8 | Blueprint | cotas=['MOTORIZED JAWS', 'NO STOP'] |  | Remotion |
+| S2-4 | 443.8–447.3 | KenBurns | img=C56.png; cred=Illustration | CHOMP. | Codex+Remotion |
+| S3-1 | 447.3–450.0 | KenBurns | img=C57.png; cred=Illustration |  | Codex+Remotion |
+| S3-2 | 450.0–452.7 | StillParallax | img=F17.png |  | Codex+Remotion |
+| S3-3 | 452.7–455.4 | Numero | fundo=C58.png; ate=35; rotulo=REPORTS |  | Codex+Remotion |
+| S3-4 | 455.4–458.1 | LinhaTempo | fundo=#15121C; marcos=[['AUG', 'SHIPPING'], ['DEC', 'REPORTS']] |  | Remotion |
+| S4-1 | 458.1–461.5 | DocGrifo | img=doc_cpsc_1996_snacktime_cap.png; carimbo=WARNING LABELS · DEC 31, 1996; cred=Source: U.S. CPSC, 1996 (public domain) |  | documento |
+| S4-2 | 461.5–464.8 | DocGrifo | img=doc_cpsc_1997_snacktime.png; carimbo=PULLED · JAN 6, 1997; cred=Source: U.S. CPSC (public domain) |  | documento |
+| S4-3 | 464.8–467.6 | KenBurns | img=doc_cpsc_1997_snacktime_refund.png; cred=Source: U.S. CPSC, 1997 (public domain) | $40 BACK | documento |
+| S4-4 | 467.6–470.4 | KenBurns | img=C59.png; cred=Illustration |  | Codex+Remotion |
+| S4a-1 | 470.4–474.2 | Numero | fundo=F18.png; ate=500000; rotulo=ALREADY SOLD |  | Codex+Remotion |
+| S4a-2 | 474.2–478.0 | Datilo | linhas=['“JUST MAKING', 'IT OFFICIAL.”']; fundo=#15121C |  | Remotion |
+| S4b-1 | 478.0–482.0 | Numero | fundo=C60.png; ate=80000000; rotulo=ADOPTED |  | Codex+Remotion |
+| S4b-2 | 482.0–486.0 | ObjetoAnimado | objeto=O23.png; fundo=F19.png |  | Codex+Remotion |
+| S5-1 | 486.0–488.4 | VideoCheio | clip=rv_snack_4.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
+| S5-2 | 488.4–492.3 | Datilo | linhas=['ANN BROWN', 'CPSC CHAIRMAN']; fundo=C61.png |  | Codex+Remotion |
+| S5-3 | 492.3–496.1 | Datilo | linhas=['“UPSETTING TO', 'CHILDREN AND ADULTS.”']; fundo=#FFD23F |  | Remotion |
+| S6-1 | 496.1–499.7 | CheckX | fundo=C62.png; itens=[['NEW RULE', False]] |  | Codex+Remotion |
+| S6-2 | 499.7–501.6 | VideoCheio | clip=rv_cpsc_12.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
+| S6-3 | 501.6–505.1 | Datilo | linhas=['“NO SERIOUS', 'SAFETY HAZARD.”']; fundo=F20.png |  | Codex+Remotion |
+| S6-4 | 505.1–508.7 | LinhaTempo | fundo=#15121C; marcos=[['DEC 31', 'LABELS'], ['JAN 6', 'GONE']] |  | Remotion |
+| P5-1 | 508.7–510.2 | VideoCheio | clip=rv_furby_3.mp4; cred=Source: Tiger Electronics TV ad, 1998 |  | terceiro |
+| P5-2 | 510.2–512.8 | KenBurns | img=C63.png; cred=Illustration |  | Codex+Remotion |
+| P5-3 | 512.8–514.3 | NextUp | texto=NEXT UP; img=O24.png; palavra=SPY? |  | Codex+Remotion |
+| F1-1 | 514.3–518.2 | CartaoItem | nome=FURBY; img=O25.png; fundo=C64.png |  | Codex+Remotion |
+| F1-2 | 518.2–521.2 | TVRetro | clip=rv_furby_1.mp4; cred=Source: Tiger Electronics TV ad, 1998 |  | terceiro |
+| F1-3 | 521.2–522.7 | VideoCheio | clip=rv_furby_2.mp4; cred=Source: Tiger Electronics TV ad, 1998 |  | terceiro |
+| F1-4 | 522.6–526.2 | StillParallax | img=F21.png |  | Codex+Remotion |
+| F1-5 | 526.2–529.8 | Datilo | linhas=['DECEMBER 1998.']; fundo=C65.png |  | Codex+Remotion |
+| F2-1 | 529.8–533.2 | KenBurns | img=foto_nsa_hq.png; cred=Photo: National Security Agency (public domain) | NSA | foto-arquivo |
+| F2-2 | 533.2–535.9 | VideoCheio | clip=rv_furby_4.mp4; cred=Source: U.S. Army Signal Corps, 1947 (public domain) |  | liberado |
+| F2-3 | 535.9–539.3 | ObjetoAnimado | objeto=O26.png; fundo=C66.png | RECORDERS: BANNED | Codex+Remotion |
+| F2-4 | 539.3–542.7 | Datilo | linhas=['“TOYS LIKE', 'FURBIES”']; fundo=F22.png |  | Codex+Remotion |
+| F3-1 | 542.7–546.7 | Datilo | linhas=['ROGER SHIFFMAN', 'TIGER ELECTRONICS']; fundo=C67.png |  | Codex+Remotion |
+| F3-2 | 546.7–550.7 | Datilo | linhas=['“ABSOLUTELY NO ABILITY', 'TO DO ANY RECORDING', 'WHATSOEVER.”']; fundo=#FFD23F |  | Remotion |
+| F3-3 | 550.7–553.2 | VideoCheio | clip=rv_furby_5.mp4; cred=Source: KFMB News 8 San Diego, 1999 |  | terceiro |
+| F4-1 | 553.2–556.2 | KenBurns | img=foto_furbies_2006.png; cred=Photo: danieljordahl, CC BY 2.0 | NO MICROPHONE MEMORY | foto-arquivo |
+| F4-2 | 556.2–559.2 | Blueprint | cotas=['WORDS PRE-LOADED', 'UNLOCKED ON A TIMER'] |  | Remotion |
+| F4-3 | 559.2–562.2 | ObjetoAnimado | objeto=O27.png; fundo=C68.png |  | Codex+Remotion |
+| F4-4 | 562.2–565.2 | KenBurns | img=C69.png; cred=Illustration | ON A SCHEDULE | Codex+Remotion |
+| F5-1 | 565.2–568.2 | CheckX | fundo=C70.png; itens=[['FURBY RULE', False]] |  | Codex+Remotion |
+| F5-2 | 568.2–571.2 | StillParallax | img=F23.png |  | Codex+Remotion |
+| F5-3 | 571.2–574.3 | Datilo | linhas=['SAME OLD', 'RECORDER BAN.']; fundo=#15121C |  | Remotion |
+| P6-1 | 574.3–577.6 | KenBurns | img=C71.png; cred=Illustration |  | Codex+Remotion |
+| P6-2 | 577.6–580.1 | VideoCheio | clip=rv_pw_8.mp4; cred=Source: Universal Newsreel, 1945 (public domain) |  | liberado |
+| P6-3 | 580.1–582.0 | NextUp | texto=NEXT UP; img=O28.png; palavra=FIRE. |  | Codex+Remotion |
+| W1-1 | 582.0–585.2 | CartaoItem | nome=POWER WHEELS; img=O29.png; fundo=C72.png |  | Codex+Remotion |
+| W1-2 | 585.2–588.1 | TVRetro | clip=rv_pw_1.mp4; cred=Source: Power Wheels TV ad, 1992 |  | terceiro |
+| W1-3 | 588.1–591.1 | VideoCheio | clip=rv_pw_4.mp4; cred=Source: Power Wheels TV ad, 1992 |  | terceiro |
+| W1-4 | 591.1–594.0 | VideoCheio | clip=rv_pw_5.mp4; cred=Source: Power Wheels TV ad, 1999 |  | terceiro |
+| W1-5 | 594.0–597.0 | StillParallax | img=F24.png |  | Codex+Remotion |
+| W2-1 | 597.0–600.9 | DocGrifo | img=doc_cpsc_1998_powerwheels.png; carimbo=RECALL · OCT 22, 1998; cred=Source: U.S. CPSC (public domain) |  | documento |
+| W2-2 | 600.9–604.1 | Numero | fundo=C73.png; ate=10000000; rotulo=VEHICLES |  | Codex+Remotion |
+| W2-3 | 604.1–606.6 | VideoCheio | clip=rv_pw_3.mp4; cred=Source: Power Wheels TV ad, 1992 |  | terceiro |
+| W2-4 | 606.6–609.9 | ObjetoAnimado | objeto=O30.png; fundo=F25.png | OVERHEAT | Codex+Remotion |
+| W3-1 | 609.9–613.2 | DocGrifo | img=doc_cpsc_1998_powerwheels_fires.png; carimbo=~150 FIRES; cred=Source: U.S. CPSC (public domain) |  | documento |
+| W3-2 | 613.2–615.9 | KenBurns | img=C74.png; cred=Illustration |  | Codex+Remotion |
+| W3-3 | 615.9–617.4 | VideoCheio | clip=rv_pw_6.mp4; cred=Source: Power Wheels TV ad, 1999 |  | terceiro |
+| W3-4 | 617.4–620.2 | StillParallax | img=F26.png |  | Codex+Remotion |
+| W4-1 | 620.2–623.1 | Numero | fundo=C75.png; ate=116; rotulo=FIRES IT HEARD ABOUT |  | Codex+Remotion |
+| W4-2 | 623.1–626.1 | StillParallax | img=F27.png |  | Codex+Remotion |
+| W4-3 | 626.1–629.1 | VideoCheio | clip=rv_pw_7.mp4; cred=Source: KFMB News 8 San Diego, 1999 |  | terceiro |
+| W4-4 | 629.1–632.1 | LinhaTempo | fundo=C76.png; marcos=[['1995', 'FIRST FIRES'], ['1998', 'RECALL']] |  | Codex+Remotion |
+| W4b-1 | 632.1–634.7 | KenBurns | img=C77.png; cred=Illustration |  | Codex+Remotion |
+| W4b-2 | 634.7–637.3 | Datilo | linhas=['ONLY AFTER', 'THE AGENCY ASKED.']; fundo=#15121C |  | Remotion |
+| W5-1 | 637.3–640.3 | Datilo | linhas=['ANN BROWN', 'CPSC CHAIRMAN']; fundo=F28.png |  | Codex+Remotion |
+| W5-2 | 640.3–644.0 | Datilo | linhas=['“KNEW ABOUT HUNDREDS', 'OF PROBLEMS… YET DID', 'NOTHING FOR YEARS.”']; fundo=#FFD23F |  | Remotion |
+| W5-3 | 644.0–647.1 | KenBurns | img=C78.png; cred=Illustration |  | Codex+Remotion |
+| W6-1 | 647.1–650.6 | DocGrifo | img=doc_fr_2001_powerwheels_cap.png; carimbo=$1.1M · 2001; cred=Source: Federal Register, 2001 (public domain) |  | documento |
+| W6-2 | 650.6–653.5 | Numero | fundo=F29.png; ate=1100000; rotulo=CIVIL PENALTY |  | Codex+Remotion |
+| W6-3 | 653.5–656.4 | Datilo | linhas=['“DENYING THE', 'ALLEGATIONS.”']; fundo=#15121C |  | Remotion |
+| W6-4 | 656.4–659.3 | Grade | fundo=C79.png | 3 INSTALLMENTS | Codex+Remotion |
+| W6-5 | 659.3–662.3 | ObjetoAnimado | objeto=O31.png; fundo=C80.png |  | Codex+Remotion |
+| P7-1 | 662.3–665.5 | KenBurns | img=C81.png; cred=Illustration |  | Codex+Remotion |
+| P7-2 | 665.5–668.8 | StillParallax | img=F30.png |  | Codex+Remotion |
+| P7-3 | 668.9–670.7 | NextUp | texto=NEXT UP; img=O32.png; palavra=COMA. |  | Codex+Remotion |
+| A1-1 | 670.7–673.7 | CartaoItem | nome=AQUA DOTS; img=O33.png; fundo=C82.png |  | Codex+Remotion |
+| A1-2 | 673.7–676.4 | TVRetro | clip=rv_aqua_4.mp4; cred=Source: Aqua Dots TV ad, 2007 |  | terceiro |
+| A1-3 | 676.4–679.1 | VideoCheio | clip=rv_aqua_5.mp4; cred=Source: Aqua Dots TV ad, 2007 |  | terceiro |
+| A1-4 | 679.1–681.8 | VideoCheio | clip=rv_aqua_6.mp4; cred=Source: Aqua Dots TV ad, 2007 |  | terceiro |
+| A1-5 | 681.8–684.6 | VideoCheio | clip=rv_aqua_2.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) | “ARTS & CRAFTS” | liberado |
+| A2-1 | 684.6–687.9 | ObjetoAnimado | objeto=O34.png; fundo=C83.png | 1,5-PENTANEDIOL | Codex+Remotion |
+| A2-2 | 687.9–691.3 | KenBurns | img=C84.png; cred=Illustration |  | Codex+Remotion |
+| A2-3 | 691.3–694.7 | ObjetoAnimado | objeto=O35.png; fundo=F31.png | 1,4-BUTANEDIOL | Codex+Remotion |
+| A2-4 | 694.7–697.7 | VideoCheio | clip=rv_aqua_1.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
+| A3-1 | 697.7–700.4 | Blueprint | cotas=['1,4-BUTANEDIOL', '→ GHB IN THE BODY'] |  | Remotion |
+| A3-2 | 700.4–703.7 | DocGrifo | img=doc_cpsc_2007_aquadots_coma.png; carimbo=COMA · 2007; cred=Source: U.S. CPSC (public domain) |  | documento |
+| A3-3 | 703.7–706.5 | KenBurns | img=C85.png; cred=Illustration |  | Codex+Remotion |
+| A3-4 | 706.5–709.2 | StillParallax | img=F32.png |  | Codex+Remotion |
+| A3-5 | 709.2–712.0 | Datilo | linhas=['GHB:', 'THE “KNOCKOUT DRUG”']; fundo=#FFD23F |  | Remotion |
+| A4-1 | 712.0–715.8 | KenBurns | img=C86.png; cred=Illustration |  | Codex+Remotion |
+| A4-2 | 715.8–719.6 | Numero | fundo=F33.png; ate=5; rotulo=DAYS IN HOSPITAL |  | Codex+Remotion |
+| A4-3 | 719.6–721.6 | VideoCheio | clip=rv_cpsc_11.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
+| A4b-1 | 721.6–724.6 | KenBurns | img=C87.png; cred=Illustration | RECALL · NOV 7, 2007 | Codex+Remotion |
+| A4b-2 | 724.6–727.6 | Numero | fundo=C88.png; ate=4200000; rotulo=KITS RECALLED |  | Codex+Remotion |
+| A4b-3 | 727.6–730.6 | StillParallax | img=F34.png |  | Codex+Remotion |
+| A5-1 | 730.6–733.3 | LinhaTempo | fundo=F35.png; marcos=[['NOV 7', 'RECALL'], ['DEC 25', 'CHRISTMAS']] |  | Codex+Remotion |
+| A5-2 | 733.3–736.1 | KenBurns | img=C89.png; cred=Illustration |  | Codex+Remotion |
+| A6-1 | 736.1–738.9 | Datilo | linhas=["RICHARD O'BRIEN", 'CPSC']; fundo=C90.png |  | Codex+Remotion |
+| A6-2 | 738.9–741.8 | KenBurns | img=C91.png; cred=Illustration |  | Codex+Remotion |
+| A6-3 | 741.8–744.7 | StillParallax | img=F36.png |  | Codex+Remotion |
+| A6-4 | 744.7–747.6 | Datilo | linhas=['“BEADS THAT', 'STUCK BETTER”']; fundo=#15121C |  | Remotion |
+| A6-5 | 747.6–750.5 | KenBurns | img=C92.png; cred=Illustration |  | Codex+Remotion |
+| A7-1 | 750.5–754.0 | DocGrifo | img=doc_fr_2011_spinmaster_cap.png; carimbo=$1.3M · 2011; cred=Source: Federal Register, 2011 (public domain) |  | documento |
+| A7-2 | 754.0–757.0 | Numero | fundo=F37.png; ate=1300000; rotulo=CIVIL PENALTY |  | Codex+Remotion |
+| A7-3 | 757.0–760.0 | CheckX | fundo=C93.png; itens=[['REPORTED IN TIME', False]] |  | Codex+Remotion |
+| A7-4 | 760.0–763.0 | KenBurns | img=C94.png; cred=Illustration | A BIGGER CHANGE | Codex+Remotion |
+| A7-5 | 763.0–766.0 | StillParallax | img=F38.png |  | Codex+Remotion |
+| P8-1 | 766.0–768.4 | KenBurns | img=C95.png; cred=Illustration |  | Codex+Remotion |
+| P8-2 | 768.4–770.8 | VideoCheio | clip=rv_mag_5.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
+| P8-3 | 770.8–772.7 | VideoCheio | clip=rv_natal_10.mp4; cred=Source: U.S. CPSC, 1970s (CC BY) |  | liberado |
+| P8-4 | 772.7–774.1 | NextUp | texto=NEXT UP; img=O36.png; palavra=SURGERY. |  | Codex+Remotion |
+| M1-1 | 774.1–778.1 | CartaoItem | nome=MAGNETIX; img=O37.png; fundo=C96.png |  | Codex+Remotion |
+| M1-2 | 778.1–780.5 | TVRetro | clip=rv_mag_1.mp4; cred=Source: RoseArt TV ad, 2005 |  | terceiro |
+| M1-3 | 780.5–782.0 | VideoCheio | clip=rv_mag_2.mp4; cred=Source: RoseArt TV ad, 2005 |  | terceiro |
+| M1-4 | 782.0–784.9 | VideoCheio | clip=rv_mag_3.mp4; cred=Source: RoseArt TV ad, 2005 |  | terceiro |
+| M1-5 | 784.9–788.9 | ObjetoAnimado | objeto=O38.png; fundo=F39.png | IT FALLS OUT | Codex+Remotion |
+| M2-1 | 788.9–791.6 | Blueprint | cotas=['2+ MAGNETS', 'PINCH THROUGH THE WALLS'] |  | Remotion |
+| M2-2 | 791.6–794.3 | KenBurns | img=C97.png; cred=Illustration |  | Codex+Remotion |
+| M2-3 | 794.3–797.0 | VideoCheio | clip=rv_mag_4.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) | SMALL MAGNETS | liberado |
+| M2-4 | 797.0–799.7 | ObjetoAnimado | objeto=O39.png; fundo=C98.png |  | Codex+Remotion |
+| M3-1 | 799.7–803.0 | KenBurns | img=C99.png; cred=Illustration |  | Codex+Remotion |
+| M3-2 | 803.0–806.2 | Datilo | linhas=['THANKSGIVING', '2005.']; fundo=F40.png |  | Codex+Remotion |
+| M4-1 | 806.2–810.2 | DocGrifo | img=doc_cpsc_2006_magnetix.png; carimbo=RECALL · MARCH 2006; cred=Source: U.S. CPSC (public domain) |  | documento |
+| M4-2 | 810.2–813.5 | Numero | fundo=C100.png; ate=3800000; rotulo=SETS |  | Codex+Remotion |
+| M4-3 | 813.5–816.9 | Datilo | linhas=['“UNUSUALLY', 'ABUSIVE PLAY”']; fundo=F41.png |  | Codex+Remotion |
+| M4-4 | 816.9–819.3 | VideoCheio | clip=rv_mag_6.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
+| M4b-1 | 819.3–821.5 | Numero | fundo=C101.png; ate=1000; rotulo=COMPLAINTS |  | Codex+Remotion |
+| M4b-2 | 821.5–823.7 | StillParallax | img=F42.png |  | Codex+Remotion |
+| M4b-3 | 823.7–825.6 | VideoCheio | clip=rv_cpsc_10.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
+| M5-1 | 825.6–829.5 | DocGrifo | img=doc_cpsc_2007_magnetix_expanded.png; carimbo=APRIL 2007 · 4M+; cred=Source: U.S. CPSC (public domain) |  | documento |
+| M5-2 | 829.5–832.7 | Numero | fundo=C102.png; ate=27; rotulo=CHILDREN HURT |  | Codex+Remotion |
+| M5-3 | 832.7–835.9 | Datilo | linhas=['NANCY NORD', 'ACTING CPSC CHAIRMAN']; fundo=F43.png |  | Codex+Remotion |
+| M5-4 | 835.9–839.1 | Datilo | linhas=['“DEEPLY CONCERNED”']; fundo=#FFD23F |  | Remotion |
+| M5b-1 | 839.1–842.7 | DocGrifo | img=doc_hearing_2007_magnetix.png; carimbo=SENATE · 2007; cred=Source: U.S. Congress hearing record, 2007 (public domain) |  | documento |
+| M5b-2 | 842.7–845.9 | Datilo | linhas=['SEN. DICK DURBIN:', '“A GUNSHOT WOUND', 'TO THE STOMACH”']; fundo=#15121C |  | Remotion |
+| M6-1 | 845.9–849.4 | KenBurns | img=C103.png; cred=Illustration |  | Codex+Remotion |
+| M6-2 | 849.4–853.0 | Datilo | linhas=['ASTM F963-07', 'FIRST MAGNET LIMIT']; fundo=F44.png |  | Codex+Remotion |
+| M6-3 | 853.0–856.5 | CheckX | fundo=C104.png; itens=[['VOLUNTARY', True], ['LAW', False]] |  | Codex+Remotion |
+| M6-4 | 856.5–860.0 | Datilo | linhas=['A GUIDELINE,', 'NOT A LAW.']; fundo=#FFD23F |  | Remotion |
+| M7-1 | 860.0–862.7 | KenBurns | img=C105.png; cred=Illustration |  | Codex+Remotion |
+| M7-2 | 862.7–865.3 | Datilo | linhas=['THE HOLE.']; fundo=#15121C |  | Remotion |
+| P9-1 | 865.3–867.9 | VideoCheio | clip=rv_chumbo_1.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
+| P9-2 | 867.9–869.8 | VideoCheio | clip=rv_natal_3.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) | LEAD SOLDIER | liberado |
+| P9-3 | 869.8–871.2 | NextUp | texto=NEXT UP; img=O40.png; palavra=LEAD. |  | Codex+Remotion |
+| L1-1 | 871.2–875.0 | CartaoItem | nome=LEAD-PAINT TOYS; img=O41.png; fundo=C106.png |  | Codex+Remotion |
+| L1-2 | 875.0–878.5 | KenBurns | img=C107.png; cred=Illustration |  | Codex+Remotion |
+| L1-3 | 878.5–882.0 | StillParallax | img=F45.png |  | Codex+Remotion |
+| L1-4 | 882.0–884.9 | VideoCheio | clip=rv_chumbo_12.mp4; cred=Source: U.S. CPSC, 2011 (CC BY) |  | liberado |
+| L1-5 | 884.9–888.4 | Datilo | linhas=['SUMMER 2007.']; fundo=C108.png |  | Codex+Remotion |
+| L2-1 | 888.4–892.4 | DocGrifo | img=doc_cpsc_2007_fisherprice.png; carimbo=RECALL · AUG 2, 2007; cred=Source: U.S. CPSC (public domain) |  | documento |
+| L2-2 | 892.4–896.4 | Numero | fundo=C109.png; ate=967000; rotulo=TOYS |  | Codex+Remotion |
+| L2-3 | 896.4–900.4 | DocGrifo | img=doc_cpsc_2007_sarge.png; carimbo=SARGE · AUG 2007; cred=Source: U.S. CPSC (public domain) |  | documento |
+| L2-4 | 900.4–902.4 | VideoCheio | clip=rv_chumbo_2.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
+| L3-1 | 902.4–904.5 | VideoCheio | clip=rv_chumbo_3.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
+| L3-2 | 904.5–906.9 | KenBurns | img=C110.png; cred=Illustration |  | Codex+Remotion |
+| L3-3 | 906.9–909.3 | VideoCheio | clip=rv_chumbo_4.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
+| L3-4 | 909.3–911.7 | StillParallax | img=F46.png |  | Codex+Remotion |
+| L4-1 | 911.7–915.4 | DocGrifo | img=doc_hearing_2007_senado.png; carimbo=SENATE · SEPT 2007; cred=Source: U.S. Congress hearing record, 2007 (public domain) |  | documento |
+| L4-2 | 915.4–918.5 | Datilo | linhas=['BOB ECKERT', 'MATTEL CEO']; fundo=C111.png |  | Codex+Remotion |
+| L4-3 | 918.5–921.7 | Datilo | linhas=['“AS A DAD.”']; fundo=#FFD23F |  | Remotion |
+| L4b-1 | 921.7–923.9 | Datilo | linhas=['< ½ OF 1%']; fundo=F47.png |  | Codex+Remotion |
+| L4b-2 | 923.9–926.1 | Datilo | linhas=['“THAT NUMBER', 'SHOULD BE ZERO.”']; fundo=#15121C |  | Remotion |
+| L4b-3 | 926.1–928.8 | DocGrifo | img=doc_hearing_2007_sarge.png; carimbo=HEARING · 2007; cred=Source: U.S. Congress hearing record, 2007 (public domain) |  | documento |
+| L5-1 | 928.8–932.3 | DocGrifo | img=doc_hearing_2007_camara.png; carimbo=HOUSE · SEPT 2007; cred=Source: U.S. Congress hearing record, 2007 (public domain) |  | documento |
+| L5-2 | 932.3–935.2 | KenBurns | img=C112.png; cred=Illustration | NO REQUIREMENT | Codex+Remotion |
+| L5-3 | 935.2–937.1 | VideoCheio | clip=rv_chumbo_5.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
+| L5-4 | 937.1–939.6 | VideoCheio | clip=rv_chumbo_6.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
+| L6-1 | 939.6–942.5 | DocGrifo | img=doc_cpsia_2008_titulo.png; carimbo=LAW · AUG 14, 2008; cred=Source: Pub. L. 110-314, 2008 (public domain) |  | documento |
+| L6-2 | 942.5–944.9 | VideoCheio | clip=rv_cpsia_1.mp4; cred=Source: U.S. CPSC, 2022 (CC BY) |  | liberado |
+| L6-3 | 944.9–947.8 | DocGrifo | img=doc_cpsia_2008_600ppm.png; carimbo=LEAD LIMITS; cred=Source: Pub. L. 110-314, 2008 (public domain) |  | documento |
+| L6-4 | 947.8–950.3 | Numero | fundo=C113.png; ate=90; rotulo=PPM IN TOY PAINT |  | Codex+Remotion |
+| L6-5 | 950.3–953.2 | DocGrifo | img=doc_cpsia_2008_100ppm.png; carimbo=THIRD-PARTY TESTING; cred=Source: Pub. L. 110-314, 2008 (public domain) |  | documento |
+| L6-6 | 953.2–955.1 | VideoCheio | clip=rv_chumbo_7.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
+| L6-7 | 955.1–957.6 | KenBurns | img=doc_fr_1977_leadpaint_ban.png; cred=Source: Federal Register, 1977 (public domain) | 1977: 600 PPM | documento |
+| L7-1 | 957.6–960.3 | VideoCheio | clip=rv_gilbert_6.mp4 | REMEMBER? | Remotion |
+| L7-2 | 960.3–963.0 | VideoCheio | clip=rv_chumbo_8.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
+| L7-3 | 963.0–965.7 | VideoCheio | clip=rv_chumbo_10.mp4; cred=Source: U.S. CPSC, 2011 (CC BY) |  | liberado |
+| L7-4 | 965.7–968.5 | KenBurns | img=C114.png; cred=Illustration |  | Codex+Remotion |
+| L8-1 | 968.5–971.0 | VideoCheio | clip=rv_chumbo_11.mp4; cred=Source: U.S. CPSC, 2011 (CC BY) |  | liberado |
+| L8-2 | 971.0–973.5 | VideoCheio | clip=rv_cpsia_2.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
+| L8-3 | 973.5–975.3 | VideoCheio | clip=rv_chumbo_9.mp4; cred=Source: U.S. CPSC, 2018 (CC BY) |  | liberado |
+| FC1-1 | 975.3–977.1 | VideoCheio | clip=rv_cpsia_3.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
+| FC1-2 | 977.1–978.9 | VideoCheio | clip=rv_natal_2.mp4; cred=Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC) |  | liberado |
+| FC1-3 | 978.9–980.7 | KenBurns | img=C115.png; cred=Illustration |  | Codex+Remotion |
+| FC1-4 | 980.7–982.5 | VideoCheio | clip=rv_cpsia_4.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
+| FC1-5 | 982.5–984.7 | Datilo | linhas=['NAUGHTIEST NAME', 'ON THE LIST:', 'THE RULEBOOK.']; fundo=F48.png |  | Codex+Remotion |
+| FC2-1 | 984.7–986.6 | VideoCheio | clip=rv_cpsia_5.mp4; cred=Source: U.S. CPSC, 2009 (CC BY) |  | liberado |
+| FC2-2 | 986.6–990.0 | ObjetoAnimado | objeto=O42.png; fundo=C116.png |  | Codex+Remotion |
+| FC2-3 | 990.0–994.0 | CartaoVideo | texto=WATCH NEXT; titulo=THE MOST DANGEROUS VINTAGE CANDY EVER SOLD; img=thumb_002_A.jpg |  | Remotion |
 
 ## Documentos a capturar na etapa 2 (fonte primária; reserva Codex se falhar)
 

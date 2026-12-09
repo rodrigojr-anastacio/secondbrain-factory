@@ -1,0 +1,1050 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/come-again/videos/003-christmas-toys/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.33,
+ "contagem": {
+  "bloqueante": 1,
+  "alto": 6,
+  "medio": 24,
+  "baixo": 21
+ },
+ "bloqueante": true,
+ "problemas": [
+  {
+   "quadro": "Q01",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "O texto \"WILKES-BARRE\" do próprio vídeo de TV é cortado embaixo pela moldura. A legenda \"Source:\" fica colada na borda inferior direita e sobrepõe a moldura. Imagem muito borrada e de baixa resolução, ampliada.",
+   "t": 5.0,
+   "arquivo": "150.jpg"
+  },
+  {
+   "quadro": "Q02",
+   "categoria": "moldura",
+   "severidade": "baixo",
+   "descricao": "O vídeo de domínio público tem faixa preta irregular na borda esquerda, com cerca de 3% de largura, e não tem moldura. Parece defeito do material de origem, e o fundo escuro é discreto.",
+   "t": 15.0,
+   "arquivo": "450.jpg"
+  },
+  {
+   "quadro": "Q04",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "A ilustração de IA tem várias plaquetas de preço em branco por toda a prateleira. Não há letra falsa, então a dúvida é só estética. A moldura fina de papel não aparece, mas a cena é um cenário em tela cheia, o que é aceitável.",
+   "t": 35.0,
+   "arquivo": "1050.jpg"
+  },
+  {
+   "quadro": "Q05",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O clipe está com baixa nitidez, borrado e com tom esverdeado. Ocupa a tela cheia sem moldura, o que é coerente com material liberado. Arranhões verticais do filme são visíveis.",
+   "t": 45.0,
+   "arquivo": "1350.jpg"
+  },
+  {
+   "quadro": "Q07",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "Os rótulos dos potes de minério e as caixas à direita estão em branco, sem texto. As HQs do manual mostram só desenhos, sem texto inventado visível. A legenda \"DON'T OPEN THE ORE JARS.\" fica sobre o robô do manual com contraste mediano, o que prejudica um pouco a leitura.",
+   "t": 65.0,
+   "arquivo": "1950.jpg"
+  },
+  {
+   "quadro": "Q09",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A parte inferior do quadro mostra um texto cortado pela borda (letras do título do filme). Parece ser material do filme original, mas aparece cortado e pode parecer defeito.",
+   "t": 85.0,
+   "arquivo": "2550.jpg"
+  },
+  {
+   "quadro": "Q10",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O vídeo de arquivo está muito borrado e com baixa resolução. Há uma linha vertical de risco de filme no centro. Pode ser aceito como imagem de época, mas a legibilidade da cena é fraca.",
+   "t": 95.0,
+   "arquivo": "2850.jpg"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "moldura",
+   "severidade": "medio",
+   "descricao": "O vídeo CPSC mostra faixas escuras nas bordas esquerda e direita (margem do filme). Falta confirmar se é a moldura intencional de terceiros ou borda do próprio vídeo.",
+   "t": 105.0,
+   "arquivo": "3150.jpg"
+  },
+  {
+   "quadro": "Q12",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O texto \"CRUSHED.\" na parte de baixo é cortado/coberto pela fita de perigo amarela e preta, e a parte inferior das letras fica atrás da fita. \"NEXT UP ?\" aparece por cima da cabeça da boneca, com espaço antes do \"?\".",
+   "t": 115.0,
+   "arquivo": "3450.jpg"
+  },
+  {
+   "quadro": "Q15",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A legenda de digitação \"WI\" aparece isolada à esquerda, no meio do quadro, sobre a fachada da loja. Está em animação de entrada, então provavelmente é aceitável.",
+   "t": 145.0,
+   "arquivo": "4350.jpg"
+  },
+  {
+   "quadro": "Q17",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Quadro quase todo escuro com só o texto de citação em digitação ('GET BACK, YOU'RE'). Isso é animação de digitação e fundo intencional, não é defeito. Só vale conferir se o quadro fica vazio por muito tempo, sem mídia.",
+   "t": 165.0,
+   "arquivo": "4950.jpg"
+  },
+  {
+   "quadro": "Q19",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Cartão bege com tarja marrom no primeiro plano, parecido com cartão magnético; não tem texto legível. Placar ao fundo desfocado. Não parece defeito, só detalhe estranho.",
+   "t": 185.0,
+   "arquivo": "5550.jpg"
+  },
+  {
+   "quadro": "Q20",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A cena de Charleston, WV, mostra um farol com mar e uma paisagem litorânea ao fundo, o que não combina com o lugar. A bandeira dos EUA é plausível. Na dúvida entre estilo e erro, registrar como médio.",
+   "t": 195.0,
+   "arquivo": "5850.jpg"
+  },
+  {
+   "quadro": "Q22",
+   "categoria": "moldura",
+   "severidade": "alto",
+   "descricao": "Faixa preta vertical chapada na borda esquerda do vídeo de arquivo (cerca de 25 px de largura); o clipe não preenche a tela e fica com letterbox lateral. O ideal é recortar ou ampliar o vídeo.",
+   "t": 215.0,
+   "arquivo": "6450.jpg"
+  },
+  {
+   "quadro": "Q25",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O adesivo do foguete sobre a régua flutua sobre a mesa, na frente da tigela e do copo, sem integração com a cena. O rótulo '1¼ INCH' fica solto no ar acima do copo de leite. É provável que seja estilo intencional de grafismo, mas a composição está estranha.",
+   "t": 245.0,
+   "arquivo": "7350.jpg"
+  },
+  {
+   "quadro": "Q26",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A etiqueta 'ACCIDENTS' cobre o rosto/olhos da mulher em primeiro plano (sobre os óculos e o telefone), atrapalhando a leitura da cena.",
+   "t": 255.0,
+   "arquivo": "7650.jpg"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O adesivo do carrinho azul fica sobre o envelope, escondendo parte da foto. O rótulo 'FREE CAR' flutua no ar sobre a cadeira. Provavelmente é estilo de grafismo, mas a posição é discutível.",
+   "t": 275.0,
+   "arquivo": "8250.jpg"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O jornal na cadeira à esquerda tem manchas de texto/imagens ilegíveis geradas pela IA. É pequeno e discreto, e o rótulo real vai no código.",
+   "t": 285.0,
+   "arquivo": "8550.jpg"
+  },
+  {
+   "quadro": "Q30",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "O medidor '1973' com o slider e a etiqueta 'PROPOSED' fica pequeno e com pouco contraste sobre o carrinho e as pilhas de papel à esquerda, com legibilidade fraca. A etiqueta 'PROPOSED' é minúscula.",
+   "t": 295.0,
+   "arquivo": "8850.jpg"
+  },
+  {
+   "quadro": "Q33",
+   "categoria": "glifo",
+   "severidade": "medio",
+   "descricao": "No selo 'SOLD OUT' aparece o ícone ⚠ e a palavra 'WARNING' minúscula, que ficam sobrepostos/espremidos no topo do selo. A legibilidade é fraca e o selo está cortado perto da borda do cartão.",
+   "t": 325.0,
+   "arquivo": "9750.jpg"
+  },
+  {
+   "quadro": "Q34",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O vídeo de terceiro (anúncio Tyco de 1996) aparece com moldura fina e crédito 'Source', o que é correto, mas a qualidade é muito baixa e pixelada, com o logo 'Tyco' cortado na base. Pode ser só a natureza do clipe de época, então fica como dúvida.",
+   "t": 335.0,
+   "arquivo": "10050.jpg"
+  },
+  {
+   "quadro": "Q36",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A etiqueta '12 COMPANIES: NO' fica por cima da cabeça do terceiro ícone rosa e das silhuetas fantasma. Os ícones de pessoas ficam sobre os brinquedos e a mesa, com leitura confusa. A silhueta do meio cobre o boneco.",
+   "t": 355.0,
+   "arquivo": "10650.jpg"
+  },
+  {
+   "quadro": "Q37",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "O texto 'FREDERICTON, N.B.' está solto no meio da imagem, sobre a fachada e o carro, em fonte fina sem caixa nem sombra. O contraste é fraco e ele parece deslocado. Dúvida se é estilo intencional.",
+   "t": 365.0,
+   "arquivo": "10950.jpg"
+  },
+  {
+   "quadro": "Q39",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "A ambulância com letras apagadas e a viatura têm aparência genérica, sem texto inventado visível. A etiqueta 'Illustration' no canto é intencional. Não há defeito claro.",
+   "t": 385.0,
+   "arquivo": "11550.jpg"
+  },
+  {
+   "quadro": "Q44",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A placa 'THE DOLL THAT ATE' está sobre o rosto da boneca principal, cobrindo olhos e nariz. O texto em si é legível, mas a posição esconde o foco da imagem.",
+   "t": 435.0,
+   "arquivo": "13050.jpg"
+  },
+  {
+   "quadro": "Q46",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "A legenda 'HAIR OR FINGERS · BY END OF DEC.' tem contorno fino sobre fundo movimentado (pasta/fotos) e a legibilidade é fraca. O número '35' e o rótulo 'REPORTS' também cobrem boa parte da cena.",
+   "t": 455.0,
+   "arquivo": "13650.jpg"
+  },
+  {
+   "quadro": "Q47",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "O rótulo 'SNACKTIME KIDS' (canto superior esquerdo) cobre o início do texto do documento ('PRESS RELEASE' fica ilegível, só aparece 'E RELEASE'). Além disso, a legenda de fonte no canto inferior direito ('Source: U.S. CPSC, 1997 (public domain)') se sobrepõe ao texto do documento e fica encavalada e ilegível.",
+   "t": 465.0,
+   "arquivo": "13950.jpg"
+  },
+  {
+   "quadro": "Q47",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "A página do documento é ampliada e o texto do último parágrafo fica cortado pela borda inferior ('beloved toys in history.' parcialmente cortado). Pode ser enquadramento intencional de rolagem; registrado por dúvida.",
+   "t": 465.0,
+   "arquivo": "13950.jpg"
+  },
+  {
+   "quadro": "Q49",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "Cartão/etiqueta decorativo (selo amarelo com faixa colorida) flutua vazio no meio da cena, sobre o rolo de papel de presente. Não tem texto nem função aparente, parece placeholder de rótulo sem conteúdo.",
+   "t": 485.0,
+   "arquivo": "14550.jpg"
+  },
+  {
+   "quadro": "Q52",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "O selo vermelho 'WARNING / TOP SECRET?' no canto superior direito cobre parte do cartão e do ícone. O texto parece não ter relação com o item Furby. Dúvida entre estilo e defeito.",
+   "t": 515.0,
+   "arquivo": "15450.jpg"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "Filmagem em P&B de 1947 (U.S. Army Signal Corps) usada no item Furby (1998-1999), de época incompatível. A fachada tem letreiro 'MARKET' parcialmente cortado no topo, e a faixa superior cobre parte do letreiro.",
+   "t": 535.0,
+   "arquivo": "16050.jpg"
+  },
+  {
+   "quadro": "Q56",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A foto CC BY 2.0 mostra pessoas fantasiadas de pelúcia bebendo e comendo, sem relação clara com Furby. O rótulo 'NO MICROPHONE MEMORY' cobre o rosto da pessoa do meio e parte da cena. O copo tem texto legível ('din!').",
+   "t": 555.0,
+   "arquivo": "16650.jpg"
+  },
+  {
+   "quadro": "Q57",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A etiqueta azul \"ON A SCHEDULE\" fica em cima dos olhos/testa da coruja (Furby) e cobre parte do rosto do personagem principal. Se não for posicionamento intencional, deve ser reposicionada.",
+   "t": 565.0,
+   "arquivo": "16950.jpg"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Clipe de arquivo (anúncio de TV, 1992) com resolução baixa, muito borrado e pixelado, em moldura fina sobre fundo escuro. Pode ser aceitável como vídeo de terceiros com moldura, mas a legibilidade e a nitidez são fracas.",
+   "t": 605.0,
+   "arquivo": "18150.jpg"
+  },
+  {
+   "quadro": "Q64",
+   "categoria": "tela_preta",
+   "severidade": "medio",
+   "descricao": "Quadro quase preto (RGB 13,12,18) com apenas \"ON\" e cursor rosa no meio da esquerda. Provavelmente é animação de digitação sobre fundo escuro intencional, mas sem mídia por trás (a bíblia pede grafismo sobre foto). Confirmar se o fundo escuro é intencional e se aparece mídia no resto do plano.",
+   "t": 635.0,
+   "arquivo": "19050.jpg"
+  },
+  {
+   "quadro": "Q66",
+   "categoria": "tela_preta",
+   "severidade": "medio",
+   "descricao": "Quadro quase todo preto (RGB 13,12,18) com apenas a citação “DENYING THE ALLEGATIONS.” à esquerda e enorme área vazia à direita. Parece cartão de citação intencional, mas contraria a regra de grafismo sobre foto/mídia em tela cheia e pode ser tela preta fora de transição. Registrado como dúvida entre estilo e defeito.",
+   "t": 655.0,
+   "arquivo": "19650.jpg"
+  },
+  {
+   "quadro": "Q68",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A moldura da TV usa vídeo de baixa resolução e borrado (anúncio de 2007), com legibilidade fraca. A TV ocupa só ~50% da tela, mas é a exceção pontual permitida para comercial de época. Estética discutível.",
+   "t": 675.0,
+   "arquivo": "20250.jpg"
+  },
+  {
+   "quadro": "Q69",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Os rótulos dos frascos e do vidro central estão em branco, sem letras inventadas. É apenas detalhe de ilustração, quase sem risco. Nada a corrigir além de conferir que a IA não escreva nada neles.",
+   "t": 685.0,
+   "arquivo": "20550.jpg"
+  },
+  {
+   "quadro": "Q73",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "As caixas de brinquedo da ilustração de IA têm etiquetas em branco, bege, e as embalagens têm símbolos pequenos e indefinidos. Não há letra falsa legível, mas as etiquetas vazias parecem placeholders. O número 2,759,400 tampa boa parte das caixas.",
+   "t": 725.0,
+   "arquivo": "21750.jpg"
+  },
+  {
+   "quadro": "Q75",
+   "categoria": "tela_preta",
+   "severidade": "alto",
+   "descricao": "Quadro quase todo preto/cinza escuro (RGB 13,12,18) com apenas o texto “B e cursor rosa no meio-esquerda. Se for a animação de digitação de uma citação, é intencional, mas o quadro fica vazio, sem mídia, e foge da regra de grafismo sobre foto do item. Confirmar que não é uma tela preta fora de transição.",
+   "t": 745.0,
+   "arquivo": "22350.jpg"
+  },
+  {
+   "quadro": "Q79",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O objeto recortado, uma cápsula rosa quebrada, é bem pequeno e tem estilo de ilustração chapada sobre uma foto de arquivo real. Parece pequeno demais, não tem relação óbvia com o tema Magnetix e destoa do restante do quadro. Pode ser flutuação intencional do ObjetoAnimado, mas a escala fica fraca.",
+   "t": 785.0,
+   "arquivo": "23550.jpg"
+  },
+  {
+   "quadro": "Q80",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A etiqueta 'SMALL MAGNETS' fica em cima da lata, cobrindo parte do rótulo do produto. A caixa de crédito 'Source: U.S. CPSC, 2022 (CC BY)' encosta na base do quadro e na base vermelha. O vídeo real é de baixa resolução e fica um pouco pixelado.",
+   "t": 795.0,
+   "arquivo": "23850.jpg"
+  },
+  {
+   "quadro": "Q85",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Quadro quase todo em fundo escuro liso (RGB 13,12,18), sem mídia, apenas texto com efeito de digitação. O texto está em animação e não é defeito. Mas a regra de 'mídia na tela ≥75% do tempo' e 'grafismo sobre foto' pede fundo com foto do item e não fundo vazio. Dúvida entre estilo e defeito.",
+   "t": 845.0,
+   "arquivo": "25350.jpg"
+  },
+  {
+   "quadro": "Q87",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Quadro com fundo escuro liso e só o texto 'THE HOLE.' no meio, sem foto de fundo. A bíblia pede grafismo sobre foto/still escurecido, não sobre fundo vazio. Pode ser estilo de transição, mas não há mídia.",
+   "t": 865.0,
+   "arquivo": "25950.jpg"
+  },
+  {
+   "quadro": "Q88",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O selo 'WARNING RECALLED' tem texto pequeno e apertado, e o ícone de aviso encosta no texto, o que prejudica a leitura. O título '2007-' quebra em duas linhas, deixando o hífen solto no fim da primeira linha.",
+   "t": 875.0,
+   "arquivo": "26250.jpg"
+  },
+  {
+   "quadro": "Q89",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Um pequeno bloco rosa vertical (cursor de digitação) aparece solto sobre a cadeira de jardim, à esquerda, sem texto associado. É resíduo de elemento de tela.",
+   "t": 885.0,
+   "arquivo": "26550.jpg"
+  },
+  {
+   "quadro": "Q92",
+   "categoria": "moldura",
+   "severidade": "medio",
+   "descricao": "A página do documento ocupa só cerca de 75% da largura, com faixas escuras chapadas dos dois lados (esquerda e direita). Pode ser exceção pontual de documento, mas contraria a regra de mídia em tela cheia.",
+   "t": 915.0,
+   "arquivo": "27450.jpg"
+  },
+  {
+   "quadro": "Q92",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O carimbo vermelho 'SENATE · SEPT 2007' cobre parte do título do documento ('TOY SAFETY STANDARDS'), prejudicando a leitura dessa linha. Pode ser intencional como carimbo.",
+   "t": 915.0,
+   "arquivo": "27450.jpg"
+  },
+  {
+   "quadro": "Q93",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Quadro quase todo escuro, com só 2 linhas de citação pequenas à esquerda e o resto vazio, sem foto de fundo. A regra pede grafismo sobre foto, e o sinal automático de faixa uniforme também é do fundo liso. A citação está em animação de digitação, então não é defeito de texto.",
+   "t": 925.0,
+   "arquivo": "27750.jpg"
+  },
+  {
+   "quadro": "Q95",
+   "categoria": "moldura",
+   "severidade": "medio",
+   "descricao": "A página do documento (SEC. 101) ocupa cerca de 40% da largura e fica inclinada sobre fundo escuro, longe da tela cheia exigida. Pode ser exceção pontual de documento, mas o texto fica pequeno e de leitura fraca.",
+   "t": 945.0,
+   "arquivo": "28350.jpg"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "moldura",
+   "severidade": "medio",
+   "descricao": "Três clipes em grade (dois à esquerda, um grande à direita) separados por faixas pretas grossas, sem preencher a tela cheia. Isso foge da regra de mídia grande (um plano, tela cheia) e as faixas pretas parecem margem de imagem. Pode ser colagem intencional de clipes CPSC, então é dúvida entre estilo e defeito.",
+   "t": 965.0,
+   "arquivo": "28950.jpg"
+  },
+  {
+   "quadro": "Q99",
+   "categoria": "tela_preta",
+   "severidade": "bloqueante",
+   "descricao": "Tela quase toda preta (luminância 6) fora de transição. Só aparecem a faixa de topo 'PULLED FROM SHELVES • CHRISTMAS TOYS' e a legenda 'Source: U.S. CPSC, 2009 (CC BY)'. O clipe de vídeo não carregou ou ficou preto, e o selo 'LEAD PAINT 2007' sumiu.",
+   "t": 985.0,
+   "arquivo": "29550.jpg"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 5.0,
+   "nome": "150.jpg",
+   "sinais": [
+    "faixa uniforme na borda topo: 6% do quadro, cor RGB(16,15,21)",
+    "faixa uniforme na borda esquerda: 3% do quadro, cor RGB(15,14,20)"
+   ]
+  },
+  {
+   "id": "Q02",
+   "t": 15.0,
+   "nome": "450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 25.0,
+   "nome": "750.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 35.0,
+   "nome": "1050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 45.0,
+   "nome": "1350.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 55.0,
+   "nome": "1650.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 65.0,
+   "nome": "1950.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 75.0,
+   "nome": "2250.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 85.0,
+   "nome": "2550.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 95.0,
+   "nome": "2850.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 105.0,
+   "nome": "3150.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q12",
+   "t": 115.0,
+   "nome": "3450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 125.0,
+   "nome": "3750.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 135.0,
+   "nome": "4050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 145.0,
+   "nome": "4350.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 155.0,
+   "nome": "4650.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 165.0,
+   "nome": "4950.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(13,12,18)"
+   ]
+  },
+  {
+   "id": "Q18",
+   "t": 175.0,
+   "nome": "5250.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 5% do quadro, cor RGB(49,30,25)"
+   ]
+  },
+  {
+   "id": "Q19",
+   "t": 185.0,
+   "nome": "5550.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 195.0,
+   "nome": "5850.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 205.0,
+   "nome": "6150.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 215.0,
+   "nome": "6450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 225.0,
+   "nome": "6750.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 235.0,
+   "nome": "7050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q25",
+   "t": 245.0,
+   "nome": "7350.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 255.0,
+   "nome": "7650.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 265.0,
+   "nome": "7950.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q28",
+   "t": 275.0,
+   "nome": "8250.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 285.0,
+   "nome": "8550.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q30",
+   "t": 295.0,
+   "nome": "8850.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 305.0,
+   "nome": "9150.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q32",
+   "t": 315.0,
+   "nome": "9450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 325.0,
+   "nome": "9750.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 335.0,
+   "nome": "10050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 345.0,
+   "nome": "10350.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 355.0,
+   "nome": "10650.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 365.0,
+   "nome": "10950.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 375.0,
+   "nome": "11250.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 385.0,
+   "nome": "11550.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 395.0,
+   "nome": "11850.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 405.0,
+   "nome": "12150.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 415.0,
+   "nome": "12450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q43",
+   "t": 425.0,
+   "nome": "12750.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 435.0,
+   "nome": "13050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q45",
+   "t": 445.0,
+   "nome": "13350.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q46",
+   "t": 455.0,
+   "nome": "13650.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 465.0,
+   "nome": "13950.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q48",
+   "t": 475.0,
+   "nome": "14250.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(13,12,18)"
+   ]
+  },
+  {
+   "id": "Q49",
+   "t": 485.0,
+   "nome": "14550.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q50",
+   "t": 495.0,
+   "nome": "14850.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q51",
+   "t": 505.0,
+   "nome": "15150.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q52",
+   "t": 515.0,
+   "nome": "15450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q53",
+   "t": 525.0,
+   "nome": "15750.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q54",
+   "t": 535.0,
+   "nome": "16050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 545.0,
+   "nome": "16350.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 555.0,
+   "nome": "16650.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 565.0,
+   "nome": "16950.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 575.0,
+   "nome": "17250.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q59",
+   "t": 585.0,
+   "nome": "17550.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q60",
+   "t": 595.0,
+   "nome": "17850.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 605.0,
+   "nome": "18150.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q62",
+   "t": 615.0,
+   "nome": "18450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 625.0,
+   "nome": "18750.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q64",
+   "t": 635.0,
+   "nome": "19050.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(13,12,18)"
+   ]
+  },
+  {
+   "id": "Q65",
+   "t": 645.0,
+   "nome": "19350.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q66",
+   "t": 655.0,
+   "nome": "19650.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(13,12,18)"
+   ]
+  },
+  {
+   "id": "Q67",
+   "t": 665.0,
+   "nome": "19950.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q68",
+   "t": 675.0,
+   "nome": "20250.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q69",
+   "t": 685.0,
+   "nome": "20550.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q70",
+   "t": 695.0,
+   "nome": "20850.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 705.0,
+   "nome": "21150.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q72",
+   "t": 715.0,
+   "nome": "21450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q73",
+   "t": 725.0,
+   "nome": "21750.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q74",
+   "t": 735.0,
+   "nome": "22050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q75",
+   "t": 745.0,
+   "nome": "22350.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(13,12,18)"
+   ]
+  },
+  {
+   "id": "Q76",
+   "t": 755.0,
+   "nome": "22650.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q77",
+   "t": 765.0,
+   "nome": "22950.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q78",
+   "t": 775.0,
+   "nome": "23250.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q79",
+   "t": 785.0,
+   "nome": "23550.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q80",
+   "t": 795.0,
+   "nome": "23850.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q81",
+   "t": 805.0,
+   "nome": "24150.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q82",
+   "t": 815.0,
+   "nome": "24450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 825.0,
+   "nome": "24750.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q84",
+   "t": 835.0,
+   "nome": "25050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q85",
+   "t": 845.0,
+   "nome": "25350.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(13,12,18)"
+   ]
+  },
+  {
+   "id": "Q86",
+   "t": 855.0,
+   "nome": "25650.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q87",
+   "t": 865.0,
+   "nome": "25950.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(13,12,18)"
+   ]
+  },
+  {
+   "id": "Q88",
+   "t": 875.0,
+   "nome": "26250.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q89",
+   "t": 885.0,
+   "nome": "26550.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q90",
+   "t": 895.0,
+   "nome": "26850.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q91",
+   "t": 905.0,
+   "nome": "27150.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q92",
+   "t": 915.0,
+   "nome": "27450.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q93",
+   "t": 925.0,
+   "nome": "27750.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(13,12,18)"
+   ]
+  },
+  {
+   "id": "Q94",
+   "t": 935.0,
+   "nome": "28050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q95",
+   "t": 945.0,
+   "nome": "28350.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q96",
+   "t": 955.0,
+   "nome": "28650.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q97",
+   "t": 965.0,
+   "nome": "28950.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q98",
+   "t": 975.0,
+   "nome": "29250.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q99",
+   "t": 985.0,
+   "nome": "29550.jpg",
+   "sinais": [
+    "luminância média 6 (< 15: tela preta?)"
+   ]
+  }
+ ]
+}

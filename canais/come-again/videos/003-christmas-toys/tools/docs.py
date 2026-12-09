@@ -75,6 +75,21 @@ DOCS = [
  ("doc_cpsia_2008_100ppm", "9-chumbo-cpsia", "pdf", "plaw110_314.pdf", 3,
   "100 PARTS PER MILLION",
   "Public Law 110-314, Sec. 101(a)(2)(C): 100 ppm a partir do 3º ano", "idem"),
+ ("doc_cpsc_1979_battlestar_cap", "2-battlestar", "html", "cpsc_79001.html", "prhtml79/79001.html",
+  "Missile Mail-In",
+  "CPSC Release #79-001 (11/01/1979): Mattel e CPSC anunciam o programa de troca dos mísseis do Battlestar Galactica", "idem (Wayback Machine)"),
+ ("doc_fr_1979_smallparts_cap", "2-battlestar", "pdf", "fr1979_0615.pdf", 449,
+  "Products introduced into interstate commerce after January 1,",
+  "44 Federal Register 34892 (15/06/1979), 16 CFR 1500/1501: regra de peças pequenas (menores de 3 anos), em vigor para produtos postos no comércio após 01/01/1980", "https://www.govinfo.gov/content/pkg/FR-1979-06-15/pdf/FR-1979-06-15.pdf"),
+ ("doc_cpsc_1996_snacktime_cap", "5-snacktime", "html", "cpsc_warn1996.html", "https://web.archive.org/web/2025id_/https://www.cpsc.gov/Warnings/1997/CPSC-Mattel-Announce-Warning-for-Cabbage-Patch-Doll-0",
+  "Mattel will attach warning labels to all Cabbage Patch Snacktime Kids dolls",
+  "Aviso conjunto CPSC + Mattel (31/12/1996): etiquetas de alerta nas Snacktime Kids", "https://www.cpsc.gov/Warnings/1997/CPSC-Mattel-Announce-Warning-for-Cabbage-Patch-Doll-0"),
+ ("doc_fr_2001_powerwheels_cap", "7-powerwheels", "pdf", "FR-2001-06-14.pdf", 128,
+  "containing a civil penalty of $1,100,000.",
+  "66 Federal Register 32328 (14/06/2001): CPSC aceita provisoriamente o acordo com a Fisher-Price (Power Wheels), multa de US$ 1,1 milhão", "https://www.govinfo.gov/content/pkg/FR-2001-06-14/pdf/FR-2001-06-14.pdf"),
+ ("doc_fr_2011_spinmaster_cap", "8-aquadots", "pdf", "FR-2011-11-03.pdf", 118,
+  "containing a civil penalty of $1,300,000.00.",
+  "76 Federal Register 68167 (03/11/2011): CPSC aceita provisoriamente o acordo com a Spin Master (Aqua Dots), multa de US$ 1,3 milhão", "https://www.govinfo.gov/content/pkg/FR-2011-11-03/pdf/FR-2011-11-03.pdf"),
 ]
 
 
@@ -118,7 +133,7 @@ JS = r"""(frase) => {
 
 
 def caixa_html(pg, nome, f, caminho, frase):
-    pg.goto(WB + caminho, wait_until="load", timeout=90000)
+    pg.goto(caminho if caminho.startswith('http') else WB + caminho, wait_until="domcontentloaded", timeout=90000)
     b = pg.evaluate(JS, frase)
     if not b: raise SystemExit(f"{nome}: frase não achada no HTML")
     W = min(b["W"], 820)

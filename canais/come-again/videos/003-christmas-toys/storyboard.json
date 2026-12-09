@@ -1,12 +1,12 @@
 {
  "stats": {
-  "duracao_est_s": 957.0,
+  "duracao_est_s": 994.0,
   "planos": 351,
-  "trocas_por_min": 22.0,
+  "trocas_por_min": 21.2,
   "trocas_minuto_0": 34,
   "planos_10s_iniciais_item": {
    "1": 5,
-   "2": 5,
+   "2": 4,
    "3": 4,
    "4": 4,
    "5": 4,
@@ -14,13 +14,13 @@
    "7": 4,
    "8": 4,
    "9": 4,
-   "10": 4
+   "10": 3
   },
   "assets_distintos": 347,
-  "assets_distintos_min": 21.8,
+  "assets_distintos_min": 20.9,
   "callbacks": 1,
   "pct_planos_midia_cheia": 85.2,
-  "pct_tempo_com_midia": 89.0,
+  "pct_tempo_com_midia": 89.1,
   "molduras_por_item": {
    "2": 1,
    "4": 1,
@@ -42,15 +42,15 @@
    "doc_fr_2011_spinmaster_cap.png": "76 FR 68167 (03/11/2011), multa de US$ 1,3 mi da Spin Master"
   },
   "segundos_por_fonte": {
-   "terceiro": 101.3,
-   "liberado": 159.5,
-   "Remotion": 111.4,
-   "Codex+Remotion": 499.8,
-   "foto-arquivo": 15.7,
-   "documento": 69.2
+   "terceiro": 103.8,
+   "liberado": 159.7,
+   "Remotion": 114.5,
+   "Codex+Remotion": 525.7,
+   "foto-arquivo": 15.2,
+   "documento": 74.9
   },
-  "terceiros_s": 101.3,
-  "terceiros_pct": 10.6,
+  "terceiros_s": 103.8,
+  "terceiros_pct": 10.4,
   "maior_terceiro_s": 2.95,
   "clipes_usados": 112,
   "clipes_nao_usados": [
@@ -65,7 +65,17 @@
   ],
   "planos_acima_4s": [],
   "planos_abaixo_0_9s": [],
-  "avisos": []
+  "avisos": [
+   "P1: faltam 0.1 s de planos (todos no limite)",
+   "K2: faltam 0.6 s de planos (todos no limite)",
+   "K4: faltam 0.6 s de planos (todos no limite)",
+   "E1: faltam 1.5 s de planos (todos no limite)",
+   "E6: faltam 0.4 s de planos (todos no limite)",
+   "S4b: faltam 1.3 s de planos (todos no limite)",
+   "F3: faltam 1.7 s de planos (todos no limite)",
+   "M1: faltam 0.9 s de planos (todos no limite)",
+   "L2: faltam 1.9 s de planos (todos no limite)"
+  ]
  },
  "planos": [
   {
@@ -74,7 +84,7 @@
    "item": null,
    "tipo": "VideoCheio",
    "ini": 0.0,
-   "dur": 1.64,
+   "dur": 1.67,
    "fonte": "terceiro",
    "rotulos": [
     {
@@ -90,7 +100,7 @@
     "clip": "rv_gilbert_1.mp4",
     "cred": "Source: The National WWII Museum",
     "moldura": true,
-    "clip_dur": 1.64
+    "clip_dur": 1.67
    }
   },
   {
@@ -98,14 +108,14 @@
    "bloco": "H1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 1.64,
-   "dur": 1.09,
+   "ini": 1.67,
+   "dur": 1.11,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_15.mp4",
     "cred": "Source: Universal Newsreel, 1946 (public domain)",
-    "clip_dur": 1.09
+    "clip_dur": 1.11
    }
   },
   {
@@ -113,8 +123,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 2.73,
-   "dur": 1.46,
+   "ini": 2.79,
+   "dur": 1.49,
    "fonte": "liberado",
    "rotulos": [
     {
@@ -129,7 +139,7 @@
    "props": {
     "clip": "rv_aqua_3.mp4",
     "cred": "Source: U.S. CPSC, 2022 (CC BY)",
-    "clip_dur": 1.46
+    "clip_dur": 1.49
    }
   },
   {
@@ -137,15 +147,15 @@
    "bloco": "H1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 4.19,
-   "dur": 1.09,
+   "ini": 4.27,
+   "dur": 1.11,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_cpk83_3.mp4",
     "cred": "Source: local TV news, Dec. 1983",
     "moldura": true,
-    "clip_dur": 1.09
+    "clip_dur": 1.11
    }
   },
   {
@@ -153,15 +163,15 @@
    "bloco": "H1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 5.28,
-   "dur": 0.91,
+   "ini": 5.39,
+   "dur": 0.93,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_pw_2.mp4",
     "cred": "Source: Power Wheels TV ad, 1992",
     "moldura": true,
-    "clip_dur": 0.91
+    "clip_dur": 0.93
    }
   },
   {
@@ -169,15 +179,15 @@
    "bloco": "H1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 6.19,
-   "dur": 0.91,
+   "ini": 6.31,
+   "dur": 0.93,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_mag_2.mp4",
     "cred": "Source: RoseArt TV ad, 2005",
     "moldura": true,
-    "clip_dur": 0.91
+    "clip_dur": 0.93
    }
   },
   {
@@ -185,8 +195,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 7.1,
-   "dur": 1.27,
+   "ini": 7.24,
+   "dur": 1.3,
    "fonte": "liberado",
    "rotulos": [
     {
@@ -201,7 +211,7 @@
    "props": {
     "clip": "rv_natal_1.mp4",
     "cred": "Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC)",
-    "clip_dur": 1.27
+    "clip_dur": 1.3
    }
   },
   {
@@ -209,8 +219,8 @@
    "bloco": "H1",
    "item": null,
    "tipo": "TituloVideo",
-   "ini": 8.38,
-   "dur": 1.82,
+   "ini": 8.54,
+   "dur": 1.86,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -223,8 +233,8 @@
    "bloco": "G1",
    "item": 1,
    "tipo": "CartaoItem",
-   "ini": 10.2,
-   "dur": 2.2,
+   "ini": 10.4,
+   "dur": 2.28,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -240,14 +250,14 @@
    "bloco": "G1",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 12.4,
-   "dur": 2.0,
+   "ini": 12.68,
+   "dur": 2.07,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_natal_11.mp4",
     "cred": "Source: Universal Newsreel, 1945 (public domain)",
-    "clip_dur": 2.0
+    "clip_dur": 2.07
    }
   },
   {
@@ -255,14 +265,14 @@
    "bloco": "G1",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 14.4,
-   "dur": 2.0,
+   "ini": 14.76,
+   "dur": 2.07,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_natal_13.mp4",
     "cred": "Source: Universal Newsreel, 1945 (public domain)",
-    "clip_dur": 2.0
+    "clip_dur": 2.07
    }
   },
   {
@@ -270,8 +280,8 @@
    "bloco": "G1",
    "item": 1,
    "tipo": "StillParallax",
-   "ini": 16.4,
-   "dur": 2.0,
+   "ini": 16.83,
+   "dur": 2.07,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -294,8 +304,8 @@
    "bloco": "G1",
    "item": 1,
    "tipo": "Datilo",
-   "ini": 18.4,
-   "dur": 2.0,
+   "ini": 18.9,
+   "dur": 2.07,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -310,8 +320,8 @@
    "bloco": "G1",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 20.4,
-   "dur": 2.0,
+   "ini": 20.98,
+   "dur": 2.07,
    "fonte": "liberado",
    "rotulos": [
     {
@@ -326,7 +336,7 @@
    "props": {
     "clip": "rv_gilbert_27.mp4",
     "cred": "Source: United World Films, 1960 (public domain)",
-    "clip_dur": 2.0
+    "clip_dur": 2.07
    }
   },
   {
@@ -334,8 +344,8 @@
    "bloco": "G1",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 22.4,
-   "dur": 2.0,
+   "ini": 23.05,
+   "dur": 2.07,
    "fonte": "terceiro",
    "rotulos": [
     {
@@ -351,7 +361,7 @@
     "clip": "rv_gilbert_5.mp4",
     "cred": "Source: The National WWII Museum",
     "moldura": true,
-    "clip_dur": 2.0
+    "clip_dur": 2.07
    }
   },
   {
@@ -359,8 +369,8 @@
    "bloco": "G1",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 24.4,
-   "dur": 2.0,
+   "ini": 25.13,
+   "dur": 2.07,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -375,8 +385,8 @@
    "bloco": "G2",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 26.4,
-   "dur": 2.0,
+   "ini": 27.2,
+   "dur": 2.2,
    "fonte": "foto-arquivo",
    "rotulos": [
     {
@@ -408,15 +418,15 @@
    "bloco": "G2",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 28.4,
-   "dur": 2.0,
+   "ini": 29.4,
+   "dur": 2.2,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_2.mp4",
     "cred": "Source: The National WWII Museum",
     "moldura": true,
-    "clip_dur": 2.0
+    "clip_dur": 2.2
    }
   },
   {
@@ -424,8 +434,8 @@
    "bloco": "G2",
    "item": 1,
    "tipo": "Datilo",
-   "ini": 30.4,
-   "dur": 2.0,
+   "ini": 31.6,
+   "dur": 2.2,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -441,8 +451,8 @@
    "bloco": "G2",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 32.4,
-   "dur": 2.0,
+   "ini": 33.8,
+   "dur": 2.2,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -466,15 +476,15 @@
    "bloco": "G2",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 34.4,
-   "dur": 2.0,
+   "ini": 36.0,
+   "dur": 2.2,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_3.mp4",
     "cred": "Source: The National WWII Museum",
     "moldura": true,
-    "clip_dur": 2.0
+    "clip_dur": 2.2
    }
   },
   {
@@ -482,15 +492,15 @@
    "bloco": "G3",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 36.4,
-   "dur": 1.78,
+   "ini": 38.2,
+   "dur": 1.66,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_4.mp4",
     "cred": "Source: The National WWII Museum",
     "moldura": true,
-    "clip_dur": 1.78
+    "clip_dur": 1.66
    }
   },
   {
@@ -498,8 +508,8 @@
    "bloco": "G3",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 38.18,
-   "dur": 1.78,
+   "ini": 39.86,
+   "dur": 1.66,
    "fonte": "foto-arquivo",
    "rotulos": [
     {
@@ -531,8 +541,8 @@
    "bloco": "G3",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 39.96,
-   "dur": 1.78,
+   "ini": 41.52,
+   "dur": 1.66,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -564,14 +574,14 @@
    "bloco": "G3",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 41.74,
-   "dur": 1.78,
+   "ini": 43.18,
+   "dur": 1.66,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_7.mp4",
     "cred": "Source: 'A Is for Atom', 1953 (public domain)",
-    "clip_dur": 1.78
+    "clip_dur": 1.66
    }
   },
   {
@@ -579,14 +589,14 @@
    "bloco": "G3",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 43.52,
-   "dur": 1.78,
+   "ini": 44.84,
+   "dur": 1.66,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_20.mp4",
     "cred": "Source: U.S. Atomic Energy Commission, 1949 (public domain)",
-    "clip_dur": 1.78
+    "clip_dur": 1.66
    }
   },
   {
@@ -594,8 +604,8 @@
    "bloco": "G3",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 45.3,
-   "dur": 1.78,
+   "ini": 46.5,
+   "dur": 1.66,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -618,14 +628,14 @@
    "bloco": "G3",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 47.08,
-   "dur": 1.78,
+   "ini": 48.16,
+   "dur": 1.66,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_17.mp4",
     "cred": "Source: U.S. Atomic Energy Commission, 1949 (public domain)",
-    "clip_dur": 1.78
+    "clip_dur": 1.66
    }
   },
   {
@@ -633,8 +643,8 @@
    "bloco": "G3",
    "item": 1,
    "tipo": "Datilo",
-   "ini": 48.86,
-   "dur": 1.96,
+   "ini": 49.82,
+   "dur": 1.83,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -651,14 +661,14 @@
    "bloco": "G3",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 50.82,
-   "dur": 1.78,
+   "ini": 51.64,
+   "dur": 1.66,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_8.mp4",
     "cred": "Source: 'A Is for Atom', 1953 (public domain)",
-    "clip_dur": 1.78
+    "clip_dur": 1.66
    }
   },
   {
@@ -666,8 +676,8 @@
    "bloco": "G4",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 52.6,
-   "dur": 2.32,
+   "ini": 53.3,
+   "dur": 2.06,
    "fonte": "terceiro",
    "rotulos": [
     {
@@ -684,7 +694,7 @@
     "inicio": 0,
     "cred": "Source: The National WWII Museum",
     "moldura": true,
-    "clip_dur": 2.32
+    "clip_dur": 2.06
    }
   },
   {
@@ -692,8 +702,8 @@
    "bloco": "G4",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 54.92,
-   "dur": 2.32,
+   "ini": 55.36,
+   "dur": 2.06,
    "fonte": "foto-arquivo",
    "rotulos": [],
    "props": {
@@ -716,14 +726,14 @@
    "bloco": "G4",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 57.24,
-   "dur": 2.32,
+   "ini": 57.42,
+   "dur": 2.06,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_21.mp4",
     "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
-    "clip_dur": 2.32
+    "clip_dur": 2.06
    }
   },
   {
@@ -731,8 +741,8 @@
    "bloco": "G4",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 59.56,
-   "dur": 2.32,
+   "ini": 59.48,
+   "dur": 2.06,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -764,14 +774,14 @@
    "bloco": "G4",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 61.88,
-   "dur": 2.32,
+   "ini": 61.54,
+   "dur": 2.06,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_22.mp4",
     "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
-    "clip_dur": 2.32
+    "clip_dur": 2.06
    }
   },
   {
@@ -779,8 +789,8 @@
    "bloco": "G5",
    "item": 1,
    "tipo": "Datilo",
-   "ini": 64.2,
-   "dur": 2.66,
+   "ini": 63.6,
+   "dur": 2.71,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -796,8 +806,8 @@
    "bloco": "G5",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 66.86,
-   "dur": 2.66,
+   "ini": 66.31,
+   "dur": 2.71,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -821,7 +831,7 @@
    "bloco": "G5",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 69.52,
+   "ini": 69.03,
    "dur": 2.45,
    "fonte": "liberado",
    "rotulos": [],
@@ -836,14 +846,14 @@
    "bloco": "G5",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 71.97,
-   "dur": 2.66,
+   "ini": 71.48,
+   "dur": 2.71,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_18.mp4",
     "cred": "Source: U.S. Atomic Energy Commission, 1949 (public domain)",
-    "clip_dur": 2.66
+    "clip_dur": 2.71
    }
   },
   {
@@ -851,8 +861,8 @@
    "bloco": "G5",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 74.64,
-   "dur": 2.66,
+   "ini": 74.19,
+   "dur": 2.71,
    "fonte": "liberado",
    "rotulos": [
     {
@@ -867,7 +877,7 @@
    "props": {
     "clip": "rv_gilbert_24.mp4",
     "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
-    "clip_dur": 2.66
+    "clip_dur": 2.71
    }
   },
   {
@@ -875,8 +885,8 @@
    "bloco": "G6",
    "item": 1,
    "tipo": "Datilo",
-   "ini": 77.3,
-   "dur": 3.28,
+   "ini": 76.9,
+   "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -901,8 +911,8 @@
    "bloco": "G6",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 80.58,
-   "dur": 3.28,
+   "ini": 79.78,
+   "dur": 2.88,
    "fonte": "foto-arquivo",
    "rotulos": [
     {
@@ -934,14 +944,14 @@
    "bloco": "G6",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 83.87,
-   "dur": 2.95,
+   "ini": 82.65,
+   "dur": 2.88,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_9.mp4",
     "cred": "Source: 'A Is for Atom', 1953 (public domain)",
-    "clip_dur": 2.95
+    "clip_dur": 2.88
    }
   },
   {
@@ -949,8 +959,8 @@
    "bloco": "G6",
    "item": 1,
    "tipo": "KenBurns",
-   "ini": 86.82,
-   "dur": 3.28,
+   "ini": 85.53,
+   "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -982,8 +992,8 @@
    "bloco": "G7",
    "item": 1,
    "tipo": "CheckX",
-   "ini": 90.1,
-   "dur": 3.32,
+   "ini": 88.4,
+   "dur": 3.93,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1006,7 +1016,7 @@
    "bloco": "G7",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 93.42,
+   "ini": 92.33,
    "dur": 2.95,
    "fonte": "liberado",
    "rotulos": [],
@@ -1021,8 +1031,8 @@
    "bloco": "G7",
    "item": 1,
    "tipo": "LinhaTempo",
-   "ini": 96.37,
-   "dur": 3.32,
+   "ini": 95.28,
+   "dur": 3.93,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1044,14 +1054,14 @@
    "bloco": "G8",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 99.7,
-   "dur": 2.8,
+   "ini": 99.2,
+   "dur": 2.6,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_25.mp4",
     "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
-    "clip_dur": 2.8
+    "clip_dur": 2.6
    }
   },
   {
@@ -1059,8 +1069,8 @@
    "bloco": "G8",
    "item": 1,
    "tipo": "ObjetoAnimado",
-   "ini": 102.5,
-   "dur": 2.8,
+   "ini": 101.8,
+   "dur": 2.6,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1084,8 +1094,8 @@
    "bloco": "G8",
    "item": 1,
    "tipo": "VideoCheio",
-   "ini": 105.3,
-   "dur": 2.8,
+   "ini": 104.4,
+   "dur": 2.6,
    "fonte": "liberado",
    "rotulos": [
     {
@@ -1100,7 +1110,7 @@
    "props": {
     "clip": "rv_cpsc_4.mp4",
     "cred": "Source: U.S. CPSC, c. 1978 (CC BY)",
-    "clip_dur": 2.8
+    "clip_dur": 2.6
    }
   },
   {
@@ -1108,14 +1118,14 @@
    "bloco": "P1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 108.1,
-   "dur": 2.35,
+   "ini": 107.0,
+   "dur": 2.95,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_26.mp4",
     "cred": "Source: U.S. Army Signal Corps, 1947 (public domain)",
-    "clip_dur": 2.35
+    "clip_dur": 2.95
    }
   },
   {
@@ -1123,7 +1133,7 @@
    "bloco": "P1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 110.45,
+   "ini": 109.95,
    "dur": 1.72,
    "fonte": "liberado",
    "rotulos": [],
@@ -1138,14 +1148,14 @@
    "bloco": "P1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 112.17,
-   "dur": 2.35,
+   "ini": 111.67,
+   "dur": 2.42,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_gilbert_30.mp4",
     "cred": "Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC)",
-    "clip_dur": 2.35
+    "clip_dur": 2.42
    }
   },
   {
@@ -1153,8 +1163,8 @@
    "bloco": "P1",
    "item": null,
    "tipo": "NextUp",
-   "ini": 114.51,
-   "dur": 1.29,
+   "ini": 114.09,
+   "dur": 2.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1169,8 +1179,8 @@
    "bloco": "K1",
    "item": 2,
    "tipo": "CartaoItem",
-   "ini": 115.8,
-   "dur": 2.63,
+   "ini": 116.09,
+   "dur": 3.06,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1186,15 +1196,15 @@
    "bloco": "K1",
    "item": 2,
    "tipo": "TVRetro",
-   "ini": 118.43,
-   "dur": 2.39,
+   "ini": 119.15,
+   "dur": 2.78,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_cpk83_7.mp4",
     "legenda": "TV AD, 1983",
     "cred": "Source: Coleco TV ad, 1983",
-    "clip_dur": 2.39
+    "clip_dur": 2.78
    }
   },
   {
@@ -1202,15 +1212,15 @@
    "bloco": "K1",
    "item": 2,
    "tipo": "VideoCheio",
-   "ini": 120.82,
-   "dur": 2.39,
+   "ini": 121.94,
+   "dur": 2.78,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_cpk83_5.mp4",
     "cred": "Source: local TV news, Dec. 1983",
     "moldura": true,
-    "clip_dur": 2.39
+    "clip_dur": 2.78
    }
   },
   {
@@ -1218,8 +1228,8 @@
    "bloco": "K1",
    "item": 2,
    "tipo": "StillParallax",
-   "ini": 123.22,
-   "dur": 2.39,
+   "ini": 124.72,
+   "dur": 2.78,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1242,8 +1252,8 @@
    "bloco": "K1",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 125.61,
-   "dur": 2.39,
+   "ini": 127.51,
+   "dur": 2.78,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1258,7 +1268,7 @@
    "bloco": "K2",
    "item": 2,
    "tipo": "VideoCheio",
-   "ini": 128.0,
+   "ini": 130.29,
    "dur": 2.42,
    "fonte": "terceiro",
    "rotulos": [],
@@ -1274,8 +1284,8 @@
    "bloco": "K2",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 130.42,
-   "dur": 2.78,
+   "ini": 132.71,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1298,8 +1308,8 @@
    "bloco": "K2",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 133.2,
-   "dur": 3.62,
+   "ini": 136.71,
+   "dur": 4.0,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1316,8 +1326,8 @@
    "bloco": "K2",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 136.82,
-   "dur": 2.78,
+   "ini": 140.71,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1349,8 +1359,8 @@
    "bloco": "K3",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 139.6,
-   "dur": 3.77,
+   "ini": 144.71,
+   "dur": 3.97,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1365,7 +1375,7 @@
    "bloco": "K3",
    "item": 2,
    "tipo": "VideoCheio",
-   "ini": 143.36,
+   "ini": 148.68,
    "dur": 2.92,
    "fonte": "terceiro",
    "rotulos": [],
@@ -1381,8 +1391,8 @@
    "bloco": "K3",
    "item": 2,
    "tipo": "Numero",
-   "ini": 146.28,
-   "dur": 3.77,
+   "ini": 151.59,
+   "dur": 3.97,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1400,7 +1410,7 @@
    "bloco": "K3",
    "item": 2,
    "tipo": "VideoCheio",
-   "ini": 150.05,
+   "ini": 155.56,
    "dur": 1.45,
    "fonte": "terceiro",
    "rotulos": [
@@ -1426,7 +1436,7 @@
    "bloco": "K4",
    "item": 2,
    "tipo": "VideoCheio",
-   "ini": 151.5,
+   "ini": 157.01,
    "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
@@ -1442,8 +1452,8 @@
    "bloco": "K4",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 154.45,
-   "dur": 3.26,
+   "ini": 159.96,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1467,8 +1477,8 @@
    "bloco": "K4",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 157.71,
-   "dur": 3.59,
+   "ini": 163.96,
+   "dur": 4.0,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1485,8 +1495,8 @@
    "bloco": "K5",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 161.3,
-   "dur": 3.22,
+   "ini": 167.96,
+   "dur": 3.28,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1518,7 +1528,7 @@
    "bloco": "K5",
    "item": 2,
    "tipo": "VideoCheio",
-   "ini": 164.52,
+   "ini": 171.24,
    "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
@@ -1534,8 +1544,8 @@
    "bloco": "K5",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 167.47,
-   "dur": 3.22,
+   "ini": 174.19,
+   "dur": 3.28,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1550,8 +1560,8 @@
    "bloco": "K5",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 170.68,
-   "dur": 3.22,
+   "ini": 177.48,
+   "dur": 3.28,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1566,8 +1576,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 173.9,
-   "dur": 3.02,
+   "ini": 180.76,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1590,8 +1600,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "StillParallax",
-   "ini": 176.92,
-   "dur": 3.02,
+   "ini": 183.73,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1614,8 +1624,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 179.95,
-   "dur": 3.02,
+   "ini": 186.71,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1647,8 +1657,8 @@
    "bloco": "K6",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 182.97,
-   "dur": 3.02,
+   "ini": 189.68,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1671,8 +1681,8 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "KenBurns",
-   "ini": 186.0,
-   "dur": 2.99,
+   "ini": 192.66,
+   "dur": 3.59,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1695,8 +1705,8 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "Datilo",
-   "ini": 188.99,
-   "dur": 2.99,
+   "ini": 196.25,
+   "dur": 3.59,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1713,7 +1723,7 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "VideoCheio",
-   "ini": 191.97,
+   "ini": 199.83,
    "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
@@ -1729,8 +1739,8 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "ObjetoAnimado",
-   "ini": 194.92,
-   "dur": 2.99,
+   "ini": 202.78,
+   "dur": 3.59,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1754,8 +1764,8 @@
    "bloco": "K7",
    "item": 2,
    "tipo": "CheckX",
-   "ini": 197.91,
-   "dur": 2.99,
+   "ini": 206.37,
+   "dur": 3.59,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1773,8 +1783,8 @@
    "bloco": "K8",
    "item": 2,
    "tipo": "CheckX",
-   "ini": 200.9,
-   "dur": 3.35,
+   "ini": 209.96,
+   "dur": 3.15,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1792,7 +1802,7 @@
    "bloco": "K8",
    "item": 2,
    "tipo": "VideoCheio",
-   "ini": 204.25,
+   "ini": 213.11,
    "dur": 2.95,
    "fonte": "liberado",
    "rotulos": [],
@@ -1807,8 +1817,8 @@
    "bloco": "P2",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 207.2,
-   "dur": 4.0,
+   "ini": 216.06,
+   "dur": 3.75,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1831,7 +1841,7 @@
    "bloco": "P2",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 211.2,
+   "ini": 219.81,
    "dur": 2.75,
    "fonte": "liberado",
    "rotulos": [],
@@ -1846,7 +1856,7 @@
    "bloco": "P2",
    "item": null,
    "tipo": "NextUp",
-   "ini": 213.95,
+   "ini": 222.56,
    "dur": 2.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -1862,8 +1872,8 @@
    "bloco": "B1",
    "item": 3,
    "tipo": "CartaoItem",
-   "ini": 215.95,
-   "dur": 2.87,
+   "ini": 224.56,
+   "dur": 3.7,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1879,8 +1889,8 @@
    "bloco": "B1",
    "item": 3,
    "tipo": "KenBurns",
-   "ini": 218.82,
-   "dur": 2.61,
+   "ini": 228.26,
+   "dur": 3.36,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1903,14 +1913,14 @@
    "bloco": "B1",
    "item": 3,
    "tipo": "VideoCheio",
-   "ini": 221.43,
-   "dur": 2.61,
+   "ini": 231.62,
+   "dur": 2.92,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_natal_5.mp4",
     "cred": "Source: U.S. CPSC, 1970s (CC BY)",
-    "clip_dur": 2.61
+    "clip_dur": 2.92
    }
   },
   {
@@ -1918,8 +1928,8 @@
    "bloco": "B1",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 224.03,
-   "dur": 2.61,
+   "ini": 234.54,
+   "dur": 3.36,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1934,8 +1944,8 @@
    "bloco": "B1",
    "item": 3,
    "tipo": "StillParallax",
-   "ini": 226.64,
-   "dur": 2.61,
+   "ini": 237.9,
+   "dur": 3.36,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -1958,8 +1968,8 @@
    "bloco": "B2",
    "item": 3,
    "tipo": "Blueprint",
-   "ini": 229.25,
-   "dur": 3.09,
+   "ini": 241.26,
+   "dur": 2.77,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -1974,8 +1984,8 @@
    "bloco": "B2",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 232.34,
-   "dur": 3.09,
+   "ini": 244.03,
+   "dur": 2.77,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -1999,8 +2009,8 @@
    "bloco": "B2",
    "item": 3,
    "tipo": "KenBurns",
-   "ini": 235.44,
-   "dur": 3.09,
+   "ini": 246.81,
+   "dur": 2.77,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2023,8 +2033,8 @@
    "bloco": "B2",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 238.53,
-   "dur": 4.0,
+   "ini": 249.58,
+   "dur": 3.61,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2041,8 +2051,8 @@
    "bloco": "B2",
    "item": 3,
    "tipo": "VideoCheio",
-   "ini": 242.53,
-   "dur": 2.92,
+   "ini": 253.19,
+   "dur": 2.77,
    "fonte": "liberado",
    "rotulos": [
     {
@@ -2057,7 +2067,7 @@
    "props": {
     "clip": "rv_cpsc_7.mp4",
     "cred": "Source: U.S. CPSC, c. 1974 (CC BY)",
-    "clip_dur": 2.92
+    "clip_dur": 2.77
    }
   },
   {
@@ -2065,14 +2075,22 @@
    "bloco": "B3",
    "item": 3,
    "tipo": "DocGrifo",
-   "ini": 245.45,
-   "dur": 3.44,
+   "ini": 255.96,
+   "dur": 4.0,
    "fonte": "documento",
    "rotulos": [],
    "props": {
     "img": "doc_cpsc_1979_battlestar_cap.png",
     "carimbo": "RECALL · JAN 1979",
-    "cred": "Source: U.S. CPSC, 1979 (public domain)"
+    "cred": "Source: U.S. CPSC, 1979 (public domain)",
+    "docs_pos": [
+     [
+      0.3146,
+      0.4404,
+      0.4248,
+      0.4742
+     ]
+    ]
    }
   },
   {
@@ -2080,14 +2098,14 @@
    "bloco": "B3",
    "item": 3,
    "tipo": "VideoCheio",
-   "ini": 248.89,
-   "dur": 2.87,
+   "ini": 259.96,
+   "dur": 2.92,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_cpsc_1.mp4",
     "cred": "Source: U.S. CPSC, c. 1978 (CC BY)",
-    "clip_dur": 2.87
+    "clip_dur": 2.92
    }
   },
   {
@@ -2095,8 +2113,8 @@
    "bloco": "B3",
    "item": 3,
    "tipo": "KenBurns",
-   "ini": 251.76,
-   "dur": 2.87,
+   "ini": 262.88,
+   "dur": 3.86,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2119,7 +2137,7 @@
    "bloco": "B3",
    "item": 3,
    "tipo": "VideoCheio",
-   "ini": 254.63,
+   "ini": 266.74,
    "dur": 2.42,
    "fonte": "liberado",
    "rotulos": [],
@@ -2134,7 +2152,7 @@
    "bloco": "B4",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 257.05,
+   "ini": 269.16,
    "dur": 3.86,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -2150,7 +2168,7 @@
    "bloco": "B4",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 260.91,
+   "ini": 273.02,
    "dur": 3.86,
    "fonte": "Codex+Remotion",
    "rotulos": [
@@ -2175,7 +2193,7 @@
    "bloco": "B4",
    "item": 3,
    "tipo": "CheckX",
-   "ini": 264.77,
+   "ini": 276.88,
    "dur": 3.86,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -2195,7 +2213,7 @@
    "bloco": "B4",
    "item": 3,
    "tipo": "VideoCheio",
-   "ini": 268.63,
+   "ini": 280.74,
    "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [],
@@ -2210,8 +2228,8 @@
    "bloco": "B5",
    "item": 3,
    "tipo": "Datilo",
-   "ini": 270.55,
-   "dur": 2.83,
+   "ini": 282.66,
+   "dur": 2.9,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2226,14 +2244,14 @@
    "bloco": "B5",
    "item": 3,
    "tipo": "VideoCheio",
-   "ini": 273.38,
-   "dur": 2.83,
+   "ini": 285.56,
+   "dur": 2.9,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_cpsc_9.mp4",
     "cred": "Source: U.S. CPSC, c. 1974 (CC BY)",
-    "clip_dur": 2.83
+    "clip_dur": 2.9
    }
   },
   {
@@ -2241,8 +2259,8 @@
    "bloco": "B5",
    "item": 3,
    "tipo": "KenBurns",
-   "ini": 276.22,
-   "dur": 2.83,
+   "ini": 288.46,
+   "dur": 2.9,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2274,14 +2292,22 @@
    "bloco": "B6",
    "item": 3,
    "tipo": "DocGrifo",
-   "ini": 279.05,
-   "dur": 3.23,
+   "ini": 291.36,
+   "dur": 3.28,
    "fonte": "documento",
    "rotulos": [],
    "props": {
     "img": "doc_fr_1979_smallparts_cap.png",
     "carimbo": "SMALL PARTS RULE · 1979",
-    "cred": "Source: Federal Register, 1979 (public domain)"
+    "cred": "Source: Federal Register, 1979 (public domain)",
+    "docs_pos": [
+     [
+      0.0491,
+      0.4665,
+      0.2974,
+      0.5335
+     ]
+    ]
    }
   },
   {
@@ -2289,8 +2315,8 @@
    "bloco": "B6",
    "item": 3,
    "tipo": "LinhaTempo",
-   "ini": 282.28,
-   "dur": 2.69,
+   "ini": 294.64,
+   "dur": 2.73,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2312,14 +2338,14 @@
    "bloco": "B6",
    "item": 3,
    "tipo": "VideoCheio",
-   "ini": 284.97,
-   "dur": 2.69,
+   "ini": 297.37,
+   "dur": 2.73,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_cpsc_8.mp4",
     "cred": "Source: U.S. CPSC, c. 1974 (CC BY)",
-    "clip_dur": 2.69
+    "clip_dur": 2.73
    }
   },
   {
@@ -2327,8 +2353,8 @@
    "bloco": "B6",
    "item": 3,
    "tipo": "ObjetoAnimado",
-   "ini": 287.67,
-   "dur": 2.69,
+   "ini": 300.1,
+   "dur": 2.73,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2352,14 +2378,14 @@
    "bloco": "B6",
    "item": 3,
    "tipo": "VideoCheio",
-   "ini": 290.36,
-   "dur": 2.69,
+   "ini": 302.83,
+   "dur": 2.73,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_cpsc_5.mp4",
     "cred": "Source: U.S. CPSC, c. 1978 (CC BY)",
-    "clip_dur": 2.69
+    "clip_dur": 2.73
    }
   },
   {
@@ -2367,8 +2393,8 @@
    "bloco": "B7",
    "item": 3,
    "tipo": "CheckX",
-   "ini": 293.05,
-   "dur": 2.99,
+   "ini": 305.56,
+   "dur": 3.09,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2394,7 +2420,7 @@
    "bloco": "B7",
    "item": 3,
    "tipo": "VideoCheio",
-   "ini": 296.04,
+   "ini": 308.65,
    "dur": 2.92,
    "fonte": "liberado",
    "rotulos": [],
@@ -2409,8 +2435,8 @@
    "bloco": "B7",
    "item": 3,
    "tipo": "StillParallax",
-   "ini": 298.96,
-   "dur": 2.99,
+   "ini": 311.57,
+   "dur": 3.09,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2442,8 +2468,8 @@
    "bloco": "P3",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 301.95,
-   "dur": 3.2,
+   "ini": 314.66,
+   "dur": 2.3,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2466,7 +2492,7 @@
    "bloco": "P3",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 305.15,
+   "ini": 316.96,
    "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [],
@@ -2481,7 +2507,7 @@
    "bloco": "P3",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 307.07,
+   "ini": 318.88,
    "dur": 2.12,
    "fonte": "liberado",
    "rotulos": [],
@@ -2496,8 +2522,8 @@
    "bloco": "P3",
    "item": null,
    "tipo": "NextUp",
-   "ini": 309.19,
-   "dur": 1.76,
+   "ini": 321.0,
+   "dur": 1.26,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2512,8 +2538,8 @@
    "bloco": "E1",
    "item": 4,
    "tipo": "CartaoItem",
-   "ini": 310.95,
-   "dur": 3.8,
+   "ini": 322.26,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2529,7 +2555,7 @@
    "bloco": "E1",
    "item": 4,
    "tipo": "TVRetro",
-   "ini": 314.75,
+   "ini": 326.26,
    "dur": 2.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -2545,7 +2571,7 @@
    "bloco": "E1",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 317.2,
+   "ini": 328.71,
    "dur": 1.95,
    "fonte": "terceiro",
    "rotulos": [],
@@ -2561,8 +2587,8 @@
    "bloco": "E1",
    "item": 4,
    "tipo": "Datilo",
-   "ini": 319.15,
-   "dur": 3.45,
+   "ini": 330.66,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2577,7 +2603,7 @@
    "bloco": "E1",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 322.6,
+   "ini": 334.66,
    "dur": 2.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -2593,8 +2619,8 @@
    "bloco": "E2",
    "item": 4,
    "tipo": "Numero",
-   "ini": 325.05,
-   "dur": 3.46,
+   "ini": 337.11,
+   "dur": 3.49,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2612,8 +2638,8 @@
    "bloco": "E2",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 328.51,
-   "dur": 3.46,
+   "ini": 340.6,
+   "dur": 3.49,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2636,8 +2662,8 @@
    "bloco": "E2",
    "item": 4,
    "tipo": "Numero",
-   "ini": 331.97,
-   "dur": 3.46,
+   "ini": 344.1,
+   "dur": 3.49,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2655,7 +2681,7 @@
    "bloco": "E2",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 335.43,
+   "ini": 347.59,
    "dur": 2.92,
    "fonte": "terceiro",
    "rotulos": [],
@@ -2671,8 +2697,8 @@
    "bloco": "E2b",
    "item": 4,
    "tipo": "ObjetoAnimado",
-   "ini": 338.35,
-   "dur": 3.05,
+   "ini": 350.51,
+   "dur": 3.18,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2696,8 +2722,8 @@
    "bloco": "E2b",
    "item": 4,
    "tipo": "Grade",
-   "ini": 341.4,
-   "dur": 3.05,
+   "ini": 353.69,
+   "dur": 3.18,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2721,8 +2747,8 @@
    "bloco": "E2b",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 344.45,
-   "dur": 3.05,
+   "ini": 356.88,
+   "dur": 3.18,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2745,7 +2771,7 @@
    "bloco": "E2b",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 347.5,
+   "ini": 360.06,
    "dur": 2.45,
    "fonte": "liberado",
    "rotulos": [],
@@ -2760,8 +2786,8 @@
    "bloco": "E3",
    "item": 4,
    "tipo": "Datilo",
-   "ini": 349.95,
-   "dur": 3.02,
+   "ini": 362.51,
+   "dur": 3.27,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2776,7 +2802,7 @@
    "bloco": "E3",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 352.97,
+   "ini": 365.79,
    "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
@@ -2792,8 +2818,8 @@
    "bloco": "E3",
    "item": 4,
    "tipo": "Numero",
-   "ini": 355.92,
-   "dur": 3.02,
+   "ini": 368.74,
+   "dur": 3.27,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2811,7 +2837,7 @@
    "bloco": "E4",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 358.95,
+   "ini": 372.01,
    "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
@@ -2827,8 +2853,8 @@
    "bloco": "E4",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 361.9,
-   "dur": 3.43,
+   "ini": 374.96,
+   "dur": 3.02,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2860,8 +2886,8 @@
    "bloco": "E4",
    "item": 4,
    "tipo": "Datilo",
-   "ini": 365.32,
-   "dur": 3.43,
+   "ini": 377.98,
+   "dur": 3.02,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -2877,7 +2903,7 @@
    "bloco": "E5",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 368.75,
+   "ini": 381.01,
    "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
@@ -2893,8 +2919,8 @@
    "bloco": "E5",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 371.7,
-   "dur": 2.95,
+   "ini": 383.96,
+   "dur": 3.35,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2917,8 +2943,8 @@
    "bloco": "E6",
    "item": 4,
    "tipo": "StillParallax",
-   "ini": 374.65,
-   "dur": 3.75,
+   "ini": 387.31,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -2950,8 +2976,8 @@
    "bloco": "E6",
    "item": 4,
    "tipo": "Numero",
-   "ini": 378.4,
-   "dur": 3.75,
+   "ini": 391.31,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2969,8 +2995,8 @@
    "bloco": "E7",
    "item": 4,
    "tipo": "CheckX",
-   "ini": 382.15,
-   "dur": 2.08,
+   "ini": 395.31,
+   "dur": 3.34,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -2996,7 +3022,7 @@
    "bloco": "E7",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 384.23,
+   "ini": 398.65,
    "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [],
@@ -3011,7 +3037,7 @@
    "bloco": "E7",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 386.15,
+   "ini": 400.57,
    "dur": 1.72,
    "fonte": "liberado",
    "rotulos": [],
@@ -3026,15 +3052,15 @@
    "bloco": "E7",
    "item": 4,
    "tipo": "VideoCheio",
-   "ini": 387.87,
-   "dur": 2.08,
+   "ini": 402.29,
+   "dur": 2.92,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_elmo_7.mp4",
     "cred": "Source: WTOL 11, 1996",
     "moldura": true,
-    "clip_dur": 2.08
+    "clip_dur": 2.92
    }
   },
   {
@@ -3042,8 +3068,8 @@
    "bloco": "E7b",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 389.95,
-   "dur": 2.6,
+   "ini": 405.21,
+   "dur": 2.9,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3066,8 +3092,8 @@
    "bloco": "E7b",
    "item": 4,
    "tipo": "StillParallax",
-   "ini": 392.55,
-   "dur": 2.6,
+   "ini": 408.11,
+   "dur": 2.9,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3090,8 +3116,8 @@
    "bloco": "E7b",
    "item": 4,
    "tipo": "KenBurns",
-   "ini": 395.14,
-   "dur": 2.6,
+   "ini": 411.02,
+   "dur": 2.9,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3114,8 +3140,8 @@
    "bloco": "E7b",
    "item": 4,
    "tipo": "Datilo",
-   "ini": 397.74,
-   "dur": 3.11,
+   "ini": 413.92,
+   "dur": 3.49,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3132,8 +3158,8 @@
    "bloco": "P4",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 400.85,
-   "dur": 3.41,
+   "ini": 417.41,
+   "dur": 2.63,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3156,7 +3182,7 @@
    "bloco": "P4",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 404.26,
+   "ini": 420.04,
    "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [],
@@ -3171,8 +3197,8 @@
    "bloco": "P4",
    "item": null,
    "tipo": "NextUp",
-   "ini": 406.18,
-   "dur": 1.87,
+   "ini": 421.96,
+   "dur": 1.45,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3187,8 +3213,8 @@
    "bloco": "S1",
    "item": 5,
    "tipo": "CartaoItem",
-   "ini": 408.05,
-   "dur": 2.82,
+   "ini": 423.41,
+   "dur": 3.19,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3204,15 +3230,15 @@
    "bloco": "S1",
    "item": 5,
    "tipo": "VideoCheio",
-   "ini": 410.87,
-   "dur": 2.56,
+   "ini": 426.6,
+   "dur": 2.9,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_snack_3.mp4",
     "cred": "Source: Mattel TV ad, 1996",
     "moldura": true,
-    "clip_dur": 2.56
+    "clip_dur": 2.9
    }
   },
   {
@@ -3220,15 +3246,15 @@
    "bloco": "S1",
    "item": 5,
    "tipo": "TVRetro",
-   "ini": 413.43,
-   "dur": 2.56,
+   "ini": 429.51,
+   "dur": 2.9,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_snack_1.mp4",
     "legenda": "TV AD, 1996",
     "cred": "Source: Mattel TV ad, 1996",
-    "clip_dur": 2.56
+    "clip_dur": 2.9
    }
   },
   {
@@ -3236,8 +3262,8 @@
    "bloco": "S1",
    "item": 5,
    "tipo": "StillParallax",
-   "ini": 415.99,
-   "dur": 2.56,
+   "ini": 432.41,
+   "dur": 2.9,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3269,7 +3295,7 @@
    "bloco": "S2",
    "item": 5,
    "tipo": "VideoCheio",
-   "ini": 418.55,
+   "ini": 435.31,
    "dur": 1.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -3285,8 +3311,8 @@
    "bloco": "S2",
    "item": 5,
    "tipo": "ObjetoAnimado",
-   "ini": 420.0,
-   "dur": 3.95,
+   "ini": 436.76,
+   "dur": 3.52,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3310,8 +3336,8 @@
    "bloco": "S2",
    "item": 5,
    "tipo": "Blueprint",
-   "ini": 423.95,
-   "dur": 3.95,
+   "ini": 440.28,
+   "dur": 3.52,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3327,8 +3353,8 @@
    "bloco": "S2",
    "item": 5,
    "tipo": "KenBurns",
-   "ini": 427.9,
-   "dur": 3.95,
+   "ini": 443.79,
+   "dur": 3.52,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3360,8 +3386,8 @@
    "bloco": "S3",
    "item": 5,
    "tipo": "KenBurns",
-   "ini": 431.85,
-   "dur": 2.95,
+   "ini": 447.31,
+   "dur": 2.7,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3384,8 +3410,8 @@
    "bloco": "S3",
    "item": 5,
    "tipo": "StillParallax",
-   "ini": 434.8,
-   "dur": 2.95,
+   "ini": 450.01,
+   "dur": 2.7,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3408,8 +3434,8 @@
    "bloco": "S3",
    "item": 5,
    "tipo": "Numero",
-   "ini": 437.75,
-   "dur": 2.95,
+   "ini": 452.71,
+   "dur": 2.7,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3427,8 +3453,8 @@
    "bloco": "S3",
    "item": 5,
    "tipo": "LinhaTempo",
-   "ini": 440.7,
-   "dur": 2.95,
+   "ini": 455.41,
+   "dur": 2.7,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3450,14 +3476,22 @@
    "bloco": "S4",
    "item": 5,
    "tipo": "DocGrifo",
-   "ini": 443.65,
-   "dur": 3.16,
+   "ini": 458.11,
+   "dur": 3.35,
    "fonte": "documento",
    "rotulos": [],
    "props": {
     "img": "doc_cpsc_1996_snacktime_cap.png",
     "carimbo": "WARNING LABELS · DEC 31, 1996",
-    "cred": "Source: U.S. CPSC, 1996 (public domain)"
+    "cred": "Source: U.S. CPSC, 1996 (public domain)",
+    "docs_pos": [
+     [
+      0.0,
+      0.4654,
+      0.9788,
+      0.5346
+     ]
+    ]
    }
   },
   {
@@ -3465,8 +3499,8 @@
    "bloco": "S4",
    "item": 5,
    "tipo": "DocGrifo",
-   "ini": 446.81,
-   "dur": 3.16,
+   "ini": 461.46,
+   "dur": 3.35,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -3488,8 +3522,8 @@
    "bloco": "S4",
    "item": 5,
    "tipo": "KenBurns",
-   "ini": 449.98,
-   "dur": 2.64,
+   "ini": 464.82,
+   "dur": 2.8,
    "fonte": "documento",
    "rotulos": [
     {
@@ -3521,8 +3555,8 @@
    "bloco": "S4",
    "item": 5,
    "tipo": "KenBurns",
-   "ini": 452.61,
-   "dur": 2.64,
+   "ini": 467.61,
+   "dur": 2.8,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3545,8 +3579,8 @@
    "bloco": "S4a",
    "item": 5,
    "tipo": "Numero",
-   "ini": 455.25,
-   "dur": 3.25,
+   "ini": 470.41,
+   "dur": 3.8,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3564,8 +3598,8 @@
    "bloco": "S4a",
    "item": 5,
    "tipo": "Datilo",
-   "ini": 458.5,
-   "dur": 3.25,
+   "ini": 474.21,
+   "dur": 3.8,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3581,8 +3615,8 @@
    "bloco": "S4b",
    "item": 5,
    "tipo": "Numero",
-   "ini": 461.75,
-   "dur": 3.95,
+   "ini": 478.01,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3600,8 +3634,8 @@
    "bloco": "S4b",
    "item": 5,
    "tipo": "ObjetoAnimado",
-   "ini": 465.7,
-   "dur": 3.95,
+   "ini": 482.01,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3616,7 +3650,7 @@
    "bloco": "S5",
    "item": 5,
    "tipo": "VideoCheio",
-   "ini": 469.65,
+   "ini": 486.01,
    "dur": 2.42,
    "fonte": "liberado",
    "rotulos": [],
@@ -3631,8 +3665,8 @@
    "bloco": "S5",
    "item": 5,
    "tipo": "Datilo",
-   "ini": 472.07,
-   "dur": 3.89,
+   "ini": 488.43,
+   "dur": 3.84,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3648,8 +3682,8 @@
    "bloco": "S5",
    "item": 5,
    "tipo": "Datilo",
-   "ini": 475.96,
-   "dur": 3.89,
+   "ini": 492.27,
+   "dur": 3.84,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3665,8 +3699,8 @@
    "bloco": "S6",
    "item": 5,
    "tipo": "CheckX",
-   "ini": 479.85,
-   "dur": 3.66,
+   "ini": 496.11,
+   "dur": 3.56,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3684,7 +3718,7 @@
    "bloco": "S6",
    "item": 5,
    "tipo": "VideoCheio",
-   "ini": 483.51,
+   "ini": 499.67,
    "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [],
@@ -3699,8 +3733,8 @@
    "bloco": "S6",
    "item": 5,
    "tipo": "Datilo",
-   "ini": 485.43,
-   "dur": 3.66,
+   "ini": 501.59,
+   "dur": 3.56,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3716,8 +3750,8 @@
    "bloco": "S6",
    "item": 5,
    "tipo": "LinhaTempo",
-   "ini": 489.09,
-   "dur": 3.66,
+   "ini": 505.15,
+   "dur": 3.56,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -3739,7 +3773,7 @@
    "bloco": "P5",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 492.75,
+   "ini": 508.71,
    "dur": 1.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -3755,8 +3789,8 @@
    "bloco": "P5",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 494.2,
-   "dur": 3.0,
+   "ini": 510.16,
+   "dur": 2.68,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3779,8 +3813,8 @@
    "bloco": "P5",
    "item": null,
    "tipo": "NextUp",
-   "ini": 497.2,
-   "dur": 1.65,
+   "ini": 512.84,
+   "dur": 1.47,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3795,8 +3829,8 @@
    "bloco": "F1",
    "item": 6,
    "tipo": "CartaoItem",
-   "ini": 498.85,
-   "dur": 3.51,
+   "ini": 514.31,
+   "dur": 3.94,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3812,7 +3846,7 @@
    "bloco": "F1",
    "item": 6,
    "tipo": "TVRetro",
-   "ini": 502.36,
+   "ini": 518.25,
    "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
@@ -3828,7 +3862,7 @@
    "bloco": "F1",
    "item": 6,
    "tipo": "VideoCheio",
-   "ini": 505.31,
+   "ini": 521.2,
    "dur": 1.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -3844,8 +3878,8 @@
    "bloco": "F1",
    "item": 6,
    "tipo": "StillParallax",
-   "ini": 506.76,
-   "dur": 3.19,
+   "ini": 522.65,
+   "dur": 3.58,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3868,8 +3902,8 @@
    "bloco": "F1",
    "item": 6,
    "tipo": "Datilo",
-   "ini": 509.96,
-   "dur": 3.19,
+   "ini": 526.23,
+   "dur": 3.58,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3884,8 +3918,8 @@
    "bloco": "F2",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 513.15,
-   "dur": 3.18,
+   "ini": 529.81,
+   "dur": 3.38,
    "fonte": "foto-arquivo",
    "rotulos": [
     {
@@ -3917,7 +3951,7 @@
    "bloco": "F2",
    "item": 6,
    "tipo": "VideoCheio",
-   "ini": 516.33,
+   "ini": 533.19,
    "dur": 2.75,
    "fonte": "liberado",
    "rotulos": [],
@@ -3932,8 +3966,8 @@
    "bloco": "F2",
    "item": 6,
    "tipo": "ObjetoAnimado",
-   "ini": 519.08,
-   "dur": 3.18,
+   "ini": 535.94,
+   "dur": 3.38,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -3957,8 +3991,8 @@
    "bloco": "F2",
    "item": 6,
    "tipo": "Datilo",
-   "ini": 522.27,
-   "dur": 3.18,
+   "ini": 539.33,
+   "dur": 3.38,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3974,8 +4008,8 @@
    "bloco": "F3",
    "item": 6,
    "tipo": "Datilo",
-   "ini": 525.45,
-   "dur": 3.55,
+   "ini": 542.71,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -3991,7 +4025,7 @@
    "bloco": "F3",
    "item": 6,
    "tipo": "Datilo",
-   "ini": 529.0,
+   "ini": 546.71,
    "dur": 4.0,
    "fonte": "Remotion",
    "rotulos": [],
@@ -4009,7 +4043,7 @@
    "bloco": "F3",
    "item": 6,
    "tipo": "VideoCheio",
-   "ini": 533.0,
+   "ini": 550.71,
    "dur": 2.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -4025,8 +4059,8 @@
    "bloco": "F4",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 535.45,
-   "dur": 3.1,
+   "ini": 553.16,
+   "dur": 3.0,
    "fonte": "foto-arquivo",
    "rotulos": [
     {
@@ -4058,8 +4092,8 @@
    "bloco": "F4",
    "item": 6,
    "tipo": "Blueprint",
-   "ini": 538.55,
-   "dur": 3.1,
+   "ini": 556.16,
+   "dur": 3.0,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4075,8 +4109,8 @@
    "bloco": "F4",
    "item": 6,
    "tipo": "ObjetoAnimado",
-   "ini": 541.65,
-   "dur": 3.1,
+   "ini": 559.16,
+   "dur": 3.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4091,8 +4125,8 @@
    "bloco": "F4",
    "item": 6,
    "tipo": "KenBurns",
-   "ini": 544.75,
-   "dur": 3.1,
+   "ini": 562.16,
+   "dur": 3.0,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4124,8 +4158,8 @@
    "bloco": "F5",
    "item": 6,
    "tipo": "CheckX",
-   "ini": 547.85,
-   "dur": 3.0,
+   "ini": 565.16,
+   "dur": 3.03,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4143,8 +4177,8 @@
    "bloco": "F5",
    "item": 6,
    "tipo": "StillParallax",
-   "ini": 550.85,
-   "dur": 3.0,
+   "ini": 568.19,
+   "dur": 3.03,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4167,8 +4201,8 @@
    "bloco": "F5",
    "item": 6,
    "tipo": "Datilo",
-   "ini": 553.85,
-   "dur": 3.0,
+   "ini": 571.23,
+   "dur": 3.03,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4184,8 +4218,8 @@
    "bloco": "P6",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 556.85,
-   "dur": 3.95,
+   "ini": 574.26,
+   "dur": 3.39,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4208,7 +4242,7 @@
    "bloco": "P6",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 560.8,
+   "ini": 577.65,
    "dur": 2.45,
    "fonte": "liberado",
    "rotulos": [],
@@ -4223,8 +4257,8 @@
    "bloco": "P6",
    "item": null,
    "tipo": "NextUp",
-   "ini": 563.25,
-   "dur": 2.0,
+   "ini": 580.1,
+   "dur": 1.86,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4239,8 +4273,8 @@
    "bloco": "W1",
    "item": 7,
    "tipo": "CartaoItem",
-   "ini": 565.25,
-   "dur": 3.13,
+   "ini": 581.96,
+   "dur": 3.24,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4256,15 +4290,15 @@
    "bloco": "W1",
    "item": 7,
    "tipo": "TVRetro",
-   "ini": 568.38,
-   "dur": 2.84,
+   "ini": 585.2,
+   "dur": 2.92,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_pw_1.mp4",
     "legenda": "TV AD, 1992",
     "cred": "Source: Power Wheels TV ad, 1992",
-    "clip_dur": 2.84
+    "clip_dur": 2.92
    }
   },
   {
@@ -4272,15 +4306,15 @@
    "bloco": "W1",
    "item": 7,
    "tipo": "VideoCheio",
-   "ini": 571.22,
-   "dur": 2.84,
+   "ini": 588.12,
+   "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_pw_4.mp4",
     "cred": "Source: Power Wheels TV ad, 1992",
     "moldura": true,
-    "clip_dur": 2.84
+    "clip_dur": 2.95
    }
   },
   {
@@ -4288,15 +4322,15 @@
    "bloco": "W1",
    "item": 7,
    "tipo": "VideoCheio",
-   "ini": 574.06,
-   "dur": 2.84,
+   "ini": 591.07,
+   "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_pw_5.mp4",
     "cred": "Source: Power Wheels TV ad, 1999",
     "moldura": true,
-    "clip_dur": 2.84
+    "clip_dur": 2.95
    }
   },
   {
@@ -4304,8 +4338,8 @@
    "bloco": "W1",
    "item": 7,
    "tipo": "StillParallax",
-   "ini": 576.91,
-   "dur": 2.84,
+   "ini": 594.01,
+   "dur": 2.95,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4328,8 +4362,8 @@
    "bloco": "W2",
    "item": 7,
    "tipo": "DocGrifo",
-   "ini": 579.75,
-   "dur": 3.24,
+   "ini": 596.96,
+   "dur": 3.92,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -4351,8 +4385,8 @@
    "bloco": "W2",
    "item": 7,
    "tipo": "Numero",
-   "ini": 582.99,
-   "dur": 2.7,
+   "ini": 600.88,
+   "dur": 3.27,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4370,7 +4404,7 @@
    "bloco": "W2",
    "item": 7,
    "tipo": "VideoCheio",
-   "ini": 585.7,
+   "ini": 604.14,
    "dur": 2.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -4386,8 +4420,8 @@
    "bloco": "W2",
    "item": 7,
    "tipo": "ObjetoAnimado",
-   "ini": 588.15,
-   "dur": 2.7,
+   "ini": 606.59,
+   "dur": 3.27,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4411,8 +4445,8 @@
    "bloco": "W3",
    "item": 7,
    "tipo": "DocGrifo",
-   "ini": 590.85,
-   "dur": 3.36,
+   "ini": 609.86,
+   "dur": 3.32,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -4434,8 +4468,8 @@
    "bloco": "W3",
    "item": 7,
    "tipo": "KenBurns",
-   "ini": 594.21,
-   "dur": 2.8,
+   "ini": 613.18,
+   "dur": 2.77,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4458,7 +4492,7 @@
    "bloco": "W3",
    "item": 7,
    "tipo": "VideoCheio",
-   "ini": 597.0,
+   "ini": 615.94,
    "dur": 1.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -4474,8 +4508,8 @@
    "bloco": "W3",
    "item": 7,
    "tipo": "StillParallax",
-   "ini": 598.45,
-   "dur": 2.8,
+   "ini": 617.39,
+   "dur": 2.77,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4498,8 +4532,8 @@
    "bloco": "W4",
    "item": 7,
    "tipo": "Numero",
-   "ini": 601.25,
-   "dur": 2.9,
+   "ini": 620.16,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4517,8 +4551,8 @@
    "bloco": "W4",
    "item": 7,
    "tipo": "StillParallax",
-   "ini": 604.15,
-   "dur": 2.9,
+   "ini": 623.14,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4541,15 +4575,15 @@
    "bloco": "W4",
    "item": 7,
    "tipo": "VideoCheio",
-   "ini": 607.05,
-   "dur": 2.9,
+   "ini": 626.13,
+   "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_pw_7.mp4",
     "cred": "Source: KFMB News 8 San Diego, 1999",
     "moldura": true,
-    "clip_dur": 2.9
+    "clip_dur": 2.95
    }
   },
   {
@@ -4557,8 +4591,8 @@
    "bloco": "W4",
    "item": 7,
    "tipo": "LinhaTempo",
-   "ini": 609.95,
-   "dur": 2.9,
+   "ini": 629.08,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4580,8 +4614,8 @@
    "bloco": "W4b",
    "item": 7,
    "tipo": "KenBurns",
-   "ini": 612.85,
-   "dur": 2.55,
+   "ini": 632.06,
+   "dur": 2.6,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4604,8 +4638,8 @@
    "bloco": "W4b",
    "item": 7,
    "tipo": "Datilo",
-   "ini": 615.4,
-   "dur": 2.55,
+   "ini": 634.66,
+   "dur": 2.6,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4621,8 +4655,8 @@
    "bloco": "W5",
    "item": 7,
    "tipo": "Datilo",
-   "ini": 617.95,
-   "dur": 2.81,
+   "ini": 637.26,
+   "dur": 3.06,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4638,8 +4672,8 @@
    "bloco": "W5",
    "item": 7,
    "tipo": "Datilo",
-   "ini": 620.76,
-   "dur": 3.37,
+   "ini": 640.32,
+   "dur": 3.67,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4656,8 +4690,8 @@
    "bloco": "W5",
    "item": 7,
    "tipo": "KenBurns",
-   "ini": 624.14,
-   "dur": 2.81,
+   "ini": 644.0,
+   "dur": 3.06,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4680,14 +4714,22 @@
    "bloco": "W6",
    "item": 7,
    "tipo": "DocGrifo",
-   "ini": 626.95,
-   "dur": 3.18,
+   "ini": 647.06,
+   "dur": 3.51,
    "fonte": "documento",
    "rotulos": [],
    "props": {
     "img": "doc_fr_2001_powerwheels_cap.png",
     "carimbo": "$1.1M · 2001",
-    "cred": "Source: Federal Register, 2001 (public domain)"
+    "cred": "Source: Federal Register, 2001 (public domain)",
+    "docs_pos": [
+     [
+      0.0686,
+      0.4659,
+      0.3314,
+      0.5341
+     ]
+    ]
    }
   },
   {
@@ -4695,8 +4737,8 @@
    "bloco": "W6",
    "item": 7,
    "tipo": "Numero",
-   "ini": 630.13,
-   "dur": 2.65,
+   "ini": 650.57,
+   "dur": 2.92,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4714,8 +4756,8 @@
    "bloco": "W6",
    "item": 7,
    "tipo": "Datilo",
-   "ini": 632.79,
-   "dur": 2.65,
+   "ini": 653.49,
+   "dur": 2.92,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -4731,8 +4773,8 @@
    "bloco": "W6",
    "item": 7,
    "tipo": "Grade",
-   "ini": 635.44,
-   "dur": 2.65,
+   "ini": 656.41,
+   "dur": 2.92,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4756,8 +4798,8 @@
    "bloco": "W6",
    "item": 7,
    "tipo": "ObjetoAnimado",
-   "ini": 638.1,
-   "dur": 2.65,
+   "ini": 659.34,
+   "dur": 2.92,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4772,8 +4814,8 @@
    "bloco": "P7",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 640.75,
-   "dur": 3.65,
+   "ini": 662.26,
+   "dur": 3.29,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4796,8 +4838,8 @@
    "bloco": "P7",
    "item": null,
    "tipo": "StillParallax",
-   "ini": 644.4,
-   "dur": 3.65,
+   "ini": 665.55,
+   "dur": 3.29,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4820,8 +4862,8 @@
    "bloco": "P7",
    "item": null,
    "tipo": "NextUp",
-   "ini": 648.05,
-   "dur": 2.0,
+   "ini": 668.85,
+   "dur": 1.81,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4836,8 +4878,8 @@
    "bloco": "A1",
    "item": 8,
    "tipo": "CartaoItem",
-   "ini": 650.05,
-   "dur": 3.13,
+   "ini": 670.66,
+   "dur": 3.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4853,15 +4895,15 @@
    "bloco": "A1",
    "item": 8,
    "tipo": "TVRetro",
-   "ini": 653.18,
-   "dur": 2.84,
+   "ini": 673.66,
+   "dur": 2.73,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_aqua_4.mp4",
     "legenda": "TV AD, 2007",
     "cred": "Source: Aqua Dots TV ad, 2007",
-    "clip_dur": 2.84
+    "clip_dur": 2.73
    }
   },
   {
@@ -4869,15 +4911,15 @@
    "bloco": "A1",
    "item": 8,
    "tipo": "VideoCheio",
-   "ini": 656.02,
-   "dur": 2.84,
+   "ini": 676.38,
+   "dur": 2.73,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_aqua_5.mp4",
     "cred": "Source: Aqua Dots TV ad, 2007",
     "moldura": true,
-    "clip_dur": 2.84
+    "clip_dur": 2.73
    }
   },
   {
@@ -4885,15 +4927,15 @@
    "bloco": "A1",
    "item": 8,
    "tipo": "VideoCheio",
-   "ini": 658.86,
-   "dur": 2.84,
+   "ini": 679.11,
+   "dur": 2.73,
    "fonte": "terceiro",
    "rotulos": [],
    "props": {
     "clip": "rv_aqua_6.mp4",
     "cred": "Source: Aqua Dots TV ad, 2007",
     "moldura": true,
-    "clip_dur": 2.84
+    "clip_dur": 2.73
    }
   },
   {
@@ -4901,8 +4943,8 @@
    "bloco": "A1",
    "item": 8,
    "tipo": "VideoCheio",
-   "ini": 661.71,
-   "dur": 2.84,
+   "ini": 681.83,
+   "dur": 2.73,
    "fonte": "liberado",
    "rotulos": [
     {
@@ -4917,7 +4959,7 @@
    "props": {
     "clip": "rv_aqua_2.mp4",
     "cred": "Source: U.S. CPSC, 2022 (CC BY)",
-    "clip_dur": 2.84
+    "clip_dur": 2.73
    }
   },
   {
@@ -4925,8 +4967,8 @@
    "bloco": "A2",
    "item": 8,
    "tipo": "ObjetoAnimado",
-   "ini": 664.55,
-   "dur": 2.62,
+   "ini": 684.56,
+   "dur": 3.38,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4950,8 +4992,8 @@
    "bloco": "A2",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 667.17,
-   "dur": 2.62,
+   "ini": 687.94,
+   "dur": 3.38,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -4974,8 +5016,8 @@
    "bloco": "A2",
    "item": 8,
    "tipo": "ObjetoAnimado",
-   "ini": 669.8,
-   "dur": 2.62,
+   "ini": 691.33,
+   "dur": 3.38,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -4999,14 +5041,14 @@
    "bloco": "A2",
    "item": 8,
    "tipo": "VideoCheio",
-   "ini": 672.42,
-   "dur": 2.62,
+   "ini": 694.71,
+   "dur": 2.95,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_aqua_1.mp4",
     "cred": "Source: U.S. CPSC, 2022 (CC BY)",
-    "clip_dur": 2.62
+    "clip_dur": 2.95
    }
   },
   {
@@ -5014,8 +5056,8 @@
    "bloco": "A3",
    "item": 8,
    "tipo": "Blueprint",
-   "ini": 675.05,
-   "dur": 2.77,
+   "ini": 697.66,
+   "dur": 2.75,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5031,8 +5073,8 @@
    "bloco": "A3",
    "item": 8,
    "tipo": "DocGrifo",
-   "ini": 677.82,
-   "dur": 3.32,
+   "ini": 700.41,
+   "dur": 3.3,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -5054,8 +5096,8 @@
    "bloco": "A3",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 681.14,
-   "dur": 2.77,
+   "ini": 703.71,
+   "dur": 2.75,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5078,8 +5120,8 @@
    "bloco": "A3",
    "item": 8,
    "tipo": "StillParallax",
-   "ini": 683.91,
-   "dur": 2.77,
+   "ini": 706.46,
+   "dur": 2.75,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5102,8 +5144,8 @@
    "bloco": "A3",
    "item": 8,
    "tipo": "Datilo",
-   "ini": 686.68,
-   "dur": 2.77,
+   "ini": 709.21,
+   "dur": 2.75,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5119,8 +5161,8 @@
    "bloco": "A4",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 689.45,
-   "dur": 3.43,
+   "ini": 711.96,
+   "dur": 3.82,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5143,8 +5185,8 @@
    "bloco": "A4",
    "item": 8,
    "tipo": "Numero",
-   "ini": 692.87,
-   "dur": 3.43,
+   "ini": 715.79,
+   "dur": 3.82,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5162,7 +5204,7 @@
    "bloco": "A4",
    "item": 8,
    "tipo": "VideoCheio",
-   "ini": 696.3,
+   "ini": 719.61,
    "dur": 1.95,
    "fonte": "liberado",
    "rotulos": [],
@@ -5177,8 +5219,8 @@
    "bloco": "A4b",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 698.25,
-   "dur": 2.53,
+   "ini": 721.56,
+   "dur": 3.0,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5210,8 +5252,8 @@
    "bloco": "A4b",
    "item": 8,
    "tipo": "Numero",
-   "ini": 700.78,
-   "dur": 2.53,
+   "ini": 724.56,
+   "dur": 3.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5229,8 +5271,8 @@
    "bloco": "A4b",
    "item": 8,
    "tipo": "StillParallax",
-   "ini": 703.32,
-   "dur": 2.53,
+   "ini": 727.56,
+   "dur": 3.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5253,8 +5295,8 @@
    "bloco": "A5",
    "item": 8,
    "tipo": "LinhaTempo",
-   "ini": 705.85,
-   "dur": 2.8,
+   "ini": 730.56,
+   "dur": 2.75,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5276,8 +5318,8 @@
    "bloco": "A5",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 708.65,
-   "dur": 2.8,
+   "ini": 733.31,
+   "dur": 2.75,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5300,7 +5342,7 @@
    "bloco": "A6",
    "item": 8,
    "tipo": "Datilo",
-   "ini": 711.45,
+   "ini": 736.06,
    "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -5317,7 +5359,7 @@
    "bloco": "A6",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 714.33,
+   "ini": 738.94,
    "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -5341,7 +5383,7 @@
    "bloco": "A6",
    "item": 8,
    "tipo": "StillParallax",
-   "ini": 717.21,
+   "ini": 741.82,
    "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -5365,7 +5407,7 @@
    "bloco": "A6",
    "item": 8,
    "tipo": "Datilo",
-   "ini": 720.09,
+   "ini": 744.7,
    "dur": 2.88,
    "fonte": "Remotion",
    "rotulos": [],
@@ -5382,7 +5424,7 @@
    "bloco": "A6",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 722.97,
+   "ini": 747.58,
    "dur": 2.88,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -5406,14 +5448,22 @@
    "bloco": "A7",
    "item": 8,
    "tipo": "DocGrifo",
-   "ini": 725.85,
-   "dur": 3.35,
+   "ini": 750.46,
+   "dur": 3.58,
    "fonte": "documento",
    "rotulos": [],
    "props": {
     "img": "doc_fr_2011_spinmaster_cap.png",
     "carimbo": "$1.3M · 2011",
-    "cred": "Source: Federal Register, 2011 (public domain)"
+    "cred": "Source: Federal Register, 2011 (public domain)",
+    "docs_pos": [
+     [
+      0.0686,
+      0.4525,
+      0.2718,
+      0.5227
+     ]
+    ]
    }
   },
   {
@@ -5421,8 +5471,8 @@
    "bloco": "A7",
    "item": 8,
    "tipo": "Numero",
-   "ini": 729.2,
-   "dur": 2.79,
+   "ini": 754.04,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5440,8 +5490,8 @@
    "bloco": "A7",
    "item": 8,
    "tipo": "CheckX",
-   "ini": 731.98,
-   "dur": 2.79,
+   "ini": 757.02,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5459,8 +5509,8 @@
    "bloco": "A7",
    "item": 8,
    "tipo": "KenBurns",
-   "ini": 734.77,
-   "dur": 2.79,
+   "ini": 760.0,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5492,8 +5542,8 @@
    "bloco": "A7",
    "item": 8,
    "tipo": "StillParallax",
-   "ini": 737.56,
-   "dur": 2.79,
+   "ini": 762.98,
+   "dur": 2.98,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5516,8 +5566,8 @@
    "bloco": "P8",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 740.35,
-   "dur": 3.09,
+   "ini": 765.96,
+   "dur": 2.42,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5540,14 +5590,14 @@
    "bloco": "P8",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 743.44,
-   "dur": 3.09,
+   "ini": 768.38,
+   "dur": 2.42,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_mag_5.mp4",
     "cred": "Source: U.S. CPSC, 2022 (CC BY)",
-    "clip_dur": 3.09
+    "clip_dur": 2.42
    }
   },
   {
@@ -5555,7 +5605,7 @@
    "bloco": "P8",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 746.53,
+   "ini": 770.81,
    "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [],
@@ -5570,8 +5620,8 @@
    "bloco": "P8",
    "item": null,
    "tipo": "NextUp",
-   "ini": 748.45,
-   "dur": 1.7,
+   "ini": 772.73,
+   "dur": 1.33,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5586,8 +5636,8 @@
    "bloco": "M1",
    "item": 9,
    "tipo": "CartaoItem",
-   "ini": 750.15,
-   "dur": 3.75,
+   "ini": 774.06,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5603,7 +5653,7 @@
    "bloco": "M1",
    "item": 9,
    "tipo": "TVRetro",
-   "ini": 753.9,
+   "ini": 778.06,
    "dur": 2.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -5619,7 +5669,7 @@
    "bloco": "M1",
    "item": 9,
    "tipo": "VideoCheio",
-   "ini": 756.35,
+   "ini": 780.51,
    "dur": 1.45,
    "fonte": "terceiro",
    "rotulos": [],
@@ -5636,7 +5686,7 @@
    "bloco": "M1",
    "item": 9,
    "tipo": "VideoCheio",
-   "ini": 757.8,
+   "ini": 781.96,
    "dur": 2.95,
    "fonte": "terceiro",
    "rotulos": [],
@@ -5652,8 +5702,8 @@
    "bloco": "M1",
    "item": 9,
    "tipo": "ObjetoAnimado",
-   "ini": 760.75,
-   "dur": 3.4,
+   "ini": 784.91,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -5677,8 +5727,8 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "Blueprint",
-   "ini": 764.15,
-   "dur": 2.73,
+   "ini": 788.91,
+   "dur": 2.7,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -5694,8 +5744,8 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 766.87,
-   "dur": 2.73,
+   "ini": 791.61,
+   "dur": 2.7,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5718,8 +5768,8 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "VideoCheio",
-   "ini": 769.6,
-   "dur": 2.73,
+   "ini": 794.31,
+   "dur": 2.7,
    "fonte": "liberado",
    "rotulos": [
     {
@@ -5734,7 +5784,7 @@
    "props": {
     "clip": "rv_mag_4.mp4",
     "cred": "Source: U.S. CPSC, 2022 (CC BY)",
-    "clip_dur": 2.73
+    "clip_dur": 2.7
    }
   },
   {
@@ -5742,8 +5792,8 @@
    "bloco": "M2",
    "item": 9,
    "tipo": "ObjetoAnimado",
-   "ini": 772.32,
-   "dur": 2.73,
+   "ini": 797.01,
+   "dur": 2.7,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5758,8 +5808,8 @@
    "bloco": "M3",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 775.05,
-   "dur": 2.35,
+   "ini": 799.71,
+   "dur": 3.25,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5782,8 +5832,8 @@
    "bloco": "M3",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 777.4,
-   "dur": 2.35,
+   "ini": 802.96,
+   "dur": 3.25,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5799,8 +5849,8 @@
    "bloco": "M4",
    "item": 9,
    "tipo": "DocGrifo",
-   "ini": 779.75,
-   "dur": 3.02,
+   "ini": 806.21,
+   "dur": 3.99,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -5822,8 +5872,8 @@
    "bloco": "M4",
    "item": 9,
    "tipo": "Numero",
-   "ini": 782.77,
-   "dur": 2.52,
+   "ini": 810.2,
+   "dur": 3.33,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5841,8 +5891,8 @@
    "bloco": "M4",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 785.28,
-   "dur": 2.52,
+   "ini": 813.53,
+   "dur": 3.33,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5858,7 +5908,7 @@
    "bloco": "M4",
    "item": 9,
    "tipo": "VideoCheio",
-   "ini": 787.8,
+   "ini": 816.86,
    "dur": 2.45,
    "fonte": "liberado",
    "rotulos": [],
@@ -5873,8 +5923,8 @@
    "bloco": "M4b",
    "item": 9,
    "tipo": "Numero",
-   "ini": 790.25,
-   "dur": 2.82,
+   "ini": 819.31,
+   "dur": 2.17,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5892,8 +5942,8 @@
    "bloco": "M4b",
    "item": 9,
    "tipo": "StillParallax",
-   "ini": 793.07,
-   "dur": 2.82,
+   "ini": 821.49,
+   "dur": 2.17,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5916,7 +5966,7 @@
    "bloco": "M4b",
    "item": 9,
    "tipo": "VideoCheio",
-   "ini": 795.9,
+   "ini": 823.66,
    "dur": 1.95,
    "fonte": "liberado",
    "rotulos": [],
@@ -5931,8 +5981,8 @@
    "bloco": "M5",
    "item": 9,
    "tipo": "DocGrifo",
-   "ini": 797.85,
-   "dur": 3.26,
+   "ini": 825.61,
+   "dur": 3.86,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -5954,8 +6004,8 @@
    "bloco": "M5",
    "item": 9,
    "tipo": "Numero",
-   "ini": 801.11,
-   "dur": 2.71,
+   "ini": 829.47,
+   "dur": 3.21,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5973,8 +6023,8 @@
    "bloco": "M5",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 803.82,
-   "dur": 2.71,
+   "ini": 832.68,
+   "dur": 3.21,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -5990,8 +6040,8 @@
    "bloco": "M5",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 806.54,
-   "dur": 2.71,
+   "ini": 835.9,
+   "dur": 3.21,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6006,7 +6056,7 @@
    "bloco": "M5b",
    "item": 9,
    "tipo": "DocGrifo",
-   "ini": 809.25,
+   "ini": 839.11,
    "dur": 3.55,
    "fonte": "documento",
    "rotulos": [],
@@ -6029,7 +6079,7 @@
    "bloco": "M5b",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 812.8,
+   "ini": 842.66,
    "dur": 3.25,
    "fonte": "Remotion",
    "rotulos": [],
@@ -6047,8 +6097,8 @@
    "bloco": "M6",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 816.05,
-   "dur": 3.2,
+   "ini": 845.91,
+   "dur": 3.52,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6071,8 +6121,8 @@
    "bloco": "M6",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 819.25,
-   "dur": 3.2,
+   "ini": 849.44,
+   "dur": 3.52,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6088,8 +6138,8 @@
    "bloco": "M6",
    "item": 9,
    "tipo": "CheckX",
-   "ini": 822.45,
-   "dur": 3.2,
+   "ini": 852.96,
+   "dur": 3.52,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6111,8 +6161,8 @@
    "bloco": "M6",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 825.65,
-   "dur": 3.2,
+   "ini": 856.49,
+   "dur": 3.52,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6128,8 +6178,8 @@
    "bloco": "M7",
    "item": 9,
    "tipo": "KenBurns",
-   "ini": 828.85,
-   "dur": 2.6,
+   "ini": 860.01,
+   "dur": 2.65,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6152,8 +6202,8 @@
    "bloco": "M7",
    "item": 9,
    "tipo": "Datilo",
-   "ini": 831.45,
-   "dur": 2.6,
+   "ini": 862.66,
+   "dur": 2.65,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6168,14 +6218,14 @@
    "bloco": "P9",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 834.05,
-   "dur": 2.25,
+   "ini": 865.31,
+   "dur": 2.57,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_chumbo_1.mp4",
     "cred": "Source: U.S. CPSC, 2018 (CC BY)",
-    "clip_dur": 2.25
+    "clip_dur": 2.57
    }
   },
   {
@@ -6183,7 +6233,7 @@
    "bloco": "P9",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 836.3,
+   "ini": 867.88,
    "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [
@@ -6207,8 +6257,8 @@
    "bloco": "P9",
    "item": null,
    "tipo": "NextUp",
-   "ini": 838.22,
-   "dur": 1.23,
+   "ini": 869.8,
+   "dur": 1.41,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6223,8 +6273,8 @@
    "bloco": "L1",
    "item": 10,
    "tipo": "CartaoItem",
-   "ini": 839.45,
-   "dur": 2.98,
+   "ini": 871.21,
+   "dur": 3.83,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6240,8 +6290,8 @@
    "bloco": "L1",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 842.43,
-   "dur": 2.71,
+   "ini": 875.04,
+   "dur": 3.48,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6264,8 +6314,8 @@
    "bloco": "L1",
    "item": 10,
    "tipo": "StillParallax",
-   "ini": 845.13,
-   "dur": 2.71,
+   "ini": 878.52,
+   "dur": 3.48,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6288,14 +6338,14 @@
    "bloco": "L1",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 847.84,
-   "dur": 2.71,
+   "ini": 882.01,
+   "dur": 2.92,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_chumbo_12.mp4",
     "cred": "Source: U.S. CPSC, 2011 (CC BY)",
-    "clip_dur": 2.71
+    "clip_dur": 2.92
    }
   },
   {
@@ -6303,8 +6353,8 @@
    "bloco": "L1",
    "item": 10,
    "tipo": "Datilo",
-   "ini": 850.54,
-   "dur": 2.71,
+   "ini": 884.93,
+   "dur": 3.48,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6319,8 +6369,8 @@
    "bloco": "L2",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 853.25,
-   "dur": 3.76,
+   "ini": 888.41,
+   "dur": 4.0,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -6342,8 +6392,8 @@
    "bloco": "L2",
    "item": 10,
    "tipo": "Numero",
-   "ini": 857.01,
-   "dur": 3.13,
+   "ini": 892.41,
+   "dur": 4.0,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6361,8 +6411,8 @@
    "bloco": "L2",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 860.14,
-   "dur": 3.76,
+   "ini": 896.41,
+   "dur": 4.0,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -6384,7 +6434,7 @@
    "bloco": "L2",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 863.9,
+   "ini": 900.41,
    "dur": 1.95,
    "fonte": "liberado",
    "rotulos": [],
@@ -6399,7 +6449,7 @@
    "bloco": "L3",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 865.85,
+   "ini": 902.36,
    "dur": 2.12,
    "fonte": "liberado",
    "rotulos": [],
@@ -6414,8 +6464,8 @@
    "bloco": "L3",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 867.97,
-   "dur": 2.91,
+   "ini": 904.48,
+   "dur": 2.39,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6438,14 +6488,14 @@
    "bloco": "L3",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 870.89,
-   "dur": 2.75,
+   "ini": 906.87,
+   "dur": 2.39,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_chumbo_4.mp4",
     "cred": "Source: U.S. CPSC, 2018 (CC BY)",
-    "clip_dur": 2.75
+    "clip_dur": 2.39
    }
   },
   {
@@ -6453,8 +6503,8 @@
    "bloco": "L3",
    "item": 10,
    "tipo": "StillParallax",
-   "ini": 873.64,
-   "dur": 2.91,
+   "ini": 909.27,
+   "dur": 2.39,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6477,7 +6527,7 @@
    "bloco": "L4",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 876.55,
+   "ini": 911.66,
    "dur": 3.75,
    "fonte": "documento",
    "rotulos": [],
@@ -6500,7 +6550,7 @@
    "bloco": "L4",
    "item": 10,
    "tipo": "Datilo",
-   "ini": 880.3,
+   "ini": 915.41,
    "dur": 3.12,
    "fonte": "Codex+Remotion",
    "rotulos": [],
@@ -6517,7 +6567,7 @@
    "bloco": "L4",
    "item": 10,
    "tipo": "Datilo",
-   "ini": 883.43,
+   "ini": 918.54,
    "dur": 3.12,
    "fonte": "Remotion",
    "rotulos": [],
@@ -6533,8 +6583,8 @@
    "bloco": "L4b",
    "item": 10,
    "tipo": "Datilo",
-   "ini": 886.55,
-   "dur": 2.59,
+   "ini": 921.66,
+   "dur": 2.22,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6549,8 +6599,8 @@
    "bloco": "L4b",
    "item": 10,
    "tipo": "Datilo",
-   "ini": 889.14,
-   "dur": 2.59,
+   "ini": 923.88,
+   "dur": 2.22,
    "fonte": "Remotion",
    "rotulos": [],
    "props": {
@@ -6566,8 +6616,8 @@
    "bloco": "L4b",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 891.74,
-   "dur": 3.11,
+   "ini": 926.1,
+   "dur": 2.66,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -6589,8 +6639,8 @@
    "bloco": "L5",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 894.85,
-   "dur": 3.67,
+   "ini": 928.76,
+   "dur": 3.51,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -6612,8 +6662,8 @@
    "bloco": "L5",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 898.52,
-   "dur": 3.06,
+   "ini": 932.27,
+   "dur": 2.92,
    "fonte": "Codex+Remotion",
    "rotulos": [
     {
@@ -6645,7 +6695,7 @@
    "bloco": "L5",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 901.58,
+   "ini": 935.19,
    "dur": 1.95,
    "fonte": "liberado",
    "rotulos": [],
@@ -6660,7 +6710,7 @@
    "bloco": "L5",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 903.53,
+   "ini": 937.14,
    "dur": 2.42,
    "fonte": "liberado",
    "rotulos": [],
@@ -6675,8 +6725,8 @@
    "bloco": "L6",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 905.95,
-   "dur": 2.41,
+   "ini": 939.56,
+   "dur": 2.92,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -6698,14 +6748,14 @@
    "bloco": "L6",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 908.36,
-   "dur": 2.01,
+   "ini": 942.48,
+   "dur": 2.44,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_cpsia_1.mp4",
     "cred": "Source: U.S. CPSC, 2022 (CC BY)",
-    "clip_dur": 2.01
+    "clip_dur": 2.44
    }
   },
   {
@@ -6713,8 +6763,8 @@
    "bloco": "L6",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 910.38,
-   "dur": 2.41,
+   "ini": 944.92,
+   "dur": 2.92,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -6736,8 +6786,8 @@
    "bloco": "L6",
    "item": 10,
    "tipo": "Numero",
-   "ini": 912.79,
-   "dur": 2.01,
+   "ini": 947.84,
+   "dur": 2.44,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6755,8 +6805,8 @@
    "bloco": "L6",
    "item": 10,
    "tipo": "DocGrifo",
-   "ini": 914.8,
-   "dur": 2.41,
+   "ini": 950.28,
+   "dur": 2.92,
    "fonte": "documento",
    "rotulos": [],
    "props": {
@@ -6778,7 +6828,7 @@
    "bloco": "L6",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 917.22,
+   "ini": 953.2,
    "dur": 1.92,
    "fonte": "liberado",
    "rotulos": [],
@@ -6793,8 +6843,8 @@
    "bloco": "L6",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 919.14,
-   "dur": 2.01,
+   "ini": 955.12,
+   "dur": 2.44,
    "fonte": "documento",
    "rotulos": [
     {
@@ -6826,8 +6876,8 @@
    "bloco": "L7",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 921.15,
-   "dur": 2.27,
+   "ini": 957.56,
+   "dur": 2.73,
    "fonte": "Remotion",
    "rotulos": [
     {
@@ -6850,14 +6900,14 @@
    "bloco": "L7",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 923.42,
-   "dur": 2.27,
+   "ini": 960.29,
+   "dur": 2.73,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_chumbo_8.mp4",
     "cred": "Source: U.S. CPSC, 2018 (CC BY)",
-    "clip_dur": 2.27
+    "clip_dur": 2.73
    }
   },
   {
@@ -6865,14 +6915,14 @@
    "bloco": "L7",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 925.7,
-   "dur": 2.27,
+   "ini": 963.01,
+   "dur": 2.73,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_chumbo_10.mp4",
     "cred": "Source: U.S. CPSC, 2011 (CC BY)",
-    "clip_dur": 2.27
+    "clip_dur": 2.73
    }
   },
   {
@@ -6880,8 +6930,8 @@
    "bloco": "L7",
    "item": 10,
    "tipo": "KenBurns",
-   "ini": 927.97,
-   "dur": 2.27,
+   "ini": 965.74,
+   "dur": 2.73,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -6904,14 +6954,14 @@
    "bloco": "L8",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 930.25,
-   "dur": 2.77,
+   "ini": 968.46,
+   "dur": 2.52,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_chumbo_11.mp4",
     "cred": "Source: U.S. CPSC, 2011 (CC BY)",
-    "clip_dur": 2.77
+    "clip_dur": 2.52
    }
   },
   {
@@ -6919,14 +6969,14 @@
    "bloco": "L8",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 933.02,
-   "dur": 2.77,
+   "ini": 970.99,
+   "dur": 2.52,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_cpsia_2.mp4",
     "cred": "Source: U.S. CPSC, 2009 (CC BY)",
-    "clip_dur": 2.77
+    "clip_dur": 2.52
    }
   },
   {
@@ -6934,7 +6984,7 @@
    "bloco": "L8",
    "item": 10,
    "tipo": "VideoCheio",
-   "ini": 935.8,
+   "ini": 973.51,
    "dur": 1.75,
    "fonte": "liberado",
    "rotulos": [],
@@ -6949,14 +6999,14 @@
    "bloco": "FC1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 937.55,
-   "dur": 1.9,
+   "ini": 975.26,
+   "dur": 1.81,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_cpsia_3.mp4",
     "cred": "Source: U.S. CPSC, 2009 (CC BY)",
-    "clip_dur": 1.9
+    "clip_dur": 1.81
    }
   },
   {
@@ -6964,14 +7014,14 @@
    "bloco": "FC1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 939.45,
-   "dur": 1.9,
+   "ini": 977.07,
+   "dur": 1.81,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_natal_2.mp4",
     "cred": "Source: U.S. FDA Bureau of Product Safety, early 1970s (CC BY via CPSC)",
-    "clip_dur": 1.9
+    "clip_dur": 1.81
    }
   },
   {
@@ -6979,8 +7029,8 @@
    "bloco": "FC1",
    "item": null,
    "tipo": "KenBurns",
-   "ini": 941.36,
-   "dur": 1.9,
+   "ini": 978.88,
+   "dur": 1.81,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7003,14 +7053,14 @@
    "bloco": "FC1",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 943.26,
-   "dur": 1.9,
+   "ini": 980.68,
+   "dur": 1.81,
    "fonte": "liberado",
    "rotulos": [],
    "props": {
     "clip": "rv_cpsia_4.mp4",
     "cred": "Source: U.S. CPSC, 2009 (CC BY)",
-    "clip_dur": 1.9
+    "clip_dur": 1.81
    }
   },
   {
@@ -7018,8 +7068,8 @@
    "bloco": "FC1",
    "item": null,
    "tipo": "Datilo",
-   "ini": 945.17,
-   "dur": 2.28,
+   "ini": 982.49,
+   "dur": 2.17,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7036,7 +7086,7 @@
    "bloco": "FC2",
    "item": null,
    "tipo": "VideoCheio",
-   "ini": 947.45,
+   "ini": 984.66,
    "dur": 1.95,
    "fonte": "liberado",
    "rotulos": [],
@@ -7051,8 +7101,8 @@
    "bloco": "FC2",
    "item": null,
    "tipo": "ObjetoAnimado",
-   "ini": 949.4,
-   "dur": 3.65,
+   "ini": 986.61,
+   "dur": 3.35,
    "fonte": "Codex+Remotion",
    "rotulos": [],
    "props": {
@@ -7067,7 +7117,7 @@
    "bloco": "FC2",
    "item": null,
    "tipo": "CartaoVideo",
-   "ini": 953.05,
+   "ini": 989.96,
    "dur": 4.0,
    "fonte": "Remotion",
    "rotulos": [],

@@ -1,0 +1,12 @@
+# ETAPA 2 · come-again/003-christmas-toys · 09/12/2026 (Sonnet)
+
+Entrega em `entrega/` (video.mp4 624 MB, legendas.srt, thumbnail-A/C.jpg, thumbs-comparativo.jpg, youtube.txt, descricao.txt, creditos-completos.txt, comentario-fijado.txt, capitulos.json) e `out/video.mp4`. **Não subi ao Drive** (o orquestrador sobe: `tools/entregar_drive.sh come-again 003-christmas-toys`). Métricas e problemas no `QA.md`.
+
+- **Voz:** Fish Verity s2.1-pro, `--por-frase --pausa-frase 0.14 --velocidade 0.93`; 90 blocos, 14.474 bytes = **US$ 0,217**; 957 s de voz, ~162 ppm; Whisper sem frase faltando.
+- **Imagens (Codex, US$ 0, 0 fallback):** 163 cenas (121 cartoon + 42 objetos recortados por `tools/prep_img.py`) + 48 fotos vintage + 1 still extra (C122) + 2 bases de thumb. Os 5 documentos pendentes foram capturados da fonte primária (`tools/docs.py`): CPSC #79-001 (Wayback), 44 FR 34892 (15/06/1979), aviso CPSC+Mattel de 31/12/1996 (página oficial, Wayback 2025), 66 FR 32328 e 76 FR 68167 (govinfo). Nenhuma reserva usada para documento.
+- **Montagem:** `roteiro.py` com a duração real → `src/timeline.json` (351 planos, 16:34); `tools/sfx_hooks.mjs` (210 ganchos), `tools/mix.py B` (mix -15 LUFS), `tools/legendas.py`.
+- **Render:** Runpod, 9 partes de 3.600 quadros (`tools/parte.sh N`, `LIMIAR_MP4=0.92`), concat + mix com ffmpeg. Houve 2 renders completos (o 1º tinha o vídeo real congelado por um bug do `Loop`; ver `biblia/visual.md`).
+- **Thumbs:** A ("naughty list.", still-life-palavra) e C ("WHO WRAPPED THIS?", rosto-emocao); o par B foi reprovado no crivo r3, então o teste é A × C.
+- **Pacote:** `youtube.txt` (TESTAR E COMPARAR A × C, descrição 4.468 caracteres, capítulos, fontes/créditos, sem menção a IA, lembrete de subir privado e conferir "Verificações"). A lista completa de links vai no 1º comentário (`creditos-completos.txt`).
+- **Custo real (`financas.consumo`, vídeo 80):** Fish 0,217 + Runpod ≈ 0,985 (9 partes × 2 renders) + pré-QA 0,668 (2 rodadas) = **≈ US$ 1,87** (teto 4). Codex US$ 0.
+- **Ajustes de código/estrutura:** `base.jsx` (bug `clip_dur`) no 003 e no `remotion/` do canal; `tools/parte.sh` (VIDEO=80, LIMIAR_MP4, REFS próprio); `tools/docs.py` com os 5 docs; `tools/thumbs.py` e `tools/pacote.py` do 003; `src/timeline.json` editado à mão em 2 planos (F2-2 → still C122; L7-1 com crédito); `storyboard_plan.py` corrigido só no L7 (o F2-2 do plano ainda aponta `rv_furby_4`: **não rodar `roteiro.py` de novo sem reaplicar a troca**).

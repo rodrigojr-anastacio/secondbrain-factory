@@ -67,3 +67,9 @@ SFX nos ganchos do timeline (`node tools/sfx_hooks.mjs`: pop, whoosh, ding, stam
 - Nenhum `TIPO DESCONHECIDO` nem `PLACEHOLDER:` no render (busca nos stills/contact sheet).
 - Crédito presente no 1º e no último quadro de cada trecho real; % de terceiros medido (`fair-use.md`).
 - Nenhum rosto de criança vítima, ferimento, astro ou logo como assinatura.
+
+## Lição técnica do 003 (09/12/2026, medida no render do 003-christmas-toys)
+- **Bug do `clip_dur` (corrigido em `remotion/src/pfs/base.jsx` e no 003):** o `Midia` passava `clip_dur` do storyboard (em **segundos**, ex.: 2,95) ao `<Loop durationInFrames>` (quadros): o `Loop` repetia os 2–3 primeiros quadros e **todo vídeo real ficava congelado no 1º quadro** (prova: stills dos quadros 6395/6420/6450 idênticos; um clipe cujo 1º quadro é preto saiu preto). Explica o "sempre do quadro 0" do diagnóstico de 08/12 e vale para o 001 e o 002 (renderizados antes). Agora `clipDur < 20` = segundos. **Antes de aprovar qualquer render, compare 3 quadros seguidos de um `VideoCheio`: têm de mudar.**
+- Quadro 1 de um clipe pode ser preto/escuro: ver o 1º segundo de cada recorte (já era lição do 002).
+- Render em partes com `LIMIAR_MP4=0.92`: com vídeo real em movimento o quadro da VPS e o da GPU diferem por ±1 quadro do clipe (SSIM 0,946 num quadro idêntico a olho), então o 0,95 padrão reprova à toa. Referências de stills (`REFS`) são por vídeo (`c3-refs`) e precisam ser apagadas quando o plano muda.
+- Documentos de Federal Register antigos: a data do roteiro pode estar errada (44 FR 34892 é de **15/06/1979**, não 13/06); confira a página no PDF do govinfo.

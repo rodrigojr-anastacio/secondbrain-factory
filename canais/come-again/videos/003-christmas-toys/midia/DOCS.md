@@ -61,3 +61,8 @@ Imagens em `public/img/`, caixa do grifo (normalizada 0–1: x0, y0, x1, y1) em 
 - `doc_cpsc_2007_aquadots.png` mostra, no pé, parte da foto do produto da página original.
 - O Federal Register de 1977 é digitalização (fundo amarelado, fímbria da coluna vizinha).
 - PyMuPDF e Playwright instalados fora do repo em `~/cache/tmp/pylib003` (nada no sistema).
+- `doc_cpsc_1979_battlestar_cap.png`: CPSC Release #79-001 (11/01/1979): Mattel e CPSC anunciam o programa de troca dos mísseis do Battlestar Galactica. Cópia do Wayback Machine (snapshot 2008): https://web.archive.org/web/2008/http://www.cpsc.gov:80/cpscpub/prerel/prhtml79/79001.html
+- `doc_fr_1979_smallparts_cap.png`: 44 Federal Register 34892 (15/06/1979), 16 CFR 1500/1501: regra de peças pequenas (menores de 3 anos), em vigor para produtos postos no comércio após 01/01/1980. https://www.govinfo.gov/content/pkg/FR-1979-06-15/pdf/FR-1979-06-15.pdf
+- `doc_cpsc_1996_snacktime_cap.png`: Aviso conjunto CPSC + Mattel (31/12/1996): etiquetas de alerta nas Snacktime Kids. Página oficial da CPSC (cópia do Wayback Machine, 2025): https://www.cpsc.gov/Warnings/1997/CPSC-Mattel-Announce-Warning-for-Cabbage-Patch-Doll-0
+- `doc_fr_2001_powerwheels_cap.png`: 66 Federal Register 32328 (14/06/2001): CPSC aceita provisoriamente o acordo com a Fisher-Price (Power Wheels), multa de US$ 1,1 milhão. https://www.govinfo.gov/content/pkg/FR-2001-06-14/pdf/FR-2001-06-14.pdf
+- `doc_fr_2011_spinmaster_cap.png`: 76 Federal Register 68167 (03/11/2011): CPSC aceita provisoriamente o acordo com a Spin Master (Aqua Dots), multa de US$ 1,3 milhão. https://www.govinfo.gov/content/pkg/FR-2011-11-03/pdf/FR-2011-11-03.pdf

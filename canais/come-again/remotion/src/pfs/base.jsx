@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Img, OffthreadVideo, Loop, staticFile, getStaticFiles, interpolate, useCurrentFrame, Easing, random } from 'remotion';
+import { AbsoluteFill, Img, OffthreadVideo, Loop, staticFile, getStaticFiles, interpolate, useCurrentFrame, useVideoConfig, Easing, random } from 'remotion';
 import { CARVAO, CARVAO2, MAGENTA, CIANO, AMARELO, ROXO, VERMELHO, BLUEPRINT, LINHA_BP, PAPEL, MONO, W, H, cor } from '../estilo.jsx';
 
 // Peças comuns da biblioteca PFS: Midia (img/clip com placeholder desenhado se o arquivo não existir), Fundo (cenário ou preset),
@@ -39,9 +39,12 @@ export const Placeholder = ({ arq, style }) => (
 export const Midia = ({ arq, fit = 'cover', style = {}, clipDur, inicio = 0 }) => {
   if (!arq || !temArquivo(caminho(arq))) return <Placeholder arq={arq} />;
   const st = { position: 'absolute', left: 0, top: 0, width: '100%', height: '100%', objectFit: fit, maxWidth: 'none', ...style };
+  const { fps } = useVideoConfig();
   if (ehClipe(arq)) {
     const v = <OffthreadVideo src={staticFile(caminho(arq))} muted startFrom={inicio} style={st} />;
-    return clipDur ? <Loop durationInFrames={clipDur}>{v}</Loop> : v;
+    // clip_dur do storyboard vem em SEGUNDOS (09/12/2026: tratado como quadros o Loop congelava o clipe no 1º quadro); >= 20 = quadros
+    const n = clipDur ? (clipDur < 20 ? Math.max(1, Math.round(clipDur * fps)) : Math.round(clipDur)) : 0;
+    return n ? <Loop durationInFrames={n}>{v}</Loop> : v;
   }
   return <Img src={staticFile(caminho(arq))} style={st} />;
 };

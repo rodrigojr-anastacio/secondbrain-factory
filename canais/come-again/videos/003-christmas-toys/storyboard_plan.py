@@ -383,7 +383,7 @@ PL = {
  "L6": [doc("doc_cpsia_2008_titulo.png", "LAW · AUG 14, 2008", cred=ST), v("rv_cpsia_1.mp4"), doc("doc_cpsia_2008_600ppm.png", "LEAD LIMITS", cred=ST),
         num(90, "PPM IN TOY PAINT", "CPSIA · 2008", c("a laboratory with a lead analyzer and painted toy samples")), doc("doc_cpsia_2008_100ppm.png", "THIRD-PARTY TESTING", cred=ST),
         v("rv_chumbo_7.mp4"), dockb("doc_fr_1977_leadpaint_ban.png", FR.format(1977), 1.0, [R("1977: 600 PPM", 0.62, 0.26, "amarelo")])],
- "L7": [P("VideoCheio", 1.0, [R("REMEMBER?", 0.62, 0.26, "amarelo")], clip="rv_gilbert_6.mp4", inicio=0, callback=True), v("rv_chumbo_8.mp4"), v("rv_chumbo_10.mp4"),
+ "L7": [v("rv_gilbert_6.mp4", 1.0, [R("REMEMBER?", 0.62, 0.26, "amarelo")], inicio=0, callback=True), v("rv_chumbo_8.mp4"), v("rv_chumbo_10.mp4"),
         kb(c("an accredited toy testing laboratory with a technician's gloved hands holding a toy under a lamp"))],
  "L8": [v("rv_chumbo_11.mp4"), v("rv_cpsia_2.mp4"), v("rv_chumbo_9.mp4")],
  # fecho (≤ 20 s): lição + "naughty list" + cartão do 002

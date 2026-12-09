@@ -155,6 +155,12 @@ Rascunho gerado por `tools/relatorios_midia.py` em 08/12/2026 (licenças conferi
 | `doc_cpsc_2007_fisherprice.png` | 9-chumbo-cpsia | CPSC Release #07-257 (02/08/2007): Fisher-Price recolhe 967 mil brinquedos (Sesame Street, Dora) | "Surface paints on the toys could contain excessive levels of lead." | https://www.cpsc.gov/Recalls/2007/Fisher-Price-Recalls-Licensed-Character-Toys-Due-To-Lead-Poisoning-Hazard- |
 | `doc_cpsc_2007_sarge.png` | 9-chumbo-cpsia | CPSC Release #07-270 (14/08/2007): Mattel recolhe o carrinho 'Sarge' | "Surface paints on the toys could contain lead levels in excess of federal standards." | https://www.cpsc.gov/Recalls/2007/Mattel-Recalls-Sarge-Die-Cast-Toy-Cars-Due-To-Violation-of-Lead-Safety-Standard- |
 
+| `doc_cpsc_1979_battlestar_cap.png` | 2-battlestar | CPSC Release #79-001 (11/01/1979): Mattel e CPSC anunciam o programa de troca dos mísseis do Battlestar Galactica | "Missile Mail-In" | https://web.archive.org/web/2008/http://www.cpsc.gov:80/cpscpub/prerel/prhtml79/79001.html |
+| `doc_fr_1979_smallparts_cap.png` | 2-battlestar | 44 Federal Register 34892 (15/06/1979), 16 CFR 1500/1501: regra de peças pequenas (menores de 3 anos), em vigor para produtos postos no comércio após 01/01/1980 | "Products introduced into interstate commerce after January 1," | https://www.govinfo.gov/content/pkg/FR-1979-06-15/pdf/FR-1979-06-15.pdf |
+| `doc_cpsc_1996_snacktime_cap.png` | 5-snacktime | Aviso conjunto CPSC + Mattel (31/12/1996): etiquetas de alerta nas Snacktime Kids | "Mattel will attach warning labels to all Cabbage Patch Snacktime Kids dolls" | https://www.cpsc.gov/Warnings/1997/CPSC-Mattel-Announce-Warning-for-Cabbage-Patch-Doll-0 |
+| `doc_fr_2001_powerwheels_cap.png` | 7-powerwheels | 66 Federal Register 32328 (14/06/2001): CPSC aceita provisoriamente o acordo com a Fisher-Price (Power Wheels), multa de US$ 1,1 milhão | "containing a civil penalty of $1,100,000." | https://www.govinfo.gov/content/pkg/FR-2001-06-14/pdf/FR-2001-06-14.pdf |
+| `doc_fr_2011_spinmaster_cap.png` | 8-aquadots | 76 Federal Register 68167 (03/11/2011): CPSC aceita provisoriamente o acordo com a Spin Master (Aqua Dots), multa de US$ 1,3 milhão | "containing a civil penalty of $1,300,000.00." | https://www.govinfo.gov/content/pkg/FR-2011-11-03/pdf/FR-2011-11-03.pdf |
+
 ## Fotos de arquivo (Wikimedia Commons)
 
 | arquivo | item | foto | autor | licença | crédito em tela | link |
