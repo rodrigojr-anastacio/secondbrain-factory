@@ -1,0 +1,353 @@
+# Famílias de subnicho (regex no título; classificação grosseira, não OCR nem leitura)
+
+Vídeos únicos por família: na busca (origem contém `busca`), nos relacionados (`relacionado`), na home R2–R4, mediana de views (todos os vídeos longos da família) e % outlier (≥ 3× a mediana do canal; só onde há mediana).
+
+| família | busca | relacionados | home R2–R4 | longos | mediana views | % outlier |
+|---|---|---|---|---|---|---|
+| jung/sombra/filosofia | 63 | 68 | 22 | 138 | 367,650 | 93% (38/41) |
+| desapego/paz/solitude | 79 | 26 | 15 | 108 | 387,218 | 56% (18/32) |
+| sensível/empata/introvertido | 52 | 14 | 4 | 62 | 398,606 | 82% (23/28) |
+| narcisista/sociopata/trauma | 57 | 85 | 35 | 153 | 514,715 | 81% (74/91) |
+| dark psychology/manipulação | 27 | 26 | 12 | 60 | 660,708 | 88% (14/16) |
+| linguagem corporal/atração | 41 | 40 | 14 | 86 | 299,049 | 71% (29/41) |
+| viés/experimentos/fatos | 64 | 16 | 3 | 75 | 405,161 | 74% (17/23) |
+| apego/infância/família | 16 | 27 | 6 | 42 | 157,037 | 53% (10/19) |
+| ansiedade/overthinking/mente | 56 | 56 | 28 | 116 | 716,048 | 84% (37/44) |
+| hábitos/dopamina/cérebro/confiança | 72 | 42 | 7 | 109 | 824,736 | 72% (33/46) |
+| criminologia/mentira | 28 | 2 | 1 | 30 | 969,320 | 100% (6/6) |
+| tipos/'every X explained' | 15 | 16 | 8 | 36 | 374,855 | 75% (12/16) |
+| outros/fora do nicho | 51 | 180 | 132 | 313 | 865,752 | 78% (46/59) |
+
+## Home por rodada: famílias empurradas (vídeos únicos por rodada) e canais mais frequentes
+
+**R1** (0 assistidos; 0 vídeos únicos): 
+
+Canais: 
+
+**R2** (5 assistidos; 129 vídeos únicos): outros/fora do nicho 58; ansiedade/overthinking/mente 16; jung/sombra/filosofia 14; desapego/paz/solitude 12; narcisista/sociopata/trauma 8; linguagem corporal/atração 6; dark psychology/manipulação 4; apego/infância/família 4; hábitos/dopamina/cérebro/confiança 3; viés/experimentos/fatos 1; sensível/empata/introvertido 1; criminologia/mentira 1; tipos/'every X explained' 1
+
+Canais: ? (11), Leila Hormozi (3), Big Think (3), Solace Fox Universe (2), Investidor Sardinha l Raul Sena (2), Pursuit of Wonder (2), BorderlinerNotes (2), Mel Robbins (2), Jung Thoughts (2), Therapy in a Nutshell (2), Jimmy on Relationships (2), Charisma on Command (1)
+
+**R3** (10 assistidos; 127 vídeos únicos): outros/fora do nicho 64; ansiedade/overthinking/mente 13; jung/sombra/filosofia 11; desapego/paz/solitude 7; linguagem corporal/atração 6; narcisista/sociopata/trauma 6; dark psychology/manipulação 5; tipos/'every X explained' 5; apego/infância/família 4; hábitos/dopamina/cérebro/confiança 3; viés/experimentos/fatos 1; sensível/empata/introvertido 1; criminologia/mentira 1
+
+Canais: ? (10), TED-Ed (3), Frank James (3), Psych2Go (3), Therapy in a Nutshell (3), PsychDoodle (2), Big Think (2), Bygone Philosophy (2), The Shadow Work (2), PsychToons (2), Solace Fox Universe (2), Buildingminds (1)
+
+**R4** (15 assistidos; 130 vídeos únicos): outros/fora do nicho 64; narcisista/sociopata/trauma 28; ansiedade/overthinking/mente 12; dark psychology/manipulação 8; desapego/paz/solitude 6; tipos/'every X explained' 3; jung/sombra/filosofia 2; sensível/empata/introvertido 2; linguagem corporal/atração 2; apego/infância/família 1; viés/experimentos/fatos 1; hábitos/dopamina/cérebro/confiança 1
+
+Canais: ? (10), Psych2Go (5), TED-Ed (4), Decoded Minds (3), BorderlinerNotes (3), Charisma on Command (2), g1 (2), Sprouts (2), Jerry Wise (2), Buddhism (2), Lise Leblanc (2), Meadow DeVor (2)
+
+## A) videos.csv: longos <=400d por família
+fam | n | canais | med views | VPH>500 | outl(c/med) | top
+jung/sombra/filosofia | 63 | 35 | 304,201 | 0 | 26/28
+desapego/paz/solitude | 37 | 33 | 106,508 | 2 | 3/7
+sensível/empata/introvertido | 11 | 11 | 179,899 | 3 | 1/2
+narcisista/sociopata/trauma | 47 | 41 | 309,216 | 12 | 7/17
+dark psychology/manipulação | 27 | 25 | 382,537 | 4 | 4/5
+linguagem corporal/atração | 34 | 29 | 251,319 | 3 | 5/9
+viés/experimentos/fatos | 18 | 17 | 457,755 | 6 | 6/7
+apego/infância/família | 17 | 14 | 168,278 | 2 | 3/7
+ansiedade/overthinking/mente | 41 | 39 | 325,415 | 11 | 3/6
+hábitos/dopamina/cérebro/confiança | 35 | 31 | 784,784 | 9 | 6/11
+criminologia/mentira | 8 | 8 | 426,456 | 1 | 0/0
+tipos/'every X explained' | 11 | 9 | 285,817 | 2 | 1/3
+outros/fora do nicho | 173 | 145 | 429,652 | 58 | 13/21
+
+## B) canais 12m (40 canais selecionados), longos: % >=3x mediana por família
+jung/sombra/filosofia | n=728 | canais=7 | med x=1.53 | %>=3x=27% | VPH>500 1
+desapego/paz/solitude | n=62 | canais=20 | med x=0.96 | %>=3x=10% | VPH>500 2
+sensível/empata/introvertido | n=16 | canais=8 | med x=0.95 | %>=3x=31% | VPH>500 2
+narcisista/sociopata/trauma | n=300 | canais=27 | med x=0.87 | %>=3x=12% | VPH>500 10
+dark psychology/manipulação | n=104 | canais=28 | med x=0.92 | %>=3x=16% | VPH>500 8
+linguagem corporal/atração | n=296 | canais=32 | med x=1.02 | %>=3x=14% | VPH>500 12
+viés/experimentos/fatos | n=76 | canais=15 | med x=1.33 | %>=3x=26% | VPH>500 5
+apego/infância/família | n=88 | canais=24 | med x=0.95 | %>=3x=19% | VPH>500 6
+ansiedade/overthinking/mente | n=180 | canais=27 | med x=0.97 | %>=3x=21% | VPH>500 9
+hábitos/dopamina/cérebro/confiança | n=211 | canais=24 | med x=0.95 | %>=3x=19% | VPH>500 20
+criminologia/mentira | n=20 | canais=13 | med x=1.04 | %>=3x=10% | VPH>500 6
+tipos/'every X explained' | n=84 | canais=17 | med x=1.23 | %>=3x=29% | VPH>500 2
+outros/fora do nicho | n=1964 | canais=39 | med x=0.82 | %>=3x=13% | VPH>500 193
+
+## C) top 12 por família (videos.csv, longo, <=400d, por VPH)
+
+### jung/sombra/filosofia
+0Jg-tghdzL4 | 5 Signs You're Integrating Your Shadow | Echoes of the Unconscious | 61,250 | 7d | 9min | x | home-r2+home-r3+home-r4
+5Iybj3vso1g | You Need to Disappear for a While — Carl Jung | Jung Thoughts | 1,535,050 | 203d | 26min | x206.7 | aba-canal+home-r2
+07NbJooxfgc | The Mindset That Makes You Enjoy Life Again - Carl Jung | The Shadow Work | 305,411 | 42d | 44min | x31.39 | aba-canal+relacionado
+dja5DZzFnSc | The Most Dangerous Book Ever Written About Reality - Carl Jung's Red Book | The Shadow Work | 711,752 | 101d | 137min | x73.15 | aba-canal+relacionado
+WPQLz0rDZNk | Focus Only On Yourself (And Forget About Everyone Else) – Carl Jung | The Shadow Work | 2,213,676 | 318d | 42min | x227.5 | busca+home-r2+home-r3
+LTnbEjT-kS4 | Your Soul Will Lead You Here When You’re Ready - Carl Jung | The Shadow Work | 292,837 | 45d | 139min | x30.09 | aba-canal+busca
+kbwMm1jj1Fo | Carl Jung’s Forbidden Rule: Why You MUST Become “The Villain” To Be Free | The Shadow Work | 433,075 | 80d | 137min | x44.51 | aba-canal+relacionado
+9_qtgvoGJuQ | Don’t Force Anything, Let God Guide You – Carl Jung | The Shadow Work | 1,404,675 | 265d | 42min | x144.36 | aba-canal+busca+relacionado
+YSzAoSZtw4s | Focus Only On Yourself (And Forget About Everyone Else) – Carl Jung | The Self Awakens | 912,267 | 185d | 45min | x | home-r2
+4I-BSaA4u9Q | When Someone Lives Too Much in Your Mind | Carl Jung's Psychology | Jung at Night | 1,467,762 | 312d | 78min | x138.95 | aba-canal+busca+home-r2
+G7-6Ba6MGw4 | The Paradox of Being a Good Person | Dostoevsky’s Warning to the World | The Temporal Nomad | 1,156,640 | 276d | 40min | x | home-r2+relacionado
+iIfgsGTJX74 | You Need To Let Your Old Self Die – Carl Jung | The Shadow Work | 481,408 | 119d | 45min | x49.47 | aba-canal+home-r3
+
+### desapego/paz/solitude
+IsLwIt85gAk | if im meant to be alone take away my desire to be loved | Josephine | 738,007 | 35d | 24min | x | home-r2+home-r3
+ki29gfgLuc8 | The Only 36 Minutes You Need To Stop Chasing And Find Peace | Shi Heng Yi Motiva | Aerondight | 932,355 | 56d | 35min | x | home-r2+relacionado
+POqCOvbJFbE | Why Some People Are Meant to Walk Alone (Psychology Explains) | PsychToons | 1,335,867 | 124d | 11min | x55.25 | aba-canal+busca
+HZBv_zP9Nb0 | 7 Things You Only Do Alone If Your Intelligence Is Extremely Rare | Obscurience | 2,053,348 | 213d | 8min | x | home-r4
+NyTTh7EhfhY | The Only 15 Minutes You Need To Find Peace | Robert Downey Jr. Motivation | RossTaam | 429,534 | 50d | 15min | x | home-r2
+TG5xlecuA3U | The Law of Detachment (Why Letting Go Attracts More) | QuiteSolace | 732,224 | 91d | 7min | x | home-r2+home-r3+home-r4
+Cs4agtyeMjU | alone is your favorite place to be: 16 signs of autistic refuge | Dr. Kim Sage | 7,600 | 0d | 14min | x0.5 | aba-canal+relacionado
+gZhZGlDmSzs | If You Do These 5 Things Alone, Your Mind Is Rare | Psychology | PSYCH MIND ⭐ | 838,777 | 119d | 3min | x | home-r3+home-r4
+EwqVhOeV6es | Rainn Wilson’s OCD kept him trapped in his thoughts. Here’s how he found peace | NOCD | 274,568 | 61d | 29min | x | relacionado
+XQoB3iTlnMA | How to Detach, Stop Overthinking, and Level Up Your Life | LenaLifts | 1,040,109 | 275d | 28min | x | busca
+PuByG-lYkDY | The law of detachment will make you INSANELY attractive  | 𝘎𝘪𝘳𝘭𝘴 𝘞𝘪𝘵𝘩 𝘝𝘪𝘴𝘪𝘰𝘯 | 289,033 | 114d | 10min | x | relacionado
+FJNethxc22A | If you still think about your ex every day and can’t move on, please watch this. | Jay Shetty Podcast | 867,373 | 389d | 27min | x3.88 | relacionado
+
+### sensível/empata/introvertido
+8vbNJTZafBQ | Powerful Empaths Have No Friends — 7 Hidden Reasons Why | Human Psychology | Cha | Behind The Mask | 229,117 | 4d | 43min | x | home-r2
+4dyr9KGDoZQ | The Earliest Sign Someone Lacks Empathy | Chase Hughes | Marc The Beginning | 179,899 | 9d | 10min | x | busca
+_4x0fRO6w5M | Why Sensitive People Get Traumatized So Easily | HealthyGamerGG | 1,642,185 | 101d | 22min | x4.33 | aba-canal+relacionado
+mNaMnrDEwUk | The 4 Types of Introvert (Which One Are You?) | SociallyAFK | 389,396 | 126d | 5min | x | busca
+vBAgry5eA2M | Highly Sensitive Person vs Unrecognized Autism: What's the Difference? | Conquering Invisible Illness  | 407,816 | 228d | 29min | x | relacionado
+aeJTh2v78xA | Powerful Empaths Have No Friends — 7 Hidden Reasons Why | Human Psychology | Ala | PhiloFlow | 30,338 | 23d | 49min | x | home-r3
+3XzhI8DijMI | Every Type of INTROVERT Explained (What They're Hiding) | Psychlical | 387,352 | 357d | 17min | x | busca
+XdZiyB6R-i0 | 6 Signs You Are A Genuine Empath Not Just Sensitive | Mind Vision | 70,296 | 179d | 18min | x | busca
+cuer8b7WmEY | 7 Signs You Are a Heyoka, the Most Powerful Empath | Dr Gabor Maté Inner Healing | 29,574 | 325d | 10min | x | busca
+m_NbbDJJayc | Psychology of Introverts With Extremely High IQ | PsychToons | 4,686 | 258d | 10min | x0.19 | aba-canal+busca
+TbeOyzcHZqg | The Psychology of Introverts (Why They Seem Distant) | Mindful Rage | 871 | 317d | 16min | x | busca
+
+### narcisista/sociopata/trauma
+g0pY3wxvE8I | How Trauma Slowly ROTS Your Body | HealthyGamerGG | 346,117 | 3d | 20min | x0.91 | aba-canal+home-r2+relacionado
+AcK_zgJjnoo | Can You Spot A Psychopath In 5 Seconds? The Science Of Dark Personalities | The Diary Of A CEO | 9,180,553 | 92d | 105min | x1.47 | aba-canal+home-r2
+o5S5YWSfoK4 | What is borderline personality disorder? - Anees Bahji | TED-Ed | 540,202 | 7d | 5min | x0.89 | aba-canal+home-r3+home-r4
+CJVYgFYuZ4E | PSYCHOPATH vs SOCIOPATH | Decoded Minds | 1,895,596 | 36d | 9min | x | busca
+KzotBDL7Jj8 | Psychiatrist Debunks The Biggest Psychopath Myths on Reddit | WIRED | 2,015,642 | 76d | 15min | x2.81 | aba-canal+relacionado
+wV7hSnv7RX0 | Interview with a Diagnosed Psychopath & Narcissist (feat. Kanika Batra) | Psychology with Dr. Ana | 344,609 | 14d | 81min | x2.32 | aba-canal+home-r2+relacionado
+KnyERpdX_0g | How To Interrogate a Narcissist | JCS - Criminal Psychology | 7,790,612 | 356d | 59min | x | busca
+DL7DG_GXNwM | I'm a Diagnosed Narcissist and This Is Why We Hate You | Mental Healness | 309,216 | 20d | 13min | x | home-r4
+Xls31iOQd1A | Autism vs. Trauma: 5 Key Differences | Auticate with Chris & Debby | 2,866,938 | 200d | 12min | x | home-r2+home-r4+relacionado
+pfxXUL-gb9c | Defining BPD (Borderline Personality Disorder) | Full Interview | John Gunderson | BorderlinerNotes | 111,141 | 8d | 66min | x | relacionado
+4zRlXj2NhS8 | Diagnosed Psychopath Explains the Worst Thing He Ever Did | Minutes With | LADbible Stories | 2,378,557 | 184d | 32min | x | home-r4
+ybrv66DM9Dw | The Manipulation Expert: 4 Hidden Signs You’re Dealing With a Toxic Person | Mel Robbins | 1,734,212 | 141d | 63min | x3.88 | aba-canal+relacionado
+
+### dark psychology/manipulação
+t5ADEtmqCws | How To Make Someone Realize They Can't Control You | Charisma on Command | 4,071,229 | 183d | 7min | x | home-r2+home-r4
+9uSXOr-AdAU | Chase Hughes: The 3 "Dark Psychology" Tricks To Read Anyone's Mind! | The Diary Of A CEO | 5,402,205 | 264d | 116min | x0.87 | aba-canal+busca
+P0_nrb_IKpc | EVERY LEVEL OF MANIPULATION | Decoded Minds | 444,083 | 35d | 9min | x | home-r4+relacionado
+hyyykavQeWs | The Dark Side of Every Personality Type | Insomniac Explains | 382,537 | 30d | 10min | x | home-r3
+gnIL4xiWZa4 | Why Powerful People Suddenly Disappear! | Robert Greene | Bold Fella | 3,027,873 | 295d | 15min | x | home-r2+home-r3+home-r4
+Y7dNhT1XMqw | How To Be Charismatic (It's Not Personality) | Charles Duhigg | 914,384 | 136d | 8min | x | home-r4
+3IQ-1_wT77I | If Someone Says These 3 Things, They’re Manipulating You | Jay Shetty Podcast | 676,048 | 111d | 29min | x3.02 | aba-canal+home-r2
+RXwQ7_hlL3g | How to Unlock Your Flirting Superpowers | Francesca Hogi | TED | TED | 2,155,130 | 374d | 10min | x24.22 | relacionado
+JJIg1I67cHg | Psychology of Charisma (Why the Quietest Person in the Room Is the Most Liked) | PsychDoodle | 196,824 | 43d | 14min | x | home-r3
+o5-sBoJ0Nl0 | 48 Laws of Power For Women | It Girl Playbook | 802,327 | 190d | 22min | x | relacionado
+Bp6eBMj9apM | dangerous manipulation tactics you should know before you turn 20 | hxsain | 1,057,583 | 266d | 16min | x | relacionado
+PYXDAgm-4kY | Simply Explaining Complex Manipulation Techniques | EverythingProfessor | 740,550 | 323d | 13min | x12.68 | aba-canal+busca+home-r4+relacionado
+
+### linguagem corporal/atração
+lvNVIUgMmq4 | Only 1% Of People Know These 5 Body Language Secrets (COMMAND ANY ROOM) | Prince Ea | 1,637,483 | 74d | 13min | x | busca
+CgKju2-FaUg | why your emotional intelligence is ruining your love life | preston rakovsky | 603,726 | 32d | 29min | x | home-r2
+XfIg7FLN-9o | How Your Childhood Affects the Way You Love | WeirdlyHuman | 142,357 | 11d | 10min | x | home-r4
+xHkcIRZa6lo | Why You Should NEVER Confess Your Love | HealthyGamerGG | 1,387,781 | 122d | 35min | x3.66 | aba-canal+relacionado
+EiruaFvyIuA | Communication Skills That Make People LOVE Talking to You | Psychology | Unique Byte  | 381,429 | 37d | 7min | x | relacionado
+2GZi3RM6QVg | The Psychology of People Who Love Staying At Home | Psychology Simplified | 3,190,752 | 349d | 3min | x | busca
+kclBUPtzxLQ | Masculine Men Don't Chase, They Disappear | Robert Greene | Psychology Unlocked | 362,134 | 46d | 21min | x | home-r2
+kRMcimuuk0Q | Love is a skill, not a feeling | Alain de Botton: Full Interview | Big Think | 1,888,340 | 284d | 58min | x4.22 | aba-canal+home-r2+relacionado
+pYP1CFr_QLo | Scientists Finally Figured Out What Love Is For | Be Smart | 1,084,996 | 180d | 17min | x | relacionado
+-kum0EgxmB8 | MAKE THEM FEEL YOUR ABSENCE — THE PSYCHOLOGY OF IRRESISTIBLE ATTRACTION | Robert | Human Behavior Psychology | 266,480 | 58d | 43min | x | home-r2
+zToKFDbnKE0 | It's Normal to Fall in Love With Fictional Characters — Here's Why | Psych2Go | 70,478 | 16d | 7min | x0.7 | aba-canal+relacionado
+5_YvzuQamq8 | Dr. Orion Taraban shares why modern dating isn't working | Bloom Health Club | WFLA News Channel 8 | 80,731 | 20d | 27min | x | relacionado
+
+### viés/experimentos/fatos
+9UfsMYCzwuQ | Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! |  | The Diary Of A CEO | 1,678,940 | 1d | 109min | x0.27 | aba-canal+relacionado
+VnbReNmgODM | I have lived 10 months without a smart phone. Everything we think is an illusion | Jen Livingston | 708,275 | 4d | 35min | x | home-r2
+dTJPfJW9hPc | The Neuroscience of Becoming Someone Everyone Wants to Know | Em on the brain ! | 825,861 | 36d | 23min | x | busca+relacionado
+--V1GU62fa8 | An Experiment with Consciousness That Can Change Your Life | iamnotthisbody | 1,023,901 | 67d | 11min | x | home-r3
+a_ZKYH8v_do | Neil deGrasse Tyson And Jaron Lanier on the AI Illusion | StarTalk Plus | 1,846,179 | 144d | 9min | x | home-r4
+8dHEG7WxR4c | The Science of Making & Breaking Habits: How to Change Your Life in 1 Month | Mel Robbins | 4,075,188 | 334d | 86min | x9.11 | relacionado
+xUBUOEQR7Kw | Warning* - How Cognitive Biases Can Ruin Your Life | Justin Sung | 118,731 | 11d | 18min | x | busca
+qcryeu8g2fA | The Neuroscience of ADHD and Emotional Dysregulation | Therapy in a Nutshell | 1,863,661 | 327d | 28min | x15.08 | aba-canal+relacionado
+d2r7Bk1NlgU | Introduction to Cognitive Bias: Crash Course Scientific Thinking #1 | CrashCourse | 1,266,039 | 322d | 11min | x12.94 | aba-canal+busca
+UQSG41UD7jM | How to Stand Out in an AI World by Thinking Better, Not Faster  | Sol Rashidi |  | TEDx Talks | 510,350 | 141d | 15min | x7239.01 | relacionado
+aDp1cEco0Zw | How Habits Are Formed: A Neuroscientist Explains the Science of Addiction | RECOVERable  | 405,161 | 208d | 56min | x | relacionado
+0wqv6_UqHYY | 99 Psychology Facts About Human Behavior | Reverse Psychology | How Talks | 151,388 | 225d | 8min | x104.95 | aba-canal+busca
+
+### apego/infância/família
+1PNqoHNJwew | What Every Parent Should Fix While They Still Can (According to Science) | Dr. D | Jay Shetty Podcast | 3,397,765 | 78d | 34min | x15.19 | aba-canal+relacionado
+wldI7mc7ovE | If Your Mother Was There but Not Really There, These Are the 11 Signs You Were U | Lisa A. Romano Breakthrough Life Coach Inc | 841,234 | 52d | 24min | x | relacionado
+U_p0x0IG-hk | Psychology of People Who Cut Their Family Off | Mark Manson | 168,278 | 16d | 18min | x | busca
+vNCWea9CoBo | What Do You Owe A Parent Who Never Asks About Your Life?! | Liz Moody | 37,573 | 6d | 87min | x | home-r3+relacionado
+-wIu5tdKTNs | Sleep Hypnosis to Release Emotional Attachments & Rebuild Self-Trust | Black Scr | Chibs Okereke Sleep Meditations | 1,059,774 | 274d | 120min | x | relacionado
+PfP6KgYpU2s | If Your Parents Were Emotionally Immature, You Probably Believe This About Yours | Dr. Cecelia Baldwin | 253,630 | 86d | 15min | x | home-r3
+YDXu2TBD-6k | How I Finally Healed My Anxious Attachment | Jimmy on Relationships | 594,730 | 251d | 37min | x3.9 | aba-canal+home-r2+relacionado
+4wWAlJDl2F0 | Give Me 25 Minutes And I’ll Heal Your Anxious Attachment For Good | Margarita Nazarenko | 450,591 | 255d | 25min | x | home-r2
+a_ZlNKDWRwE | How to Heal Attachment Wounds - Anxious or Avoidant Attachment Styles w/ Jessica | Therapy in a Nutshell | 194,632 | 243d | 48min | x1.57 | aba-canal+busca+relacionado
+HxxG6Dqza_A | the psychology of unsafe kids who grow up thinking they can read minds | Dr. Kim Sage | 17,603 | 25d | 16min | x1.15 | aba-canal+relacionado
+SHg_7WO8TJo | Emotionally Immature Mothers With Dr. Lindsay Gibson | The Healing Trauma Podcast  | 185,457 | 350d | 39min | x | relacionado
+hNF_uKSgkjY | Why ADHD Kids Lie So Much (It's Not What You Think) | Annie Adjan | 21,880 | 62d | 13min | x | relacionado
+
+### ansiedade/overthinking/mente
+YoFkelUc6OI | META DE BURNOUT | Porta dos Fundos | 641,621 | 1d | 3min | x | home-r4
+HRCfnvxpYP8 | Nervous System Regulation (999 Hz) | 1 hour handpan music | Malte Marten | Malte Marten | 20,767,738 | 228d | 62min | x | home-r2
+ToZhRR3BKvA | Why Every Little Criticism Destroys You (ADHD) | HealthyGamerGG | 803,312 | 17d | 22min | x2.12 | aba-canal+relacionado
+H5LlYZznMU8 | Why Did Evolution Keep ADHD? | Basically Primitive | 1,379,761 | 35d | 18min | x | home-r3
+CotzNJNLEkE | Jimmy Carr: Stop Overthinking Your Life & Fix Your Anxious Mind | High Performance | 1,588,635 | 44d | 87min | x | relacionado
+O59NOuLud2A | Does Oogway give good advice? Therapist vs. OOGWAY | Cinema Therapy | 1,116,797 | 39d | 22min | x | relacionado
+SWvHZkkrAjc | How to Master Your Emotions & Never Get Angry or Bothered by Anyone | Mel Robbins | 3,628,190 | 145d | 64min | x8.11 | aba-canal+home-r2+relacionado
+DwauNBnF-8A | The Most Dangerous Mindset I See as a Therapist | L.S. Author | 6,172,727 | 329d | 6min | x | home-r2+home-r3+home-r4
+c2Yw78uM0jk | I Thought I Was Just Overthinking. It Was OCD. | Dr Alex George | 781,216 | 44d | 19min | x | home-r3
+ZyBvkq50pXc | NPD Therapy in Action | Consult w/ Dr. Ruth Lewis & Jacob (NPD dx) | BorderlinerNotes | 2,071,638 | 120d | 36min | x | home-r2+home-r3+home-r4+relacionado
+LCecfjAX1cA | The Psychology of People Who Have Survived Extreme Emotional Pain | Apex Psychology | 169,192 | 10d | 15min | x | busca+relacionado
+r9uYu8_cISw | Why You Can’t Relax - Emotional DEBT | Chase Hughes | 2,004,166 | 249d | 32min | x | relacionado
+
+### hábitos/dopamina/cérebro/confiança
+TY4JB10xdIU | Does Weed Permanently Break Your Brain? | HealthyGamerGG | 1,095,888 | 10d | 27min | x2.89 | aba-canal+relacionado
+0S0aCIoJUl8 | Neuroscientist Explains: WORST vs BEST Dopamine Habits | Tj Power | 5,424,458 | 98d | 21min | x | busca+relacionado
+ijCrXHI1g2k | How to Get Your Brain Addicted to Hard Things, Not Cheap Dopamine | Clark Kegley | 5,530,942 | 112d | 14min | x | busca
+B2SIsncgFi0 | How to Rewire Your Brain — and Find Your Flow | Heather Berlin | TED | TED | 824,736 | 21d | 13min | x9.27 | aba-canal+relacionado
+X1L1Hd3xfrU | How reading changes the way your brain works - BBC World Service | BBC World Service | 7,088,386 | 367d | 5min | x | relacionado
+79sJ7Zswo7U | The Only 37 Minutes You Need To Stop Living Someone Else's Life | Robert Greene  | Aerondight | 539,119 | 33d | 37min | x | relacionado
+u1U_JBut2-c | Give me 17 minutes and I'll ELIMINATE your self-sabotage forever | Clark Kegley | 2,430,909 | 155d | 17min | x | busca+home-r2
+7b9THb3cQbg | Hobbies: Your Best Defense Against Brain Rot and Cheap Dopamine | Dr. Izzy Sealey | 4,297,997 | 306d | 16min | x | busca
+19TcEwPEFMU | How to Develop Better Communication Skills – Jim Rohn Motivation | Jimrohn speaks | 2,435,018 | 200d | 9min | x | home-r3
+IYFzj-7wGA0 | The Only 17 Minutes You Need To Master Your Mind | Shi Heng Yi Motivation | Aerondight | 943,679 | 82d | 16min | x | home-r3
+rQS94gTaqxw | The Only 25 Minutes You Need To Become Successful | Brian Tracy Motivation | Sash Mindset | 265,848 | 30d | 25min | x | relacionado
+nDI3oKmOgok | The Only 15 Minutes You Need To Master Self-Control | Robert Greene Motivation | Champions Mentality 365 | 2,561,094 | 296d | 15min | x | relacionado
+
+### criminologia/mentira
+q3c9zIFpKqY | How FBI Serial Killer Profiling Actually Works | How Crime Works | Insider | Insider | 1,645,172 | 127d | 44min | x | busca
+iRgin1tWIT8 | Serial Killers Seem To Be Disappearing. Here's Why | Criminal Psychology | ABC Science | 2,440,901 | 288d | 10min | x | busca
+vhi_v9pxnpk | When Someone Lies to You, Never Call Them Out—Do This Instead | No Weak Minds | 665,315 | 157d | 4min | x | busca
+plkKFJkW9P8 | We Asked a Criminal Psychologist 27 Tough Questions | Honesty Box | LADbible Stories | 1,273,326 | 394d | 26min | x | busca
+h5PtSLLbbMM | The Most Disturbing Interrogation You've Ever Seen| JCS Criminal Psychology | Dr Frankenstein | 187,597 | 260d | 55min | x | busca
+jbXrNAkJCLs | Why Do People Lie? | The Psychology of Lying Explained | MindCanvas Hub | 2,971 | 146d | 6min | x | busca
+Y0p9_EMZ_E0 | Why Do People Lie? The Psychology Behind Lying | MANN LAB | 49 | 5d | 7min | x | busca
+D22hm8yyTFQ | Why People Lie Even When There’s No Reason | The Real Psychology Behind | Human Behavior Explained | 461 | 274d | 9min | x | busca
+
+### tipos/'every X explained'
+VQDP5o2hoYc | THE 4 TYPES OF PERSONALITY EXPLAINED. | Dr.Mentalfit | 512,026 | 17d | 6min | x | busca
+I_pDKWIpQ1U | Every Mental Disorder & Their Effects Explained | EverythingProfessor | 6,711,249 | 351d | 15min | x114.88 | aba-canal+home-r3+relacionado
+yPvkBHYZ_xM | Are These 5 Physical Signs Linked to Autism? | Auticate with Chris & Debby | 1,374,649 | 137d | 12min | x | home-r3
+Yyp4bF7LBw8 | Every Type of Intelligence Explained in 9 Minutes | Scarf Explains | 498,559 | 51d | 9min | x | home-r4
+eKrPFBxhhvg | The 3 Levels of Autism Explained (Made Simple) | Mind Known | 565,096 | 144d | 14min | x | relacionado
+TdPopd_ln3Q | Every Personality Type Ranked From Most Common to Rarest | Insomniac Explains | 92,663 | 25d | 9min | x | busca
+zihAVtUKNjk | All 16 Personality Types Explained | Insomniac Explains | 285,817 | 202d | 11min | x | busca
+-__hxXzZ1oQ | Every Personality Disorder Explained in 14 Minutes | The Infographics Show | 103,338 | 378d | 13min | x | busca
+SY64Pnv-JVk | The Autism They Miss in Female Patients:  11 Signs | Dr. Kim Sage | 16,306 | 176d | 12min | x1.06 | aba-canal+relacionado
+8Cue1Ov2CM4 | Ralph Waldo Emerson’s Essays Explained — Why Self-Reliance Matters Today | Rob Pirie - The Cause | 28,257 | 352d | 28min | x | relacionado
+IDtU9xc4PoE | autistic females: secret signs of autism (girl, you're autistic podcast episode  | Dr. Kim Sage | 24,821 | 338d | 18min | x1.62 | aba-canal+relacionado
+
+### outros/fora do nicho
+hIFFlBz-POM | RAPHINHA DECIDE, HAALAND TAMBÉM MARCA E BARÇA VENCE NA CHAMPIONS | BARCELONA 2X1 | TNT Sports Brasil | 755,725 | 0d | 6min | x | relacionado
+KYTr1BAa9bU | Billie Eilish: Same Interview, The Tenth Year | Vanity Fair | Vanity Fair | 1,814,671 | 0d | 10min | x | home-r2
+JtqP8AufO64 | The Singularity is Here with Elon Musk | Tim Pool Show | 2,325,489 | 1d | 94min | x | home-r2
+Kg2t6fz4gQw | Inside Zendaya's Louis Vuitton Bag | In the Bag | Vogue | Vogue | 4,755,948 | 5d | 8min | x | home-r2+home-r3+home-r4
+OnOQDyq0Ok4 | JH: NASA divulga primeiras imagens do supertelescópio Nancy Grace Roman; veja re | g1 | 224,866 | 0d | 3min | x | home-r4
+4pHLumgYJog | Fantástico: Coiote cobra mais de R$ 100 mil para levar brasileiros ilegalmente a | g1 | 1,165,310 | 1d | 12min | x | relacionado
+d74PoihtxdY | DANIELA LIMA EMOCIONA AO VIVO E FAZ DESABAFO PODEROSO SOBRE O JORNALISMO | TV Afiada | 119,340 | 0d | 5min | x | relacionado
+HU_BxmEnXyM | O plano para você enriquecer em 2027 | Investidor Sardinha l Raul Sena | 333,038 | 0d | 28min | x | home-r2
+j5zpY2Sj3Rk | BARCELONA 2 X 1 MANCHESTER CITY | MELHORES MOMENTOS - CHAMPIONS LEAGUE | SBT Sports | 27,520 | 0d | 5min | x | relacionado
+-F_hjyvUXdg | Fantástico faz entrevista exclusiva com piloto da missão Artemis 2: "Parece ficç | g1 | 535,119 | 1d | 7min | x | relacionado
+tuIoE19k3z8 | O governo Lula precisa de dinheiro | Investidor Sardinha l Raul Sena | 16,789 | 0d | 21min | x | home-r2+home-r3+home-r4
+o54bgd_XlxE | We Asked a Forensic Psychologist 22 Tough Questions | Honesty Box | LADbible Stories | 1,204,257 | 6d | 23min | x | busca
+
+## D) canais 12m: pequenos/novos (criado>=2024-06 ou <300k) — outliers
+The Shadow Work 286000 2024-01-02 med 9730.5 pct3x 0.29 max 1794285
+    V8XQCkBa6Tk Think About This Before You Go To Sleep And Your Life Will Change – Carl Ju 1,794,285 313 d x184.4 jung/sombra/filosofia
+    qkeaDSX-ssQ Act As If EVERYTHING Always Works Out - Carl Jung 1,593,212 266 d x163.73 jung/sombra/filosofia
+    9_qtgvoGJuQ Don’t Force Anything, Let God Guide You – Carl Jung 1,404,675 265 d x144.36 jung/sombra/filosofia
+    zGytuMR-gfU Fall Asleep Listening To This Speech And Tell No One About The Results - Ca 722,537 269 d x74.25 jung/sombra/filosofia
+Psyphoria 866000 2025-03-01 med 15823.0 pct3x 0.1 max 519607
+    BmyCVJvT8NY How to Hack Your Brain to Stop Self-Sabotaging 519,607 343 d x32.84 hábitos/dopamina/cérebro/confiança
+    LCpPLf9d97w How to Stop Being a Man-Child and Become a Real Man – Carl Jung 418,215 52 d x26.43 jung/sombra/filosofia
+    oXcoLgeg2S8 Become Who You Are Afraid to Be | The Psychology of Carl Jung 378,616 315 d x23.93 jung/sombra/filosofia
+    chS4x9HgwxI How to Win in Life When You Have No Support | Carl Jung 277,034 271 d x17.51 jung/sombra/filosofia
+PsychToons 247000 2015-04-06 med 24176.5 pct3x 0.22 max 5784775
+    CkP_8bkjf1E Psychology of Discipline (And How to Trick Your Brain Into Craving It) 5,784,775 131 d x239.27 hábitos/dopamina/cérebro/confiança
+    D0SGbomVuKc Psychology of Polymaths: Why Having Multiple Interests Is an Unfair Advanta 3,760,975 114 d x155.56 outros/fora do nicho
+    f1gkkzHZxNg Psychology of Intelligence: Learn Anything So Fast It's Almost Unfair 3,698,553 100 d x152.98 outros/fora do nicho
+    N95Tb2sDWVs Psychology of People Who Go Quiet When They’re Hurt 2,382,250 274 d x98.54 outros/fora do nicho
+Reina Sui Chan 93900 2020-08-07 med 19418.5 pct3x 0.23 max 1253922
+    Svvfnu8YU7U 7 Chinese Wellness Habits That Will Transform Your Life 1,253,922 241 d x64.57 hábitos/dopamina/cérebro/confiança
+    XBAch7oxjvI 8 Daily Habits of Asian Women to Stay Young & Beautiful - Ultimate Guide 795,201 270 d x40.95 linguagem corporal/atração
+    FVKVvjoAfps What I Actually Learned at Swiss Finishing School (And What Nobody Tells Yo 432,011 200 d x22.25 outros/fora do nicho
+    e_Yo2pTXDaU Chinese Wellness Morning Routine I Wish I Started Sooner 309,939 192 d x15.96 outros/fora do nicho
+Dr. Maika Steinborn 110000 2019-10-30 med 11526.5 pct3x 0.17 max 132156
+    ejaE8UmF5sY Psychologist Explains The One Question That Helps You Let Go of Your Ex 132,156 32 d x11.47 desapego/paz/solitude
+    BssU_M-bosQ Psychologist On Betrayal / Infidelity Trauma: Why It Hurts So Much — and Ho 101,688 256 d x8.82 narcisista/sociopata/trauma
+    JZontYh29PM Psychologist on Autism (Asperger’s), Attachment Styles & Relationships: Cha 63,294 18 d x5.49 linguagem corporal/atração
+    oPZddagVBtc Psychologist Explains How to Prepare for a Secure Relationship Before You’r 62,494 39 d x5.42 linguagem corporal/atração
+Jung Thoughts 162000 2024-12-24 med 7426.5 pct3x 0.26 max 3142950
+    GrdWK-0USDM The Day You Stop Romanticizing People — Carl Jung 3,142,950 199 d x423.21 jung/sombra/filosofia
+    tLBSj4ZNt0g Stop Trying to Be Understood — Carl Jung 2,113,390 195 d x284.57 jung/sombra/filosofia
+    5Iybj3vso1g You Need to Disappear for a While — Carl Jung 1,535,050 203 d x206.7 jung/sombra/filosofia
+    mR-svVBD18M What a Healed Empath Really Becomes – Carl Jung’s Uncomfortable Truth 1,114,680 333 d x150.09 jung/sombra/filosofia
+Jung at Night 71300 2025-12-28 med 10563.5 pct3x 0.39 max 1467762
+    4I-BSaA4u9Q When Someone Lives Too Much in Your Mind | Carl Jung's Psychology 1,467,762 312 d x138.95 jung/sombra/filosofia
+    XrKIwHSihjk Fall Asleep to Carl Jung on Self Love and Letting Go 1,303,001 334 d x123.35 jung/sombra/filosofia
+    isRS_xza3vI Fall Asleep to Carl Jung Wisdom Tonight 841,949 340 d x79.7 jung/sombra/filosofia
+    blXG3We72-M Rewire your mind while you sleep with Carl Jung's wisdom on self-perception 742,876 311 d x70.32 jung/sombra/filosofia
+EverythingProfessor 725000 2025-01-02 med 58421.0 pct3x 0.47 max 6711249
+    I_pDKWIpQ1U Every Mental Disorder & Their Effects Explained 6,711,249 351 d x114.88 tipos/'every X explained'
+    8pXMMwlVnoQ Every Sleeping Position & Their Effects Explained 4,178,368 281 d x71.52 hábitos/dopamina/cérebro/confiança
+    -7vROAniks8 Sleep Glitches YOU Might Experience 2,672,399 183 d x45.74 hábitos/dopamina/cérebro/confiança
+    ED0V11Sez9M Every Major Religion & What They Actually Believe Explained 2,626,935 211 d x44.97 tipos/'every X explained'
+Smarter While You Sleep 210000 2025-01-19 med 5195.0 pct3x 0.13 max 158047
+    J_14KtvwK4Y 100 Dark Seduction Secrets That Make People Crave You 158,047 178 d x30.42 dark psychology/manipulação
+    EmA6SvParuA 100 Hidden Social Rules That Decide How People Treat You 59,725 102 d x11.5 outros/fora do nicho
+    Qd6WLYCjLGk 100 Psychological Truths That Feel Illegal to Know 48,171 316 d x9.27 outros/fora do nicho
+    R8xjwgihzKo 100 Dark Charisma Secrets That Make People Obsessed With You 44,393 162 d x8.55 dark psychology/manipulação
+Lise Leblanc 279000 2014-08-05 med 28588.0 pct3x 0.22 max 466508
+    I3cdaHjz54U 7 Early Red Flags of Toxic Women: How Good Men Get Hooked 466,508 232 d x16.32 narcisista/sociopata/trauma
+    B8Cxq6Dpu10 10 Signs She Was Training You - Not Loving You 418,314 351 d x14.63 tipos/'every X explained'
+    h0bWtNbyCWA 7 Control Tactics Men Don't See Until It's Too Late 314,987 162 d x11.02 linguagem corporal/atração
+    M1vJDcpwRRk 7 Signs a Narcissist Is Pushing You to Leave so She Doesn't Have to 208,448 29 d x7.29 narcisista/sociopata/trauma
+How Talks 66700 2022-09-13 med 1442.5 pct3x 0.25 max 151388
+    0wqv6_UqHYY 99 Psychology Facts About Human Behavior | Reverse Psychology 151,388 225 d x104.95 viés/experimentos/fatos
+    0YKy-AmTD5Q 70 Surprising Facts That Explain Everything about Human Behavior 98,122 356 d x68.02 viés/experimentos/fatos
+    pVUqViguOYM 90 Amazing Psychology Facts About Human Behavior | Facts About Life 83,899 351 d x58.16 viés/experimentos/fatos
+    fFcu32ksH3s 50 Weird Psychology Facts About Life and Human Behavior That Will Blow Your 78,959 159 d x54.74 viés/experimentos/fatos
+
+## E) autocomplete por família
+[('outros/fora do nicho', 231), ('dark psychology/manipulação', 88), ("tipos/'every X explained'", 79), ('linguagem corporal/atração', 60), ('desapego/paz/solitude', 44), ('viés/experimentos/fatos', 34), ('ansiedade/overthinking/mente', 33), ('narcisista/sociopata/trauma', 30), ('criminologia/mentira', 25), ('jung/sombra/filosofia', 22), ('hábitos/dopamina/cérebro/confiança', 22), ('sensível/empata/introvertido', 21), ('apego/infância/família', 14)]
+
+## F) lift (titulos_de_nicho, n_out>=8, lift>=1.4)
+course psychology 11 1.5 0.0 58.28
+sensitive person 8 1.1 0.05 14.13
+sensitive 16 2.2 0.21 9.42
+highly sensitive 13 1.8 0.21 7.65
+self esteem 10 1.4 0.16 7.57
+esteem 10 1.4 0.16 7.57
+your mind 9 1.3 0.16 6.81
+disorder 14 1.9 0.26 6.74
+personality disorder 8 1.1 0.16 6.05
+10 signs 10 1.4 0.21 5.89
+stress 13 1.8 0.37 4.59
+childhood trauma 14 1.9 0.42 4.36
+highly 14 1.9 0.47 3.9
+everyday 8 1.1 0.26 3.85
+covert 9 1.3 0.32 3.67
+crash course 12 1.7 0.47 3.35
+to get 8 1.1 0.32 3.26
+anything 9 1.3 0.37 3.18
+signs you 10 1.4 0.42 3.12
+asleep to 11 1.5 0.47 3.07
+crash 12 1.7 0.53 3.03
+asleep 13 1.8 0.58 2.99
+fall asleep 13 1.8 0.58 2.99
+improve 8 1.1 0.37 2.83
+mind 15 2.1 0.74 2.74
+childhood 20 2.8 1.0 2.72
+personality 18 2.5 1.0 2.45
+let 16 2.2 0.89 2.42
+signs you're 13 1.8 0.74 2.37
+signs 59 8.2 3.63 2.25
+anxiety 19 2.6 1.16 2.24
+signs of 12 1.7 0.74 2.19
+course 14 1.9 0.89 2.12
+types 10 1.4 0.63 2.12
+carl jung's 13 1.8 0.84 2.09
+fall 16 2.2 1.05 2.07
+mental 9 1.3 0.58 2.07
+use 8 1.1 0.53 2.02
+old 8 1.1 0.53 2.02
+jung's 14 1.9 0.95 2.0
+sleep 10 1.4 0.68 1.96
+person 20 2.8 1.42 1.93
+finally 9 1.3 0.63 1.91
+type 11 1.5 0.79 1.88
+confidence 8 1.1 0.58 1.84
