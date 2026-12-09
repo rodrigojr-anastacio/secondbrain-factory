@@ -61,7 +61,7 @@ Pedido do Rodrigo assistindo ao 001 e ao 002: *"numa tentativa de colocar anima�
 - Assinatura: contorno carvão 5–8 px + sombra dura deslocada (adesivo), tudo levemente inclinado e balançando; fundo Memphis anos 80 desenhado em código quando não há cenário.
 
 ## Som
-SFX nos ganchos do timeline (`node tools/sfx_hooks.mjs`: pop, whoosh, ding, stamp), sintetizados em numpy (sem licença externa), mix com **stamp 0.45** (os carimbos estavam altos na 1ª amostra, Rodrigo 29/11/2026), pop 0.55, whoosh 0.45, ding 0.5; trilha leve sintetizada com ducking; **−15 LUFS**. Modelo: `../remotion/gabarito-b2/tools/mix.py`. Nada de música de terceiros.
+**Texto na tela entra SEM SFX** (Rodrigo 09/12/2026: o "apito" pop/ding a cada rótulo/número/marco era chato). `node tools/sfx_hooks.mjs` gera só **whoosh** (troca de capítulo, 1 por capítulo, 0.45) e **stamp** (carimbo real: selo do cartão, carimbo de documento, X do CheckX, **0.45** desde 29/11/2026). Proibido pop, ding, bip, tique de datilografia. Sintetizados em numpy (sem licença externa); trilha leve com ducking; **−15 LUFS**. Modelo: `../remotion/gabarito-b2/tools/mix.py` (GAIN pop/ding = 0). Nada de música de terceiros. Auditoria do 003: `AUDIO-sfx-2026-12-09.md`.
 
 ## QA visual (além da skill `qa`)
 - Nenhum `TIPO DESCONHECIDO` nem `PLACEHOLDER:` no render (busca nos stills/contact sheet).
