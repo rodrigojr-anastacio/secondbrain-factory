@@ -1,0 +1,477 @@
+{
+ "pasta": "canais/dossie-es/videos/025-calvi-banco-vaticano",
+ "roteiro": "canais/dossie-es/videos/025-calvi-banco-vaticano/blocos.json",
+ "idioma": "es",
+ "blocos": 56,
+ "nota": 7.5,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [
+  8,
+  12,
+  36,
+  40,
+  44
+ ],
+ "referencias": [
+  {
+   "cobertura": 0.08928571428571429,
+   "ordem": 0.4,
+   "ngramas": 0.021528525296017224,
+   "sim_media": 0.20127047158890335,
+   "gemeos": 5,
+   "blocos": 56,
+   "posicoes": [
+    [
+     8,
+     95
+    ],
+    [
+     12,
+     55
+    ],
+    [
+     36,
+     22
+    ],
+    [
+     46,
+     414
+    ],
+    [
+     51,
+     381
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 8,
+     "cos": 0.48,
+     "nosso": "Según el diario Il Post, en sus empresas Sindona invierte dinero de John Gambino, de una familia mafiosa de Nueva York. A través de él llega también el de jefes de Palermo, como Stefano Bontate y Salvatore Inzerillo.",
+     "ref": "mafioso estadounidense John Gambino y tres jefes de Cosa Nostra en Sicilia, Stefano Bontate, Salvatore Inzerillo y Rosario Spatola, usaron sus sociedades financieras para lavar"
+    },
+    {
+     "bloco": 12,
+     "cos": 0.44,
+     "nosso": "Un año antes, Sindona había llevado a Calvi con el obispo estadounidense Paul Marcinkus, que dirigía el banco del Vaticano, el Instituto para las Obras de Religión, conocido como IOR.",
+     "ref": "algo que sorprende a mucha gente. El Vaticano tiene su propio banco. Se llama Instituto para las Obras de Religión. Todo el mundo lo conoce por sus siglas, el IOR, el Banco del Vaticano. En los años 70, al frente"
+    },
+    {
+     "bloco": 36,
+     "cos": 0.41,
+     "nosso": "Si te está gustando este expediente, suscríbete. Así nos ayudas a seguir investigando y contando historias como esta.",
+     "ref": "puente, ¿quién ató la cuerda? Antes de seguir, si te interesan estas historias contadas con el expediente delante, suscríbete a Historia de la Mafia. Así no te pierdes la próxima. Volvamos bajo el puente. Esta vez,"
+    },
+    {
+     "bloco": 46,
+     "cos": 0.34,
+     "nosso": "Treinta y ocho años más tarde, un tribunal de Roma sigue el dinero de ese rescate. En la sentencia de apelación del caso Calvi, de dos mil diez, escribe que la Cosa Nostra usaba el Banco Ambrosiano y el IOR para lavar dinero en masa: el de ese secuestro, el de",
+     "ref": "Ciancimino declaró que su padre, Vito Ciancimino, usaba el Ambrosiano y el IOR para lavar dinero a gran escala. Según Libero, el tribunal dijo que ese testimonio confirmaba un móvil"
+    },
+    {
+     "bloco": 51,
+     "cos": 0.34,
+     "nosso": "Tres meses antes, otro arrepentido, Francesco Marino Mannoia, había declarado lo que le contaron: que Calvi se había quedado con dinero de Calò y de Licio Gelli. Y en dos mil cinco, Antonino Giuffrè diría que parte del dinero de la mafia lavado a través del Am",
+     "ref": "mafia que habían decidido colaborar con la justicia y cada uno contaba algo diferente. En 1991, según el arrepentido Francesco Marino Mannoia, a Calvi lo había estrangulado otro mafioso, Francesco"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-F2YVvwBTfRs.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 7689,
+   "nota": 7.5,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.07142857142857142,
+   "ordem": 0.5,
+   "ngramas": 0.012917115177610334,
+   "sim_media": 0.1851054433361752,
+   "gemeos": 4,
+   "blocos": 56,
+   "posicoes": [
+    [
+     6,
+     41
+    ],
+    [
+     12,
+     40
+    ],
+    [
+     36,
+     23
+    ],
+    [
+     40,
+     290
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 6,
+     "cos": 0.39,
+     "nosso": "El vendedor es el papa Pablo Sexto. Vende la mayor parte de las acciones del Vaticano en la Sociedad General Inmobiliaria, la mayor inmobiliaria de Italia. El comprador es un abogado siciliano: Michele Sindona.",
+     "ref": "banco, la Banca Unione, y ese mismo año le compró al Instituto para las Obras de Religión, el Banco del Vaticano, la Inmobiliaria General, la mayor inmobiliaria de Italia. Treccani lo resume en una fórmula,"
+    },
+    {
+     "bloco": 36,
+     "cos": 0.36,
+     "nosso": "Si te está gustando este expediente, suscríbete. Así nos ayudas a seguir investigando y contando historias como esta.",
+     "ref": "fuente, lo vas a saber. Antes de seguir, si te interesan estas historias contadas con el expediente delante, suscríbete a Historia de la Mafia. Todo empieza con un pasajero que sube a un avión con una barba que no es suya."
+    },
+    {
+     "bloco": 12,
+     "cos": 0.35,
+     "nosso": "Un año antes, Sindona había llevado a Calvi con el obispo estadounidense Paul Marcinkus, que dirigía el banco del Vaticano, el Instituto para las Obras de Religión, conocido como IOR.",
+     "ref": "pequeño de Milán, la Banca Privata Finanziaria. En 1968 compró el control de un segundo banco, la Banca Unione, y ese mismo año le compró al Instituto para las Obras de Religión, el Banco del Vaticano,"
+    },
+    {
+     "bloco": 40,
+     "cos": 0.34,
+     "nosso": "El quince de junio, Calvi llega a Londres. Tres días después lo encuentran colgado bajo el puente de Blackfriars, y Londres dice suicidio. Cuatro años más tarde, sus papeles aparecieron en la televisión italiana.",
+     "ref": "delante. De Calvi basta decir aquí una cosa. En junio de 1982 apareció ahorcado bajo un puente de Londres y ese es otro episodio del canal. Su caso y el de Sindona no son el mismo. Ese mismo mes de marzo"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-yWhvJpkfXDk.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 7174,
+   "nota": 5.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.07142857142857142,
+   "ordem": 0.75,
+   "ngramas": 0.004305705059203444,
+   "sim_media": 0.1634345974248397,
+   "gemeos": 4,
+   "blocos": 56,
+   "posicoes": [
+    [
+     4,
+     4
+    ],
+    [
+     8,
+     89
+    ],
+    [
+     12,
+     28
+    ],
+    [
+     43,
+     159
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 4,
+     "cos": 0.36,
+     "nosso": "Esta es TODA la historia de Sindona, Calvi y el banco del Vaticano: el dinero de la mafia siciliana, y quién fue a cobrarlo.",
+     "ref": "relacionaría al Vaticano a Los masones y a la mafia italiana Esta es la historia de Roberto calvi y el banco ambrosiano uno de los sucesos más turbios de la historia de Italia Roberto calvi nació en 1920"
+    },
+    {
+     "bloco": 12,
+     "cos": 0.32,
+     "nosso": "Un año antes, Sindona había llevado a Calvi con el obispo estadounidense Paul Marcinkus, que dirigía el banco del Vaticano, el Instituto para las Obras de Religión, conocido como IOR.",
+     "ref": "banco ambrosiano experto en finanzas offshore y Paul marccus arzobispo presidente del instituto de obras religiosas el banco Vaticano estos tres estuvieron envueltos en fraudes y sobornos"
+    },
+    {
+     "bloco": 43,
+     "cos": 0.3,
+     "nosso": "Un juez investigó al obispo eslovaco Pavel Hnilica por intentar recuperarlo para el Vaticano; fue condenado y después absuelto. Para entonces, el Vaticano ya había acordado en Ginebra pagar unos doscientos cuarenta millones de dólares a los acreedores del Ambr",
+     "ref": "Vaticano aceptó pagar cerca de 400000 millones de euros a los acreedores del ambrosiano por responsabilidad moral Pero no permitió que el arzobispo marccus fuera juzgado lo sé es un histori que ni los mejores guionistas"
+    },
+    {
+     "bloco": 8,
+     "cos": 0.3,
+     "nosso": "Según el diario Il Post, en sus empresas Sindona invierte dinero de John Gambino, de una familia mafiosa de Nueva York. A través de él llega también el de jefes de Palermo, como Stefano Bontate y Salvatore Inzerillo.",
+     "ref": "asoció en Nueva York con la familia Gambino la familia Gambino es una de las cinco familias que dominan el crimen organizado en Nueva York y en esa época la labor de Michele sindona"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-8NdSIom0Ra8.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2953,
+   "nota": 5.6,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.05357142857142857,
+   "ordem": 1.0,
+   "ngramas": 0.012917115177610334,
+   "sim_media": 0.18240337373538054,
+   "gemeos": 3,
+   "blocos": 56,
+   "posicoes": [
+    [
+     12,
+     116
+    ],
+    [
+     40,
+     197
+    ],
+    [
+     44,
+     208
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 40,
+     "cos": 0.37,
+     "nosso": "El quince de junio, Calvi llega a Londres. Tres días después lo encuentran colgado bajo el puente de Blackfriars, y Londres dice suicidio. Cuatro años más tarde, sus papeles aparecieron en la televisión italiana.",
+     "ref": "ventana de la sede del banco. Y la mañana del 18 de junio aparece colgado bajo el puente de Blackfriars. Un detalle hizo que muchos no creyeran en el suicidio. Blackfriars significa frailes negros."
+    },
+    {
+     "bloco": 12,
+     "cos": 0.36,
+     "nosso": "Un año antes, Sindona había llevado a Calvi con el obispo estadounidense Paul Marcinkus, que dirigía el banco del Vaticano, el Instituto para las Obras de Religión, conocido como IOR.",
+     "ref": "1942, Pío XII crea el Instituto para las Obras de Religión. Todo el mundo lo conocerá como el banco del Vaticano, o por sus siglas: IOR. Su sede está en un torreón medieval dentro de los muros del Vaticano."
+    },
+    {
+     "bloco": 44,
+     "cos": 0.32,
+     "nosso": "Y diez días antes del programa, Sindona murió en la cárcel de Voghera, después de tomar un café con cianuro. La fiscalía lo cerró como suicidio. Lo que había en el maletín nunca se supo del todo. De dónde venía parte del dinero, sí.",
+     "ref": "Dos días después, en su celda de la cárcel de Voghera, se toma un café. Estaba envenenado con cianuro. Muere dos días más tarde. La investigación oficial concluye que se envenenó él mismo. Pero Sindona sabía"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada--RWbeM4s1Go.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 4607,
+   "nota": 5.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.03571428571428571,
+   "ordem": 0.0,
+   "ngramas": 0.007534983853606028,
+   "sim_media": 0.1518622007639238,
+   "gemeos": 2,
+   "blocos": 56,
+   "posicoes": [
+    [
+     12,
+     27
+    ],
+    [
+     44,
+     214
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 44,
+     "cos": 0.33,
+     "nosso": "Y diez días antes del programa, Sindona murió en la cárcel de Voghera, después de tomar un café con cianuro. La fiscalía lo cerró como suicidio. Lo que había en el maletín nunca se supo del todo. De dónde venía parte del dinero, sí.",
+     "ref": "resultaron proféticas: en septiembre de 1984 fue extraditado a Italia y, menos de un año después, murió en la cárcel de Roma tras tomar una pastilla de cianuro en una taza de café. Se suicidó,"
+    },
+    {
+     "bloco": 12,
+     "cos": 0.31,
+     "nosso": "Un año antes, Sindona había llevado a Calvi con el obispo estadounidense Paul Marcinkus, que dirigía el banco del Vaticano, el Instituto para las Obras de Religión, conocido como IOR.",
+     "ref": "Sede, que a su vez se ocupa de gestionar las cuentas del famoso IOR, el Instituto para las Obras de Religión, a menudo confundido con el banco central vaticano, cuando en realidad es un simple —por decirlo de algún"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-bQ3VEguTQSE.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 4073,
+   "nota": 2.6,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.03571428571428571,
+   "ordem": 0.0,
+   "ngramas": 0.005382131324004306,
+   "sim_media": 0.15503148022190283,
+   "gemeos": 2,
+   "blocos": 56,
+   "posicoes": [
+    [
+     36,
+     22
+    ],
+    [
+     53,
+     261
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 36,
+     "cos": 0.4,
+     "nosso": "Si te está gustando este expediente, suscríbete. Así nos ayudas a seguir investigando y contando historias como esta.",
+     "ref": "tribunal lo vas a saber. Antes de seguir, si te interesan estas historias contadas con el expediente delante, suscríbete a Historia de la Mafia. Durante años casi nadie los miró hasta que un policía italiano"
+    },
+    {
+     "bloco": 53,
+     "cos": 0.32,
+     "nosso": "Cierre. La Cabina. Todo empezó con un banquero saliendo de una cabina en Nueva York, contando que la mafia lo había secuestrado.",
+     "ref": "Gaspare Cuntrera y a Paolo Cuntrera. Salieron de la cárcel. En 24 horas los volvieron a detener con una orden nueva. Con Pascuale Cuntrera la secuencia empezó igual. El 5"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-1GWJnRPuJqk.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 6997,
+   "nota": 2.4,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.03571428571428571,
+   "ordem": 0.0,
+   "ngramas": 0.002152852529601722,
+   "sim_media": 0.14670334828486678,
+   "gemeos": 2,
+   "blocos": 56,
+   "posicoes": [
+    [
+     12,
+     166
+    ],
+    [
+     32,
+     107
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 32,
+     "cos": 0.4,
+     "nosso": "El Banco de Lima. Lima, once de octubre de mil novecientos setenta y nueve. Nace el Banco Ambrosiano Andino. Entre sus socios, con un millón de dólares, está el Banco de la Nación del Perú.",
+     "ref": "Nasau. El dinero va a Lima, en Perú al Banco Andino. Y el Banco Andino tiene unas empresas panameñas. ¿Dónde desaparece este dinero? Y es mucho dinero el que sale del ambrosiano, muchísimo. Al final serán más de 1000"
+    },
+    {
+     "bloco": 12,
+     "cos": 0.35,
+     "nosso": "Un año antes, Sindona había llevado a Calvi con el obispo estadounidense Paul Marcinkus, que dirigía el banco del Vaticano, el Instituto para las Obras de Religión, conocido como IOR.",
+     "ref": "escrita de su puño y letra que debían llevar a Roma en las oficinas del Instituto para las Obras de Religión. En esa notita está escrito, este proceso se llama Instituto para las Obras de Religión. Instituto para las Obras"
+    }
+   ],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-QnuDCIZ6r4M.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 5171,
+   "nota": 2.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.017857142857142856,
+   "ordem": 0.0,
+   "ngramas": 0.002152852529601722,
+   "sim_media": 0.13813214478019883,
+   "gemeos": 1,
+   "blocos": 56,
+   "posicoes": [
+    [
+     55,
+     162
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 55,
+     "cos": 0.3,
+     "nosso": "Con la mafia no hace falta un secuestro. Basta con deberle dinero.",
+     "ref": "puede bastar, porque los faltantes son cada vez más pesados. Sindona intenta enmascararlos con el sistema de las cámaras comunicantes, así que hace transferir el dinero dejando depósitos fiduciarios aquí y allá."
+    }
+   ],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-bZzw56z3a3M.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 4762,
+   "nota": 1.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0032292787944025836,
+   "sim_media": 0.10599685457699104,
+   "gemeos": 0,
+   "blocos": 56,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-EcNxT43TsAo.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 859,
+   "nota": 0.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.004305705059203444,
+   "sim_media": 0.13344432940221995,
+   "gemeos": 0,
+   "blocos": 56,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-ctx-_RFXdG0.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2475,
+   "nota": 0.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.002152852529601722,
+   "sim_media": 0.12871869913016157,
+   "gemeos": 0,
+   "blocos": 56,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-wBRTo_51WAs.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 2638,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.11186237204521444,
+   "gemeos": 0,
+   "blocos": 56,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-AyPWim3kfrM.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1329,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.08817304620652384,
+   "gemeos": 0,
+   "blocos": 56,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/dossie-es/videos/025-calvi-banco-vaticano/ref/manada-rgBZll9IsdY.txt",
+   "idioma_ref": "es",
+   "traduzido": false,
+   "palavras_ref": 1583,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
