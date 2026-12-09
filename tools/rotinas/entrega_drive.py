@@ -41,19 +41,57 @@ def nome_canal(canal):
     raise ValueError(f"sem 'nome:' em canais/{canal}/canal.yaml")
 
 
-def destino(canal, item):
-    return f"gdrive:Youtube/{nome_canal(canal)}/{item}"
-
-
-def listar_drive(dest, rodar=subprocess.run):
-    """Devolve (existe, {nome: tamanho}) ou levanta RuntimeError se o rclone falhar por outro motivo."""
-    r = rodar(["rclone", "lsjson", dest, "--max-depth", "1", "--files-only"], capture_output=True, text=True,
-              timeout=RCLONE_TIMEOUT, env=ENV)
-    if r.returncode == 3 or "directory not found" in (r.stderr or ""):
-        return False, {}
+def _rclone_json(args, rodar=subprocess.run):
+    r = rodar(["rclone", "lsjson", *args], capture_output=True, text=True, timeout=RCLONE_TIMEOUT, env=ENV)
     if r.returncode != 0:
         raise RuntimeError(f"rclone lsjson rc {r.returncode}: {(r.stderr or '').strip()[-200:]}")
-    return True, {f["Name"]: int(f["Size"]) for f in json.loads(r.stdout or "[]")}
+    return json.loads(r.stdout or "[]")
+
+
+def resolver_raiz(canal, item=None, rodar=subprocess.run):
+    """ID da pasta do canal em gdrive:Youtube (ou None se ela de fato não existe). 08/12/2026.
+
+    Por quê: o Drive tem pasta chamada `"Come Again?"` (com aspas) e o rclone não acha esse nome por caminho
+    (lsl/lsjson dão 'directory not found'; o copy cria pasta duplicada). Então lista o pai (Youtube), casa o nome
+    (com ou sem aspas) e endereça por --drive-root-folder-id. Havendo pastas homônimas, usa a que já tem `item`;
+    senão a primeira. Falha ao listar o pai levanta RuntimeError (nunca vira "pasta inexistente")."""
+    nome = nome_canal(canal)
+    cands = [d for d in _rclone_json(["gdrive:Youtube", "--dirs-only", "--max-depth", "1"], rodar)
+             if d["Name"] in (nome, f'"{nome}"')]
+    if not cands:
+        return None
+    if item and len(cands) > 1:
+        for d in cands:
+            sub = _rclone_json(["gdrive:", "--drive-root-folder-id", d["ID"], "--dirs-only", "--max-depth", "1"], rodar)
+            if any(x["Name"] == item for x in sub):
+                return d["ID"]
+    return cands[0]["ID"]
+
+
+def destino(canal, item, raiz=None):
+    """(destino rclone, flags extras). Com ID da pasta do canal: gdrive:<item> + --drive-root-folder-id."""
+    if raiz:
+        return f"gdrive:{item}", ["--drive-root-folder-id", raiz]
+    return f"gdrive:Youtube/{nome_canal(canal)}/{item}", []
+
+
+def listar_drive(dest, rodar=subprocess.run, flags=(), raiz_ausente=False):
+    """Devolve (existe, {nome: tamanho}, {nome: ocorrências}). Levanta RuntimeError se o rclone falhar.
+    raiz_ausente: a pasta do canal não existe (listagem do pai foi autoritativa) → (False, {}, {}).
+    'directory not found' só vale como "pasta inexistente" para a pasta do vídeo sob a raiz resolvida."""
+    if raiz_ausente:
+        return False, {}, {}
+    r = rodar(["rclone", "lsjson", dest, *flags, "--max-depth", "1", "--files-only"], capture_output=True, text=True,
+              timeout=RCLONE_TIMEOUT, env=ENV)
+    if r.returncode == 3 or "directory not found" in (r.stderr or ""):
+        return False, {}, {}
+    if r.returncode != 0:
+        raise RuntimeError(f"rclone lsjson rc {r.returncode}: {(r.stderr or '').strip()[-200:]}")
+    itens = json.loads(r.stdout or "[]")
+    conta = {}
+    for f in itens:
+        conta[f["Name"]] = conta.get(f["Name"], 0) + 1
+    return True, {f["Name"]: int(f["Size"]) for f in itens}, conta
 
 
 def mp4_local(pdir, preparar=True):
@@ -79,15 +117,18 @@ def entregar(canal, pasta, publicado=False, dry_run=False, rodar=subprocess.run)
     pdir = REPO / pasta
     if publicado:
         return "publicado", "já publicado (youtube_id no banco): não reenvia"
-    dest = destino(canal, item)
     try:
-        existe, arqs = listar_drive(dest, rodar)
+        raiz = resolver_raiz(canal, item, rodar)
+        dest, flags = destino(canal, item, raiz)
+        existe, arqs, conta = listar_drive(dest, rodar, flags, raiz_ausente=raiz is None)
     except Exception as e:  # noqa: BLE001
-        return "erro", f"não consegui listar o Drive: {e}"
+        return "erro", f"não consegui listar o Drive (nada foi enviado): {e}"
     local = mp4_local(pdir, preparar=False)  # só cria o hardlink em entrega/ se for subir
     tam = local.stat().st_size if local else None
     if "video.mp4" in arqs and (tam is None or arqs["video.mp4"] == tam):
         return "entregue", f"video.mp4 já está no Drive ({arqs['video.mp4']} B)"
+    if conta.get("video.mp4", 0) > 1:
+        return "erro", f"video.mp4 duplicado no Drive ({conta['video.mp4']}x, nenhum com o tamanho local): não subo outro; resolva à mão"
     if existe and not arqs:
         return "publicado", "pasta do Drive vazia (= já publicado): não reenvia"
     if local is None:
@@ -97,12 +138,14 @@ def entregar(canal, pasta, publicado=False, dry_run=False, rodar=subprocess.run)
             f" (no Drive: {arqs['video.mp4']} B, tamanho diferente)" if "video.mp4" in arqs else "")
     local = mp4_local(pdir, preparar=True)
     r = rodar([str(REPO / "tools/entregar_drive.sh"), canal, item], capture_output=True, text=True, timeout=3600, env=ENV)
-    if r.returncode == 3:
+    if r.returncode == 3 and "SEM ESPAÇO" in (r.stderr or ""):
         return "sem_espaco", (r.stderr or "").strip()[-200:]
     if r.returncode != 0:
         return "erro", f"entregar_drive.sh rc {r.returncode}: {(r.stderr or '').strip()[-200:]}"
     try:
-        _, arqs = listar_drive(dest, rodar)
+        raiz = resolver_raiz(canal, item, rodar)
+        dest, flags = destino(canal, item, raiz)
+        _, arqs, _ = listar_drive(dest, rodar, flags, raiz_ausente=raiz is None)
     except Exception as e:  # noqa: BLE001
         return "erro", f"subiu, mas não consegui conferir: {e}"
     if arqs.get("video.mp4") != tam:
@@ -113,10 +156,16 @@ def entregar(canal, pasta, publicado=False, dry_run=False, rodar=subprocess.run)
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("canal")
-    ap.add_argument("item", help="NNN-slug (pasta em canais/<canal>/videos/)")
+    ap.add_argument("item", nargs="?", help="NNN-slug (pasta em canais/<canal>/videos/)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--publicado", action="store_true", help="trata como já publicado (o vigia lê do banco)")
+    ap.add_argument("--raiz-id", action="store_true", help="imprime o ID da pasta do canal no Drive (vazio = não existe); usado pelo entregar_drive.sh")
     a = ap.parse_args()
+    if a.raiz_id:
+        print(resolver_raiz(a.canal, a.item) or "")
+        return
+    if not a.item:
+        ap.error("item obrigatório")
     st, motivo = entregar(a.canal, f"canais/{a.canal}/videos/{a.item}", publicado=a.publicado, dry_run=a.dry_run)
     print(f"{st}: {motivo}")
     sys.exit(0 if st in ("entregue", "publicado", "subiria") else 1)
