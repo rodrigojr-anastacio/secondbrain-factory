@@ -1,0 +1,49 @@
+slug: sensitive-en                # PROVISÓRIO (09/12/2026): renomear só depois que o Rodrigo escolher o nome (depois do piloto)
+nome: "(a definir pelo Rodrigo depois do piloto; sem 'Empath' no nome)"
+handle: ""
+channel_id: ""                   # canal ainda NÃO existe no YouTube nem em youtube.canais (brief psico-canal-setup)
+idioma: en                       # inglês (decisão do Rodrigo, 09/12/2026)
+nicho: "pessoas sensíveis / empatas / deep thinkers (1os 10-15 vídeos só nisso); depois vizinhos do mesmo público (solidão, desapego, explicar-se demais, silêncio) 1 a cada 3-4"
+status: "em preparação (setup 09/12/2026: biblia + design system + escolhas; piloto no job seguinte)"
+pesquisa:
+  - pesquisa/psico-sensivel-2026-12-09/RELATORIO.md            # gancho, roteiro, edição, duração, thumbs, títulos, riscos (base de toda a bíblia)
+  - pesquisa/psico-sensivel-2026-12-09/amostras-visuais/        # D2 = estilo escolhido (traço fino + aquarela, bob castanho + cardigã mostarda)
+  - pesquisa/psicologia-ampla-2026-12-08/                       # escolha do nicho
+formula:
+  modelo: "vencedores sem rosto do tema (Apex/Too Aware, Jung Thoughts, Psychtify, Mythic Psyche, Kati Morton): cena reconhecível + virada; estágios ou sinais numerados; lado sombrio ~2/3; 3 regras; fecho aforístico"
+  duracao_min: 20-30             # 74% vencedores nessa faixa (RELATORIO §4); nunca > 30
+  palavras: ~3.600-3.900          # ~150 ppm
+  estrutura: "biblia/roteiro.md (modelo de 25 min)"
+cadencia: "decisão do Rodrigo (fora do noturna.env)"
+teto_usd_video: 3                # alvo ~US$ 2,5: Fish ~US$ 2 + Runpod ~0,2 + Codex 0 + Pexels 0
+voz:
+  motor: fish
+  voz: ""                        # A DEFINIR pelo Rodrigo entre as 3 amostras de ESCOLHAS.md (amostras/voz-*.mp3)
+  modelo: s2.1-pro               # provisório; ver ESCOLHAS.md (s2.1-pro × drama-3)
+  modo: por_frase
+  ppm: 150                       # alvo 140-155 (narração sem rosto lenta: RELATORIO §2)
+  sintetica: true
+  tom: "calmo, próximo, sem pressa; quem conta é um amigo que entende, não um guru nem um trailer"
+audio:
+  trilha: "piano calmo contínuo, sintetizado/livre com licença registrada (biblia/voz.md §Áudio)"
+  sfx: false                     # PROIBIDO SFX de texto/informação (Rodrigo 09/12/2026): cartelas entram em silêncio
+  lufs: -16
+visual:
+  # Design system completo em biblia/visual.md. Estilo D2 escurecido (09/12/2026).
+  gerador: codex
+  gerador_fallback: gemini       # só falha pontual (regra da fábrica)
+  tamanho: {width: 1536, height: 864}
+  refs:
+    - biblia/refs/personagem-ref.jpg       # folha do personagem (frente/3-4/perfil) = âncora de consistência
+  ref_instrucao: "The attached reference image shows the recurring main character (Mira). Use it ONLY to keep the SAME character design and the same art style: same face shape, same messy chin-length dark brown bob with soft bangs, same oversized mustard-ochre knit cardigan over a cream top, charcoal-grey trousers, same thin ink linework and muted watercolor. Do not copy the reference layout (no character sheet, no multiple views, no white background). New scene: "
+  estilo_prompt: "Mature editorial ink-and-watercolor illustration for an adult audience, thin delicate pen linework, layered muted watercolor washes on textured cold-press paper, deep desaturated palette of slate blue, ink navy, moss green and warm umber shadows with a single warm ochre accent, low-key moody lighting with soft pools of lamplight, realistic adult proportions (not chibi, not cartoonish, not a children's book), quiet cinematic composition with negative space; no text, no letters, no numbers, no logos, no frame, no border, no watermark"
+  cores:                          # biblia/visual.md §Paleta
+    tinta: "#1B2230"
+    ardosia: "#3E4C5E"
+    musgo: "#5C6B57"
+    umbra: "#5A4636"
+    ocre: "#C9962E"
+    papel: "#EDE6D8"
+    nevoa: "#9AA6B2"
+  stock: pexels                   # tools/stock_pexels.py; ~8% fotos + ~7% vídeos reais (biblia/visual.md §Planos reais)
+render: runpod                    # tools/render_runpod.sh; VPS só stills e amostras de segundos

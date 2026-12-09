@@ -1,0 +1,120 @@
+# Visual: design system das imagens (sensitive-en) · v1 · 09/12/2026
+
+Pedido do Rodrigo (09/12/2026): *"gostei da proposta visual, bem bonito. Vamos criar como se fosse um design system das imagens… com esse padrão de construção para sempre seguir"*. Base: estilo **D2** (`pesquisa/psico-sensivel-2026-12-09/amostras-visuais/`) **escurecido e mais maduro**. Toda imagem, plano real, cartela e thumb do canal segue este arquivo. Exemplos gerados em `refs/` (Codex, US$ 0).
+
+## 1. Personagem fixo: Mira
+| | |
+|---|---|
+| Quem | mulher de ~28 anos, proporções **adultas realistas** (~7,5 cabeças), magra, postura um pouco recolhida |
+| Rosto | oval suave, sobrancelhas retas e pensativas, olhos castanho-escuros grandes mas não de anime, nariz pequeno, **pinta sob o olho esquerdo**, sardas leves |
+| Cabelo | **bob castanho-escuro bagunçado na altura do queixo**, franja irregular e macia |
+| Roupa (fixa) | **cardigã de tricô grosso mostarda-ocre `#C9962E` oversized** sobre camiseta creme gola careca, calça reta cinza-carvão, botinas marrons gastas, **pulseira fina de couro no pulso esquerdo**; às vezes bolsa de lona marrom |
+| Variações permitidas | casaco por cima do cardigã na chuva; pijama/lençol na cama (cardigã por cima, quando der); nunca outra cor de cardigã |
+| Outras pessoas | traço igual, roupas em cinza/musgo/azul-ardósia (o mostarda é **só da Mira**); rostos adultos comuns; parceiro recorrente: homem de cabelo escuro curto e suéter cinza (`refs/cena-amor.jpg`) |
+
+**Folhas de referência:** `refs/personagem-ref.jpg` (frente, 3/4, perfil + close: **a âncora**), `refs/folha-expressoes.jpg` (6 expressões: calma · ansiosa/alerta · sobrecarregada com lágrima · triste olhando para baixo · aliviada com sorriso pequeno · defensiva/recolhida), `refs/folha-poses.jpg` (4 poses: em pé se abraçando · sentada no chão abraçando os joelhos · indo embora de costas · sentada na janela com caneca).
+
+**Regra de consistência (como passar a ref ao Codex):** o `canal.yaml` já manda `visual.refs: [biblia/refs/personagem-ref.jpg]` + `ref_instrucao` ("use only to keep the same character design… do not copy the reference layout… New scene:") em toda chamada do `tools/img_codex.py`. O prompt da cena **nomeia "Mira"** e descreve só ação, lugar, luz e expressão (nunca a roupa de novo: a ref cuida disso; repetir a roupa no prompt faz o Codex "posar" a personagem).
+- Cena **sem a Mira** (fundo de parallax, lugar vazio, objeto): rode com `--sem-refs`, senão o Codex põe a Mira na cena (aconteceu no `P01-fundo`, 09/12/2026).
+- Folhas de personagem novas: `--visual` com `ref_instrucao` própria (a padrão proíbe layout de folha).
+- Lição de 09/12/2026: sem ref, o Codex gerou pintura quase foto-realista e **perdeu o traço**; com as amostras D2 como ref de estilo, saiu o traço fino adulto de hoje. Se a Mira derivar num lote (cabelo longo, cardigã de outra cor), refaça só a cena com a ref.
+
+## 2. Paleta, luz e textura
+| token | hex | uso |
+|---|---|---|
+| tinta | `#1B2230` | sombras profundas, fundo de cartela |
+| ardósia | `#3E4C5E` | paredes, céu noturno, base fria |
+| névoa | `#9AA6B2` | luz fria, chuva, janela |
+| musgo | `#5C6B57` | tecidos, plantas, lençol |
+| umbra | `#5A4636` | madeira, sombras quentes |
+| **ocre** | `#C9962E` | o cardigã e **um** acento por quadro (abajur, palavra da cartela) |
+| papel | `#EDE6D8` | texto, altos |
+Proibido: cores saturadas (magenta, ciano, vermelho vivo), fundo branco puro, tom pastel de livro infantil.
+
+**Luz por emoção** (sempre low-key; 1 fonte de luz quente quando houver conforto):
+| emoção | luz | exemplo |
+|---|---|---|
+| ansiedade / alerta | ardósia fria, contraste médio, 1 abajur pequeno, sombras longas | `refs/cena-ansiedade.jpg` |
+| sobrecarga | fluorescente esverdeada chapada, muitos elementos, sem sombra de conforto | `refs/cena-sobrecarga.jpg` |
+| solidão | tinta-azul profunda + **uma** poça de luz ocre (lâmpada/poste), chuva | `refs/cena-solidao.jpg`, `refs/thumb-P2.jpg` |
+| insônia / ruminação | luar azul frio de janela, tela de celular | `refs/cena-insonia.jpg` |
+| paz / alívio | amanhecer âmbar suave, névoa, ainda dessaturado (nunca "pôr do sol de cartão") | `refs/cena-paz.jpg` |
+| intimidade / amor | abajur quente baixo, rosto meio na sombra | `refs/cena-amor.jpg` |
+
+**Traço/textura:** caneta fina visível em todo contorno, aquarela em camadas sobre papel prensado a frio (grão aparece), bordas da aquarela vivas; nada de 3D, gradiente digital liso, brilho de anime, foto-realismo.
+
+## 3. Enquadramentos
+Permitidos: plano geral com muito espaço negativo (solidão), plano médio na altura dos olhos (padrão), close de rosto/mãos (emoção, ≤ 1 a cada 4 planos), plongée total (cama, mesa: ruminação), costas/3/4 de costas (introspecção), janela/reflexo. **A Mira em ≥ 60% das ilustrações** (é a âncora); as outras são lugar/objeto-símbolo.
+Proibidos: rosto de pessoa real ou parecido com celebridade/terapeuta; **texto, letras, números ou logos gerados pela IA** (todo texto é do código); moldura/borda (o Codex não costuma pôr; conferir); estilo de clone (pintura escura de silhueta à la Jung Thoughts, mascote da Apex, boneco careca do PsychToons, bonequinho do historia-ptbr); cadáver, sangue, ferida, automutilação, pílulas, hospital; criança em sofrimento em close; sexualização.
+
+## 4. Prompt-base + modificadores
+O `canal.yaml` monta: `ref_instrucao` + **prompt da cena** + `estilo_prompt` (traço fino, aquarela escura, adulto, sem texto). O prompt da cena segue:
+`Mira <ação concreta da frase> in/at <lugar>, <outras pessoas se houver>, <luz da emoção (§2)>, <enquadramento (§3)>[, <detalhe-símbolo>]`
+Modificadores prontos (colar no fim do prompt da cena):
+- **ansiedade:** "cool slate-blue light, one small warm lamp, long shadows, a subtle tension in her posture"
+- **sobrecarga:** "flat fluorescent light with a faint green cast, crowded busy space, no cozy shadows"
+- **solidão:** "deep ink-navy shadows, a single warm pool of lamplight, rain on the window, lots of empty space"
+- **insônia:** "cold blue moonlight from a window, faint phone glow on her face, dark bedroom"
+- **paz:** "soft muted dawn light, light mist, calm, still desaturated and mature"
+- **fundo p/ parallax (sem a Mira):** "<lugar>, empty, no people at all, wide composition" + `--sem-refs`
+- **Mira recortável (parallax):** "Mira <pose>, from the waist up / full body, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges" → `remotion/tools/chroma.py` → PNG alfa (`refs/parallax-mira.png`)
+- **base de thumb:** ver §8 (zona de texto vazia descrita no prompt).
+
+## 5. Cartelas e texto na tela (todas **silenciosas**: nenhum SFX)
+| tipo | texto | tipografia | cor | posição | duração |
+|---|---|---|---|---|---|
+| **Cartela de bloco** ("SIGN 3", "STAGE 2", "THING 5") | rótulo + frase de 3–7 palavras | rótulo Cormorant Garamond 600 caixa alta, espaçado (tracking 0,35 em), algarismos `lnum`; frase Cormorant itálico 64–72 px | rótulo ocre `#C9962E`, frase papel `#EDE6D8` | centro, sobre tinta `#1B2230` com textura de papel | 2,5–3,5 s; entra com fade + blur-in 0,6 s, sai com dissolve |
+| **Frase de efeito** (citação do roteiro) | ≤ 12 palavras | Cormorant itálico 56–64 px | papel; 1 palavra em ocre | terço inferior ou sobre área vazia da ilustração (nunca sobre o rosto) | 3–4 s |
+| **Nome da fonte** (estudo) | "Aron & Aron, 1997 · Journal of Personality and Social Psychology" | Cormorant 500 28 px | papel 80% | canto inferior esquerdo, acima da legenda | 4 s, só depois do 1º minuto |
+| **Legenda** | 2–5 palavras por vez | Cormorant 600 38–42 px, sombra suave, sem caixa | papel | rodapé (92 px da base) | toda a fala; pausa durante cartela |
+Componentes: `Cartela`, `Legenda` (`../remotion/README.md`). Nada de emoji, seta, sublinhado animado, caixa de texto colorida.
+
+## 6. Planos reais (Pexels)
+Proporção do vídeo: ~75% ilustração IA, **~8% fotos reais, ~7% vídeos reais**, ~10% cartelas/texto. **1º minuto: ≥ 1 foto real + ≥ 1 vídeo real** (decisão do Rodrigo, 09/12/2026, feedback da mentoria; ele quer medir).
+- **O que buscar:** textura e gesto humano **sem rosto identificável**: mãos (xícara, celular, caneta, se segurando), chuva no vidro, janela com luz da cidade, cortina se mexendo, vapor de chá, rua molhada à noite, multidão desfocada, folhas ao vento, lago com névoa, céu ao amanhecer. Relação **direta** com a frase do plano. Evite: rosto em close olhando para a câmera, sorriso de banco de imagem, escritório corporativo limpo, cores vivas, texto/logo visível, telas com interface legível.
+- **Vídeo real:** 4–8 s (corte no meio do clipe, nunca o 1º quadro preto), ≥ 1280 px (preferir 1920), mudo (o som é só voz + piano). **Foto real:** ≥ 1920 px, reduzida antes do render (a de 5.479 px pesou na amostra).
+- **Gradação para casar com a aquarela** (`GradeAquarela`, só CSS): saturação 0,6 · contraste 0,82 · brilho 0,85 (0,6–0,7 em foto clara de estúdio) · sombras puxadas para ardósia `#1E2A3A` (blend lighten) · altos para ocre-papel `#E9D6AE` (multiply) · grão de papel sutil · vinheta leve. Clipe quase todo preto com 3–4 luzes fica "foto de celular" mesmo gradado: troque por um com textura no quadro inteiro (lição da amostra, 09/12/2026).
+- **Como entram e saem:** dissolve de 12–24 quadros (0,4–0,8 s), nunca corte seco; movimento = o natural do clipe + push ≤ 1,06. Foto real: push lento ou deriva (`FotoReal`).
+- **Ferramenta:** `tools/stock_pexels.py cenas $V/cenas.json --saida $V` (planos com `"fonte": "stock_foto"|"stock_video"` e `"busca"`), não repete id do canal (`canais/sensitive-en/stock-usados.json`). **Crédito só na descrição** (`stock_pexels.py creditos $V`).
+- **Storyboard marca cada plano real** (`"fonte": "stock_video"`, `"real": true`, tempo de entrada) para cruzar com a retenção do Studio depois (Métricas).
+
+## 7. Movimento (resposta à pergunta do Rodrigo, 09/12/2026: "só zoom in/out ou outro tipo?")
+**Resposta: não só zoom.** Testamos 9 técnicas na amostra `../amostras/movimento.mp4` (25 s; quadros em `../amostras/movimento-quadros.jpg`; projeto `../remotion/`, composição `AmostraMovimento`). Todas sem blur, sem SFX, câmera nunca > 1,15×.
+
+| técnica | o que é | resultado na amostra | quando usar |
+|---|---|---|---|
+| **Parallax 2.5D** | fundo sem a Mira + Mira recortada em camada separada, movendo em velocidades diferentes (máx. 1,15× o fundo) | funciona e fica sutil; a Mira recortada precisa ser escurecida (~0,55) e o cabelo que toca a borda sai do quadro | abertura (0:00–2:30): 3–5 planos; depois só em **planos-chave** (virada, fecho), 1 por bloco |
+| **Ken Burns lento** | zoom 1,00→1,08 + deriva lateral | melhor custo-benefício: calmo e vivo | padrão de toda ilustração depois de ~2:30 |
+| **Pan lento** | deriva horizontal sem zoom em imagem larga | (dentro do Ken Burns) | cena de lugar/multidão, revelar a Mira no canto |
+| **Partículas/poeira** | pontos de luz flutuando no cone da lâmpada/janela | dá vida a planos longos sem mexer a câmera | cenas internas com luz quieta (complemento do Ken Burns) |
+| **Luz que respira** | brilho do abajur pulsando a cada 5–6 s | quase imperceptível (de propósito) | detalhe em qualquer cena com lâmpada; nunca como movimento principal |
+| **Chuva no código** | riscos finos só nos vidros | boa; soma à chuva pintada | cenas com janela/rua chuvosa (solidão, insônia) |
+| **Névoa** | 2 camadas de névoa deslizando | boa só com máscara (sobre o corpo vira leite) | cenas externas calmas (lago, campo, amanhecer) |
+| **Aquarela que pinta** | a próxima cena se espalha como tinta molhada | o efeito mais bonito | transição de virada (novo sinal/estágio, fecho): **1 por bloco**, nunca em sequência |
+| **Vídeo real** | o movimento natural do clipe gradado | casa bem com clipe de textura | ~7% do tempo; ≥ 1 no 1º minuto |
+Fora (por enquanto): clipe de IA image-to-video (sem amostra aprovada), zoom > 1,15, whip/shake/glitch, objeto girando, texto pulando.
+
+**Curva de movimento do vídeo (regra do Rodrigo, 09/12/2026):**
+| trecho | duração do plano | movimento |
+|---|---|---|
+| **0:00–1:00** | 3–5 s (12–15 planos) | parallax na abertura, ≥ 1 vídeo real + ≥ 1 foto real, chuva/poeira, 1 cartela; algo novo a cada 3–5 s, **sem carnaval** (nada de flash, zoom rápido, SFX) |
+| **1:00–2:30** | 5–8 s | parallax ainda em 2–3 planos, Ken Burns, reais intercalados, 1ª cartela de bloco |
+| **2:30 → fim** | **8–15 s** | Ken Burns lento + partícula/luz; parallax só em planos-chave; aquarela que pinta na virada de bloco; reais espaçados (~1 a cada 1–1,5 min); cartela a cada bloco como respiro |
+Estimativa de 25 min: ~120–150 ilustrações + ~10 fotos + ~8 vídeos reais + ~12 cartelas. Render no Runpod (`tools/render_runpod.sh`); a amostra de 25 s levou ~2,5 min na VPS.
+
+## 8. Thumb (layout)
+Regras e padrões: `thumb.md`. Ferramenta: `../remotion/tools/thumb_texto.py <base> <saida> --texto "LINHA1|LINHA2" --zona esq|dir|topo --estilo caps|fala --ocre N` (gera também a prévia 320×180). Prévias do piloto: `refs/thumb-layouts.jpg`.
+| padrão | zona do rosto/figura | zona do texto | fonte e cor |
+|---|---|---|---|
+| **P1 `rosto-emocao`** | rosto da Mira no **terço direito** (olhar lateral, emoção legível) | metade **esquerda**, centralizada na vertical | Liberation Sans Narrow Bold caixa alta 120–150 px; creme + última linha ocre; contorno tinta 6 px + sombra |
+| **P2 `cena-acao`** | Mira de costas ≥ 35% da altura no terço direito, sob 1 luz quente | 2/3 **esquerdos** escuros | idem P1, 2 palavras, 150–170 px |
+| **P3 `objeto-simbolo`** | Mira embaixo/centro (plongée) ou pequena num canto | **topo central** sobre área lisa escura | Cormorant Garamond itálico **pesado** entre aspas tipográficas, 130–150 px, creme |
+- **Tamanho mínimo legível:** a 160 px de largura (1/8), a altura de letra precisa de ≥ 11 px → caixa alta ≥ 90 px e itálico ≥ 110 px na arte 1280×720. Máx. 2 linhas, 2–4 palavras.
+- **O texto nunca toca o rosto** (Rodrigo, 09/12/2026): o prompt da base já descreve a zona vazia ("the LEFT half is a calm dark slate-blue wash, empty"); confira a prévia de 320 px antes de entregar.
+- Base sempre sem texto (Codex, 1536×864 → 1280×720), sem moldura, sem rosto real.
+
+## 9. QA visual do canal (além da skill `qa`)
+- Mira reconhecível em todas as cenas dela (cabelo, cardigã mostarda, pinta); nenhum texto gerado na imagem; nenhuma moldura.
+- Contagem: ilustração/foto real/vídeo real/cartela dentro de ±3 p.p. de 75/8/7/10; ≥ 1 foto + 1 vídeo real no 1º minuto; planos do 1º minuto ≤ 5 s; depois de 2:30 nenhum plano < 6 s salvo real/cartela.
+- Nenhum SFX no mix (só voz + piano).
+- Thumb a 320×180: texto fora do rosto, ≤ 4 palavras legíveis.

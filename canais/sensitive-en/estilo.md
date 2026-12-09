@@ -1,0 +1,2 @@
+# Estilo (índice): canal sensitive-en
+Só índice (regra da fábrica, 04/11/2026). Tudo está na bíblia: [`biblia/README.md`](biblia/README.md) · [`roteiro.md`](biblia/roteiro.md) · [`titulo.md`](biblia/titulo.md) · [`thumb.md`](biblia/thumb.md) · [`visual.md`](biblia/visual.md) (design system + movimento) · [`voz.md`](biblia/voz.md) (voz + áudio). Projeto Remotion base: [`remotion/`](remotion/README.md). Escolhas pendentes: [`ESCOLHAS.md`](ESCOLHAS.md).
