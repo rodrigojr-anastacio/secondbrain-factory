@@ -1,0 +1,529 @@
+{
+ "_doc": "Lista plana de planos/mídias (nenhuma imagem de IA; dados NOAA/NASA, satélite Copernicus Sentinel-2, fotos NOAA/AEN/Agência Brasil com licença conferida, documentos públicos).",
+ "cenas": [
+  {
+   "bloco": "b01",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "Abre no SATÉLITE Sentinel-2 de 20/11/2023, recorte de perto do baixo Jacuí e da borda de Porto Alegre, push-in lento 4 s (água barrenta em ciano suave só no fim, por máscara); na palavra 'cidade', corte seco para a FOTO de chão da cheia de nov/2023 (gente de longe)."
+  },
+  {
+   "bloco": "b01",
+   "tipo": "foto",
+   "arquivo": "dl/commons/copernicus-2023-11-20.jpg",
+   "gatilho": "Porto Alegre",
+   "formato": "tela cheia 4 s, push-in"
+  },
+  {
+   "bloco": "b01",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/porto-alegre-cheia-nov2023.jpg",
+   "gatilho": "cidade",
+   "formato": "tela cheia 2,5 s"
+  },
+  {
+   "bloco": "b02",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "ASSINATURA 2 (estreia): o RS em silhueta sobre o relevo claro; a camada IMERG out+nov/2026 se pinta (marrom no centro e no sul, verde-água na faixa norte); na palavra '2023', a camada de 2023 cruza 2 s (quase todo verde-água) e volta."
+  },
+  {
+   "bloco": "b02",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-RS-2026-anomalia-camada.png",
+   "gatilho": "Rio Grande do Sul",
+   "formato": "camada"
+  },
+  {
+   "bloco": "b02",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-RS-2023-anomalia-camada.png",
+   "gatilho": "2023",
+   "formato": "camada 2 s"
+  },
+  {
+   "bloco": "b03",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "ASSINATURA 1 em prévia: duas réguas verticais em papel claro, sem números; a marca de 2026 sobe até o topo da esquerda e para abaixo de outra marca na direita (1 s cada)."
+  },
+  {
+   "bloco": "b04",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "Câmera gira devagar do Pacífico (Blue Marble claro) até o Sul do Brasil, sem corte."
+  },
+  {
+   "bloco": "b05",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "FOTO real da boia TAO da NOAA no convés (2 s), depois ASSINATURA 4: o globo no Pacífico; a caixa Niño 3.4 se desenha em branco e pulsa em brasa (OISST do dia)."
+  },
+  {
+   "bloco": "b05",
+   "tipo": "foto",
+   "arquivo": "dl/boias/c2.jpg",
+   "gatilho": "mede a água",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b05",
+   "tipo": "dado",
+   "arquivo": "dados/oisst-011-dia.json",
+   "gatilho": "três vírgula oitenta",
+   "formato": "valor do dia"
+  },
+  {
+   "bloco": "b06",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "ASSINATURA 1 (régua da esquerda): régua ONI em papel claro, 0 a 3; a média de três meses se forma de três termômetros pequenos que viram um ponto; a marca 2026 sobe até 2,73."
+  },
+  {
+   "bloco": "b06",
+   "tipo": "dado",
+   "arquivo": "dados/noaa/oni.ascii.txt",
+   "gatilho": "dois vírgula setenta e três",
+   "formato": "valor"
+  },
+  {
+   "bloco": "b07",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Na mesma régua, as marcas antigas acendem uma a uma abaixo de 2026 (2015, 1997, 1982); 2023 aparece em cinza mais baixo."
+  },
+  {
+   "bloco": "b07",
+   "tipo": "dado",
+   "arquivo": "dados/noaa/oni.ascii.txt",
+   "gatilho": "dois mil e quinze",
+   "formato": "valores"
+  },
+  {
+   "bloco": "b08",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "Câmera desce do Pacífico ao Sul do Brasil em Blue Marble claro; calendário pequeno com OUT–NOV em destaque."
+  },
+  {
+   "bloco": "b08",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/porto-alegre-cheia-nov2023.jpg",
+   "gatilho": "primavera chuvosa",
+   "formato": "inserto 2,5 s, outro recorte (lembra o hook)"
+  },
+  {
+   "bloco": "b09",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "ASSINATURA 2 inteira: o RS em silhueta com a camada IMERG out+nov/2026 no gradiente real e simétrico; legenda simples marrom = abaixo da média · verde-água = acima; a câmera passa do sul para a faixa norte."
+  },
+  {
+   "bloco": "b09",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-RS-2026-anomalia-camada.png",
+   "gatilho": "marrom",
+   "formato": "camada"
+  },
+  {
+   "bloco": "b10",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Três barras horizontais em papel claro, uma por primavera (2015 · 2023 · 2026), crescendo até a % do normal, com a linha tracejada NORMAL = 100%; na palavra '2023', inserto do Sentinel-2 de 20/11/2023 2 s."
+  },
+  {
+   "bloco": "b10",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-RS-2026.json",
+   "gatilho": "oitenta e um",
+   "formato": "valores"
+  },
+  {
+   "bloco": "b10",
+   "tipo": "foto",
+   "arquivo": "dl/commons/copernicus-2023-11-20.jpg",
+   "gatilho": "dois mil e vinte e três",
+   "formato": "inserto 2 s, outro recorte"
+  },
+  {
+   "bloco": "b11",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "As barras ganham uma segunda linha: Santa Catarina."
+  },
+  {
+   "bloco": "b11",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-SC-2026.json",
+   "gatilho": "Santa Catarina",
+   "formato": "valores"
+  },
+  {
+   "bloco": "b12",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "Os três estados (IMERG SUL out+nov/2026): o PR em verde-água forte; pino no centro-sul do PR (máximo de 2026) e pino fantasma no Alto Uruguai (máximo de 2023); terceira linha de barras PR; inserto da foto AEN de Pitanga."
+  },
+  {
+   "bloco": "b12",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-SUL-2026-anomalia-camada.png",
+   "gatilho": "Paraná",
+   "formato": "camada"
+  },
+  {
+   "bloco": "b12",
+   "tipo": "foto",
+   "arquivo": "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/01-pitanga-aereo-cheia-2.jpg",
+   "gatilho": "Paraná",
+   "formato": "inserto 2,5 s"
+  },
+  {
+   "bloco": "b13",
+   "tipo": "mapa",
+   "estilo": "B",
+   "descricao": "Relevo editorial navy do Sul; miniaturas dos vídeos 008 e 010 entram no canto (cards)."
+  },
+  {
+   "bloco": "b13",
+   "tipo": "foto",
+   "arquivo": "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/06-pitanga-rio-cheio-ceu-cinza.jpg",
+   "gatilho": "Paraná alagado",
+   "formato": "inserto 1,5 s"
+  },
+  {
+   "bloco": "b14",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "Câmera sobe até o Amazonas; camada IMERG AM out+nov/2026 em marrom; FOTO da estiagem 2026 no Amazonas."
+  },
+  {
+   "bloco": "b14",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-AM-2026-anomalia-camada.png",
+   "gatilho": "Amazonas",
+   "formato": "camada"
+  },
+  {
+   "bloco": "b14",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/amazonas-seca-2026.jpg",
+   "gatilho": "seca",
+   "formato": "inserto 2,5 s"
+  },
+  {
+   "bloco": "b15",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "Os três estados de novo, 2026: o PR verde-água, o RS marrom; as duas réguas aparecem pequenas no canto, a da direita pisca."
+  },
+  {
+   "bloco": "b15",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-SUL-2026-anomalia-camada.png",
+   "gatilho": "Paraná",
+   "formato": "camada"
+  },
+  {
+   "bloco": "b16",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "DOCUMENTO: a página do NWS PNS 26-05 (13/01/2026) em papel claro, push-in no trecho 'effective February 1, 2026' (realce por cor, sem marca-texto amarelo); depois a régua da direita (RONI) entra ao lado da ONI."
+  },
+  {
+   "bloco": "b16",
+   "tipo": "foto",
+   "arquivo": "dl/docs/pns26-05_Relative_ONI.pdf",
+   "gatilho": "fevereiro",
+   "formato": "documento 3 s"
+  },
+  {
+   "bloco": "b17",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "ASSINATURA 1 completa: as duas réguas lado a lado; a marca 2026 desliza da esquerda (2,73) para a direita (2,15), com um traço ligando as duas."
+  },
+  {
+   "bloco": "b17",
+   "tipo": "dado",
+   "arquivo": "dados/noaa/RONI.ascii.txt",
+   "gatilho": "dois vírgula quinze",
+   "formato": "valor"
+  },
+  {
+   "bloco": "b18",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Na régua da direita, as marcas antigas acendem ACIMA de 2026 (1983 2,40 · 1997 2,28 · 2015 2,25); 2026 ganha o selo 4º; na meia oração da Austrália, selo pequeno BoM."
+  },
+  {
+   "bloco": "b18",
+   "tipo": "dado",
+   "arquivo": "dados/noaa/RONI.ascii.txt",
+   "gatilho": "dois vírgula quarenta",
+   "formato": "valores"
+  },
+  {
+   "bloco": "b19",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "CTA ponte: o globo claro gira mostrando a faixa tropical inteira (20°S–20°N) levemente laranja; botão de inscrição 2 s."
+  },
+  {
+   "bloco": "b20",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "ASSINATURA 3: o Pacífico de 07/12/2026 em duas faixas (Blue Marble claro + OISST ≥ 2 °C em brasa); a de cima como é; na palavra 'descontando', a de baixo perde o piso e a mancha encolhe para o leste (animação de 2 s); inserto da boia TAO no Pacífico ao entardecer."
+  },
+  {
+   "bloco": "b20",
+   "tipo": "dado",
+   "arquivo": "dados/oisst-011-dia.json",
+   "gatilho": "sete de dezembro",
+   "formato": "anomalia global do dia"
+  },
+  {
+   "bloco": "b20",
+   "tipo": "foto",
+   "arquivo": "dl/boias/c6.jpg",
+   "gatilho": "Pacífico",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b21",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Escada de cinco degraus em papel claro, um por El Niño (1982, 1997, 2015, 2023, 2026), subindo com o valor do piso; o de 2026 em laranja."
+  },
+  {
+   "bloco": "b21",
+   "tipo": "dado",
+   "arquivo": "dados/reguas-011.json",
+   "gatilho": "piso",
+   "formato": "valores"
+  },
+  {
+   "bloco": "b22",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Barra empilhada de 2026: embaixo o piso (cinza, 1,53), em cima o El Niño (laranja) até 3,8; ao lado, a barra de 1982 com piso fino."
+  },
+  {
+   "bloco": "b22",
+   "tipo": "dado",
+   "arquivo": "dados/reguas-011.json",
+   "gatilho": "piso",
+   "formato": "valores"
+  },
+  {
+   "bloco": "b23",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "DOCUMENTOS: título, autores e revista dos dois artigos (2021 ERL, 2024 J. Climate) entram como fichas; depois, ilustração simples do contraste: Pacífico laranja × resto da faixa tropical, com as nuvens de chuva tropical (ícones) seguindo o contraste."
+  },
+  {
+   "bloco": "b23",
+   "tipo": "foto",
+   "arquivo": "dl/docs/artigos-f7.png",
+   "gatilho": "estudos",
+   "formato": "fichas 3 s"
+  },
+  {
+   "bloco": "b24",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "As duas réguas com a marca de 2023: 1,99 na esquerda (quase na faixa MUITO FORTE), 1,42 na direita (faixa MODERADO); faixas de cor ao lado das réguas."
+  },
+  {
+   "bloco": "b24",
+   "tipo": "dado",
+   "arquivo": "dados/noaa/RONI.ascii.txt",
+   "gatilho": "um vírgula quarenta e dois",
+   "formato": "valores"
+  },
+  {
+   "bloco": "b25",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "DOCUMENTO: o boletim CPC de 12/11/2026 em papel claro; a câmera desce pelo texto; uma lupa procura 'super' e não acha (0 resultados); realce em 'strong-to-very strong' e '79%'."
+  },
+  {
+   "bloco": "b25",
+   "tipo": "dado",
+   "arquivo": "dados/noaa/ensodisc.html",
+   "gatilho": "boletim",
+   "formato": "documento 4 s"
+  },
+  {
+   "bloco": "b26",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Régua RONI com a linha HISTÓRICO em 2,5 acima de todas as marcas; 2026 em 2,15 abaixo; chip de probabilidade."
+  },
+  {
+   "bloco": "b26",
+   "tipo": "dado",
+   "arquivo": "dados/noaa/ensodisc.html",
+   "gatilho": "histórico",
+   "formato": "trecho realçado 2 s"
+  },
+  {
+   "bloco": "b27",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Gráfico de linhas diárias (nossa conta relativa) 1982, 1997, 2015 e 2026, de outubro a fevereiro; 2026 cruza a de 1997; a seta da régua oficial 2,15 → 2,5."
+  },
+  {
+   "bloco": "b27",
+   "tipo": "dado",
+   "arquivo": "dados/reguas-011.json",
+   "gatilho": "conta diária",
+   "formato": "séries"
+  },
+  {
+   "bloco": "b28",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "Tela dividida: à esquerda o Sentinel-2 de 20/11/2023 (cheia) com as fichas 2023 (1,99 · 1,42 · 194%); à direita o RS marrom de 2026 (2,73 · 2,15 · 81%); se a etapa 2 achar, foto do Guaíba em nível normal em 2026."
+  },
+  {
+   "bloco": "b28",
+   "tipo": "foto",
+   "arquivo": "dl/commons/copernicus-2023-11-20.jpg",
+   "gatilho": "dois mil e vinte e três",
+   "formato": "metade da tela"
+  },
+  {
+   "bloco": "b28",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-RS-2026-anomalia-camada.png",
+   "gatilho": "dois mil e vinte e seis",
+   "formato": "metade da tela"
+  },
+  {
+   "bloco": "b28",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/rs-primavera-2026.jpg",
+   "gatilho": "abaixo do normal",
+   "formato": "inserto 2 s (opcional)"
+  },
+  {
+   "bloco": "b29",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Trecho do boletim CPC realçado: 'higher, though not guaranteed' com a tradução em legenda."
+  },
+  {
+   "bloco": "b29",
+   "tipo": "dado",
+   "arquivo": "dados/noaa/ensodisc.html",
+   "gatilho": "garantidos",
+   "formato": "trecho 3 s"
+  },
+  {
+   "bloco": "b30",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "Os três estados do Sul em três mapas IMERG out+nov (2015 · 2023 · 2026), lado a lado, mesma escala; um pino no máximo de cada ano acende em sequência (sul do RS → Alto Uruguai → centro-sul do PR)."
+  },
+  {
+   "bloco": "b30",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-SUL-2015-anomalia-camada.png",
+   "gatilho": "dois mil e quinze",
+   "formato": "camada"
+  },
+  {
+   "bloco": "b30",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-SUL-2023-anomalia-camada.png",
+   "gatilho": "Alto Uruguai",
+   "formato": "camada"
+  },
+  {
+   "bloco": "b30",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-SUL-2026-anomalia-camada.png",
+   "gatilho": "Paraná",
+   "formato": "camada"
+  },
+  {
+   "bloco": "b31",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "FOTO AEN de Pitanga (rio cheio, céu cinza) e, na palavra 'outra', o RS marrom; chip para 'você'."
+  },
+  {
+   "bloco": "b31",
+   "tipo": "foto",
+   "arquivo": "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/06-pitanga-rio-cheio-ceu-cinza.jpg",
+   "gatilho": "encharcar",
+   "formato": "tela cheia 2,5 s"
+  },
+  {
+   "bloco": "b32",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "DOCUMENTO: a página da previsão dez–fev do Painel El Niño nº 6 em papel claro, push-in no mapa de chuva; chip de probabilidade."
+  },
+  {
+   "bloco": "b32",
+   "tipo": "foto",
+   "arquivo": "dl/docs/painel-el-nino-6.pdf",
+   "gatilho": "Painel",
+   "formato": "documento 3 s"
+  },
+  {
+   "bloco": "b33",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "As duas réguas, completas, lado a lado: à esquerda 2026 no topo (2,73); à direita 2026 em 4º (2,15) com a linha de 1983 (2,40) e a linha HISTÓRICO (2,5) acima; chip 60%."
+  },
+  {
+   "bloco": "b34",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "ASSINATURA 3 de novo: as duas faixas do Pacífico do mesmo dia; rótulos curtos."
+  },
+  {
+   "bloco": "b34",
+   "tipo": "dado",
+   "arquivo": "dados/oisst-011-dia.json",
+   "gatilho": "piso",
+   "formato": "anomalia do dia"
+  },
+  {
+   "bloco": "b35",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "Pagamento do loop: o globo gira do Pacífico para o Brasil e para no mapa de chuva (IMERG) do Sul; ícones das três fontes: satélite da NASA, estações do INMET, Painel El Niño."
+  },
+  {
+   "bloco": "b35",
+   "tipo": "dado",
+   "arquivo": "dados/nasa/imerg-SUL-2026-anomalia-camada.png",
+   "gatilho": "mapa da chuva",
+   "formato": "camada"
+  },
+  {
+   "bloco": "b36",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "Fecho: tela dividida RS 2023 (Sentinel) × PR 2026 (foto AEN Pitanga); depois ícone de SMS 40199 sobre o mapa do Sul; tela final com os vídeos 008 e 010."
+  },
+  {
+   "bloco": "b36",
+   "tipo": "foto",
+   "arquivo": "dl/commons/copernicus-2023-11-20.jpg",
+   "gatilho": "Rio Grande do Sul",
+   "formato": "reuso 2 s"
+  },
+  {
+   "bloco": "b36",
+   "tipo": "foto",
+   "arquivo": "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/01-pitanga-aereo-cheia-2.jpg",
+   "gatilho": "Paraná",
+   "formato": "reuso 2 s"
+  }
+ ]
+}

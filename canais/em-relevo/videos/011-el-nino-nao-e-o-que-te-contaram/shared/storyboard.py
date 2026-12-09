@@ -1,152 +1,135 @@
-# Storyboard do 010 (Em Relevo, temporada Super El Niño, E3: por que o calor do Super El Niño parou antes de São Paulo): plano por bloco
-# -> shared/storyboard.json, shared/cenas.json e STORYBOARD.md. Etapa 1 (05/12/2026). Tempos ESTIMADOS (hook 3,3 pal/s, corpo 2,9 pal/s);
-# a etapa 2 amarra cada evento à palavra no Whisper (build_cues do 006–009) e grava cues.json.
-# Nada aqui é imagem gerada por IA: relevo/satélite NASA Blue Marble NG (GIBS) + ETOPO/SRTM; temperatura máxima medida NOAA CPC (cálculo nosso,
-# dados/cpc/*.npz); chuva NASA GPM IMERG (dados/nasa/); série ERA5/Copernicus (dados/era5/); termômetro do Pacífico NOAA OISST; satélite
-# GOES-19 GeoColor (NOAA/NESDIS/STAR, domínio público; dl/goes/, 26/11–05/12/2026); fotos reais da Agência Brasil (CC BY 3.0 BR) e Commons
-# com licença conferida. Créditos SÓ na descrição; na tela só LUGAR · DATA.
-# Estilos (visual v2 do 002/005–009): A = satélite (Blue Marble + relevo), B = relevo editorial (navy) para dado/rótulo,
-# G = dado sobre o relevo (Tmax CPC em brasa × azul; IMERG em azul), doc = papel claro (barras, linhas, documento).
-# ASSINATURA 1: A LINHA — o campo de Tmax medido (CPC) pintado sobre o bloco 3D do Centro-Sul: vermelho ao norte, azul ao sul, e a LINHA
-#   (isolinha 0 °C da anomalia, suavizada) desenhada em branco; pinos das capitais com o valor (b03, b06–b08, b15–b19, b24–b26, b37). Thumb A
-#   é a foto do lado quente; o mapa é o mesmo dado.
-# ASSINATURA 2: A FAIXA DE CHUVA — IMERG set–nov/2026 em gradiente azul real sobre o mesmo bloco, a faixa MS–PR–SP–sul de GO/MG; quando as duas
-#   camadas se sobrepõem, a linha do calor corre na borda norte da faixa (b10–b13, b17–b18, b37). Mesma peça da Thumb B.
-# ASSINATURA 3: O TERMÔMETRO DO PACÍFICO (temporada) — faixa Niño 3.4 no globo + valor do dia (b09).
-# ASSINATURA 4: OS DOIS VERÕES — duas colunas 1983 × 2024 com os dias de calor contados por capital (pontos que acendem, 1 ponto = 1 dia),
-#   e a régua "normal ≈ 9–10" (b05, b28–b32, b38–b39). Mesma ideia da Thumb C ("2×").
-# Sensibilidade: sem vítimas, sem pessoas em sofrimento, sem TV; enchente de 1983 só como rua/rio alagado de longe; legenda neutra LUGAR · DATA.
+# Storyboard do 011 (Em Relevo, temporada Super El Niño, E4: duas réguas e um mapa de chuva): plano por bloco
+# -> shared/storyboard.json, shared/cenas.json e STORYBOARD.md. Etapa 1 (09/12/2026). Tempos ESTIMADOS (hook 3,3 pal/s, corpo 2,9 pal/s);
+# a etapa 2 amarra cada evento à palavra no Whisper (build_cues do 006–010) e grava cues.json.
+# Nada aqui é imagem gerada por IA: satélite Copernicus Sentinel-2 (Commons, "Attribution"); relevo/satélite NASA Blue Marble NG (GIBS);
+# anomalia da água NOAA OISST (cálculo nosso, dados/reguas-011.json + glob do dia); chuva NASA GPM IMERG (dados/nasa/, nosso); índices
+# NOAA CPC (dados/noaa/); fotos reais NOAA Photo Library (domínio público / CC BY 2.0), AEN-PR (CC0, do 008), Agência Brasil (CC BY 3.0 BR);
+# documentos públicos (NWS PNS 26-05, boletim CPC 12/11/2026, Painel El Niño nº 6, artigos). Créditos SÓ na descrição; na tela só LUGAR · DATA.
+# Estilos (visual v2 do 002/005–010): A = satélite (Blue Marble + relevo), B = relevo editorial (navy) para dado/rótulo,
+# G = dado sobre o relevo (OISST em brasa; IMERG marrom × verde-água), doc = papel claro (réguas, tabelas, documento).
+# ASSINATURA 1: AS DUAS RÉGUAS — duas réguas verticais lado a lado em papel claro (ONI à esquerda, RONI à direita), com as marcas de
+#   1982/83, 1997, 2015, 2023 e 2026 (b06–b07, b16–b18, b24, b26, b33). 2026 sobe até o topo na da esquerda e para em 4º na da direita.
+# ASSINATURA 2: O MAPA MARROM DO RS — IMERG out+nov 2026, diferença da média (marrom = abaixo, verde-água = acima), o RS em silhueta com
+#   contorno (b02, b09–b10, b28, b36). É a imagem da Thumb C, no gradiente real e simétrico (condição do crivo r3).
+# ASSINATURA 3: AS DUAS LEITURAS DO MESMO DIA — o Pacífico de 07/12/2026 em duas faixas (anomalia × anomalia − piso), b20–b22, b34. É a
+#   imagem da Thumb A (embalagem/kit/previas_r2.py thumb_a), aqui com legenda e animação do desconto.
+# ASSINATURA 4: O TERMÔMETRO DO PACÍFICO (temporada) — faixa Niño 3.4 no globo + valor do dia (b05).
+# Sensibilidade: sem vítimas, sem pessoas em sofrimento, sem TV; enchente de 2023 de longe (satélite, rua alagada sem close); legenda LUGAR · DATA.
 import json
 from pathlib import Path
 A = Path(__file__).parent; R = A.parent
 bl = {b["id"]: b for b in json.load(open(A / "blocos.json"))}
 
-AB = "dl/abr/"; AB2 = "dl/abr2/"; GO = "dl/goes/"
-F_BSB = AB2 + "pzzb5237.jpg"          # Agência Brasil, Fabio Rodrigues-Pozzebom, Brasília 30/08/2026 (dia mais quente do ano), CC BY 3.0 BR — baixada (6000 px)
-F_BSB2 = AB2 + "pzzb5391.jpg"         # idem, mesma série (sombrinha sob sol, Museu Nacional) — baixada
-F_SP_IBI = AB + "_int8789.jpg"        # Agência Brasil, Paulo Pinto, Ibirapuera/SP 09/09/2026, chuva forte, CC BY 3.0 BR — baixada
-F_SP_TR = AB + "_int8926.jpg"         # Agência Brasil, Paulo Pinto, trânsito sob chuva em SP 10/09/2026 — baixada
-F_SP_PED = AB + "_int9067.jpg"        # Agência Brasil, Paulo Pinto, pedestres com guarda-chuva em SP 10/09/2026 — baixada
-F_RON = "dl/fotos/rondonopolis-calor-ago2026.jpg"   # A BAIXAR: foto de calor em Rondonópolis/MT fim de ago/2026 (Agência Brasil/Gov. MT com licença); plano B: F_BSB2
-F_CUI = "dl/fotos/cuiaba-calor-set2026.jpg"         # A BAIXAR: Cuiabá na onda de calor de set/2026 (Agência Brasil/Secom MT CC BY); plano B: F_BSB2 com outro recorte
-F_GYN = "dl/fotos/goiania-calor-2026.jpg"           # A BAIXAR: Goiânia sob sol/seca set–out/2026 (Agência Brasil/Commons, licença conferida)
-F_PMW = "dl/fotos/palmas-calor.jpg"                 # A BAIXAR: Palmas/TO (Commons, licença conferida), sol forte, sem gente em close
-F_CGR = "dl/fotos/campo-grande-chuva-dez2026.jpg"   # A BAIXAR: Campo Grande na frente de 03–04/12/2026 (Agência Brasil/Gov. MS/Prefeitura com licença); plano B: GOES 04/12
-F_BH = "dl/fotos/bh-temporal-2026.jpg"              # A BAIXAR: temporal em BH out–nov/2026 (Agência Brasil/PBH com licença), rua molhada, sem vítimas
-F_RIO = "dl/fotos/rio-chuva-2026.jpg"               # A BAIXAR: Rio sob chuva out/2026 (Agência Brasil CC BY)
-F_SP23 = "dl/fotos/sp-calor-nov2023.jpg"            # A BAIXAR: SP na onda de calor de 13/11/2023 (Agência Brasil CC BY: Paulo Pinto/Rovena Rosa costumam cobrir); plano B: Commons Piracicaba 13/11/2023 já olhado (só céu)
-F_POA23 = "dl/fotos/porto-alegre-chuva-2023.jpg"    # A BAIXAR: Guaíba cheio em set–nov/2023 (Agência Brasil CC BY), sem vítimas
-F_1983 = "dl/fotos/enchente-1983-sul.jpg"           # A BAIXAR: enchente de 1983 no Sul (Arquivo Nacional/Commons com licença), rua alagada de longe, sem vítimas
-F_2014 = "dl/fotos/cantareira-2014.jpg"             # A BAIXAR: represa do Cantareira seca em 2014 (Agência Brasil CC BY)
-F_SOL = "dl/fotos-candidatas/c1-C_u_de_Coronel_Fabriciano_MG_durant.jpg"  # Commons, HVL, CC BY 4.0, céu de onda de calor 14/11/2023 (base da Thumb C) — baixada
-G_0312 = GO + "20263371500-7200.jpg"  # GOES-19 GeoColor 03/12/2026 15:00 UTC (frente no Centro-Oeste) — baixada
-G_0412 = GO + "20263381500-1800.jpg"  # GOES-19 GeoColor 04/12/2026 — baixada
-G_SEQ = GO + "2026330..339"           # sequência GOES-19 26/11–05/12/2026 (1800 px; 3 dias em 7200 px) — baixada
-CPC = "dados/cpc/"; NA = "dados/nasa/"; E5 = "dados/era5/"
-OI = "dados/oisst-010.json"           # A GERAR no dia da voz com ../009-*/dados/scripts/oisst_calc.py (P5: 03/12 = +3,68)
-PAINEL = "dl/docs/painel-el-nino-6.pdf"   # A BAIXAR: Painel El Niño nº 6 (gov.br/INPE), página da previsão dez–fev (documento público)
+S2 = "dl/commons/copernicus-2023-11-20.jpg"          # Copernicus Sentinel-2 20/11/2023 (Commons, "Attribution"; "European Union, Copernicus Sentinel-2 imagery") — baixada (5551 px)
+F_POA = "dl/fotos/porto-alegre-cheia-nov2023.jpg"    # A BAIXAR: Agência Brasil nov/2023, cheia do Guaíba/ilhas de Porto Alegre ou Eldorado do Sul, gente de longe/de costas, sem vítimas (CC BY 3.0 BR); plano B: recorte de perto do Sentinel
+F_BOIA = "dl/boias/c2.jpg"                           # NOAA Photo Library Wea03361: boia TAO "NOAA TAO" no convés (domínio público) — baixada (1280 px)
+F_BOIA2 = "dl/boias/c1.jpg"                          # Commons TAO-NOPP-mooring-afloat-september-1998 (domínio público), boia no mar — baixada (472 px: só inserto)
+F_BOIA3 = "dl/boias/c6.jpg"                          # Commons "NOAA buoy (Wea04312)", boia TAO no Pacífico perto do Equador ao entardecer (CC BY 2.0, NOAA) — baixada (1280 px)
+F_PIT = "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/01-pitanga-aereo-cheia-2.jpg"   # AEN-PR, Pitanga 05/11/2026 (CC0, LICENCAS.md do 008) — baixada
+F_PIT2 = "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/06-pitanga-rio-cheio-ceu-cinza.jpg"  # idem — baixada
+F_AM = "dl/fotos/amazonas-seca-2026.jpg"             # A BAIXAR: Agência Brasil/Agência Gov (CC BY), estiagem no Amazonas out–nov/2026 (rio baixo, barcos), data conferida; NUNCA Rio Negro 2023 (anedota da manada); plano B: GIBS MODIS
+F_RS26 = "dl/fotos/rs-primavera-2026.jpg"            # A BAIXAR: Agência Brasil/Commons, Porto Alegre/Guaíba em nível normal out–nov/2026 (orla, dia comum), data conferida; plano B: Sentinel-2 nov/2026 do mesmo recorte (Copernicus Browser, nuvem < 20%)
+DOC_PNS = "dl/docs/pns26-05_Relative_ONI.pdf"        # A BAIXAR: NWS PNS 26-05 (13/01/2026), documento público
+DOC_CPC = "dados/noaa/ensodisc.html"                 # boletim CPC 12/11/2026 — baixado (render da página em papel claro, trechos grifados por cor, sem "documento grifado" de outro canal)
+DOC_ART = "dl/docs/artigos-f7.png"                   # A GERAR: 1ª página dos dois artigos (ERL 2021 é CC BY; J. Climate 2024: só título/autores/revista, sem corpo)
+PAINEL = "dl/docs/painel-el-nino-6.pdf"              # A BAIXAR: Painel El Niño nº 6 (gov.br/INPE), página da previsão dez–fev
+NO = "dados/noaa/"; NA = "dados/nasa/"; RG = "dados/reguas-011.json"; OI = "dados/oisst-011-dia.json"   # OI: A GERAR no dia da voz (baixa_011.sh + reguas_011.py)
 
 # id: (estilo, transição, plano principal, camadas/overlays, mídias [(arquivo, palavra-gatilho, formato)])
 S = {
-# ---------------- HOOK ----------------
-"b01": ("A", "", "Abre na FOTO de chão do calor (Rondonópolis, ou plano B a esplanada de Brasília ao sol), push-in 3 s; na palavra 'Brasília', corte seco para a FOTO de Brasília 30/08 (Catedral e Museu, pedestre protegendo os olhos); no fim, a câmera sobe e vira o satélite claro do Centro-Oeste.",
-        ["cartão RONDONÓPOLIS (MT) · 31 AGO 2026", "na palavra 'quarenta e dois': termômetro animado 42,3 °C", "cartão BRASÍLIA · 30 AGO 2026"],
-        [(F_RON, "Rondonópolis", "tela cheia 3 s, push-in"), (F_BSB, "Brasília", "tela cheia 3 s (mesma da Thumb A)")]),
-"b02": ("A", "corte seco com 0,5 s sem trilha + som de chuva", "FOTO Ibirapuera 09/09 (silhuetas de guarda-chuva na passarela), push-in lento; na palavra 'recorde', inserto da foto de trânsito sob chuva (10/09); régua de chuva sobe.",
-        ["cartão SÃO PAULO · SET 2026", "régua animada SET/1983 243 MM → SET/2026 254 MM EM 14 DIAS", "chip MAIS CHUVOSO DESDE 1943"],
-        [(F_SP_IBI, "São Paulo", "tela cheia 4 s"), (F_SP_TR, "recorde", "inserto 2 s")]),
-"b03": ("G", "voo: a câmera sobe da cidade até o Centro-Sul inteiro (whoosh)", "ASSINATURA 1 (estreia): bloco 3D do Centro-Sul (Blue Marble claro + relevo); o campo de Tmax set–nov/2026 se pinta: vermelho ao norte, azul ao sul; a LINHA branca se desenha de oeste para leste; pinos BRASÍLIA · GOIÂNIA · PALMAS acendem do lado quente e SÃO PAULO do lado azul.",
-        ["pinos BRASÍLIA · GOIÂNIA · PALMAS (vermelho) × SÃO PAULO (azul)", "na palavra 'linha': a linha branca pulsa", "na palavra 'você': dois chips CENTRO-OESTE / SÃO PAULO"],
-        [(CPC + "tmax-son2026.npz", "linha", "campo Tmax"), (F_SP_PED, "guarda-chuva", "inserto 1,5 s")]),
-"b04": ("A", "", "Câmera gira devagar sobre o bloco, do lado quente para o lado da chuva, mantendo a linha visível.",
-        ["pergunta: POR QUE O CALOR DO SUPER EL NIÑO PAROU ANTES DE SÃO PAULO?", "subtítulo: E NO VERÃO?", "na palavra '1983': dois cartões fantasma VERÃO 1983 × VERÃO 2024 aparecem 1 s e somem (o loop)"], []),
-"b05": ("doc", "o mapa encolhe para o canto", "ASSINATURA 4 (estreia rápida): duas colunas lado a lado em papel claro — VERÃO 1983 (azul, poucos pontos) × VERÃO 2024 (laranja, muitos pontos), 1 ponto = 1 dia de calor fora do comum (média das 7 capitais); régua tracejada NORMAL ≈ 9–10.",
-        ["colunas 1983: 3,6 DIAS · 2024: 31,6 DIAS", "rótulos CHUVOSO / SECO", "régua NORMAL ≈ 9–10"], [(E5 + "era5-cidades.json", "1983", "dias por verão")]),
-# ---------------- 1 · A LINHA ----------------
-"b06": ("G", "volta ao mapa", "ASSINATURA 1 inteira: o campo Tmax set–nov/2026 em tela cheia sobre o bloco; legenda simples (vermelho mais quente / azul mais fresco, sem números de escala).",
-        ["aba 1 · A LINHA", "selo MÁXIMA MEDIDA · SET–NOV 2026 × NORMAL · NOAA", "legenda MAIS QUENTE / MAIS FRESCO"], [(CPC + "tmax-son2026.npz", "mapa", "campo")]),
-"b07": ("G", "", "Zoom em sequência nos pinos: Goiânia e Palmas (fichas vermelhas), depois a cidade de São Paulo e Campo Grande (fichas azuis).",
-        ["ficha GOIÂNIA +1,3 °C", "ficha PALMAS +2,5 °C", "ficha SÃO PAULO (CAPITAL) −0,7 °C", "ficha CAMPO GRANDE −1,6 °C"], [(CPC + "tmax-son2026.json", "Goiânia", "valores"), (F_GYN, "Goiânia", "inserto 1,5 s"), (F_SP_IBI, "São Paulo", "inserto 1,5 s, outro recorte")]),
-"b08": ("G", "", "A LINHA branca percorre o mapa acompanhando a fala (MT → divisa MS/GO → interior paulista); o noroeste de SP pisca em vermelho; a capital em azul; no fim, a camada de novembro sozinho cruza o mapa 2 s (SP fica levemente vermelho) e volta à estação.",
-        ["rótulo A LINHA", "chips NOROESTE DE SP: LADO QUENTE · CAPITAL: LADO FRESCO", "na palavra 'novembro': selo SÓ NOVEMBRO: SP +0,3 °C"], [(CPC + "tmax-nov2026.npz", "novembro", "camada 2 s"), (F_SP_TR, "capital", "inserto 1,5 s")]),
-"b09": ("A", "voo longo para oeste por cima dos Andes (sem corte)", "ASSINATURA 3: o globo gira até o Pacífico; a faixa Niño 3.4 se desenha em linha branca e pulsa em brasa (OISST do dia); volta ao Centro-Sul no fim.",
-        ["termômetro grande +3,7 °C · 03 DEZ 2026", "régua LIMITE DO EL NIÑO: +0,5 °C"], [(OI, "três vírgula sessenta e oito", "valor do dia")]),
-# ---------------- 2 · A FAIXA DE CHUVA ----------------
-"b10": ("G", "volta ao bloco do Centro-Sul", "ASSINATURA 2 (estreia): a camada IMERG set–nov/2026 se pinta em gradiente azul sobre o bloco; na palavra 'faixa', o contorno da faixa se desenha (PR–MS–SP–sul de GO/MG) e a câmera a percorre de sudoeste para nordeste.",
-        ["aba 2 · A FAIXA DE CHUVA", "selo CHUVA ACIMA DA MÉDIA · SET–NOV 2026 · NASA", "rótulo A FAIXA DE CHUVA"], [(GO + "20263361500-7200.jpg", "satélite", "satélite real 2 s: nuvens sobre o Centro-Sul (GOES-19, 02/12)"), (NA + "imerg-SE-CO-set-nov-anomalia-camada.png", "chuva", "camada (recolorida em azul, como a Thumb B)")]),
-"b11": ("G", "", "Zoom no sudoeste do PR (azul mais escuro) com o número; depois a câmera sobe para o norte da faixa, onde o mapa fica quase vazio.",
-        ["ficha +200 A +600 MM", "ficha SUDOESTE DO PR: 1.150 MM EM 3 MESES", "rótulo AO NORTE: PERTO DA MÉDIA"], [(NA + "imerg-SE-CO-set-nov.json", "Paraná", "valores")]),
-"b12": ("A", "a câmera sobe até ver o continente", "Seta larga branca de vento em altitude curvando sobre o sul do continente (camada desenhada em código, simples); a sequência real do GOES-19 (26/11–05/12) roda em 3 s com as nuvens das frentes entrando pelo sul e desacelerando no Centro-Sul; a faixa IMERG reaparece por baixo como o 'rastro'.",
-        ["rótulo VENTO A ~12 KM DE ALTURA", "rótulo FRENTES LENTAS NO CENTRO-SUL", "na palavra 'rastro': a faixa azul acende"], [(G_SEQ, "frentes", "satélite real 3 s (time-lapse)"), (NA + "imerg-SE-CO-set-nov-anomalia-camada.png", "rastro", "camada")]),
-"b13": ("G", "", "As duas assinaturas juntas: faixa azul (IMERG) e campo vermelho (CPC) no mesmo bloco; a LINHA do calor corre na borda norte da faixa; ícones simples nuvem (embaixo) × sol (em cima); na palavra 'card', miniatura do 008.",
-        ["ícones NUVEM E CHUVA × CÉU ABERTO", "card do vídeo 008 (o Pacífico)"], [(CPC + "tmax-son2026.npz", "sol", "campo"), (F_SP_PED, "nuvem", "inserto 1,5 s"), (F_BSB2, "sol", "inserto 1,5 s")]),
-"b14": ("B", "", "Relevo editorial navy; calendário de 4 estações com INVERNO e PRIMAVERA em destaque e VERÃO tracejado.",
-        ["calendário INVERNO · PRIMAVERA: MAIS FORTE · VERÃO: VARIA", "selo INMET"], []),
-# ---------------- 3 · 2023 × 2026 ----------------
-"b15": ("G", "corte com flash branco curto", "ASSINATURA 1 em 2023: o mesmo bloco, o campo Tmax set–nov/2023 — quase tudo vermelho, inclusive SP; a linha branca desce para o sul do mapa.",
-        ["aba 3 · 2023 × 2026", "selo SET–NOV 2023", "fichas SÃO PAULO +3,3 °C · CUIABÁ +4,0 °C"], [(CPC + "tmax-son2023.npz", "2023", "campo")]),
-"b16": ("A", "", "FOTO de São Paulo na onda de calor de 13/11/2023 (ou céu de calor de 2023 do Commons), push-in; termômetro sobe a 37,7; depois tela dividida 2023 | 2026 com a ficha de SP nos dois lados.",
-        ["cartão SÃO PAULO · 13 NOV 2023", "termômetro 37,7 °C · 2ª MAIOR DESDE 1943", "tela dividida SP +3,3 °C | −0,7 °C → 4 °C"], [(F_SP23, "trinta e sete", "tela cheia 3 s"), (F_SOL, "trinta e sete", "plano B: céu de calor 2023")]),
-"b17": ("G", "", "Tela dividida: 2023 à esquerda (faixa de chuva sobre o RS, Porto Alegre pino), 2026 à direita (faixa sobre SP); barras de chuva % do normal nos pinos.",
-        ["barras 2023: PORTO ALEGRE 199% · SÃO PAULO 106%", "barras 2026: SÃO PAULO 202% · PORTO ALEGRE 110%"], [(E5 + "cidades-chuva.json", "Porto Alegre", "chuva %"), (F_POA23, "Porto Alegre", "inserto 2 s")]),
-"b18": ("G", "", "A faixa de 2023 desliza no mapa até a posição de 2026 (morph), com régua de distância 850 KM entre Porto Alegre e São Paulo; depois o pino de Goiânia 2023 acende em vermelho forte.",
-        ["régua ~850 KM", "ficha GOIÂNIA 2023: 51% DA CHUVA · +3,1 °C"], [(E5 + "cidades-chuva.json", "Goiânia", "valores")]),
-"b19": ("G", "", "Três mini-mapas lado a lado (2015 · 2023 · 2026), cada um com a linha branca; a linha muda de lugar e o desenho é o mesmo.",
-        ["mini-mapas 2015 · 2023 · 2026", "fichas 2015: CAMPO GRANDE −0,9 · GOIÂNIA +3,1 · BH +3,3", "selo TRÊS EL NIÑOS, A MESMA LINHA"], [(CPC + "tmax-son2015.npz", "2015", "campo"), (CPC + "tmax-son2023.npz", "2015", "campo"), (CPC + "tmax-son2026.npz", "2015", "campo")]),
-"b20": ("B", "", "CTA ponte: o mapa 2026 com a linha volta grande; botão de inscrever 2 s; os pinos das cidades acendem em fila (os dois lados).",
-        ["botão INSCREVER-SE (2 s)"], []),
-# ---------------- 4 · DE QUE LADO VOCÊ ESTÁ ----------------
-"b21": ("A", "a câmera mergulha na faixa, em São Paulo", "FOTO de pedestres com guarda-chuva em SP (10/09); depois três fichas em sequência sobre o mapa da capital (set, out, nov).",
-        ["aba 4 · DE QUE LADO VOCÊ ESTÁ", "fichas SET: MAIS CHUVOSO DESDE 1943 · OUT: 2º DA SÉRIE DA PREFEITURA · NOV: 3º DESDE 1961", "ficha SET–NOV: 202% DA CHUVA NORMAL"], [(F_SP_PED, "São Paulo", "tela cheia 3 s")]),
-"b22": ("G", "", "Pino de SP com guarda-chuva (ícone) × ventilador riscado; câmera desliza para o Rio: ficha de chuva e de máxima; selo de novembro.",
-        ["ficha RIO: 168% DA CHUVA · MÁXIMA PERTO DO NORMAL", "selo NOV: RIO +1,2 °C"], [(F_RIO, "Rio", "inserto 2 s")]),
-"b23": ("A", "", "Câmera no meio da faixa (MS); ficha de Campo Grande; depois o satélite GOES-19 real de 03/12 e 04/12 com a frente fria cobrindo MS/MT/GO; FOTO de Campo Grande na chuva de dezembro (plano B: só o GOES).",
-        ["ficha CAMPO GRANDE −1,6 °C · 158% DA CHUVA", "cartão FRENTE FRIA · 03–04 DEZ 2026", "ficha CAMPO GRANDE 04/12: MÁX. 27 °C"], [(G_0312, "frente", "satélite real 3 s"), (G_0412, "frente", "satélite real 2 s"), (F_CGR, "Campo Grande", "inserto 2 s")]),
-"b24": ("G", "a câmera sobe para o norte da linha", "O campo vermelho cresce; pinos de Goiânia e Brasília; FOTO de Goiânia/Brasília ao sol; no fim, mapa do alerta vermelho de onda de calor (fim de set) em contorno vermelho e pino de Cuiabá com 41 °C previstos.",
-        ["fichas GOIÂNIA +1,3 · BRASÍLIA +0,7", "cartão ALERTA VERMELHO · 26–30 SET 2026 · INMET", "ficha CUIABÁ: 41 °C PREVISTOS"], [(F_GYN, "Goiânia", "inserto 2 s"), (F_BSB2, "Brasília", "inserto 2 s, outro recorte")]),
-"b25": ("G", "", "Zoom em BH, exatamente na borda azul × vermelho das duas camadas; duas fichas ao mesmo tempo (chuva e máxima); FOTO de temporal em BH; no fim, ícones alternando chuva/sol.",
-        ["ficha BH: 187% DA CHUVA", "ficha BH: +0,9 °C · NOV +2,2", "rótulo NA BORDA"], [(F_BH, "temporal", "inserto 2 s"), (E5 + "cidades-chuva.json", "Belo Horizonte", "valores")]),
-"b26": ("G", "", "Câmera sobe até Palmas (vermelho mais forte); ficha; depois desce a Cuiabá, quase em cima da linha branca; selo de novembro; FOTO de Palmas/Cuiabá ao sol.",
-        ["ficha PALMAS +2,5 °C", "ficha CUIABÁ +0,3 · NOV +2,0", "rótulo QUASE EM CIMA DA LINHA"], [(F_PMW, "Palmas", "inserto 2 s"), (F_CUI, "Cuiabá", "inserto 2 s")]),
-"b27": ("A", "", "Câmera alta sobre o bloco inteiro, linha e faixa visíveis; meia volta lenta.",
-        ["pergunta O VERÃO VAI REPETIR A PRIMAVERA?"], []),
-# ---------------- 5 · 44 VERÕES ----------------
-"b28": ("doc", "corte para papel claro", "ASSINATURA 4: grade de 44 colunas finas (verões 1982–2025) × 7 capitais; cada dia de calor fora do comum é um ponto; régua NORMAL ≈ 9–10.",
-        ["aba 5 · 44 VERÕES", "selo ERA5 · COPERNICUS · 7 CAPITAIS", "régua NORMAL ≈ 9–10 DIAS"], [(E5 + "era5-cidades.json", "verões", "dias por verão")]),
-"b29": ("doc", "", "Os 4 verões de El Niño forte (1983, 1998, 2016, 2024) acendem em laranja na grade; contador 18 × 8,6; depois fichas por capital.",
-        ["contador 18 DIAS × 8,6 → 2×", "fichas CUIABÁ 28,5 · GOIÂNIA 19,8 · SÃO PAULO 15,2"], [(E5 + "era5-cidades.json", "dobro", "médias")]),
-"b30": ("doc", "", "A coluna de 2024 cresce sozinha até o topo (a mais alta da série); fichas por capital; barras de chuva abaixo de 100%.",
-        ["selo 2024: RECORDE DA SÉRIE · 31,6 DIAS", "fichas CUIABÁ 57 · CAMPO GRANDE 49 · SÃO PAULO 29", "barras CHUVA SP 77% · CG 46%"], [(E5 + "era5-cidades.json", "2024", "dias"), (F_SOL, "seco", "inserto 2 s: céu de calor")]),
-"b31": ("A", "", "FOTO da enchente de 1983 no Sul (rua alagada de longe); depois volta à grade: a coluna de 1983 quase vazia; Campo Grande com zero.",
-        ["cartão SUL · 1983", "selo 1983: 3,6 DIAS · CAMPO GRANDE 0", "rótulo UM DOS 3 VERÕES MAIS FRESCOS DA SÉRIE"], [(F_1983, "Sul", "foto 3 s"), (E5 + "era5-cidades.json", "1983", "dias")]),
-"b32": ("doc", "", "Gráfico de dispersão simples: cada verão de El Niño forte como ponto (chuva % no eixo x, dias de calor no y); 1983 no canto chuvoso/fresco, 2024 no canto seco/quente.",
-        ["fichas 1983: BH 158% · SP 129% DA CHUVA", "rótulos COM CHUVA: POUCO CALOR · SECO: MUITO"], [(E5 + "cidades-chuva.json", "chuva", "chuva DJF")]),
-"b33": ("A", "", "FOTO da represa do Cantareira seca em 2014; ficha; depois a coluna de 2014 acende em cinza na grade (sem El Niño).",
-        ["cartão CANTAREIRA · 2014", "ficha SÃO PAULO 2014: 36 DIAS · SEM EL NIÑO"], [(F_2014, "2014", "foto 3 s")]),
-# ---------------- 6 · O VERÃO QUE COMEÇA ----------------
-"b34": ("doc", "corte", "Página real do Painel El Niño nº 6 (documento público, recorte da previsão) em papel; medidor de probabilidade 79%.",
-        ["aba 6 · O VERÃO QUE COMEÇA", "medidor 79% EL NIÑO MUITO FORTE ATÉ FEV · PAINEL EL NIÑO Nº 6"], [(PAINEL, "Painel", "documento 3 s")]),
-"b35": ("G", "", "Mapa de previsão simples (código, a partir do texto oficial): Sul/Sudeste em azul tracejado (chuva normal a acima) e o país em laranja translúcido (temperatura acima); a faixa de chuva reaparece sobre o Centro-Sul.",
-        ["legenda CHUVA NORMAL A ACIMA (SUL/SUDESTE)", "legenda TEMPERATURA ACIMA DA MÉDIA (MAIOR PARTE DO PAÍS)", "selo PREVISÃO DEZ–FEV · CPTEC/INMET"], [(GO + "20263391500-1800.jpg", "faixa", "satélite real 2 s: GOES-19 05/12, nuvens no Centro-Sul")]),
-"b36": ("doc", "", "Cartão de citação do artigo (Grimm 2003, Journal of Climate) com o nome e a UFPR; ilustração simples de duas setas: PRIMAVERA CHUVOSA → JANEIRO MAIS SECO (e vice-versa).",
-        ["cartão ALICE GRIMM · UFPR · J. CLIMATE 2003", "setas PRIMAVERA → JANEIRO", "selo TENDÊNCIA, NÃO REGRA"], []),
+# ---------------- HOOK (chão do Sul) ----------------
+"b01": ("A", "", "Abre no SATÉLITE Sentinel-2 de 20/11/2023, recorte de perto do baixo Jacuí e da borda de Porto Alegre, push-in lento 4 s (água barrenta em ciano suave só no fim, por máscara); na palavra 'cidade', corte seco para a FOTO de chão da cheia de nov/2023 (gente de longe).",
+        ["cartão PORTO ALEGRE · 20 NOV 2023"],
+        [(S2, "Porto Alegre", "tela cheia 4 s, push-in"), (F_POA, "cidade", "tela cheia 2,5 s")]),
+"b02": ("G", "voo: a câmera sobe do Jacuí até ver o RS inteiro (whoosh)", "ASSINATURA 2 (estreia): o RS em silhueta sobre o relevo claro; a camada IMERG out+nov/2026 se pinta (marrom no centro e no sul, verde-água na faixa norte); na palavra '2023', a camada de 2023 cruza 2 s (quase todo verde-água) e volta.",
+        ["cartão RIO GRANDE DO SUL · OUT–NOV 2026", "na palavra 'Pacífico': termômetro pequeno +2,73 no canto (régua tradicional)", "fichas 2026: 81% · 2023: 194% DO NORMAL"],
+        [(NA + "imerg-RS-2026-anomalia-camada.png", "Rio Grande do Sul", "camada"), (NA + "imerg-RS-2023-anomalia-camada.png", "2023", "camada 2 s")]),
+"b03": ("doc", "corte seco com 0,5 s sem trilha", "ASSINATURA 1 em prévia: duas réguas verticais em papel claro, sem números; a marca de 2026 sobe até o topo da esquerda e para abaixo de outra marca na direita (1 s cada).",
+        ["selo NOAA", "na palavra 'você': dois chips O MAIOR DA HISTÓRIA? · A MAIOR CHUVA NO SUL?"], []),
+"b04": ("A", "", "Câmera gira devagar do Pacífico (Blue Marble claro) até o Sul do Brasil, sem corte.",
+        ["pergunta: É OU NÃO É O MAIOR?", "na palavra 'duas': as duas réguas piscam 1 s", "na palavra 'mapa': silhueta do RS marrom aparece 1 s e some (o loop)"], []),
+# ---------------- 1 · O TERMÔMETRO ANTIGO ----------------
+"b05": ("A", "voo longo para oeste até o Pacífico", "FOTO real da boia TAO da NOAA no convés (2 s), depois ASSINATURA 4: o globo no Pacífico; a caixa Niño 3.4 se desenha em branco e pulsa em brasa (OISST do dia).",
+        ["aba 1 · O TERMÔMETRO ANTIGO", "termômetro grande +3,80 °C · 01 DEZ 2026 (atualizar no dia)", "chips 1982 2,76 · 1997 2,58 · 2015 3,29 (diário)"],
+        [(F_BOIA, "mede a água", "inserto 2 s"), (OI, "três vírgula oitenta", "valor do dia")]),
+"b06": ("doc", "o globo encolhe para o canto", "ASSINATURA 1 (régua da esquerda): régua ONI em papel claro, 0 a 3; a média de três meses se forma de três termômetros pequenos que viram um ponto; a marca 2026 sobe até 2,73.",
+        ["rótulo ONI · RÉGUA TRADICIONAL DA NOAA", "marca 2026 · SET–NOV: 2,73", "selo DESDE 1950"], [(NO + "oni.ascii.txt", "dois vírgula setenta e três", "valor")]),
+"b07": ("doc", "", "Na mesma régua, as marcas antigas acendem uma a uma abaixo de 2026 (2015, 1997, 1982); 2023 aparece em cinza mais baixo.",
+        ["marcas 2015 2,59 · 1997 2,37 · 1982 2,14", "selo O MAIOR DESDE 1950 (RÉGUA TRADICIONAL)"], [(NO + "oni.ascii.txt", "dois mil e quinze", "valores")]),
+"b08": ("A", "corte para o satélite claro", "Câmera desce do Pacífico ao Sul do Brasil em Blue Marble claro; calendário pequeno com OUT–NOV em destaque.",
+        ["chip PRIMAVERA: OUT–NOV", "pergunta FOI?"], [(F_POA, "primavera chuvosa", "inserto 2,5 s, outro recorte (lembra o hook)")]),
+# ---------------- 2 · TRÊS PRIMAVERAS NO SUL ----------------
+"b09": ("G", "", "ASSINATURA 2 inteira: o RS em silhueta com a camada IMERG out+nov/2026 no gradiente real e simétrico; legenda simples marrom = abaixo da média · verde-água = acima; a câmera passa do sul para a faixa norte.",
+        ["aba 2 · TRÊS PRIMAVERAS NO SUL", "selo CHUVA · OUT–NOV 2026 × MÉDIA 2001–2020 · NASA", "legenda ABAIXO / ACIMA DA MÉDIA"], [(NA + "imerg-RS-2026-anomalia-camada.png", "marrom", "camada")]),
+"b10": ("doc", "o mapa vira canto", "Três barras horizontais em papel claro, uma por primavera (2015 · 2023 · 2026), crescendo até a % do normal, com a linha tracejada NORMAL = 100%; na palavra '2023', inserto do Sentinel-2 de 20/11/2023 2 s.",
+        ["barras RS: 2015 156% · 2023 194% · 2026 81%", "linha NORMAL 100%"], [(NA + "imerg-RS-2026.json", "oitenta e um", "valores"), (S2, "dois mil e vinte e três", "inserto 2 s, outro recorte")]),
+"b11": ("doc", "", "As barras ganham uma segunda linha: Santa Catarina.",
+        ["barras SC: 2015 148% · 2023 223% · 2026 126%"], [(NA + "imerg-SC-2026.json", "Santa Catarina", "valores")]),
+"b12": ("G", "volta ao mapa: os três estados do Sul", "Os três estados (IMERG SUL out+nov/2026): o PR em verde-água forte; pino no centro-sul do PR (máximo de 2026) e pino fantasma no Alto Uruguai (máximo de 2023); terceira linha de barras PR; inserto da foto AEN de Pitanga.",
+        ["barras PR: 2015 154% · 2023 158% · 2026 172%", "pino CENTRO DA CHUVA 2026", "pino CENTRO DA CHUVA 2023 (ALTO URUGUAI)", "cartão PITANGA (PR) · 05 NOV 2026"], [(NA + "imerg-SUL-2026-anomalia-camada.png", "Paraná", "camada"), (F_PIT, "Paraná", "inserto 2,5 s")]),
+"b13": ("B", "", "Relevo editorial navy do Sul; miniaturas dos vídeos 008 e 010 entram no canto (cards).",
+        ["card 008 (o Pacífico que passou 1997 e 2015)", "card 010 (o calor que parou antes de São Paulo)"], [(F_PIT2, "Paraná alagado", "inserto 1,5 s")]),
+"b14": ("G", "voo longo para o norte (sem corte)", "Câmera sobe até o Amazonas; camada IMERG AM out+nov/2026 em marrom; FOTO da estiagem 2026 no Amazonas.",
+        ["ficha AMAZONAS 2026: 65% · 2015: 66%", "cartão AMAZONAS · OUT 2026 (data conferida)"], [(NA + "imerg-AM-2026-anomalia-camada.png", "Amazonas", "camada"), (F_AM, "seca", "inserto 2,5 s")]),
+"b15": ("G", "volta ao Sul", "Os três estados de novo, 2026: o PR verde-água, o RS marrom; as duas réguas aparecem pequenas no canto, a da direita pisca.",
+        ["chips PARANÁ: MAIS CHUVOSA DAS TRÊS · RS: ABAIXO DO NORMAL", "na palavra 'oficialmente': régua RONI pisca"], [(NA + "imerg-SUL-2026-anomalia-camada.png", "Paraná", "camada")]),
+# ---------------- 3 · A RÉGUA DA NOAA ----------------
+"b16": ("doc", "corte com flash branco curto", "DOCUMENTO: a página do NWS PNS 26-05 (13/01/2026) em papel claro, push-in no trecho 'effective February 1, 2026' (realce por cor, sem marca-texto amarelo); depois a régua da direita (RONI) entra ao lado da ONI.",
+        ["aba 3 · A RÉGUA DA NOAA", "cartão NOAA · 1º FEV 2026", "rótulo RONI · ÍNDICE RELATIVO", "fórmula visual CAIXA DO PACÍFICO − FAIXA TROPICAL"], [(DOC_PNS, "fevereiro", "documento 3 s")]),
+"b17": ("doc", "", "ASSINATURA 1 completa: as duas réguas lado a lado; a marca 2026 desliza da esquerda (2,73) para a direita (2,15), com um traço ligando as duas.",
+        ["2,73 → 2,15 · SET–NOV 2026"], [(NO + "RONI.ascii.txt", "dois vírgula quinze", "valor")]),
+"b18": ("doc", "", "Na régua da direita, as marcas antigas acendem ACIMA de 2026 (1983 2,40 · 1997 2,28 · 2015 2,25); 2026 ganha o selo 4º; na meia oração da Austrália, selo pequeno BoM.",
+        ["marcas 1983 2,40 · 1997 2,28 · 2015 2,25", "selo 2026: 4º DESDE 1950 · POR ENQUANTO", "selo AUSTRÁLIA (BoM) · 24 NOV: ABAIXO DE 1982-83"], [(NO + "RONI.ascii.txt", "dois vírgula quarenta", "valores")]),
+"b19": ("A", "a câmera sai das réguas para o globo inteiro", "CTA ponte: o globo claro gira mostrando a faixa tropical inteira (20°S–20°N) levemente laranja; botão de inscrição 2 s.",
+        ["botão INSCREVA-SE (2 s)", "faixa 20°S–20°N desenhada"], []),
+# ---------------- 4 · O PISO DOS TRÓPICOS ----------------
+"b20": ("G", "", "ASSINATURA 3: o Pacífico de 07/12/2026 em duas faixas (Blue Marble claro + OISST ≥ 2 °C em brasa); a de cima como é; na palavra 'descontando', a de baixo perde o piso e a mancha encolhe para o leste (animação de 2 s); inserto da boia TAO no Pacífico ao entardecer.",
+        ["aba 4 · O PISO DOS TRÓPICOS", "rótulos COMO É · MENOS O PISO DOS TRÓPICOS", "cartão PACÍFICO · 07 DEZ 2026"], [(OI, "sete de dezembro", "anomalia global do dia"), (F_BOIA3, "Pacífico", "inserto 2 s")]),
+"b21": ("doc", "", "Escada de cinco degraus em papel claro, um por El Niño (1982, 1997, 2015, 2023, 2026), subindo com o valor do piso; o de 2026 em laranja.",
+        ["degraus 1982 +0,22 · 1997 +0,50 · 2015 +0,79 · 2023 +0,94 · 2026 +1,53 °C", "selo PISO = MÉDIA 20°S–20°N · CÁLCULO NOSSO · NOAA"], [(RG, "piso", "valores")]),
+"b22": ("doc", "", "Barra empilhada de 2026: embaixo o piso (cinza, 1,53), em cima o El Niño (laranja) até 3,8; ao lado, a barra de 1982 com piso fino.",
+        ["barra 2026: PISO + EL NIÑO", "barra 1982: PISO FINO"], [(RG, "piso", "valores")]),
+"b23": ("doc", "", "DOCUMENTOS: título, autores e revista dos dois artigos (2021 ERL, 2024 J. Climate) entram como fichas; depois, ilustração simples do contraste: Pacífico laranja × resto da faixa tropical, com as nuvens de chuva tropical (ícones) seguindo o contraste.",
+        ["fichas VAN OLDENBORGH ET AL. 2021 · ERL", "L'HEUREUX ET AL. 2024 · J. CLIMATE", "rótulo A CHUVA TROPICAL SEGUE O CONTRASTE"], [(DOC_ART, "estudos", "fichas 3 s")]),
+"b24": ("doc", "", "As duas réguas com a marca de 2023: 1,99 na esquerda (quase na faixa MUITO FORTE), 1,42 na direita (faixa MODERADO); faixas de cor ao lado das réguas.",
+        ["2023: 1,99 → 1,42", "faixas MODERADO 1,0–1,5 · FORTE 1,5–2,0 · MUITO FORTE ≥ 2,0"], [(NO + "RONI.ascii.txt", "um vírgula quarenta e dois", "valores")]),
+# ---------------- 5 · SUPER? ----------------
+"b25": ("doc", "corte seco com 0,5 s sem trilha", "DOCUMENTO: o boletim CPC de 12/11/2026 em papel claro; a câmera desce pelo texto; uma lupa procura 'super' e não acha (0 resultados); realce em 'strong-to-very strong' e '79%'.",
+        ["aba 5 · SUPER?", "cartão BOLETIM NOAA · 12 NOV 2026", "chip 'SUPER': 0 VEZES", "chip FORTE A MUITO FORTE · > 79% ATÉ MARÇO"], [(DOC_CPC, "boletim", "documento 4 s")]),
+"b26": ("doc", "", "Régua RONI com a linha HISTÓRICO em 2,5 acima de todas as marcas; 2026 em 2,15 abaixo; chip de probabilidade.",
+        ["linha HISTÓRICO: 2,5", "chip ~60% (OUT–DEZ / NOV–JAN) · NOAA 12/11"], [(DOC_CPC, "histórico", "trecho realçado 2 s")]),
+"b27": ("doc", "", "Gráfico de linhas diárias (nossa conta relativa) 1982, 1997, 2015 e 2026, de outubro a fevereiro; 2026 cruza a de 1997; a seta da régua oficial 2,15 → 2,5.",
+        ["picos 1982 2,57 · 2015 2,50 · 2026 2,33 · 1997 2,13", "selo CONTA NOSSA (SEM AJUSTE OFICIAL)", "seta 2,15 → 2,5"], [(RG, "conta diária", "séries")]),
+# ---------------- 6 · O QUE O NÚMERO NÃO DIZ ----------------
+"b28": ("G", "voo de volta ao Sul", "Tela dividida: à esquerda o Sentinel-2 de 20/11/2023 (cheia) com as fichas 2023 (1,99 · 1,42 · 194%); à direita o RS marrom de 2026 (2,73 · 2,15 · 81%); se a etapa 2 achar, foto do Guaíba em nível normal em 2026.",
+        ["aba 6 · O QUE O NÚMERO NÃO DIZ", "fichas 2023: 1,99 · 1,42 · CHUVA 194%", "fichas 2026: 2,73 · 2,15 · CHUVA 81%"], [(S2, "dois mil e vinte e três", "metade da tela"), (NA + "imerg-RS-2026-anomalia-camada.png", "dois mil e vinte e seis", "metade da tela"), (F_RS26, "abaixo do normal", "inserto 2 s (opcional)")]),
+"b29": ("doc", "", "Trecho do boletim CPC realçado: 'higher, though not guaranteed' com a tradução em legenda.",
+        ["MAIS PROVÁVEIS, MAS NÃO GARANTIDOS · NOAA 12/11"], [(DOC_CPC, "garantidos", "trecho 3 s")]),
+"b30": ("G", "", "Os três estados do Sul em três mapas IMERG out+nov (2015 · 2023 · 2026), lado a lado, mesma escala; um pino no máximo de cada ano acende em sequência (sul do RS → Alto Uruguai → centro-sul do PR).",
+        ["rótulos 2015 · 2023 · 2026", "pinos SUL DO RS · ALTO URUGUAI · CENTRO-SUL DO PR"], [(NA + "imerg-SUL-2015-anomalia-camada.png", "dois mil e quinze", "camada"), (NA + "imerg-SUL-2023-anomalia-camada.png", "Alto Uruguai", "camada"), (NA + "imerg-SUL-2026-anomalia-camada.png", "Paraná", "camada")]),
+"b31": ("A", "", "FOTO AEN de Pitanga (rio cheio, céu cinza) e, na palavra 'outra', o RS marrom; chip para 'você'.",
+        ["chip O TAMANHO NÃO DIZ ONDE"], [(F_PIT2, "encharcar", "tela cheia 2,5 s")]),
+"b32": ("doc", "", "DOCUMENTO: a página da previsão dez–fev do Painel El Niño nº 6 em papel claro, push-in no mapa de chuva; chip de probabilidade.",
+        ["cartão PAINEL EL NIÑO · BOLETIM 6 · NOV 2026", "chip DEZ–FEV: NORMAL A ACIMA NO SUL E SUDESTE · ABAIXO NO NORTE", "selo PROBABILIDADE PARA A ESTAÇÃO"], [(PAINEL, "Painel", "documento 3 s")]),
 # ---------------- A RESPOSTA ----------------
-"b37": ("G", "a câmera volta ao bloco inteiro", "As duas assinaturas juntas uma última vez: faixa azul sobre SP, campo vermelho ao norte, linha branca na borda; flash para 2023 (faixa no RS) e volta.",
-        ["aba A RESPOSTA", "fichas 2026: FAIXA SOBRE SP · 2023: FAIXA NO RS · SP +3,3 °C"], [(NA + "imerg-SE-CO-set-nov-anomalia-camada.png", "faixa", "camada"), (CPC + "tmax-son2026.npz", "norte", "campo"), (F_SP_IBI, "chuva", "inserto 1,5 s, outro recorte")]),
-"b38": ("doc", "", "ASSINATURA 4 resolvendo o loop: os cartões VERÃO 1983 × VERÃO 2024 do b04 voltam; o pino de Cuiabá vai para o lado de 2024; depois Goiânia, com as três fichas de primavera.",
-        ["ficha CUIABÁ: 3× OS DIAS DE CALOR → LADO 2024", "ficha GOIÂNIA: +3,1 (2015) · +2,3 (2023) · +1,3 (2026) → LADO QUENTE"], [(E5 + "era5-cidades.json", "Cuiabá", "médias"), (F_CUI, "Cuiabá", "inserto 1,5 s")]),
-"b39": ("doc", "", "O pino de São Paulo fica no meio, entre os dois cartões, oscilando; duas setas condicionais: SE A FAIXA FICA → 1983; SE A FAIXA SE DESFAZ EM JANEIRO → 2024.",
-        ["setas SE A FAIXA FICA → 1983 · SE SE DESFAZ → 2024", "selo TENDÊNCIA, NÃO CERTEZA"], [(F_SP_PED, "São Paulo", "inserto 1,5 s, outro recorte")]),
-"b40": ("B", "", "Fecho útil sobre o mapa com a linha: do lado quente, ícones de água e relógio; debaixo da faixa, ícone de SMS 40199; 'manda este vídeo' com os pinos dos dois lados acendendo.",
-        ["ficha LADO QUENTE: ÁGUA · HORAS MAIS FRESCAS · AVISOS DO INMET", "ficha DEBAIXO DA FAIXA: CEP POR SMS PARA 40199", "tela final com o vídeo 008"], [(F_BSB2, "lado quente", "reuso 2 s"), (F_SP_IBI, "faixa", "reuso 2 s com outro recorte")]),
+"b33": ("doc", "corte seco com 0,5 s sem trilha", "As duas réguas, completas, lado a lado: à esquerda 2026 no topo (2,73); à direita 2026 em 4º (2,15) com a linha de 1983 (2,40) e a linha HISTÓRICO (2,5) acima; chip 60%.",
+        ["aba A RESPOSTA", "TRADICIONAL: SIM · 2,73", "OFICIAL: AINDA NÃO · 2,15 × 2,40", "chip ~60% DE VIRAR (NOAA, NOV)"], []),
+"b34": ("G", "", "ASSINATURA 3 de novo: as duas faixas do Pacífico do mesmo dia; rótulos curtos.",
+        ["rótulos PACÍFICO + PISO · SÓ O DESTAQUE DO PACÍFICO"], [(OI, "piso", "anomalia do dia")]),
+"b35": ("G", "voo do Pacífico ao Sul do Brasil (sem corte)", "Pagamento do loop: o globo gira do Pacífico para o Brasil e para no mapa de chuva (IMERG) do Sul; ícones das três fontes: satélite da NASA, estações do INMET, Painel El Niño.",
+        ["chip O TAMANHO: PERGUNTA SOBRE O PACÍFICO", "chip A CHUVA: NO MAPA DA CHUVA", "ícones SATÉLITE · ESTAÇÕES INMET · PAINEL EL NIÑO"], [(NA + "imerg-SUL-2026-anomalia-camada.png", "mapa da chuva", "camada")]),
+"b36": ("A", "", "Fecho: tela dividida RS 2023 (Sentinel) × PR 2026 (foto AEN Pitanga); depois ícone de SMS 40199 sobre o mapa do Sul; tela final com os vídeos 008 e 010.",
+        ["chips RS: 2023 > 2026 · PR: 2026 > 2023", "ficha CEP POR SMS PARA 40199", "tela final com 008 e 010"], [(S2, "Rio Grande do Sul", "reuso 2 s"), (F_PIT, "Paraná", "reuso 2 s")]),
 }
 
-LIC = {AB: ("Agência Brasil (Paulo Pinto), CC BY 3.0 BR", "baixada"), AB2: ("Agência Brasil (Fabio Rodrigues-Pozzebom), CC BY 3.0 BR", "baixada"),
-       GO: ("NOAA/NESDIS/STAR GOES-19 GeoColor (domínio público)", "baixada"), F_SOL: ("Wikimedia Commons, HVL, CC BY 4.0", "baixada"),
-       CPC: ("NOAA PSL/CPC Global Unified Temperature (cálculo nosso)", "gerado"), NA: ("NASA GPM IMERG (GES DISC), domínio público", "gerado"),
-       E5: ("Copernicus/ECMWF ERA5 via Open-Meteo (CC BY 4.0), cálculo nosso", "gerado"), OI: ("NOAA OISST v2.1 (NCEI/PSL), domínio público", "A GERAR no dia da voz"),
+LIC = {S2: ("Copernicus Sentinel-2 (European Union), Commons, \"Attribution\"", "baixada"), "dl/boias/c2": ("NOAA Photo Library (Wea03361), domínio público", "baixada"),
+       "dl/boias/c1": ("NOAA/TAO, Commons, domínio público", "baixada"), "dl/boias/c6": ("NOAA Photo Library (Wea04312), Commons, CC BY 2.0", "baixada"),
+       "../008-": ("AEN-PR (Agência Estadual de Notícias), CC0 (LICENCAS.md do 008)", "baixada"),
+       NO: ("NOAA CPC (ONI, RONI, boletim), domínio público", "baixado"), NA: ("NASA GPM IMERG (GES DISC), domínio público; cálculo nosso", "gerado"),
+       RG: ("NOAA OISST v2.1 (NCEI/PSL), cálculo nosso", "gerado"), OI: ("NOAA OISST v2.1 (NCEI/PSL), domínio público", "A GERAR no dia da voz"),
+       DOC_PNS: ("NOAA/NWS PNS 26-05, documento público", "A BAIXAR"), DOC_ART: ("van Oldenborgh et al. 2021 (ERL, CC BY); L'Heureux et al. 2024 (J. Climate): só título/autores", "A GERAR"),
        PAINEL: ("Painel El Niño nº 6 (INMET/INPE/ANA/Cemaden/SGB/Sedec/Censipam), documento público", "A BAIXAR"),
-       "dl/fotos/": ("Agência Brasil (CC BY 3.0 BR) / Commons / governos estaduais — licença a conferir por arquivo", "A BAIXAR (plano B no comentário do arquivo)")}
+       "dl/fotos/": ("Agência Brasil (CC BY 3.0 BR) / Commons — licença a conferir por arquivo", "A BAIXAR (plano B no comentário do arquivo)")}
 
 def main():
     ids = list(bl)
@@ -160,39 +143,39 @@ def main():
                     "plano": plano, "camadas": camadas, "midias": [{"arquivo": a, "gatilho": g, "formato": f} for a, g, f in midias]})
         cenas.append({"bloco": i, "tipo": "mapa" if est in "ABG" else est, "estilo": est, "descricao": plano})
         for a, g, f in midias:
-            cenas.append({"bloco": i, "tipo": "foto" if a.startswith("dl/") else "dado", "arquivo": a, "gatilho": g, "formato": f})
+            cenas.append({"bloco": i, "tipo": "foto" if a.startswith(("dl/", "../")) else "dado", "arquivo": a, "gatilho": g, "formato": f})
         t += d
     json.dump({"_doc": "Etapa 1: plano por bloco (tempos estimados). A etapa 2 converte em cues.json amarrado ao Whisper.",
                "duracao_est_s": round(t, 1), "blocos": out}, open(A / "storyboard.json", "w"), ensure_ascii=False, indent=1)
-    json.dump({"_doc": "Lista plana de planos/mídias (nenhuma imagem de IA; dados NOAA/NASA/Copernicus, satélite GOES-19, fotos Agência Brasil/Commons com licença conferida).", "cenas": cenas},
+    json.dump({"_doc": "Lista plana de planos/mídias (nenhuma imagem de IA; dados NOAA/NASA, satélite Copernicus Sentinel-2, fotos NOAA/AEN/Agência Brasil com licença conferida, documentos públicos).", "cenas": cenas},
               open(A / "cenas.json", "w"), ensure_ascii=False, indent=1)
     for f in ("storyboard.json", "cenas.json"):
         (R / f).write_text((A / f).read_text())
     arquivos = sorted({m["arquivo"] for b in out for m in b["midias"]})
-    reais = [a for a in arquivos if a.startswith("dl/")]
+    reais = [a for a in arquivos if a.startswith(("dl/", "../"))]
     est = {k: sum(b["dur_est"] for b in out if b["estilo"] == k) for k in ("A", "B", "G", "doc")}
     eventos = sum(1 + len(b["camadas"]) + len(b["midias"]) for b in out)
-    tf = [b["t_est"] for b in out if any(m["arquivo"].startswith("dl/") for m in b["midias"])]
+    tf = [b["t_est"] for b in out if any(m["arquivo"].startswith(("dl/", "../", "dados/noaa/ensodisc")) for m in b["midias"])]
     gaps = [round(y - x) for x, y in zip(tf, tf[1:])]
-    L = ["# Storyboard: Em Relevo 010 (Por que o calor do Super El Niño parou antes de São Paulo)", "",
-         f"Etapa 1 (05/12/2026). Fonte: `shared/storyboard.py` → `shared/storyboard.json`, `shared/cenas.json` (cópias na raiz; regenere com `python3 shared/storyboard.py`). "
+    L = ["# Storyboard: Em Relevo 011 (Super El Niño: duas réguas e um mapa de chuva)", "",
+         f"Etapa 1 (09/12/2026). Fonte: `shared/storyboard.py` → `shared/storyboard.json`, `shared/cenas.json` (cópias na raiz; regenere com `python3 shared/storyboard.py`). "
          f"Duração estimada **~{int(t//60)}:{int(t%60):02d}**; {len(out)} blocos; ~{eventos} eventos visuais (~{eventos/(t/60):.0f}/min, alvo 2–4 s por evento); "
-         f"tempo por estilo: A {est['A']:.0f} s · B {est['B']:.0f} s · G {est['G']:.0f} s · doc {est['doc']:.0f} s. **Zero imagem de IA**; {len(arquivos)} mídias/dados distintos, {len(reais)} imagens reais (satélite + fotos); custo de imagem US$ 0.",
-         f"Imagem real (foto ou satélite real) nos tempos ~{', '.join(f'{int(x//60)}:{int(x%60):02d}' for x in tf)} (maior intervalo ~{max(gaps) if gaps else 0} s; regra da temporada: imagem real a cada ≤ 60–90 s).", "",
-         "## Linguagem visual (a do 002/005–009, visual v2)",
-         "- **A = satélite** (Blue Marble + relevo ETOPO/SRTM) para lugar e impacto; **B = relevo editorial** (navy) para dado e rótulo; **G = dado sobre o relevo** (Tmax CPC vermelho × azul, IMERG em azul); **doc = papel claro** para barras, grade de verões e documento.",
-         "- Câmera sempre em movimento até 2:00 (regra da temporada); trocas A↔B só no corte; cada evento amarrado à palavra (gatilho) na etapa 2. Legenda só LUGAR · DATA; créditos só na descrição.", "",
-         "## Assinaturas e fio condutor (a linha no mapa)",
-         "1. **A linha** (b03, b06–b08, b13, b15–b19, b24–b27, b37): o campo de Tmax medido (NOAA CPC, `dados/cpc/*.npz`) sobre o bloco 3D do Centro-Sul, vermelho ao norte e azul ao sul, com a isolinha 0 da anomalia em branco e pinos das capitais com o valor. Em 2023 e 2015 o mesmo mapa, com a linha em outro lugar.",
-         "2. **A faixa de chuva** (b10–b13, b17–b18, b37): IMERG set–nov/2026 em gradiente azul (a mesma recoloração da Thumb B, `embalagem/kit/previas_r2.py thumb_b`); com as duas camadas juntas, a linha corre na borda norte da faixa.",
-         "3. **O termômetro do Pacífico** (b09): peça da temporada (do 008/009) com o valor do dia.",
-         "4. **Os dois verões** (b04–b05, b28–b33, b38–b39): grade de 44 verões × 7 capitais em papel claro, 1 ponto = 1 dia de calor fora do comum (ERA5), 1983 × 2024 em destaque; os cartões 1983 × 2024 do loop voltam na RESPOSTA.", "",
+         f"tempo por estilo: A {est['A']:.0f} s · B {est['B']:.0f} s · G {est['G']:.0f} s · doc {est['doc']:.0f} s. **Zero imagem de IA**; {len(arquivos)} mídias/dados distintos, {len(reais)} imagens reais (satélite + fotos + documentos); custo de imagem US$ 0.",
+         f"Imagem real (foto, satélite ou documento real) nos tempos ~{', '.join(f'{int(x//60)}:{int(x%60):02d}' for x in tf)} (maior intervalo ~{max(gaps) if gaps else 0} s; regra da temporada: imagem real a cada ≤ 60–90 s).", "",
+         "## Linguagem visual (a do 002/005–010, visual v2)",
+         "- **A = satélite** (Blue Marble + relevo; Sentinel-2) para lugar e impacto; **B = relevo editorial** (navy); **G = dado sobre o relevo** (OISST em brasa; IMERG marrom × verde-água, gradiente real e simétrico da `tools/nasa_chuva.py --anomalia`); **doc = papel claro** para as réguas, barras, escada do piso e documentos.",
+         "- Câmera sempre em movimento até 2:00 (regra da temporada); trocas só no corte; cada evento amarrado à palavra (gatilho) na etapa 2. Legenda só LUGAR · DATA; créditos só na descrição.", "",
+         "## Assinaturas e fio condutor (é ou não é o maior?)",
+         "1. **As duas réguas** (b03, b06–b07, b15–b18, b24, b26, b33): ONI × RONI lado a lado em papel claro, com as marcas de cada El Niño. 2026 no topo da esquerda e em 4º na direita. Peça nova, código puro.",
+         "2. **O mapa marrom do RS** (b02, b09–b10, b28, b36): IMERG out+nov 2026, diferença da média, o RS em silhueta (malha IBGE `~/cache/nasa/ibge-ufs.geojson`). É a imagem da Thumb C — **na arte final e no vídeo, gradiente real e simétrico, não a prévia saturada** (condição do crivo r3).",
+         "3. **As duas leituras do mesmo dia** (b20–b22, b34): o Pacífico de 07/12/2026 (ou do dia da voz) em duas faixas, como é × menos o piso. É a imagem da Thumb A (`embalagem/kit/previas_r2.py thumb_a`), aqui animada.",
+         "4. **O termômetro do Pacífico** (b05): peça da temporada (008–010) com o valor do dia.", "",
          "## Peças novas (prioridade; simplifique de baixo para cima se faltar tempo)",
-         "1. **Campo Tmax CPC no bloco 3D**: exportar os `.npz` (2026, nov/2026, 2023, 2015) como PNG RGBA georreferenciado (vermelho > +0,3 °C, azul < −0,3 °C, transparente no meio) + a isolinha 0 suavizada como GeoJSON (skimage/contour ou marching squares em numpy) para o Remotion.",
-         "2. **Faixa IMERG** recolorida em azul (código já na `previas_r2.py`) + morph 2023 → 2026 (para 2023, rodar `tools/nasa_chuva.py --inicio 2023-09-01 --fim 2023-11-30 --bbox=-62,-34,-38,-13.5 --anomalia --mascara`; inclui o RS).",
-         "3. **Grade dos 44 verões** e dispersão chuva × dias a partir de `dados/era5/era5-cidades.json` (precisa acrescentar a chuva DJF por verão: `dados/scripts/era5_cidades.py` já baixa a série diária em `cidades-chuva.json`).",
-         "4. **GOES-19**: time-lapse 26/11–05/12 (`dl/goes/`, 1800 px) para as frentes; 03/12 e 04/12 em 7200/1800 px para a frente de dezembro.",
-         "5. Termômetro do Pacífico: reaproveitar a peça do 008/009 com `../009-*/dados/scripts/oisst_calc.py` (gera `dados/oisst-010.json` no dia da voz).", "",
+         "1. **As duas réguas** (Remotion, papel claro): duas escalas 0–3 com marcas animadas (valores de `dados/noaa/oni.ascii.txt` e `RONI.ascii.txt`), faixas MODERADO/FORTE/MUITO FORTE e a linha HISTÓRICO 2,5.",
+         "2. **RS/Sul/AM IMERG** já gerados em `dados/nasa/` (camadas georreferenciadas `.png` + `.pgw`); compor sobre o relevo claro com contorno IBGE.",
+         "3. **Duas faixas do Pacífico** do dia da voz (`dados/scripts/baixa_011.sh <dia>` + glob do dia; código da `previas_r2.py`).",
+         "4. **Escada do piso** e **barras % do normal** (papel claro) a partir de `dados/reguas-011.json` e `dados/nasa/imerg-*.json`.",
+         "5. **Documentos**: baixar PNS 26-05, Painel nº 6; renderizar `dados/noaa/ensodisc.html` em papel claro com realce por cor (sem marca-texto amarelo, que é padrão de outro canal).", "",
          "## Mídias reais e dados", "| arquivo | blocos | licença/crédito (descrição) | status |", "|---|---|---|---|"]
     for a in arquivos:
         bs = ", ".join(b["id"] for b in out if any(m["arquivo"] == a for m in b["midias"]))
@@ -202,7 +185,7 @@ def main():
     for b in out:
         L.append(f'| {b["id"]} | {int(b["t_est"]//60)}:{int(b["t_est"]%60):02d} | {b["estilo"]} | {b["plano"]} | {" · ".join(b["camadas"])} |')
     L += ["", "## Sensibilidade",
-          "Sem vítimas, sem pessoas em sofrimento, sem TV; fotos de chuva e calor com gente de longe ou de costas; enchente de 1983 só como rua/rio alagado de longe; legendas neutras LUGAR · DATA. A foto de Brasília é de 30/08 (véspera da primavera): nunca legendar como setembro nem usar como prova da primavera (crivo r3)."]
+          "Sem vítimas, sem pessoas em sofrimento, sem TV; a cheia de 2023 de longe (satélite; foto de chão com gente de longe ou de costas); legendas neutras LUGAR · DATA; nada de Rio Negro 2023 nem RS 2024 (anedotas da manada); foto do Amazonas só de 2026 e com data conferida."]
     (R / "STORYBOARD.md").write_text("\n".join(L) + "\n")
     print(len(out), "blocos;", f"{t:.0f} s;", eventos, "eventos;", len(arquivos), "mídias;", "reais em", tf, "gaps", gaps)
 

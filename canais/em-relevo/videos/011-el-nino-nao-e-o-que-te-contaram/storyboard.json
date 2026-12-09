@@ -1,0 +1,777 @@
+{
+ "_doc": "Etapa 1: plano por bloco (tempos estimados). A etapa 2 converte em cues.json amarrado ao Whisper.",
+ "duracao_est_s": 689.3,
+ "blocos": [
+  {
+   "id": "b01",
+   "cap": "PORTO ALEGRE · 20 NOV 2023",
+   "t_est": 0.4,
+   "dur_est": 9.1,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Abre no SATÉLITE Sentinel-2 de 20/11/2023, recorte de perto do baixo Jacuí e da borda de Porto Alegre, push-in lento 4 s (água barrenta em ciano suave só no fim, por máscara); na palavra 'cidade', corte seco para a FOTO de chão da cheia de nov/2023 (gente de longe).",
+   "camadas": [
+    "cartão PORTO ALEGRE · 20 NOV 2023"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/commons/copernicus-2023-11-20.jpg",
+     "gatilho": "Porto Alegre",
+     "formato": "tela cheia 4 s, push-in"
+    },
+    {
+     "arquivo": "dl/fotos/porto-alegre-cheia-nov2023.jpg",
+     "gatilho": "cidade",
+     "formato": "tela cheia 2,5 s"
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "cap": "RIO GRANDE DO SUL · OUT–NOV 2026",
+   "t_est": 9.5,
+   "dur_est": 18.5,
+   "estilo": "G",
+   "transicao": "voo: a câmera sobe do Jacuí até ver o RS inteiro (whoosh)",
+   "plano": "ASSINATURA 2 (estreia): o RS em silhueta sobre o relevo claro; a camada IMERG out+nov/2026 se pinta (marrom no centro e no sul, verde-água na faixa norte); na palavra '2023', a camada de 2023 cruza 2 s (quase todo verde-água) e volta.",
+   "camadas": [
+    "cartão RIO GRANDE DO SUL · OUT–NOV 2026",
+    "na palavra 'Pacífico': termômetro pequeno +2,73 no canto (régua tradicional)",
+    "fichas 2026: 81% · 2023: 194% DO NORMAL"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-RS-2026-anomalia-camada.png",
+     "gatilho": "Rio Grande do Sul",
+     "formato": "camada"
+    },
+    {
+     "arquivo": "dados/nasa/imerg-RS-2023-anomalia-camada.png",
+     "gatilho": "2023",
+     "formato": "camada 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "cap": "A PERGUNTA",
+   "t_est": 28.0,
+   "dur_est": 10.6,
+   "estilo": "doc",
+   "transicao": "corte seco com 0,5 s sem trilha",
+   "plano": "ASSINATURA 1 em prévia: duas réguas verticais em papel claro, sem números; a marca de 2026 sobe até o topo da esquerda e para abaixo de outra marca na direita (1 s cada).",
+   "camadas": [
+    "selo NOAA",
+    "na palavra 'você': dois chips O MAIOR DA HISTÓRIA? · A MAIOR CHUVA NO SUL?"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b04",
+   "cap": "A PERGUNTA",
+   "t_est": 38.6,
+   "dur_est": 12.1,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Câmera gira devagar do Pacífico (Blue Marble claro) até o Sul do Brasil, sem corte.",
+   "camadas": [
+    "pergunta: É OU NÃO É O MAIOR?",
+    "na palavra 'duas': as duas réguas piscam 1 s",
+    "na palavra 'mapa': silhueta do RS marrom aparece 1 s e some (o loop)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b05",
+   "cap": "1 · O TERMÔMETRO ANTIGO",
+   "t_est": 50.7,
+   "dur_est": 22.1,
+   "estilo": "A",
+   "transicao": "voo longo para oeste até o Pacífico",
+   "plano": "FOTO real da boia TAO da NOAA no convés (2 s), depois ASSINATURA 4: o globo no Pacífico; a caixa Niño 3.4 se desenha em branco e pulsa em brasa (OISST do dia).",
+   "camadas": [
+    "aba 1 · O TERMÔMETRO ANTIGO",
+    "termômetro grande +3,80 °C · 01 DEZ 2026 (atualizar no dia)",
+    "chips 1982 2,76 · 1997 2,58 · 2015 3,29 (diário)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/boias/c2.jpg",
+     "gatilho": "mede a água",
+     "formato": "inserto 2 s"
+    },
+    {
+     "arquivo": "dados/oisst-011-dia.json",
+     "gatilho": "três vírgula oitenta",
+     "formato": "valor do dia"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "cap": "1 · O TERMÔMETRO ANTIGO",
+   "t_est": 72.8,
+   "dur_est": 20.9,
+   "estilo": "doc",
+   "transicao": "o globo encolhe para o canto",
+   "plano": "ASSINATURA 1 (régua da esquerda): régua ONI em papel claro, 0 a 3; a média de três meses se forma de três termômetros pequenos que viram um ponto; a marca 2026 sobe até 2,73.",
+   "camadas": [
+    "rótulo ONI · RÉGUA TRADICIONAL DA NOAA",
+    "marca 2026 · SET–NOV: 2,73",
+    "selo DESDE 1950"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/noaa/oni.ascii.txt",
+     "gatilho": "dois vírgula setenta e três",
+     "formato": "valor"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "cap": "1 · O TERMÔMETRO ANTIGO",
+   "t_est": 93.7,
+   "dur_est": 20.3,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Na mesma régua, as marcas antigas acendem uma a uma abaixo de 2026 (2015, 1997, 1982); 2023 aparece em cinza mais baixo.",
+   "camadas": [
+    "marcas 2015 2,59 · 1997 2,37 · 1982 2,14",
+    "selo O MAIOR DESDE 1950 (RÉGUA TRADICIONAL)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/noaa/oni.ascii.txt",
+     "gatilho": "dois mil e quinze",
+     "formato": "valores"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "cap": "1 · O TERMÔMETRO ANTIGO",
+   "t_est": 114.0,
+   "dur_est": 15.8,
+   "estilo": "A",
+   "transicao": "corte para o satélite claro",
+   "plano": "Câmera desce do Pacífico ao Sul do Brasil em Blue Marble claro; calendário pequeno com OUT–NOV em destaque.",
+   "camadas": [
+    "chip PRIMAVERA: OUT–NOV",
+    "pergunta FOI?"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/porto-alegre-cheia-nov2023.jpg",
+     "gatilho": "primavera chuvosa",
+     "formato": "inserto 2,5 s, outro recorte (lembra o hook)"
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "cap": "2 · TRÊS PRIMAVERAS NO SUL",
+   "t_est": 129.8,
+   "dur_est": 20.6,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "ASSINATURA 2 inteira: o RS em silhueta com a camada IMERG out+nov/2026 no gradiente real e simétrico; legenda simples marrom = abaixo da média · verde-água = acima; a câmera passa do sul para a faixa norte.",
+   "camadas": [
+    "aba 2 · TRÊS PRIMAVERAS NO SUL",
+    "selo CHUVA · OUT–NOV 2026 × MÉDIA 2001–2020 · NASA",
+    "legenda ABAIXO / ACIMA DA MÉDIA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-RS-2026-anomalia-camada.png",
+     "gatilho": "marrom",
+     "formato": "camada"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "cap": "2 · TRÊS PRIMAVERAS NO SUL",
+   "t_est": 150.4,
+   "dur_est": 19.9,
+   "estilo": "doc",
+   "transicao": "o mapa vira canto",
+   "plano": "Três barras horizontais em papel claro, uma por primavera (2015 · 2023 · 2026), crescendo até a % do normal, com a linha tracejada NORMAL = 100%; na palavra '2023', inserto do Sentinel-2 de 20/11/2023 2 s.",
+   "camadas": [
+    "barras RS: 2015 156% · 2023 194% · 2026 81%",
+    "linha NORMAL 100%"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-RS-2026.json",
+     "gatilho": "oitenta e um",
+     "formato": "valores"
+    },
+    {
+     "arquivo": "dl/commons/copernicus-2023-11-20.jpg",
+     "gatilho": "dois mil e vinte e três",
+     "formato": "inserto 2 s, outro recorte"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "cap": "2 · TRÊS PRIMAVERAS NO SUL",
+   "t_est": 170.3,
+   "dur_est": 18.9,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "As barras ganham uma segunda linha: Santa Catarina.",
+   "camadas": [
+    "barras SC: 2015 148% · 2023 223% · 2026 126%"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-SC-2026.json",
+     "gatilho": "Santa Catarina",
+     "formato": "valores"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "cap": "2 · TRÊS PRIMAVERAS NO SUL",
+   "t_est": 189.2,
+   "dur_est": 26.8,
+   "estilo": "G",
+   "transicao": "volta ao mapa: os três estados do Sul",
+   "plano": "Os três estados (IMERG SUL out+nov/2026): o PR em verde-água forte; pino no centro-sul do PR (máximo de 2026) e pino fantasma no Alto Uruguai (máximo de 2023); terceira linha de barras PR; inserto da foto AEN de Pitanga.",
+   "camadas": [
+    "barras PR: 2015 154% · 2023 158% · 2026 172%",
+    "pino CENTRO DA CHUVA 2026",
+    "pino CENTRO DA CHUVA 2023 (ALTO URUGUAI)",
+    "cartão PITANGA (PR) · 05 NOV 2026"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-SUL-2026-anomalia-camada.png",
+     "gatilho": "Paraná",
+     "formato": "camada"
+    },
+    {
+     "arquivo": "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/01-pitanga-aereo-cheia-2.jpg",
+     "gatilho": "Paraná",
+     "formato": "inserto 2,5 s"
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "cap": "2 · TRÊS PRIMAVERAS NO SUL",
+   "t_est": 216.0,
+   "dur_est": 22.7,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Relevo editorial navy do Sul; miniaturas dos vídeos 008 e 010 entram no canto (cards).",
+   "camadas": [
+    "card 008 (o Pacífico que passou 1997 e 2015)",
+    "card 010 (o calor que parou antes de São Paulo)"
+   ],
+   "midias": [
+    {
+     "arquivo": "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/06-pitanga-rio-cheio-ceu-cinza.jpg",
+     "gatilho": "Paraná alagado",
+     "formato": "inserto 1,5 s"
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "cap": "2 · TRÊS PRIMAVERAS NO SUL",
+   "t_est": 238.6,
+   "dur_est": 14.0,
+   "estilo": "G",
+   "transicao": "voo longo para o norte (sem corte)",
+   "plano": "Câmera sobe até o Amazonas; camada IMERG AM out+nov/2026 em marrom; FOTO da estiagem 2026 no Amazonas.",
+   "camadas": [
+    "ficha AMAZONAS 2026: 65% · 2015: 66%",
+    "cartão AMAZONAS · OUT 2026 (data conferida)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-AM-2026-anomalia-camada.png",
+     "gatilho": "Amazonas",
+     "formato": "camada"
+    },
+    {
+     "arquivo": "dl/fotos/amazonas-seca-2026.jpg",
+     "gatilho": "seca",
+     "formato": "inserto 2,5 s"
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "cap": "2 · TRÊS PRIMAVERAS NO SUL",
+   "t_est": 252.7,
+   "dur_est": 16.1,
+   "estilo": "G",
+   "transicao": "volta ao Sul",
+   "plano": "Os três estados de novo, 2026: o PR verde-água, o RS marrom; as duas réguas aparecem pequenas no canto, a da direita pisca.",
+   "camadas": [
+    "chips PARANÁ: MAIS CHUVOSA DAS TRÊS · RS: ABAIXO DO NORMAL",
+    "na palavra 'oficialmente': régua RONI pisca"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-SUL-2026-anomalia-camada.png",
+     "gatilho": "Paraná",
+     "formato": "camada"
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "cap": "3 · A RÉGUA DA NOAA",
+   "t_est": 268.8,
+   "dur_est": 18.5,
+   "estilo": "doc",
+   "transicao": "corte com flash branco curto",
+   "plano": "DOCUMENTO: a página do NWS PNS 26-05 (13/01/2026) em papel claro, push-in no trecho 'effective February 1, 2026' (realce por cor, sem marca-texto amarelo); depois a régua da direita (RONI) entra ao lado da ONI.",
+   "camadas": [
+    "aba 3 · A RÉGUA DA NOAA",
+    "cartão NOAA · 1º FEV 2026",
+    "rótulo RONI · ÍNDICE RELATIVO",
+    "fórmula visual CAIXA DO PACÍFICO − FAIXA TROPICAL"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/docs/pns26-05_Relative_ONI.pdf",
+     "gatilho": "fevereiro",
+     "formato": "documento 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "cap": "3 · A RÉGUA DA NOAA",
+   "t_est": 287.3,
+   "dur_est": 8.2,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "ASSINATURA 1 completa: as duas réguas lado a lado; a marca 2026 desliza da esquerda (2,73) para a direita (2,15), com um traço ligando as duas.",
+   "camadas": [
+    "2,73 → 2,15 · SET–NOV 2026"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/noaa/RONI.ascii.txt",
+     "gatilho": "dois vírgula quinze",
+     "formato": "valor"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "cap": "3 · A RÉGUA DA NOAA",
+   "t_est": 295.5,
+   "dur_est": 35.1,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Na régua da direita, as marcas antigas acendem ACIMA de 2026 (1983 2,40 · 1997 2,28 · 2015 2,25); 2026 ganha o selo 4º; na meia oração da Austrália, selo pequeno BoM.",
+   "camadas": [
+    "marcas 1983 2,40 · 1997 2,28 · 2015 2,25",
+    "selo 2026: 4º DESDE 1950 · POR ENQUANTO",
+    "selo AUSTRÁLIA (BoM) · 24 NOV: ABAIXO DE 1982-83"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/noaa/RONI.ascii.txt",
+     "gatilho": "dois vírgula quarenta",
+     "formato": "valores"
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "cap": "3 · A RÉGUA DA NOAA",
+   "t_est": 330.6,
+   "dur_est": 13.7,
+   "estilo": "A",
+   "transicao": "a câmera sai das réguas para o globo inteiro",
+   "plano": "CTA ponte: o globo claro gira mostrando a faixa tropical inteira (20°S–20°N) levemente laranja; botão de inscrição 2 s.",
+   "camadas": [
+    "botão INSCREVA-SE (2 s)",
+    "faixa 20°S–20°N desenhada"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b20",
+   "cap": "4 · O PISO DOS TRÓPICOS",
+   "t_est": 344.3,
+   "dur_est": 19.2,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "ASSINATURA 3: o Pacífico de 07/12/2026 em duas faixas (Blue Marble claro + OISST ≥ 2 °C em brasa); a de cima como é; na palavra 'descontando', a de baixo perde o piso e a mancha encolhe para o leste (animação de 2 s); inserto da boia TAO no Pacífico ao entardecer.",
+   "camadas": [
+    "aba 4 · O PISO DOS TRÓPICOS",
+    "rótulos COMO É · MENOS O PISO DOS TRÓPICOS",
+    "cartão PACÍFICO · 07 DEZ 2026"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/oisst-011-dia.json",
+     "gatilho": "sete de dezembro",
+     "formato": "anomalia global do dia"
+    },
+    {
+     "arquivo": "dl/boias/c6.jpg",
+     "gatilho": "Pacífico",
+     "formato": "inserto 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b21",
+   "cap": "4 · O PISO DOS TRÓPICOS",
+   "t_est": 363.5,
+   "dur_est": 33.7,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Escada de cinco degraus em papel claro, um por El Niño (1982, 1997, 2015, 2023, 2026), subindo com o valor do piso; o de 2026 em laranja.",
+   "camadas": [
+    "degraus 1982 +0,22 · 1997 +0,50 · 2015 +0,79 · 2023 +0,94 · 2026 +1,53 °C",
+    "selo PISO = MÉDIA 20°S–20°N · CÁLCULO NOSSO · NOAA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/reguas-011.json",
+     "gatilho": "piso",
+     "formato": "valores"
+    }
+   ]
+  },
+  {
+   "id": "b22",
+   "cap": "4 · O PISO DOS TRÓPICOS",
+   "t_est": 397.2,
+   "dur_est": 17.8,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Barra empilhada de 2026: embaixo o piso (cinza, 1,53), em cima o El Niño (laranja) até 3,8; ao lado, a barra de 1982 com piso fino.",
+   "camadas": [
+    "barra 2026: PISO + EL NIÑO",
+    "barra 1982: PISO FINO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/reguas-011.json",
+     "gatilho": "piso",
+     "formato": "valores"
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "cap": "4 · O PISO DOS TRÓPICOS",
+   "t_est": 415.1,
+   "dur_est": 27.5,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "DOCUMENTOS: título, autores e revista dos dois artigos (2021 ERL, 2024 J. Climate) entram como fichas; depois, ilustração simples do contraste: Pacífico laranja × resto da faixa tropical, com as nuvens de chuva tropical (ícones) seguindo o contraste.",
+   "camadas": [
+    "fichas VAN OLDENBORGH ET AL. 2021 · ERL",
+    "L'HEUREUX ET AL. 2024 · J. CLIMATE",
+    "rótulo A CHUVA TROPICAL SEGUE O CONTRASTE"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/docs/artigos-f7.png",
+     "gatilho": "estudos",
+     "formato": "fichas 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "cap": "4 · O PISO DOS TRÓPICOS",
+   "t_est": 442.6,
+   "dur_est": 15.4,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "As duas réguas com a marca de 2023: 1,99 na esquerda (quase na faixa MUITO FORTE), 1,42 na direita (faixa MODERADO); faixas de cor ao lado das réguas.",
+   "camadas": [
+    "2023: 1,99 → 1,42",
+    "faixas MODERADO 1,0–1,5 · FORTE 1,5–2,0 · MUITO FORTE ≥ 2,0"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/noaa/RONI.ascii.txt",
+     "gatilho": "um vírgula quarenta e dois",
+     "formato": "valores"
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "cap": "5 · SUPER?",
+   "t_est": 458.0,
+   "dur_est": 16.1,
+   "estilo": "doc",
+   "transicao": "corte seco com 0,5 s sem trilha",
+   "plano": "DOCUMENTO: o boletim CPC de 12/11/2026 em papel claro; a câmera desce pelo texto; uma lupa procura 'super' e não acha (0 resultados); realce em 'strong-to-very strong' e '79%'.",
+   "camadas": [
+    "aba 5 · SUPER?",
+    "cartão BOLETIM NOAA · 12 NOV 2026",
+    "chip 'SUPER': 0 VEZES",
+    "chip FORTE A MUITO FORTE · > 79% ATÉ MARÇO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/noaa/ensodisc.html",
+     "gatilho": "boletim",
+     "formato": "documento 4 s"
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "cap": "5 · SUPER?",
+   "t_est": 474.1,
+   "dur_est": 12.7,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Régua RONI com a linha HISTÓRICO em 2,5 acima de todas as marcas; 2026 em 2,15 abaixo; chip de probabilidade.",
+   "camadas": [
+    "linha HISTÓRICO: 2,5",
+    "chip ~60% (OUT–DEZ / NOV–JAN) · NOAA 12/11"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/noaa/ensodisc.html",
+     "gatilho": "histórico",
+     "formato": "trecho realçado 2 s"
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "cap": "5 · SUPER?",
+   "t_est": 486.8,
+   "dur_est": 32.7,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Gráfico de linhas diárias (nossa conta relativa) 1982, 1997, 2015 e 2026, de outubro a fevereiro; 2026 cruza a de 1997; a seta da régua oficial 2,15 → 2,5.",
+   "camadas": [
+    "picos 1982 2,57 · 2015 2,50 · 2026 2,33 · 1997 2,13",
+    "selo CONTA NOSSA (SEM AJUSTE OFICIAL)",
+    "seta 2,15 → 2,5"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/reguas-011.json",
+     "gatilho": "conta diária",
+     "formato": "séries"
+    }
+   ]
+  },
+  {
+   "id": "b28",
+   "cap": "6 · O QUE O NÚMERO NÃO DIZ",
+   "t_est": 519.4,
+   "dur_est": 25.1,
+   "estilo": "G",
+   "transicao": "voo de volta ao Sul",
+   "plano": "Tela dividida: à esquerda o Sentinel-2 de 20/11/2023 (cheia) com as fichas 2023 (1,99 · 1,42 · 194%); à direita o RS marrom de 2026 (2,73 · 2,15 · 81%); se a etapa 2 achar, foto do Guaíba em nível normal em 2026.",
+   "camadas": [
+    "aba 6 · O QUE O NÚMERO NÃO DIZ",
+    "fichas 2023: 1,99 · 1,42 · CHUVA 194%",
+    "fichas 2026: 2,73 · 2,15 · CHUVA 81%"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/commons/copernicus-2023-11-20.jpg",
+     "gatilho": "dois mil e vinte e três",
+     "formato": "metade da tela"
+    },
+    {
+     "arquivo": "dados/nasa/imerg-RS-2026-anomalia-camada.png",
+     "gatilho": "dois mil e vinte e seis",
+     "formato": "metade da tela"
+    },
+    {
+     "arquivo": "dl/fotos/rs-primavera-2026.jpg",
+     "gatilho": "abaixo do normal",
+     "formato": "inserto 2 s (opcional)"
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "cap": "6 · O QUE O NÚMERO NÃO DIZ",
+   "t_est": 544.5,
+   "dur_est": 10.3,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Trecho do boletim CPC realçado: 'higher, though not guaranteed' com a tradução em legenda.",
+   "camadas": [
+    "MAIS PROVÁVEIS, MAS NÃO GARANTIDOS · NOAA 12/11"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/noaa/ensodisc.html",
+     "gatilho": "garantidos",
+     "formato": "trecho 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b30",
+   "cap": "6 · O QUE O NÚMERO NÃO DIZ",
+   "t_est": 554.8,
+   "dur_est": 18.5,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Os três estados do Sul em três mapas IMERG out+nov (2015 · 2023 · 2026), lado a lado, mesma escala; um pino no máximo de cada ano acende em sequência (sul do RS → Alto Uruguai → centro-sul do PR).",
+   "camadas": [
+    "rótulos 2015 · 2023 · 2026",
+    "pinos SUL DO RS · ALTO URUGUAI · CENTRO-SUL DO PR"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-SUL-2015-anomalia-camada.png",
+     "gatilho": "dois mil e quinze",
+     "formato": "camada"
+    },
+    {
+     "arquivo": "dados/nasa/imerg-SUL-2023-anomalia-camada.png",
+     "gatilho": "Alto Uruguai",
+     "formato": "camada"
+    },
+    {
+     "arquivo": "dados/nasa/imerg-SUL-2026-anomalia-camada.png",
+     "gatilho": "Paraná",
+     "formato": "camada"
+    }
+   ]
+  },
+  {
+   "id": "b31",
+   "cap": "6 · O QUE O NÚMERO NÃO DIZ",
+   "t_est": 573.3,
+   "dur_est": 13.4,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "FOTO AEN de Pitanga (rio cheio, céu cinza) e, na palavra 'outra', o RS marrom; chip para 'você'.",
+   "camadas": [
+    "chip O TAMANHO NÃO DIZ ONDE"
+   ],
+   "midias": [
+    {
+     "arquivo": "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/06-pitanga-rio-cheio-ceu-cinza.jpg",
+     "gatilho": "encharcar",
+     "formato": "tela cheia 2,5 s"
+    }
+   ]
+  },
+  {
+   "id": "b32",
+   "cap": "6 · O QUE O NÚMERO NÃO DIZ",
+   "t_est": 586.7,
+   "dur_est": 19.6,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "DOCUMENTO: a página da previsão dez–fev do Painel El Niño nº 6 em papel claro, push-in no mapa de chuva; chip de probabilidade.",
+   "camadas": [
+    "cartão PAINEL EL NIÑO · BOLETIM 6 · NOV 2026",
+    "chip DEZ–FEV: NORMAL A ACIMA NO SUL E SUDESTE · ABAIXO NO NORTE",
+    "selo PROBABILIDADE PARA A ESTAÇÃO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/docs/painel-el-nino-6.pdf",
+     "gatilho": "Painel",
+     "formato": "documento 3 s"
+    }
+   ]
+  },
+  {
+   "id": "b33",
+   "cap": "A RESPOSTA",
+   "t_est": 606.2,
+   "dur_est": 25.1,
+   "estilo": "doc",
+   "transicao": "corte seco com 0,5 s sem trilha",
+   "plano": "As duas réguas, completas, lado a lado: à esquerda 2026 no topo (2,73); à direita 2026 em 4º (2,15) com a linha de 1983 (2,40) e a linha HISTÓRICO (2,5) acima; chip 60%.",
+   "camadas": [
+    "aba A RESPOSTA",
+    "TRADICIONAL: SIM · 2,73",
+    "OFICIAL: AINDA NÃO · 2,15 × 2,40",
+    "chip ~60% DE VIRAR (NOAA, NOV)"
+   ],
+   "midias": []
+  },
+  {
+   "id": "b34",
+   "cap": "A RESPOSTA",
+   "t_est": 631.3,
+   "dur_est": 12.3,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "ASSINATURA 3 de novo: as duas faixas do Pacífico do mesmo dia; rótulos curtos.",
+   "camadas": [
+    "rótulos PACÍFICO + PISO · SÓ O DESTAQUE DO PACÍFICO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/oisst-011-dia.json",
+     "gatilho": "piso",
+     "formato": "anomalia do dia"
+    }
+   ]
+  },
+  {
+   "id": "b35",
+   "cap": "A RESPOSTA",
+   "t_est": 643.6,
+   "dur_est": 18.5,
+   "estilo": "G",
+   "transicao": "voo do Pacífico ao Sul do Brasil (sem corte)",
+   "plano": "Pagamento do loop: o globo gira do Pacífico para o Brasil e para no mapa de chuva (IMERG) do Sul; ícones das três fontes: satélite da NASA, estações do INMET, Painel El Niño.",
+   "camadas": [
+    "chip O TAMANHO: PERGUNTA SOBRE O PACÍFICO",
+    "chip A CHUVA: NO MAPA DA CHUVA",
+    "ícones SATÉLITE · ESTAÇÕES INMET · PAINEL EL NIÑO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/nasa/imerg-SUL-2026-anomalia-camada.png",
+     "gatilho": "mapa da chuva",
+     "formato": "camada"
+    }
+   ]
+  },
+  {
+   "id": "b36",
+   "cap": "A RESPOSTA",
+   "t_est": 662.2,
+   "dur_est": 27.2,
+   "estilo": "A",
+   "transicao": "",
+   "plano": "Fecho: tela dividida RS 2023 (Sentinel) × PR 2026 (foto AEN Pitanga); depois ícone de SMS 40199 sobre o mapa do Sul; tela final com os vídeos 008 e 010.",
+   "camadas": [
+    "chips RS: 2023 > 2026 · PR: 2026 > 2023",
+    "ficha CEP POR SMS PARA 40199",
+    "tela final com 008 e 010"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/commons/copernicus-2023-11-20.jpg",
+     "gatilho": "Rio Grande do Sul",
+     "formato": "reuso 2 s"
+    },
+    {
+     "arquivo": "../008-el-nino-pacifico-passou-1997-2015/dl/fotos-candidatas/01-pitanga-aereo-cheia-2.jpg",
+     "gatilho": "Paraná",
+     "formato": "reuso 2 s"
+    }
+   ]
+  }
+ ]
+}
