@@ -2,10 +2,18 @@
 
 Base: `pesquisa/psico-sensivel-2026-12-09/RELATORIO.md` §5 (mosaicos `thumbs/mosaico-nicho-venc.jpg` × `mosaico-nicho-flop.jpg`, 16 cada). Layout, fontes e cores: `visual.md` §Thumb (design system). Regras gerais: `conhecimento/thumbnails/README.md`.
 
+## Lição do Rodrigo (09/12/2026, não reabrir)
+**As thumbs seguem o padrão das vencedoras do nicho, não invenção.** O 1º trio do piloto (aquarela bonita, Mira serena, texto creme pequeno em Liberation Narrow, poste na chuva, "Was it me?" em itálico) foi reprovado por ele: *"não gostei de nenhuma, fogem muito do padrão das vencedoras que identificamos"*. O trio refeito (`videos/001-notice-everything/embalagem/thumb-{A,B,C}-r3.jpg`) copia a **gramática** do mosaico vencedor (`pesquisa/psico-sensivel-2026-12-09/thumbs/mosaico-nicho-venc.jpg`), nunca a arte:
+- fundo **quase preto** (tinta/navy), 1 luz só; nada de cor viva, nada de "bonito/aconchegante";
+- **emoção forte e legível a 160 px**: chorando, rosto escondido nos joelhos, sorriso forçado com lágrima (nunca expressão serena/pensativa);
+- texto **grande** (3–5 palavras, 2–3 linhas ocupando ~metade da largura) em **Anton** caixa alta, **branco + 1 linha amarela**, contorno escuro e sombra; é o **núcleo do título**;
+- antes de propor, coloque as 3 no mosaico vencedor (`mosaico-com-nossas.jpg`) e veja se parecem da mesma família.
+- Crivo r3 (09/12): reprovou a thumb que **repetia a frase literal do título** ("I'M FINE." com título "…Hears 'I'm Fine'…"): núcleo do título sim, frase literal não; e a lágrima precisa ler a 320 px (senão "sorriso forçado" vira "sorriso").
+
 ## Regras do canal
 1. **O texto nunca cobre o rosto da Mira** (Rodrigo, 09/12/2026). O rosto fica numa metade/terço; o texto na outra zona (layouts em `visual.md` §Thumb). Conferir no QA a 320×180.
-2. **2–4 palavras** (vencedores: mediana 4,5; ≤ 3 palavras não separa aqui), texto = **núcleo do título sem repetir a frase** (13/16 vencedores).
-3. **Fundo escuro** (9/16 vencedores; floppados usam cores vivas): fundo ardósia/tinta da paleta; texto creme `#EDE6D8` com 1 palavra em ocre `#C9962E`.
+2. **3–5 palavras** (vencedores: mediana 4,5; ≤ 3 palavras não separa aqui), texto = **núcleo do título sem repetir a frase literal** (13/16 vencedores; crivo r3 do piloto).
+3. **Fundo escuro** (9/16 vencedores; floppados usam cores vivas): fundo tinta/navy quase preto; texto **branco `#F6F3EC` com 1 linha amarela `#F4B840`** em Anton (desde 09/12/2026; antes creme/ocre em Liberation Narrow, reprovado pelo Rodrigo por ficar pequeno e apagado no feed).
 4. **Emoção legível** na Mira: triste/sobrecarregada vence (4 de 5 personagens ilustrados vencedores estavam tristes).
 5. Sem rosto real, sem terapeuta, sem apresentador IA, sem emoji, sem seta vermelha, sem moldura.
 6. Base gerada **sem texto** (Codex) e texto composto no código (Pillow/Remotion), sempre.
@@ -14,8 +22,8 @@ Base: `pesquisa/psico-sensivel-2026-12-09/RELATORIO.md` §5 (mosaicos `thumbs/mo
 | padrão | `padrao_thumb` | composição | evidência |
 |---|---|---|---|
 | **P1 Mira emocionada + "quem"** | `rosto-emocao` | close da Mira no terço direito (olhos marejados/sobrecarga), metade esquerda lavada escura com 2–4 palavras | venc #1, #9, #14, #15; "cry easily" venceu em 3 canais (Elevate 1.991×) |
-| **P2 Silhueta solitária no escuro + consequência curta** | `cena-acao` | Mira de costas (≥ 35% da altura) sob 1 luz (poste, janela), cardigã = única cor quente; texto no escuro | 5/16 venc × 0/16 flop (#4, #5, #6, #12, #13) |
-| **P3 Fala interior entre aspas + espaço vazio** | `objeto-simbolo` | quarto/parede quase vazio ou plongée da cama, Mira pequena num canto ou embaixo; frase em 1ª pessoa entre aspas em itálico | 4/16 venc × 1/16 flop; **Hipótese** (n pequeno) |
+| **P2 Silhueta solitária no escuro + consequência curta** | `cena-acao` | Mira encolhida/de costas (≥ 35–50% da altura) num lugar quase preto sob 1 luz (luar, janela), rosto escondido; texto Anton no escuro |  5/16 venc × 0/16 flop (#4, #5, #6, #12, #13) |
+| **P3 Fala interior / frase que contradiz** | `objeto-simbolo` | cena escura com a frase dominante no topo (Anton branco); a frase **contradiz ou responde** o título, nunca o repete (ex. testado: título "…Hears 'I'm Fine.'…" + thumb "SHE'S NOT.") | 4/16 venc × 1/16 flop; **Hipótese** (n pequeno) |
 O **controle** (até haver placar do canal) = P1. P2 e P3 exploram. Os 3 padrões nunca se repetem no mesmo vídeo.
 
 ## Bases de referência (Codex, 09/12/2026)
@@ -23,4 +31,5 @@ O **controle** (até haver placar do canal) = P1. P2 e P3 exploram. Os 3 padrõe
 - Nota do crivo r2 do piloto: no P2 a Mira tem de ocupar ≥ 35% da altura (a 12–15% some no feed); no P3 em plongée ela tem de ler como **insônia** (olhos abertos, travesseiro, celular), nunca como corpo deitado.
 
 ## Aprendizados
+- 09/12/2026 · piloto: trio 1 reprovado pelo Rodrigo (fora do padrão vencedor); trio r3 → crivo da casa aprovou A (`rosto-emocao`, "SENSITIVE PEOPLE HEAR IT") e C (`cena-acao`, "THEY NOTICE FIRST"), reprovou B ("“I'M FINE.”" repetia o título; 2 mulheres parecidas). Bases Codex em `videos/001-notice-everything/thumbs/bases*.json`.
 (placar `embalagem_variantes.py placar --canal <slug>` e CTR do Studio, com data)

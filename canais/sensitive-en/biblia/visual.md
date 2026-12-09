@@ -106,10 +106,11 @@ Estimativa de 25 min: ~120–150 ilustrações + ~10 fotos + ~8 vídeos reais + 
 Regras e padrões: `thumb.md`. Ferramenta: `../remotion/tools/thumb_texto.py <base> <saida> --texto "LINHA1|LINHA2" --zona esq|dir|topo --estilo caps|fala --ocre N` (gera também a prévia 320×180). Prévias do piloto: `refs/thumb-layouts.jpg`.
 | padrão | zona do rosto/figura | zona do texto | fonte e cor |
 |---|---|---|---|
-| **P1 `rosto-emocao`** | rosto da Mira no **terço direito** (olhar lateral, emoção legível) | metade **esquerda**, centralizada na vertical | Liberation Sans Narrow Bold caixa alta 120–150 px; creme + última linha ocre; contorno tinta 6 px + sombra |
-| **P2 `cena-acao`** | Mira de costas ≥ 35% da altura no terço direito, sob 1 luz quente | 2/3 **esquerdos** escuros | idem P1, 2 palavras, 150–170 px |
-| **P3 `objeto-simbolo`** | Mira embaixo/centro (plongée) ou pequena num canto | **topo central** sobre área lisa escura | Cormorant Garamond itálico **pesado** entre aspas tipográficas, 130–150 px, creme |
-- **Tamanho mínimo legível:** a 160 px de largura (1/8), a altura de letra precisa de ≥ 11 px → caixa alta ≥ 90 px e itálico ≥ 110 px na arte 1280×720. Máx. 2 linhas, 2–4 palavras.
+| **P1 `rosto-emocao`** | rosto da Mira na **metade direita**, chorando/sobrecarregada | metade **esquerda**, centralizada na vertical | **Anton** caixa alta 180–200 px (`--estilo anton --largura 560`), branco + última linha amarela; contorno tinta 6 px + sombra |
+| **P2 `cena-acao`** | Mira encolhida/de costas ≥ 35–50% da altura no terço direito, quarto/rua quase preto, 1 luz fria | ~55% **esquerdos** escuros | idem P1, 3 palavras |
+| **P3 `objeto-simbolo`** | cena escura (Mira ou outra pessoa com emoção legível) na metade de baixo | **topo**, 1–2 linhas | Anton branco + amarelo, frase que contradiz/responde o título (nunca repete) |
+Tipografia desde 09/12/2026 (Rodrigo: thumbs no padrão das vencedoras): **Anton** (`../remotion/public/fonts/Anton-Regular.ttf`, OFL), branco `#F6F3EC` + amarelo `#F4B840`. Creme/ocre em Liberation Narrow e itálico Cormorant ficaram pequenos e apagados no feed (trio reprovado). Na **tela do vídeo** (cartelas/legendas) segue Cormorant + creme/ocre (§5).
+- **Tamanho mínimo legível:** a 160 px de largura (1/8), a altura de letra precisa de ≥ 11 px → caixa alta ≥ 90 px na arte 1280×720 (alvo 180–200 px em Anton). Máx. 3 linhas, 3–5 palavras.
 - **O texto nunca toca o rosto** (Rodrigo, 09/12/2026): o prompt da base já descreve a zona vazia ("the LEFT half is a calm dark slate-blue wash, empty"); confira a prévia de 320 px antes de entregar.
 - Base sempre sem texto (Codex, 1536×864 → 1280×720), sem moldura, sem rosto real.
 
