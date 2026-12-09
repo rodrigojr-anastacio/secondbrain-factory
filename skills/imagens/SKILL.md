@@ -52,3 +52,7 @@ Procedimento-base: `playbooks/produzir-video.md` §3 (parágrafo "Imagens") e §
 3. **Registrar:** prompt e estilo do canal em **`canais/<slug>/biblia/visual.md`**; preço real, incidente de saldo e armadilha de ferramenta (vale para todos) em `conhecimento/anti-padroes.md`. Sempre com **data e fonte**; sem dado = **Hipótese**.
 4. **Commitar:** `git add $V/ETAPA2.md $V/cenas.json $V/roteiro.py` (+ conhecimento; imagens ficam fora do git) e
    `git commit -m "<canal>/<NNN>: imagens (I geradas, US$ X, 0 faltando)"`.
+
+## Planos reais de banco (Pexels, 09/12/2026)
+- Cenas com `"fonte": "stock_foto"|"stock_video"` não vão para o gerador de IA: `tools/.venv/bin/python tools/stock_pexels.py cenas $V/cenas.json --saida $V` baixa para `$V/stock/` (foto ≥ 1920 px, vídeo mp4 1080p; US$ 0), grava `stock/CREDITOS.json` e não repete id já usado em outro vídeo do canal (`canais/<slug>/stock-usados.json`).
+- Crédito só na descrição: `stock_pexels.py creditos $V` imprime "Stock footage/photos: Pexels — autores" (a skill `pacote-youtube` cola). Busca/baixa avulsa: `buscar`/`baixar`.

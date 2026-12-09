@@ -40,3 +40,7 @@ Procedimento-base: `playbooks/produzir-video.md` §4. Modelo recomendado: **opus
 3. **Registrar:** aprendizado vai para **`canais/<slug>/biblia/visual.md`** (do canal deste vídeo) com **data e fonte**; só sobe para `conhecimento/` o que for **comprovadamente geral** (ferramenta, custo, processo); sem dado = **Hipótese**.
 4. **Commitar:** `git add $V/roteiro.py $V/STORYBOARD.md $V/storyboard.json $V/cenas.json $V/ETAPA1.md` e
    `git commit -m "<canal>/<NNN>: storyboard (P planos, I imagens, reuso R%)"`.
+
+## Planos reais de banco (Pexels, desde 09/12/2026; só canais que a bíblia liberar, ex. psico-sensível)
+- No `cenas.json`, plano real = `{"id": "S001", "fonte": "stock_foto"|"stock_video", "busca": "<query em inglês>", "dur": <s do plano>}` (sem `prompt`; sem `fonte` = IA, como sempre).
+- Marque os planos reais de propósito: o `fonte` fica no `cenas.json` para medir retenção IA × real depois. Canais atuais não mudam.
