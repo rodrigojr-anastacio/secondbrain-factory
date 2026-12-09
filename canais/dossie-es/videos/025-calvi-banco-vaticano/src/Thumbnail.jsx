@@ -5,13 +5,11 @@ import { TYPE, DISPLAY, PAPEL, ROJO, TINTA, PASTA } from './Video.jsx';
 
 const stencil = loadStencil('normal', { weights: ['700'] });
 
-// 024 El Outfit de Chicago. 3 conceitos DIFERENTES (EMBALAGEM.md, crivo r3):
-// A (objeto-simbolo): estojo de violino com o vão da Thompson cheio de fichas; carimbo "MAFIA DE CHICAGO" (vermelho, letras cor papel) na tampa.
-// B (cena-acao): mãos passando envelope, letreiro de Hollywood (letras compostas aqui nas 9 placas) e "SIN CAPONE" no céu.
-// C (documento-evidencia): ficha policial de Capone; placa preta com "CHICAGO 1931" (ano da ficha do Bureau of Prisons, jun/1931, segundo HistoryNet).
+// 025 Calvi y el banco del Vaticano. 3 conceitos (EMBALAGEM.md, crivo r3): A objeto-simbolo (cofre + escudo + coppola), B documento-evidencia (acción al portador), C cena-acao (Palermo 1979). Composição da etapa 2.
+// PENDENTE etapa 2: o corpo abaixo ainda é a composição do 024 (textos MAFIA DE CHICAGO / SIN CAPONE / CHICAGO 1931); reescrever com os textos do 025 (A "MAFIA SICILIANA"; B "AL PORTADOR" + "MAFIA SICILIANA" manuscrito; C "MAFIA SICILIANA" + sello "1979").
 const Aba = () => (
   <div style={{ position: 'absolute', right: 34, top: 0, background: PASTA, padding: '14px 28px 12px', borderRadius: '0 0 14px 14px',
-    fontFamily: TYPE, fontSize: 30, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 024</div>
+    fontFamily: TYPE, fontSize: 30, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 025</div>
 );
 const img = (n, st = {}) => <Img src={staticFile(`img/${n}.jpg`)} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', ...st }} />;
 

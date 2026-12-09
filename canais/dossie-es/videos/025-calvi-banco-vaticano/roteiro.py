@@ -143,13 +143,352 @@ FAR = ", seen from far away, no bodies, no blood"
 ILEG = "the writing only as faint completely illegible blurred lines, no readable letters or numbers"
 NOWARM = ", no warm amber glow"
 
-SB = []
+# Personagens ("resembling" só para figura pública, nunca foto; adultos realistas, roupa da época)
+SINDONA69 = "a slim man of about forty-nine in 1969 resembling Michele Sindona, receding dark hair combed back, thin face, thin smile, dark suit"
+SINDONA79 = "a gaunt man of about fifty-nine in 1979 resembling Michele Sindona, grey receding hair, thin tired face, rumpled grey suit"
+PAULVI = "an elderly pope of about seventy-two in 1969 resembling Pope Paul VI, white cassock and white skullcap, thin face, deep-set eyes"
+CALVI72 = "a man of about fifty-two in 1972 resembling Roberto Calvi, receding dark hair, thick dark moustache, heavy-lidded eyes, dark suit"
+CALVI82 = "a man of about sixty-one in 1981 resembling Roberto Calvi, thinning grey hair, grey moustache, tired heavy-lidded eyes, dark suit"
+MARCINKUS = "a very tall broad-shouldered American bishop of about fifty in 1971 resembling Paul Marcinkus, square face, black clerical suit with a white collar and a small pectoral cross"
+GAMBINO = "a man of about thirty-nine in 1979 resembling John Gambino, dark hair, square face, dark suit and open collar"
+BONTATE = "a man of about forty in 1978 resembling Stefano Bontate, dark wavy hair, sideburns, elegant dark suit"
+INZERILLO = "a man of about thirty-five in 1978 resembling Salvatore Inzerillo, dark hair, round face, open-collar shirt"
+SOMOZA = "a heavy-set man of about fifty-two in 1977 resembling Anastasio Somoza Debayle, black moustache, dark hair, dark suit and tie"
+SERBAN = "a psychiatrist of about fifty in 1979, glasses, grey suit, white shirt"
+GIULIANO = "a police chief of about forty-eight in 1979 resembling Boris Giuliano, thick dark moustache, dark hair, short-sleeved white shirt"
+AMBROSOLI = "a lawyer of about forty-five in 1979 resembling Giorgio Ambrosoli, short dark hair, glasses, dark suit and tie"
+FALCONE = "an investigating judge of about forty-one in 1980 resembling Giovanni Falcone, short dark beard and moustache, dark hair, white shirt and dark tie"
+DIOTALLEVI = "a man of about thirty-eight in 1982 resembling Ernesto Diotallevi, dark hair, square jaw, dark leather jacket"
+CARBONI = "a man of about fifty in 1982 resembling Flavio Carboni, wavy greying hair, tanned face, light grey suit"
+BIAGI = "a TV journalist of about sixty-six in 1986 resembling Enzo Biagi, grey hair, glasses, grey suit"
+PISANO = "a senator of about sixty-two in 1986 resembling Giorgio Pisanò, grey hair, glasses, dark suit"
+HNILICA = "a bishop of about sixty-five in 1986 resembling Pavel Hnilica, round face, glasses, black cassock with a purple sash"
+CALO = "a man of about fifty-four in 1985 resembling Pippo Calò, receding grey hair, glasses, dark suit"
+CIANCIMINO = "a man of about fifty-six in 1980 resembling Vito Ciancimino, glasses, grey hair, thick moustache, dark suit"
+BUSCETTA = "a man of about sixty-three in 1991 resembling Tommaso Buscetta, tinted glasses, dark hair, dark suit"
+BADALAMENTI = "a heavy old man of about sixty in 1983 resembling Gaetano Badalamenti, grey hair, broad face, open-collar white shirt"
+MANNOIA = "a man of about forty in 1991 resembling Francesco Marino Mannoia, dark hair, moustache, plain sweater"
+GELLI = "a man of about sixty-two in 1981 resembling Licio Gelli, grey hair combed back, glasses, elegant dark suit"
+GIUFFRE = "a heavy grey-haired man of about sixty in 2005 resembling Antonino Giuffrè, glasses, plain dark jacket"
+PLANE = "plain white airliner without any logo, without any number or lettering"
+POL = "police officers in plain dark jackets without any badge or insignia"
+
+SB = [
+ # N001 NY, out/1979: da cabine sai um banqueiro ferido na perna
+ ["nyc_1979_night|Tenth Avenue in Manhattan at night in October 1979, wet street, fire escapes, a lit public phone booth on a corner, yellow taxis" + SEM + NOWARM,
+  f"booth_exit|{SINDONA79} stepping out of a lit public phone booth at night, limping, one hand on the door" + SEM,
+  "leg_bandage|Close-up of a man's grey trouser leg rolled up on a hospital stretcher, a clean white gauze bandage around the calf, no blood"],
+ # N002 diz que o sequestraram; psiquiatra: merece um Óscar
+ ["phone_receiver|A telephone receiver hanging from its cord inside an empty lit public phone booth at night" + SEM,
+  f"hospital_exam|{SERBAN} examining {SINDONA79}, who lies in a bed in a private hospital room in 1979" + SEM,
+  "clipboard_notes|A doctor's hand writing notes on a clipboard beside a hospital bed, close-up, " + ILEG],
+ # N003 Michele Sindona, negócios do Vaticano; escondido em Palermo com a máfia
+ [f"sindona_portrait|{SINDONA79} standing in a dim Manhattan hotel suite, looking at the viewer" + SEM + "@@MICHELE SINDONA",
+  "vatican_dome|The dome of Saint Peter's Basilica seen across the rooftops of Rome at dusk in the 1970s, cold light" + SEM + NOWARM,
+  "palermo_alley_night|A narrow alley in Palermo at night in 1979, laundry lines, green shutters, a single lit window" + SEM],
+ # N004 TODA la historia: Sindona, Calvi, banco do Vaticano, dinheiro da máfia
+ [f"two_bankers|{SINDONA69} and {CALVI72} shaking hands in a wood-panelled Milan bank office in the early 1970s" + SEM,
+  "ior_tower|The round medieval Tower of Nicholas V inside Vatican City, seat of the Vatican bank, seen from a courtyard, grey sky" + SEM + NOFLAG,
+  "palermo_dawn|The bay of Palermo with Monte Pellegrino at dawn, small fishing boats" + SEM,
+  "ledger_cap|A thick closed dark leather ledger with crossed keys embossed on its cover lying on a dark desk, a black Sicilian flat cap resting on it, cold side light" + SEM],
+ # N005 La Revista: Time, nov/1969; venda secreta no Palácio Apostólico
+ ["magazine_1969|A 1969 newsmagazine lying open on a desk, a black and white photograph of a pope on one page, " + ILEG,
+  "apostolic_palace|The Apostolic Palace at the Vatican seen from Saint Peter's Square in 1969, a few windows lit at evening" + SEM + NOFLAG,
+  "papal_study|A grand papal study with tall windows, a large desk with papers, red damask walls, empty, cold light" + SEM + NOWARM,
+  f"secret_meeting|{PAULVI} seated at a desk listening to {SINDONA69}, who holds an open folder, in a palace room" + SEM + "@@PABLO VI"],
+ # N006 Paulo VI vende as ações da Immobiliare; comprador: Sindona, advogado siciliano
+ ["immobiliare_hq|A large 1960s modern office block in Rome with a construction crane beside it" + SEM,
+  "rome_building_site|A 1960s construction site in Rome with apartment blocks rising and tall cranes" + SEM,
+  "share_bundle|A bundle of old share certificates tied with a ribbon on a desk, " + ILEG,
+  "palace_handshake|Close-up of two hands shaking over a desk in a palace room, one in a white sleeve, one in a dark suit sleeve",
+  f"sindona_signing|{SINDONA69} signing papers at a long table with lawyers around him" + SEM,
+  "patti_town|The small Sicilian seaside town of Patti on a hill above the Tyrrhenian Sea" + SEM],
+ # N007 41 anos depois, tribunal de Roma: a máfia lavava dinheiro no banco do Vaticano
+ ["rome_court|The exterior of the Rome courthouse at Piazzale Clodio in 2010, a grey day" + SEM + NOFLAG,
+  "judgment_book|A thick bound court judgment lying on a wooden bench, " + ILEG,
+  "counting_machine|Stacks of banknotes passing through a bank counting machine, close-up"],
+ # N008 Il Post: dinheiro de John Gambino; Bontate, Inzerillo
+ [f"gambino|{GAMBINO} in a Brooklyn social club in the late 1970s, looking at the viewer" + SEM + "@@JOHN GAMBINO",
+  "brooklyn_street|A Brooklyn street in the 1970s with brownstones and parked cars" + SEM,
+  f"bontate|{BONTATE} in the garden of a villa near Palermo" + SEM + "@@STEFANO BONTATE",
+  f"inzerillo|{INZERILLO} standing by a car on a Palermo street" + SEM + "@@SALVATORE INZERILLO",
+  "milan_bank_1970|A Milan private bank hall in 1970 with marble counters and clerks" + SEM],
+ # N009 o dinheiro deixa rastro: um cheque
+ ["drawer_cash|A desk drawer pulled open, full of banknote bundles, in a 1970s office",
+  "blank_cheque|A blank 1970s bank cheque on a desk beside a fountain pen, " + ILEG,
+  "lamp_papers|Papers spread on a desk under a lamp at night, close-up, " + ILEG],
+ # N010 El Cheque: Zurique, 11/12/1972, conta Ehrenkreuz
+ ["zurich_1972|The Bahnhofstrasse in Zurich in winter 1972, trams, light snow, bank facades" + SEM + NOFLAG,
+  "swiss_bank_hall|The hushed hall of a Swiss private bank in 1972, a clerk at a wooden counter" + SEM,
+  "stamp_slip|A bank clerk's hand stamping a transfer slip, close-up, " + ILEG,
+  "account_ledger|An account ledger page with a column of figures, a pen pointing at one line, " + ILEG],
+ # N011 Calvi, Banco Ambrosiano; Zitropo inflada
+ [f"calvi_portrait|{CALVI72} at his desk in the Banco Ambrosiano in Milan" + SEM + "@@ROBERTO CALVI",
+  "ambrosiano_hq|The stone facade of the Banco Ambrosiano headquarters in Milan in the 1970s" + SEM,
+  "milan_court|A Milan courtroom in the 1980s, judges at a high bench" + SEM + NOFLAG,
+  "luxembourg_1972|The old town of Luxembourg with its fortress walls in 1972" + SEM + NOFLAG,
+  f"deal_signing|{SINDONA69} and {CALVI72} signing a contract across a desk" + SEM,
+  "lira_stacks|Bundles of 1970s Italian lira banknotes stacked on a table, close-up"],
+ # N012 Sindona leva Calvi a Marcinkus, do IOR
+ [f"marcinkus|{MARCINKUS} walking through a Vatican courtyard" + SEM + "@@PAUL MARCINKUS",
+  f"meeting_1971|{SINDONA69} introducing {CALVI72} to {MARCINKUS} in a Vatican reception room" + SEM,
+  "ior_door|A heavy wooden door inside a medieval Vatican tower, a brass plate without any lettering" + SEM,
+  "ior_vault|A vaulted room inside the Vatican bank with old steel safes and a clerk in a black cassock" + SEM],
+ # N013 Calvi busca países sem perguntas
+ ["globe_desk|An old globe on a banker's desk, a hand turning it, close-up",
+  "tropical_bank|A white colonial bank building among palm trees in the tropics in the 1970s" + SEM],
+ # N014 El Decreto: Manágua, 12/03/1977, decreto 616 de Somoza
+ ["managua_1977|Managua in 1977, a low city by a lake with volcanoes behind and empty lots left by the 1972 earthquake" + SEM + NOFLAG,
+  f"somoza|{SOMOZA} signing a document at a desk in a presidential office" + SEM + "@@ANASTASIO SOMOZA",
+  "decree_sheet|An official decree typed on a sheet with a round seal, lying on a desk, " + ILEG,
+  "lake_managua|Lake Managua with the Momotombo volcano in the distance, hot hazy light" + SEM],
+ # N015 sucursal do Ambrosiano; poder à Cisalpine (Bahamas); Marcinkus no conselho
+ ["managua_branch|A small modern bank office in Managua in 1977 with ceiling fans and one teller" + SEM,
+  "notary_stamp|A notary's hand stamping a power of attorney, close-up, " + ILEG,
+  "nassau_1971|Nassau harbour in the Bahamas in the 1970s, ships and pastel colonial buildings" + SEM + NOFLAG,
+  "cisalpine_office|A colonial-style bank office in Nassau with louvered windows and a ceiling fan" + SEM,
+  "board_backs|A boardroom table in Nassau with bankers in light suits and one very tall man in a black clerical suit, seen from behind" + SEM,
+  f"marcinkus_board|{MARCINKUS} seated at a boardroom table among bankers" + SEM],
+ # N016 Guardia di Finanza: financiou Somoza; ofereceu aos sandinistas, recusaram; empréstimos perdidos
+ ["gdf_folder|An Italian finance police report in a grey folder on a desk, " + ILEG,
+  "somoza_hill|The fortified hill of the presidential compound in Managua in 1978, walls and a gate" + SEM + NOFLAG,
+  "sandinista_ridge|Guerrilla fighters in plain civilian clothes walking along a jungle ridge in Nicaragua in 1978, seen from far away" + SEM + NOFLAG,
+  "envelope_back|A hand pushing an envelope back across a wooden table, close-up",
+  "loan_files|A pile of loan files on a desk, " + ILEG],
+ # N017 Managua é a porta; dono sem nome; Calvi pede ao Vaticano
+ ["panama_1977|Panama City by the bay in 1977, low towers and palm trees" + SEM + NOFLAG,
+  "decree_sheet",
+  "vatican_dome"],
+ # N018 Las Acciones: Milão, 26/07/1977, carta ao IOR
+ ["milan_1977|The Duomo square in Milan in July 1977, trams and pedestrians" + SEM + NOFLAG,
+  "letter_fold|A typed business letter on plain letterhead being folded into an envelope, " + ILEG,
+  "ambrosiano_hq"],
+ # N019 500 ações ao portador da United Trading; sem nome
+ ["bearer_shares|A stack of ornate green bearer share certificates with rows of coupons, " + ILEG,
+  "panama_office|A small office in Panama with a ceiling fan and empty desks" + SEM,
+  "share_light|A hand holding a single bearer share certificate up to a window, close-up, " + ILEG,
+  "ior_vault",
+  "bank_safe|An old steel bank safe with a combination dial, its door open, a stack of certificates inside" + SEM],
+ # N020 depósitos via IOR a Lugano; margem; ≥ 12 fantasmas, telefonista
+ ["lugano_lake|The Lugano lakefront in the 1970s with bank buildings and mountains" + SEM + NOFLAG,
+  "telex_print|A 1970s telex machine printing a transfer order, close-up, " + ILEG,
+  "ior_clerk|A priest clerk in a black cassock at an adding machine in an old vaulted office" + SEM,
+  "coins_hand|A few coins sliding from a stack into a clerk's hand, close-up",
+  "nameplates|A wall of small brass company nameplates in an office lobby in Panama, all blank" + SEM,
+  "switchboard|A telephone switchboard operator with a headset in a 1970s office in Nassau" + SEM,
+  "cisalpine_office"],
+ # N021 inspetores do Banco da Itália não separam; em Palermo um policial
+ ["inspectors|Bank of Italy inspectors in suits going through boxes of files in a bank archive in 1978" + SEM,
+  "mixed_files|Two piles of files mixed together on a table, papers spilling, close-up, " + ILEG,
+  "bank_italy|Palazzo Koch, seat of the Bank of Italy, on Via Nazionale in Rome" + SEM + NOFLAG,
+  "palermo_1979|A Palermo street in 1979 with scooters and small old Fiats" + SEM],
+ # N022 Las Maletas: aeroporto de Palermo, jun/1979, US$ 500 mil
+ ["palermo_airport|Palermo airport in 1979, a " + PLANE + " parked on the apron, mountains behind" + SEM,
+  "baggage_hall|A 1979 airport baggage hall with suitcases on a belt and " + POL + SEM,
+  "suitcases_cash|Two open leather suitcases full of bundled dollar banknotes on an inspection table" + SEM,
+  "dollar_hands|A police officer's hands lifting a bundle of dollars out of a suitcase, close-up"],
+ # N023 Boris Giuliano: heroína; cheques de Di Cristina; caderneta de Sindona
+ [f"giuliano|{GIULIANO} in his office at the Palermo police headquarters" + SEM + "@@BORIS GIULIANO",
+  "heroin_packets|Plastic packets of white powder on a police table, seen from above" + SEM,
+  "cordon_1978|A Palermo street corner in 1978 cordoned off by police, a covered shape on the pavement" + FAR,
+  "cheques_desk|A few crumpled bank cheques laid out on a police desk under a lamp, " + ILEG,
+  "passbook|A small savings passbook open on a desk, " + ILEG,
+  f"giuliano_night|{GIULIANO} reading papers late at night under a desk lamp" + SEM,
+  "police_hq|The Palermo police headquarters building in 1979" + SEM + NOFLAG],
+ # N024 julho: Ambrosoli (Sindona condenado em 1986); Giuliano no Bar Lux
+ [f"ambrosoli|{AMBROSOLI} at his desk among stacks of bank files" + SEM + "@@GIORGIO AMBROSOLI",
+  "milan_night|A quiet residential street in Milan at night in July 1979, a car parked by a building entrance" + FAR,
+  "assizes_1986|The Milan Court of Assizes in 1986, a defendant's cage and judges at the bench" + SEM + NOFLAG,
+  "milan_court",
+  "bar_counter|The counter of a small Palermo café in the morning in 1979, a cup of coffee and coins on the counter" + SEM,
+  "bar_street|A café on a Palermo street on a July morning in 1979, police cars stopped in front" + FAR,
+  "man_walking|A young man in a light jacket walking away down a Palermo street, seen from behind" + SEM],
+ # N025 Sindona some de NY; farsa, ferida incluída; escondido em Palermo
+ ["hotel_pierre|The Hotel Pierre on Fifth Avenue in New York at dusk in 1979" + SEM + NOFLAG,
+  "disguise|A false beard and a grey wig lying on a hotel bed beside a closed passport" + SEM,
+  "palermo_alley_night",
+  "judgment_book"],
+ # N026 de onde saía o dinheiro de quem o escondia; outro aeroporto
+ ["suitcases_cash",
+  "jfk_1980|The JFK airport terminal in New York in winter 1980, " + PLANE + " at the gates" + SEM + NOFLAG,
+  "counting_machine"],
+ # N027 La Heroína: JFK, 16/01/1980, 24 kg; Gallarate, 40 kg
+ ["customs_jfk|US customs officers in plain dark jackets opening a suitcase on a steel inspection table at JFK airport in 1980" + SEM,
+  "heroin_rows|Packages of heroin wrapped in plastic laid in rows on a table, seen from above" + SEM,
+  "gallarate_warehouse|A warehouse near Milan in 1980 with " + POL + " searching crates" + SEM,
+  "lombardy_fog|A flat foggy industrial town in Lombardy in winter 1980" + SEM,
+  "heroin_packets"],
+ # N028 Falcone; maio: 55 denunciados
+ [f"falcone|{FALCONE} at his desk in the Palace of Justice in Palermo, piles of files" + SEM + "@@GIOVANNI FALCONE",
+  "palace_justice|The massive facade of the Palace of Justice in Palermo" + SEM + NOFLAG,
+  "police_report|A thick police report bound with string on a desk, " + ILEG,
+  "arrests_night|Police cars with lights on a Palermo street at night, men led to the cars" + FAR,
+  f"falcone_reading|{FALCONE} reading a file, pen in hand" + SEM],
+ # N029 Spatola, Inzerillo, Gambino: heroína aos EUA; escutas; empregados de banco
+ ["clan_table|Three men in suits at a restaurant table in Palermo in 1979, seen from a distance" + SEM,
+  "freighter|A freighter crossing the Atlantic at dusk" + SEM + NOFLAG,
+  "wiretap|A 1980 reel-to-reel tape recorder with headphones on a police desk" + SEM,
+  "exchange_counter|A bank teller counting dollars and lire at an exchange counter in 1980" + SEM,
+  "nervous_clerk|A nervous bank clerk behind a counter in Palermo in 1980" + SEM],
+ # N030 os mesmos sobrenomes; "extrañamente, no se denunciaba a Sindona"
+ ["order_line|A typed judicial order page, a pen underlining one line, close-up, " + ILEG,
+  f"falcone_writing|{FALCONE} writing by hand at night" + SEM,
+  "sindona_portrait",
+  "gambino"],
+ # N031 Sindona preso em NY: 65 acusações (Franklin); o outro banqueiro livre; Lima
+ ["foley_square|The federal courthouse at Foley Square in New York in 1980" + SEM + NOFLAG,
+  "jury_1980|A jury of men and women in a 1980 federal courtroom" + SEM + NOFLAG,
+  f"sindona_trial|{SINDONA79} seated at a defence table in a courtroom" + SEM,
+  "franklin_closed|A Long Island bank branch in 1974 with its doors closed and people waiting outside" + SEM,
+  "calvi_portrait"],
+ # N032 El Banco de Lima: 11/10/1979, Andino; Banco de la Nación sócio
+ ["lima_1979|Plaza San Martín in Lima in 1979, colonial buildings and old cars" + SEM + NOFLAG,
+  "andino_office|A new bank office in Lima in 1979 with glass doors and a reception desk" + SEM,
+  "banco_nacion|The neoclassical headquarters of the Banco de la Nación in Lima" + SEM + NOFLAG,
+  "lima_signing|Peruvian and Italian bankers signing papers at a table in Lima in 1979" + SEM,
+  "miraflores|The cliffs of Miraflores in Lima above the Pacific under a grey sky" + SEM],
+ # N033 perito: US$ 1.094 mi via Lima; maio/1981 Congresso peruano
+ ["telex_lima|A 1979 bank telex room in Lima with machines printing transfers" + SEM,
+  "expert_desk|A desk piled with photocopied bank records and a calculator, " + ILEG,
+  "peru_congress|The Legislative Palace of Peru in Lima" + SEM + NOFLAG,
+  "congress_hearing|A Peruvian congressional committee hearing in 1981, congressmen at a long table" + SEM + NOFLAG,
+  "nameplates",
+  "telex_print"],
+ # N034 jul/1981 Calvi condenado; cartas do IOR; capital a US$ 75 mi
+ [f"calvi_verdict|{CALVI82} in a Milan courtroom in 1981, listening to the verdict" + SEM,
+  "prison_walls|The walls of a small prison in Lombardy in 1981" + SEM,
+  "patronage_letter|A short typed letter on plain letterhead with a signature, a fountain pen beside it, " + ILEG,
+  "drawer_envelope|A hand sliding a sealed envelope into a desk drawer, close-up",
+  "andino_office",
+  "vault_trolley|Stacks of dollar banknotes on a bank vault trolley" + SEM],
+ # N035 Freedman: Exocet, Malvinas; Ambrosiano reclama US$ 184 mi; jun/1982 Calvi foge
+ ["warship_atlantic|A grey warship at sea in the South Atlantic in 1982, seen from far away" + SEM + NOFLAG,
+  "missile_rail|An anti-ship missile on a launch rail on a ship deck, plain grey with no markings" + SEM,
+  "london_cable|A British intelligence officer reading a cable in a London office in 1982" + SEM,
+  "lima_officers|Two officers in plain khaki shirts without insignia talking in a Lima office in 1982" + SEM,
+  "andino_office",
+  "loss_ledger|A ledger page with one large figure circled in ink, " + ILEG,
+  "calvi_portrait"],
+ # N036 CTA de inscrição: 2 planos calmos de reuso, nada no canto superior direito, sem rótulo
+ ["miraflores#aberto",
+  "lima_1979#aberto"],
+ # N037 El Sobre: Ronchi dei Legionari, noite de 11/06/1982
+ ["ronchi_night|A small regional airport near Trieste at night in 1982, a small private jet without any markings on the apron" + SEM,
+  "envelope_jet|Two men's hands exchanging a thick envelope beside a private jet at night, close-up",
+  "trieste_night|Trieste and its bay at night in 1982, lights on the water" + SEM + NOFLAG,
+  "jet_taxi|A small private jet without any markings taxiing at night" + SEM],
+ # N038 Diotallevi, por Carboni; passaporte "Gian Roberto Calvini" e liras
+ [f"diotallevi|{DIOTALLEVI} standing by a car at night" + SEM + "@@ERNESTO DIOTALLEVI",
+  f"carboni|{CARBONI} on the phone in a hotel room" + SEM + "@@FLAVIO CARBONI",
+  "fake_passport|An Italian passport lying open on a car seat, the photo page blurred, " + ILEG,
+  "lire_envelope|A bundle of Italian lira notes in an open envelope, close-up"],
+ # N039 US$ 19 mi desviados; Diotallevi US$ 530 mil
+ ["transfer_form|A bank transfer form and a calculator on a desk, close-up, " + ILEG,
+  "account_slip|A hand writing an account number on a small slip of paper, " + ILEG,
+  "money_split|Two piles of dollar banknotes being divided on a table by two pairs of hands"],
+ # N040 Londres 15/06; Blackfriars 18/06; suicídio; papéis na TV quatro anos depois
+ ["london_1982|The Thames in London at dawn in June 1982 with Saint Paul's Cathedral" + SEM + NOFLAG,
+  "blackfriars_dawn|Blackfriars Bridge in London at dawn, scaffolding under one arch, a police boat on the river" + FAR,
+  "coroner_court|A London coroner's court in 1982, wood panelling and a jury box" + SEM + NOFLAG,
+  "tv_1986|A 1980s television set in an Italian living room showing a studio talk show" + SEM],
+ # N041 El Maletín: Roma, 01/04/1986, programa de Enzo Biagi; senador abre a pasta
+ ["rai_studio|An Italian television studio in 1986 with cameras, studio lights and a host's desk" + SEM,
+  f"biagi|{BIAGI} at the host desk in a TV studio" + SEM + "@@ENZO BIAGI",
+  "bellows_case|A worn black leather bellows briefcase on a studio table, its flap open" + SEM,
+  f"pisano|{PISANO} opening a briefcase on a TV studio table" + SEM + "@@GIORGIO PISANÒ"],
+ # N042 documentos, chaves, fotos; Carboni atesta; a família, gente do Vaticano
+ ["case_contents|Documents, a ring of keys and photographs spread out on a table beside a briefcase, " + ILEG,
+  f"carboni_tv|{CARBONI} speaking in a TV studio under bright lights" + SEM,
+  "keys_close|A ring of small old keys on a table, close-up",
+  "prosecutor_office|A Rome prosecutor's office in the 1980s, files on shelves" + SEM,
+  "villa_gate|The gate of an Italian villa at dusk" + SEM + NOWARM,
+  "vatican_corridor|A long marble corridor in the Vatican with a priest walking away" + SEM],
+ # N043 Hnilica; Genebra: ~US$ 240 mi por razões morais, sem responsabilidade legal
+ [f"hnilica|{HNILICA} in a study with icons on the wall" + SEM + "@@PAVEL HNILICA",
+  "judge_file|An Italian investigating judge reading a file in an office in 1989" + SEM,
+  "geneva_1984|The Geneva lakefront in 1984 with the Jet d'Eau fountain" + SEM + NOFLAG,
+  "geneva_table|Bankers in suits around a long conference table in Geneva, documents in front of them" + SEM,
+  "pen_sign|A fountain pen signing an agreement, close-up, " + ILEG,
+  "ior_tower"],
+ # N044 Sindona: café com cianeto em Voghera; arquivado como suicídio; a pasta
+ ["voghera_prison|A high-security prison in Voghera, Lombardy, in 1986, concrete walls and a guard tower" + SEM,
+  "paper_cup|A paper cup of coffee on a steel tray in a prison cell, close-up",
+  "steel_cell|A bare prison cell with a cot and a steel table" + SEM,
+  "ambulance_gate|An ambulance leaving a prison gate at dawn" + FAR,
+  "case_closed|The bellows briefcase closed on an empty table under a lamp" + SEM,
+  "bellows_case"],
+ # N045 El Rescate: Vigevano, 18/12/1972, sequestro de Pietro Torielli
+ ["vigevano|The Renaissance Piazza Ducale in Vigevano on a foggy winter day in 1972" + SEM + NOFLAG,
+  "fog_car|A dark car parked on a foggy country road at night in 1972" + FAR,
+  "ransom_bag|A sports bag full of lira banknotes on the seat of a car" + SEM,
+  "dawn_road|A man walking alone along a country road at dawn in February" + FAR],
+ # N046 tribunal de Roma segue o resgate: Ambrosiano e IOR; Calò; Ciancimino
+ ["rome_court",
+  "judgment_book",
+  "notes_machine|Lira banknotes being fed into a bank counting machine, close-up",
+  "ambrosiano_hq",
+  "ior_vault",
+  f"calo|{CALO} in a courtroom cage, arms folded" + SEM + "@@PIPPO CALÒ",
+  f"ciancimino|{CIANCIMINO} in a Palermo office" + SEM + "@@VITO CIANCIMINO",
+  "palermo_city_hall|Palazzo delle Aquile, the city hall of Palermo" + SEM + NOFLAG],
+ # N047 absolvidos; "a Calvi o mataram"; armas à ditadura argentina nas Malvinas
+ ["verdict_2010|A judge reading a verdict in a Rome courtroom in 2010" + SEM + NOFLAG,
+  "leaving_court|Three elderly men leaving a courtroom, seen from behind" + SEM,
+  "blackfriars_dawn",
+  "arms_crates|Wooden crates being loaded onto a cargo plane at night" + FAR + NOFLAG,
+  "warship_atlantic"],
+ # N048 o dinheiro até o banco do Papa; quem cobrou, contaram os mafiosos
+ ["ior_tower",
+  "ledger_cap",
+  "clan_table"],
+ # N049 La Frente: 03/10/1991, Buscetta recorda uma cena no Brasil
+ [f"buscetta|{BUSCETTA} testifying behind a screen in an Italian courtroom" + SEM + "@@TOMMASO BUSCETTA",
+  "court_1991|An Italian courtroom in 1991 with judges and lawyers" + SEM + NOFLAG,
+  "rio_bay|The bay of Rio de Janeiro with Sugarloaf Mountain in the early 1980s" + SEM + NOFLAG,
+  "brazil_veranda|The veranda of a house in Brazil with palm trees, two older men talking at a table" + SEM],
+ # N050 Badalamenti: a revista, o dedo na testa; Calò, "o caixa"
+ [f"badalamenti|{BADALAMENTI} on a veranda holding a magazine" + SEM + "@@GAETANO BADALAMENTI",
+  "magazine_bridge|An open 1982 magazine on a table with a photograph of a bridge over a river, " + ILEG,
+  f"forehead|{BADALAMENTI} touching his forehead with his index finger, looking at someone off frame" + SEM,
+  f"buscetta_listen|{BUSCETTA} listening on a veranda, serious" + SEM,
+  f"calo_street|{CALO} on a Rome street in 1985" + SEM,
+  "cash_box|A metal cash box full of banknotes, close-up"],
+ # N051 Mannoia (Calò e Gelli); Giuffrè: o dinheiro nunca voltou
+ [f"mannoia|{MANNOIA} speaking to investigators in a bare room" + SEM + "@@FRANCESCO MARINO MANNOIA",
+  f"gelli|{GELLI} in an elegant villa study" + SEM + "@@LICIO GELLI",
+  f"giuffre|{GIUFFRE} testifying by video link, seen on a courtroom screen in 2005" + SEM + "@@ANTONINO GIUFFRÈ",
+  "empty_vault|An empty bank vault with open safe-deposit drawers" + SEM,
+  "transcript|A typed testimony transcript on a table, " + ILEG,
+  "ambrosiano_hq"],
+ # N052 ninguém viu; os três contam o mesmo: o dinheiro era da máfia e ela o reclamou
+ ["witness_screen|A witness screen in a courtroom with a silhouette behind it" + SEM,
+  "transcript",
+  "counting_machine",
+  "farmhouse_table|Men in flat caps around a table in a Sicilian farmhouse at night, faces in shadow" + SEM],
+ # N053 Cierre. La Cabina
+ ["booth_exit",
+  "nyc_1979_night",
+  "phone_receiver"],
+ # N054 a máfia o escondia; o dinheiro no banco de Calvi e no do Papa; Badalamenti e a testa
+ ["palermo_alley_night",
+  "ambrosiano_hq",
+  "vatican_dome",
+  "badalamenti",
+  "forehead"],
+ # N055 aforismo
+ ["ledger_cap",
+  "bank_safe"],
+ # N056 pergunta final
+ ["vatican_dome",
+  "ior_tower",
+  "booth_exit"],
+]
 
 _NOTXT = ", no lettering, no text, no letters, no numbers, no hex codes"
 THUMBS = [
-    {"id": "thumb-A", "prompt": "Ink graphic novel illustration: an open leather violin case seen from directly above, filling most of the frame, red velvet lining with the empty molded shape of a Thompson submachine gun with drum magazine, the gun-shaped cavity filled with stacked white casino chips, the open lid on the right side showing plain dark leather with an empty area for a stamp, on a dark green felt table, cold top light, no people, no warm amber glow" + _NOTXT},
-    {"id": "thumb-B", "prompt": "Ink graphic novel illustration: in the lower left foreground two large hands in 1930s dark suit sleeves with white cuffs and cufflinks passing a thick brown envelope stuffed with banknotes, the envelope open at one end, no faces, background slightly soft: the Los Angeles hills at dusk with a large white hillside sign shape made of tall white block shapes with no readable letters, a pale clear dusk sky in the upper right third left empty, no warm amber glow" + _NOTXT},
-    {"id": "thumb-C", "prompt": "Ink graphic novel illustration: police identification photo of Al Capone, two portraits side by side filling about three quarters of the frame, front view on the left and right profile on the right, head and shoulders, no hat, dark suit and tie, stern face, scars on the left cheek, in the front view he holds a large blank black placard at chest level, horizontal height chart lines in light grey on the wall behind, a narrow slate-blue border, no warm amber glow" + _NOTXT},
+    {"id": "thumb-A", "prompt": "Ink graphic novel illustration: front view in slight perspective of an old medium-grey steel bank safe with a combination dial and a handle, rim light along its edges, on its front a large enamel coat of arms: a white papal tiara above two crossed keys, one golden yellow and one silver, a black Sicilian flat cap (coppola) resting on top of the safe, clearly separated from it by the rim light, plain dark slate-blue background, cold side light, right half of the frame empty, no people, no warm amber glow" + _NOTXT},
+    {"id": "thumb-B", "prompt": "Ink graphic novel illustration: a single old bearer share certificate seen from the front, filling almost the whole frame, slightly tilted on a dark wooden desk, cream paper with a simple green guilloche border, in the center a large flat comic-style coat of arms of the Vatican on a dark green oval: a white papal tiara above two crossed keys, one flat yellow and one flat grey, bold black outlines, no embossing, no shine, no gold glow, below it two empty blank lines, no other text, no coupons, no ribbon, cold neutral light, no warm amber glow" + _NOTXT},
+    {"id": "thumb-C", "prompt": "Ink graphic novel illustration: Palermo in 1979, daytime, cold neutral light: on the left a large Sicilian man seen from the waist up in three-quarter view, wearing a black flat cap (coppola), dark waistcoat and white shirt, his face half in the shadow of the cap brim, glancing back over his shoulder, one hand holding open a heavy weathered green wooden door of an old stone house, nothing on his shoulders; in the doorway behind him a smaller man in a grey suit stepping inside in profile, clutching to his chest a black leather briefcase bearing a flat comic-style Vatican coat of arms (white papal tiara above two crossed keys, one flat yellow, one flat grey); narrow Palermo street with laundry lines and green shutters in the background, pale cold sky in the upper right third left empty, no wounds, no weapons, no warm amber glow" + _NOTXT},
 ]
 
 _textos = [x for x in B if "t" in x]

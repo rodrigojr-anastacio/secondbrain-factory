@@ -123,3 +123,8 @@ Diretriz do Rodrigo (16/11/2026): tema com demanda, **ângulo fora da manada**, 
 - **Contar a cota pela cena de ABERTURA de cada expediente**, não pelo fato mais raro dentro dele: o crivo julga o que abre o capítulo. Quando o fato de abertura é consenso, reabra o expediente num documento/fala própria (sentença de Bari 1969, padeiro Troia, cartas do covo, fala do arcebispo) e deixe o consenso em 1 oração.
 - **Grep nas transcrições com as grafias da legenda automática** (Yufre=Giuffrè, Pastollya=Pastoia, Rina=Riina, Troya=Troia, Metsoyuso=Mezzojuso, Siotá=La Ciotat) e por cena, não só por nome: dois "nossos" da r1/r2 eram cenas da manada com nome mal grafado.
 - **Cuidado com a espinha de um único concorrente** (aqui 0xJ, 45 min): mesmo com detector baixo (15/100), a sequência de pontes (Giuffrè → saúde → Marselha → operação → captura → CEDU) reprovou duas vezes. Trocar a ponte, não só as palavras.
+
+## Aprendizado 025-calvi (08/12/2026, crivo de ângulo r1–r3, aprovado na r3 com cota 82%)
+- **Sequência de pontes de um concorrente reprova mesmo com detector baixo**: r1 caiu porque exp 6 seguia a cadeia do yW (maletas → Giuliano → heroína) e exp 11 + cierre repetiam o final do F2; r2 caiu porque exp 5–6 ainda seguiam a ordem do yW. Resolvido abrindo cada expediente num papel datado próprio (decreto 616 de Manágua, ações ao portador de 26/07/1977, Banco Andino de Lima, cheque de Zurique) e mudando a ordem das pontes.
+- **Núcleo LatAm (Manágua/Lima/Malvinas) é ângulo fora da manada** em temas italianos: nenhum dos 8 transcritos abriu nele.
+- Fato que existe numa só fonte da manada (aqui a comissão no Nova Lectio) conta como da manada: cite-o em 1 oração, não abra expediente com ele.

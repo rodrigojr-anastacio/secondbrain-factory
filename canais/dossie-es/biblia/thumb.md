@@ -113,3 +113,8 @@ Leitura (sugestivo):
 3. Entre títulos com o tema, o **mais curto e concreto** levou (Gestapo: 41 car. × 58–70).
 4. Na maioria dos testes as 3 opções empatam: variar a embalagem dentro do nosso estilo muda pouco; o tema pesa mais.
 Regra provisória: o nome do tema (ou "mafia + país") sempre grande na thumb **e** no começo do título nas 3 opções; nada de título-curiosidade sem o tema. Revisar quando houver ≥ 10 testes.
+
+## Aprendizado 025-calvi (08/12/2026, crivo da embalagem r1–r3)
+- **Conferir a grade inteira do canal (001–024), não só as 3 últimas.** Na r1 caíram A (livro já usado no 006 A) e B (tira recortada = 018 A) porque só olhei 022–024. Montar `embalagem/grade-canal.jpg` com todas as thumbs antes de desenhar.
+- **3 tratamentos de texto diferentes entre A/B/C** (letras cor papel em ardósia; manuscrito grosso em tinta, fonte ≠ 023 C; preto sobre céu claro + sello pequeno). O crivo reprova quando 2 conceitos repetem cabeçalho impresso/selo dourado (= 017 B).
+- **Nada de figurinhas pequenas de costas** nem ferida/rosto machucado em cena-acao (r1/r2 do C): pessoa grande, meio corpo, porta/objeto legível; nada no ombro (≠ 016 B).
