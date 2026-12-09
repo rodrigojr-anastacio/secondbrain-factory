@@ -1,19 +1,16 @@
-# Roteiro do 010 (Em Relevo, temporada Super El Niño, E3): por que o calor do Super El Niño parou antes de São Paulo.
-# Fonte única do texto -> shared/blocos.json, SCRIPT.md, ROTEIRO.md. Base: EMBALAGEM.md + CRIVO.md (aprovado r3, 05/12/2026),
-# ANGULO.md (a linha do calor) e pesquisa/FATOS.md (P = cálculo nosso, F = fonte publicada).
-# Formato igual ao 008/009: id, cap (aba), marcha (1 = hook mais rápido), fala (limpa, por extenso), fala_tts (tags + extenso),
+# Roteiro do 011 (Em Relevo, temporada Super El Niño, E4): Super El Niño — duas réguas e um mapa de chuva.
+# Fonte única do texto -> shared/blocos.json, SCRIPT.md, ROTEIRO.md. Base: EMBALAGEM.md + CRIVO.md (r3: Pares A e C aprovados, 09/12/2026),
+# ANGULO.md (duas réguas e um mapa de chuva) e pesquisa/FATOS.md (P = cálculo nosso, F = fonte publicada).
+# Formato igual ao 008–010: id, cap (aba), marcha (1 = hook mais rápido), fala (limpa, por extenso), fala_tts (tags + extenso),
 # tela (algarismos; "|" separa os cartões da legenda), fonte (IDs de pesquisa/FATOS.md), ideia (abre ideia nova).
-# Promessa: o Super El Niño não esquenta o Sudeste por igual — segura uma faixa de chuva no Centro-Sul; nesta primavera ela parou em cima
-# de São Paulo (chuva recorde, máxima abaixo do normal na capital) e o calor ficou do outro lado da linha (GO, DF, TO, MG);
-# com 44 verões de série, o verão do El Niño forte tem em média o dobro de dias de calor, com dois finais: 1982/83 chuvoso e 2023/24 seco.
-# Pagamentos (obrigações do EMBALAGEM): Brasília/Centro-Oeste no hook (b01, Thumb A); setembro recorde em SP (b02); frase-âncora sem
-# "frio" (b03, < 0:45); pergunta do T1 + loop 1983 × 2024 (b04); o que foi cada verão (b05, < 1:00, T3); a linha no mapa com "a capital"
-# e o noroeste paulista (b06–b08, < 1:30, T1/Thumb A); termômetro do Pacífico (b09); "faixa de chuva" nomeada (b10, < 2:45, T2/Thumb B);
-# bloqueio mais forte no inverno–primavera (b14); 2023 × 2026 (cap. 3); o "dobro" e 1983 × 2024 (cap. 5, < 8:00, T3/Thumb C);
-# probabilidade oficial (b33); título fechado só na RESPOSTA (> 80%); loop pago lugar por lugar (b37–b38).
-# Fora (consenso da manada, ANGULO.md): lago/botos, RS 2024 como hook, "barreira"/"batem e empacam", "piscina", "ponto de corte",
-# "superlativo", "panela"/"estufa"/"fornalha", "mortes por calor", saúde/pets, "o pior ainda vem", "a frente fria não chega" (falso em 2026).
-# Mecanismo em 2 blocos + card para o 008 (1BDzrSF9Xic, publicado). Sem "morte"; sem próximo vídeo; sem imagem de TV.
+# Pagamentos (obrigações do EMBALAGEM): chão do Sul no hook (b01, Sentinel 20/11/2023); frase-âncora literal (b02, < 0:35) + "a própria
+# NOAA diz que ainda não" (b03); loop adiado "em que mapa olhar" (b04, pago b36–b37); termômetro do Pacífico (b05); ONI 2,73 "régua
+# tradicional da própria NOAA" (b06–b07, < 1:30, T1); o Sul em três primaveras por estado, o Paraná dito em voz alta (cap. 2, < ~3:30,
+# T3/Thumb C); a régua (cap. 3, "régua" no nome, 2,15 × 2,40, < ~5:00, T1); o piso (cap. 4, < ~6:15, Thumb A); o boletim lido (cap. 5);
+# 2023 mais fraco e mais chuvoso (cap. 6); título fechado só na RESPOSTA (> 75%).
+# Fora (consenso da manada): pescador/Natal, alísios, Walker, rotação da Terra, "Brasil em dois", banheira/piscina/rodo/gangorra/cofre/
+# tampa/escudo/tabuleiro, "pele do oceano", "não é sentença", "desequilibra", "o pior ainda vem", "mentiram", "a ciência errou",
+# "recorde" sem a régua, Rio Negro 2023, Blumenau 1983, RS 2024. Sem "morte"; sem próximo vídeo; sem imagem de TV.
 import json, re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -24,6 +21,7 @@ TAG = re.compile(r"\[[a-z ]+\]\s*")
 
 def extenso(s):
     s = s.replace("1º", "primeiro")
+    s = re.sub(r"\bRONI\b", "Rôni", s); s = re.sub(r"\bONI\b", "Ôni", s)
     s = re.sub(r"(\d{1,3})\.(\d{3})\b", lambda m: m.group(1) + m.group(2), s)
     s = re.sub(r"(\d+),(\d+)\s*°C", lambda m: ext(int(m.group(1))) + " vírgula " + ext(int(m.group(2))) + " graus", s)
     s = re.sub(r"(\d+),(\d+)", lambda m: ext(int(m.group(1))) + " vírgula " + ext(int(m.group(2))), s)
@@ -42,149 +40,138 @@ def b(cap, texto, fonte="", ideia=False, tts_extra=None):
     B.append({"id": f"b{len(B)+1:02d}", "cap": cap, "marcha": 1 if len(B) < 5 else 2,
               "fala": TAG.sub("", tts).strip(), "fala_tts": tts, "tela": tela, "fonte": fonte, "ideia": ideia})
 
-C1 = "1 · A LINHA"
-C2 = "2 · A FAIXA DE CHUVA"
-C3 = "3 · 2023 × 2026"
-C4 = "4 · DE QUE LADO VOCÊ ESTÁ"
-C5 = "5 · 44 VERÕES"
-C6 = "6 · O VERÃO QUE COMEÇA"
+C1 = "1 · O TERMÔMETRO ANTIGO"
+C2 = "2 · TRÊS PRIMAVERAS NO SUL"
+C3 = "3 · A RÉGUA DA NOAA"
+C4 = "4 · O PISO DOS TRÓPICOS"
+C5 = "5 · SUPER?"
+C6 = "6 · O QUE O NÚMERO NÃO DIZ"
 R = "A RESPOSTA"
 
-# ---------------- HOOK (abre no chão do Centro-Oeste e de São Paulo; nenhum vídeo da manada abre aqui) ----------------
-b("RONDONÓPOLIS (MT) · 31 AGO 2026",
-  "[serious] Rondonópolis, Mato Grosso, 31 de agosto de 2026. O termômetro marca 42,3 °C.\nNo mesmo fim de semana, Brasília tem as duas tardes mais quentes do ano.\nE a primavera nem tinha começado.",
-  "F9 (42,3 °C Rondonópolis 31/08, INMET via Climatempo); F9b (Brasília, INMET: 33,0 °C em 30/08 e 33,6 °C em 31/08, as tardes mais quentes do ano até então); foto Agência Brasil 30/08 — Thumb A", ideia=True)
-b("SÃO PAULO · SET 2026",
-  "Duas semanas depois, em São Paulo, a chuva de 14 dias já tinha passado o recorde de setembro, que era de 1983.\nO mês fechou como o setembro mais chuvoso desde 1943.",
-  "F1 (INMET: 253,8 mm em 14 dias > 243,1 mm de set/1983; Climatempo/INMET: mais chuvoso desde 1943); foto Agência Brasil 09/09")
-b("O MAPA",
-  "Era para o El Niño mais forte em décadas esquentar o Sudeste.\nEm São Paulo, o calor da estação não veio. Ficou do outro lado de uma linha, em Brasília, Goiânia e Palmas.\nSe você mora no Centro-Oeste, sentiu na pele. Se mora em São Paulo, abriu o guarda-chuva.",
-  "frase-âncora (EMBALAGEM, sem 'frio'); P1 (CPC) — 'você' < 0:30")
-b("O MAPA",
-  "[curious] Então por que o calor do Super El Niño parou antes de São Paulo? E de que lado essa linha fica no verão?\nA resposta está no mapa.\nE, no fim, eu mostro para qual verão os números apontam, o de 1983 ou o de 2024, em São Paulo, Goiânia e Cuiabá.",
-  "pergunta do T1 + loop adiado (pago nos b37–b38)")
-b("O MAPA",
-  "Os dois foram verões de El Niño forte, e opostos.\nO de 1983, chuvoso, com menos da metade dos dias de calor de um verão comum. O de 2024, seco, com mais de três vezes.",
-  "P4 (ERA5, 7 capitais: 1982/83 = 3,6 dias; 2023/24 = 31,6; normal ≈ 9,5) — paga T3 cedo (< 1:00)")
+# ---------------- HOOK (chão do Sul; nenhum vídeo da manada abre aqui) ----------------
+b("PORTO ALEGRE · 20 NOV 2023",
+  "[serious] Porto Alegre, 20 de novembro de 2023. Do satélite europeu, o Jacuí saiu do leito e a água chega à porta da cidade.",
+  "F11 (Copernicus Sentinel-2, 20/11/2023); número no b02 (~0:08) — foto de chão com gente na etapa 2 (Agência Brasil nov/2023, licença conferida)", ideia=True)
+b("RIO GRANDE DO SUL · OUT–NOV 2026",
+  "Em 2026, o Pacífico esquentou mais do que em qualquer El Niño medido pela régua tradicional da NOAA. E o Rio Grande do Sul fechou outubro e novembro com menos chuva que o normal.\nEm 2023, com um El Niño mais fraco, tinha recebido quase o dobro do normal.",
+  "frase-âncora literal (EMBALAGEM, < 0:35); F1 (ONI 2,73); P5b (RS 81% × 194%) — mapa marrom do RS (Thumb C)")
+b("A PERGUNTA",
+  "E a própria NOAA diz que este ainda não é o maior.\nSe você ouviu falar em Super El Niño, ouviu duas promessas: o maior da história e a maior chuva no Sul.",
+  "F2 (RONI 2,15 < 2,40); F3 — 'você' < 0:30")
+b("A PERGUNTA",
+  "[curious] Então, é ou não é o maior? Depende da régua. E a NOAA tem duas.\nNo fim, eu mostro em que mapa olhar para saber da chuva da sua cidade neste verão. E não é o do Pacífico.",
+  "pergunta do T1 + loop adiado (pago nos b36–b37)")
 
-# ---------------- 1 · A LINHA (1ª resposta com número < 1:30 + termômetro do Pacífico) ----------------
+# ---------------- 1 · O TERMÔMETRO ANTIGO (1ª resposta com número < 1:30 + termômetro do Pacífico) ----------------
 b(C1,
-  "[serious] A primeira peça é este mapa: a temperatura máxima medida de setembro a novembro, comparada com o normal.\nDado das estações, da NOAA, calculado por nós. Vermelho é mais quente. Azul, mais fresco.",
-  "P1 (NOAA CPC Global Unified Temperature, anomalia Tmax set–nov/2026 × 1991–2020)", ideia=True)
+  "[serious] A primeira régua é o termômetro do Pacífico. A NOAA, a agência americana de oceano e atmosfera, mede a água de uma caixa do Pacífico no Equador e compara com o normal.\nNo dia 1º de dezembro, ele chegou a 3,80 °C acima do normal, mais do que em qualquer dia de 1982, 1997 ou 2015.",
+  "P1 (OISST diário, caixa Niño 3.4: 3,80 em 01/12/2026 (pico), 3,78 em 07/12; picos 2,76/2,58/3,29) — atualizar na etapa 2 com o dado do dia", ideia=True)
 b(C1,
-  "Goiânia ficou 1,3 °C acima do normal. Palmas, 2,5.\nNa cidade de São Paulo, a máxima média ficou 0,7 °C abaixo do normal. Em Campo Grande, 1,6 abaixo.",
-  "P1 (Goiânia +1,3; Palmas +2,5; BH +0,9; SP capital −0,7; Campo Grande −1,6) — paga T1/Thumb A")
+  "Para dar o tamanho de um El Niño, a NOAA usou por décadas a média de três meses desse termômetro: o índice ONI, a régua tradicional da própria NOAA.\nDe setembro a novembro de 2026, ele deu 2,73. O maior valor desde 1950, quando a série começa.",
+  "F1 (ONI SON/2026 = 2,73, maior trimestre da série)")
 b(C1,
-  "Entre os dois lados há uma linha. Ela desce do Mato Grosso, segue a divisa de Mato Grosso do Sul com Goiás e corta o interior paulista.\nO noroeste de São Paulo ficou do lado quente. A capital, do lado fresco. Novembro teve dias quentes lá, a estação inteira, não.",
-  "P1 (mapa dados/cpc/tmax-son2026-check.png; nov/2026 SP +0,3); F3 (calor a partir da 2ª semana de nov)")
+  "O de 2015 parou em 2,59. O de 1997, em 2,37. O de 1982, em 2,14.\nPor essa régua, a resposta é sim: este é o maior El Niño desde 1950.",
+  "F1 (picos 2,59 NDJ 2015-16, 2,37 NDJ 1997-98, 2,14 DJF 1983) — paga T1 'pelo termômetro antigo é o maior' (< 1:30)")
 b(C1,
-  "E por trás desse mapa está o termômetro do Pacífico.\nNo dia 3 de dezembro, a faixa do oceano que mede o El Niño estava 3,68 °C acima do normal, segundo a NOAA.\nO El Niño começa com meio grau.",
-  "P5 (Niño 3.4 OISST 03/12/2026 = +3,68) — assinatura da temporada")
+  "Só que o El Niño é famoso no Brasil por outra coisa: primavera chuvosa no Sul. É nessa estação que o sinal dele na chuva gaúcha costuma aparecer mais.\nEntão, se este é o maior, a chuva deveria ter sido a maior também. Foi?",
+  "F10 (Grimm, Barros & Doyle 2000, J. Climate 13: sinal do El Niño na chuva do Sul mais forte na primavera; conferir na etapa 2)")
 
-# ---------------- 2 · A FAIXA DE CHUVA (mecanismo ≤ 75 s; termo do T2 no nome do capítulo) ----------------
+# ---------------- 2 · TRÊS PRIMAVERAS NO SUL (paga T3/Thumb C) ----------------
 b(C2,
-  "[serious] A segunda peça é a chuva, medida pelo satélite da NASA de setembro a novembro.\nAzul é chuva acima da média. Repare: é uma faixa de chuva.\nDo Paraná e do Mato Grosso do Sul, ela passa por São Paulo e chega ao sul de Goiás e de Minas.",
-  "P3 (GPM IMERG V07, anomalia set–nov/2026 × 2001–2020) — paga T2/Thumb B", ideia=True)
+  "[serious] Este é o Rio Grande do Sul em outubro e novembro de 2026. A chuva foi medida pelo satélite da NASA e comparada com a média de 20 anos. Cálculo nosso.\nMarrom é chuva abaixo da média. O centro e o sul do estado ficaram marrons. Só a faixa norte passou da média.",
+  "P5b (IMERG out+nov 2026, anomalia × climatologia 2001–2020; mapa dados/nasa/imerg-RS-2026-anomalia) — a imagem da Thumb C", ideia=True)
 b(C2,
-  "Em boa parte dela, choveu de 200 a 600 mm acima do normal. No sudoeste do Paraná, 1.150 mm em três meses.\nAo norte da faixa, a chuva ficou perto da média.",
-  "P3 (máx. 1.150 mm em −26,05/−52,65; +200 a +600 mm; seco só N/W de MT)")
+  "Somando o estado inteiro, o Rio Grande do Sul recebeu 81% da chuva normal desses dois meses.\nNa primavera de 2023, tinha recebido 194%. Na de 2015, outro El Niño forte, 156%.",
+  "P5b (RS 277/343 mm = 81%; 2023 = 194%; 2015 = 156%) — paga T3 'menos chuva que o normal na primavera'")
 b(C2,
-  "Por que uma faixa? Com o Pacífico quente, a corrente de vento que passa a uns 12 km de altura fica mais forte sobre o sul do continente.\nEla guia as frentes frias e as deixa lentas no Centro-Sul.\nO desenho que o satélite da NASA mediu é o rastro delas: a chuva se acumulou onde as frentes demoraram a passar, mês após mês.",
-  "F7 (Grimm, Barros & Doyle 2000; Kousky et al. 1984: jato subtropical reforçado → frentes semiestacionárias) + P3 (a faixa medida como rastro) — palavras nossas; crivo-ângulo r1: amarrado ao dado")
+  "Se você mora em Santa Catarina, choveu acima do normal, mas bem menos que nas outras duas: 126% agora, contra 223% em 2023 e 148% em 2015.",
+  "P5b (SC 126/223/148%)")
 b(C2,
-  "Debaixo da faixa, nuvem e chuva seguram a temperatura. Fora dela, céu aberto e sol, dia após dia.\nComo o Pacífico chegou a esse ponto está no vídeo do Pacífico aqui do canal, no card.",
-  "consequência (P1 × P3) + callback ao 008 (1BDzrSF9Xic)")
+  "A exceção é o Paraná. Lá, 2026 foi a mais chuvosa das três primaveras: 172% do normal, acima de 2015 e de 2023.\nO centro da chuva deste ano ficou no centro-sul do Paraná. Em 2023, tinha ficado no Alto Uruguai, na divisa de Santa Catarina com o Rio Grande do Sul.",
+  "P5b (PR 172 × 158 × 154%); P5 (máximos: 2026 −24,75/−52,55; 2023 −27,6/−52,8) — o Paraná dito em voz alta")
 b(C2,
-  "Esse efeito é mais forte no inverno e na primavera. No verão, segundo o INMET, a influência do El Niño no Sudeste varia mais de um episódio para outro.",
-  "F5 (INMET), F7 (mais forte no inverno–primavera) — obrigação do EMBALAGEM")
+  "No vídeo do Paraná alagado, a gente já tinha visto o Rio Grande do Sul abaixo do normal até 25 de novembro; agora, com os dois meses fechados, dá para comparar com 2015 e 2023. E a chuva deslocada para o norte também apareceu no vídeo de São Paulo. Os dois estão no card.",
+  "P7 (callback 008 1BDzrSF9Xic e 010 jvu9nGBS6P0, publicados; 1 frase + card)")
+b(C2,
+  "No outro extremo do país, o padrão de seca se repetiu: o Amazonas recebeu 65% da chuva normal desses dois meses. Em 2015, tinha recebido 66%. Quase igual.",
+  "P6 (AM 65% × 66% em 2015 × 76% em 2023)")
+b(C2,
+  "Então, com o Pacífico mais quente da régua tradicional, a primavera mais chuvosa das três caiu no Paraná, e o Rio Grande do Sul ficou abaixo do normal.\nE pela régua que a NOAA usa oficialmente desde fevereiro, este El Niño nem é o maior.",
+  "P5b, F2 — abre a pergunta seguinte na mesma frase")
 
-# ---------------- 3 · 2023 × 2026 (revelação em degraus) ----------------
+# ---------------- 3 · A RÉGUA DA NOAA (paga T1 'pela NOAA, ainda não') ----------------
 b(C3,
-  "[serious] A terceira peça é o mesmo mapa da temperatura, na mesma estação, em 2023, o El Niño anterior.\nSão Paulo ficou 3,3 °C acima do normal. Cuiabá, 4 graus.",
-  "P2 (CPC set–nov/2023: SP +3,3; Cuiabá +4,0; Campo Grande +2,3)", ideia=True)
+  "[serious] Em 1º de fevereiro de 2026, a NOAA trocou a régua oficial do El Niño. O nome é RONI, o índice relativo.\nEle olha a mesma caixa do Pacífico, mas desconta quanto o resto da faixa tropical do planeta está mais quente que o normal naquele momento.",
+  "F2 (NWS PNS 26-05: RONI oficial desde 01/02/2026; Niño 3.4 − média 20°N–20°S, reescalado)", ideia=True)
 b(C3,
-  "Em 13 de novembro de 2023, a capital chegou a 37,7 °C, a segunda maior marca da cidade desde 1943.\nMesmo fenômeno, mesma estação, e 4 graus de diferença nas máximas de São Paulo.",
-  "F8 (INMET 37,7 °C em 13/11/2023); P1 × P2 (+3,3 − (−0,7) = 4,0)")
+  "Com esse desconto, o mesmo El Niño, nos mesmos três meses, cai de 2,73 para 2,15.",
+  "F1, F2 (SON/2026: ONI 2,73 → RONI 2,15)")
 b(C3,
-  "A diferença está em onde a faixa de chuva parou.\nNa primavera de 2023, Porto Alegre recebeu o dobro da chuva normal, e São Paulo, a chuva de sempre.\nEm 2026, foi o contrário: São Paulo recebeu o dobro, e Porto Alegre ficou perto do normal.",
-  "P4 (ERA5 chuva set–nov: 2023 PoA 199%, SP 106%; 2026 SP 202%, PoA 110%)")
+  "E a ordem muda. O El Niño de 1982 e 1983 chegou a 2,40. O de 1997, a 2,28. O de 2015, a 2,25.\nPela régua oficial, 2026 está em quarto lugar entre os El Niños desde 1950, e a medida relativa da Austrália também o põe abaixo de 1982 e 1983. Por enquanto.",
+  "F2 (picos RONI 2,40 DJF 1983, 2,28 NDJ 1997-98, 2,25 NDJ 2015-16; 2026 4º como evento); F6 (BoM 24/11/2026, meia oração) — paga T1")
 b(C3,
-  "De um El Niño para o outro, a faixa andou uns 850 km para o norte.\nEm 2023, Goiânia recebeu metade da chuva normal e teve as máximas 3 graus acima.",
-  "P4 (Porto Alegre–São Paulo ≈ 850 km; ERA5 2023 Goiânia 51% / +3,1)")
-b(C3,
-  "Em 2015, o desenho apareceu de novo: Campo Grande abaixo do normal, Goiânia e Belo Horizonte mais de 3 graus acima.\nTrês El Niños, a mesma linha. Muda só onde ela passa.",
-  "P2 (CPC set–nov/2015: Campo Grande −0,9; Goiânia +3,1; BH +3,3)")
-b(C3,
-  "Se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo.\nPorque agora a gente vai de cidade em cidade, dos dois lados da linha.",
+  "Se você gosta de ver o clima medido no mapa, se inscreve no Em Relevo.\nPorque agora vem a peça que explica a diferença entre as duas réguas, e ela está no mar inteiro, não só no Pacífico.",
   "CTA ponte (~4:00)")
 
-# ---------------- 4 · DE QUE LADO VOCÊ ESTÁ (região por região) ----------------
+# ---------------- 4 · O PISO DOS TRÓPICOS (mecanismo ≤ 75 s; Thumb A) ----------------
 b(C4,
-  "[serious] Comece por baixo da faixa.\nSão Paulo teve o setembro mais chuvoso desde 1943, o segundo outubro mais chuvoso da série da prefeitura e o terceiro novembro mais chuvoso desde 1961.\nNa soma dos três meses, quase o dobro da chuva normal.",
-  "F1 (set), F2 (CGE out 220,3 mm, 2º desde 1995), F3 (INMET nov, 3º desde 1961); P4 (ERA5 202%)", ideia=True)
+  "[serious] Este é o Pacífico no dia 7 de dezembro, medido pela NOAA. Em cima, a temperatura da água comparada com o normal, como ela é: a mancha quente atravessa o oceano.\nEmbaixo, o mesmo dia, descontando o quanto a faixa tropical inteira estava acima do normal. A mancha encolhe e recua para o leste.",
+  "P4 (OISST 07/12/2026, anomalia × anomalia − 1,53) — a imagem da Thumb A", ideia=True)
 b(C4,
-  "Se você mora em São Paulo, a primavera do El Niño mais forte em décadas foi de guarda-chuva, não de ventilador.\nO Rio ficou parecido: 68% a mais de chuva e a máxima perto do normal.\nMas em novembro o calor apareceu por lá, 1,2 grau acima.",
-  "P4 (ERA5 Rio 168%), P1 (CPC Rio −0,2 na estação; nov +1,2)")
+  "Esse desconto a gente chama aqui de piso dos trópicos. É a média de toda a faixa entre 20 graus sul e 20 graus norte, em volta do planeta inteiro. Nós calculamos o piso no pico de cada El Niño.\nEm 1982, ele estava 0,22 °C acima do normal. Em 1997, 0,50. Em 2015, 0,79. Em 2023, 0,94. Agora, 1,53.",
+  "P2 (OISST, média 20°S–20°N, peso cos(lat), no dia do pico: 0,22/0,50/0,79/0,94/1,53)")
 b(C4,
-  "No meio da faixa, Campo Grande teve a primavera mais fresca entre as capitais que medimos: 1,6 °C abaixo do normal, com 58% a mais de chuva.\nE no começo de dezembro, uma frente fria levou temporais até Mato Grosso e Goiás. No dia 4, a máxima de Campo Grande não passou de 27 graus.",
-  "P1 (CPC Campo Grande −1,6), P4 (ERA5 CG 158%, Curitiba 169%), F10 (frente de 03–04/12, CG ≤ 27 °C)")
+  "Ou seja: o termômetro antigo mede o El Niño somado ao piso. E o piso de agora é o mais alto dos cinco picos que medimos.\nO pico de 2026 é o mais alto, mas boa parte da altura vem do chão, que subiu junto.",
+  "P1, P2 — leitura nossa dos dois números")
 b(C4,
-  "[serious] Agora suba no mapa, para o lado quente.\nGoiânia, 1,3 grau acima nas máximas da primavera. Brasília, 0,7.\nE no fim de setembro, o INMET pôs o Centro-Oeste em alerta vermelho de onda de calor, com previsão de 41 °C em Cuiabá.",
-  "P1 (Goiânia +1,3; Brasília +0,7), F9 (alerta vermelho 26–30/09; 41 °C previstos em Cuiabá)", ideia=True)
+  "Por que a NOAA mudou? Pesquisadores dos Estados Unidos e da Holanda, em estudos de 2021 e de 2024, mostraram que, com os trópicos inteiros esquentando, o índice antigo passou a misturar El Niño com aquecimento de fundo.\nE a chuva dos trópicos responde ao contraste, ao quanto o Pacífico está mais quente que o resto da faixa tropical. A régua relativa acompanha melhor esse efeito no céu.",
+  "F7 (van Oldenborgh et al. 2021, ERL; L'Heureux et al. 2024, J. Climate) — conferir o resumo na etapa 2")
 b(C4,
-  "Belo Horizonte mostra o limite da regra.\nA cidade ficou na borda da faixa: recebeu 87% a mais de chuva e, mesmo assim, a máxima da primavera ficou quase 1 grau acima do normal. Em novembro, 2,2 acima.\nNa borda, cabem as duas coisas na mesma estação: temporal numa semana, sol forte na outra.",
-  "P4 (ERA5 BH 187%), P1 (CPC BH +0,9; nov +2,2) — exceção dita em voz alta (lição 007)")
-b(C4,
-  "Mais ao norte, Palmas teve a primavera mais quente entre as capitais que medimos: 2,5 °C acima do normal.\nCuiabá fica quase em cima da linha. Na estação, só 0,3 acima, mas novembro esquentou: 2 graus acima.\nSe você mora em Palmas ou em Cuiabá, está do lado onde o sol manda.",
-  "P1 (CPC Palmas +2,5; Cuiabá +0,3; nov +2,0)")
-b(C4,
-  "[curious] E aí vem a pergunta de quem mora dos dois lados: o verão vai repetir a primavera?",
-  "transição (abre o cap. 5 na mesma frase)")
+  "Um exemplo de quanto isso muda o rótulo: em 2023, o termômetro antigo chegou a 1,99, quase um El Niño muito forte. Na régua relativa, 1,42. Um El Niño moderado.",
+  "F1 (ONI 2023 pico 1,99), F2 (RONI 2023 pico 1,42), F4 (faixas: moderado 1,0–1,5; muito forte ≥ 2,0)")
 
-# ---------------- 5 · 44 VERÕES (o dobro; 1983 × 2024; paga T3/Thumb C) ----------------
+# ---------------- 5 · SUPER? (o boletim lido: prova, não tese) ----------------
 b(C5,
-  "[serious] Para responder, a gente olhou para trás: 44 verões, do de 1982 ao de 2025, em sete capitais, com a reanálise do Copernicus, o serviço europeu de clima.\nContamos os dias de calor fora do comum, com a máxima entre os 10% mais quentes de cada lugar. Num verão comum, são uns 9 ou 10.",
-  "P4 (ERA5 via Open-Meteo; Tmax dez–fev ≥ p90 local 1991–2020; normal 9,1–10,0)", ideia=True)
+  "[serious] E o super? A gente leu o boletim da NOAA de 12 de novembro.\nA palavra super não aparece nele. O boletim fala em El Niño forte a muito forte, com mais de 79% de chance de continuar assim até março.",
+  "F3 (ENSO Diagnostic Discussion 12/11/2026: 'strong-to-very strong', '>79%'; 'super' ausente, conferido no HTML)", ideia=True)
 b(C5,
-  "Nos quatro verões de El Niño forte da série, a média foi de 18 dias. O dobro.\nEm Cuiabá, 28 e meio. Em Goiânia, quase 20. Em São Paulo, 15.",
-  "P4 (média das 7: 18,0 × 8,6; Cuiabá 28,5; Goiânia 19,8; SP 15,2) — paga T3/Thumb C ('2×')")
+  "E define o que seria um evento histórico: passar de 2,5 na régua relativa nos trimestres que fecham em dezembro e janeiro, com cerca de 60% de chance, segundo esse boletim.",
+  "F3 ('historic event… +2.5°C or more for a 3-month RONI value… ~60% for OND and NDJ') — probabilidade com fonte e data")
 b(C5,
-  "Só que a média esconde dois extremos.\nO verão de 2024 foi o com mais dias de calor da série: 31 e meio, em média, nas sete capitais. Cuiabá teve 57. Campo Grande, 49. São Paulo, 29.\nE choveu pouco. São Paulo teve 77% da chuva normal. Campo Grande, menos da metade.",
-  "P4 (2023/24 = 31,6, máximo da série; Cuiabá 57; CG 49; SP 29; chuva SP 77%, CG 46%)")
-b(C5,
-  "[curious] Agora o de 1983, o verão do El Niño que encheu os rios do Sul do país.\nNo Sudeste e no Centro-Oeste, foi o contrário de uma onda de calor: 3 dias e meio de calor fora do comum, em média. Campo Grande não teve nenhum.\nNas máximas, foi um dos três verões mais frescos da série.",
-  "P4 (1982/83 = 3,6 dias; CG 0; anomalia média −0,99 °C = 2º mais fresco dos 44)")
-b(C5,
-  "Por que justo aquele verão foi tão fresco? Porque a chuva não saiu de cima: em Belo Horizonte, 58% a mais que o normal. Em São Paulo, 29%.\nNa série, o verão de El Niño com chuva teve pouco calor. O seco teve muito.",
-  "P4 (chuva DJF 1982/83: BH 158%, Goiânia 150%, SP 129%) — paga o loop menor")
-b(C5,
-  "E calor forte também aparece sem El Niño.\nO verão de 2014, de seca no Sudeste, teve 36 dias de calor em São Paulo.\nO El Niño muda as chances. Não decide sozinho.",
-  "P4 (SP DJF 2014 = 36 dias), F5 (não se atribui um evento só ao El Niño)")
+  "Na nossa conta diária, com o mesmo tipo de desconto e sem o ajuste oficial da NOAA, 2026 já passou o El Niño de 1997. Mas ainda não o de 1982 nem o de 2015.\nNa régua oficial, a distância é de 2,15 para 2,5. Em novembro, a NOAA esperava que o El Niño ainda se fortalecesse antes de começar a enfraquecer no início de 2027.",
+  "P3 (Niño 3.4 − trópicos, diário: 2026 2,33 × 1997 2,13; 1982 2,57; 2015 2,50); F2 (2,15); F3 ('continue to strengthen before beginning to weaken in early 2027', 12/11)")
 
-# ---------------- 6 · O VERÃO QUE COMEÇA (probabilidade com fonte) ----------------
+# ---------------- 6 · O QUE O NÚMERO NÃO DIZ ----------------
 b(C6,
-  "[serious] E o verão que começa agora?\nA previsão oficial está no Painel El Niño, feito pelo INMET, pelo INPE e por outros órgãos federais.\nEle dá 79% de chance de o El Niño seguir muito forte até fevereiro.",
-  "F4 (Painel El Niño nº 6, nov/2026: 79% muito forte, 19% forte)", ideia=True)
+  "[serious] Agora volte ao Rio Grande do Sul. Em 2023, o El Niño era mais fraco nas duas réguas: 1,99 no termômetro antigo e 1,42 no oficial.\nE a primavera gaúcha teve quase o dobro da chuva normal. Em 2026, com 2,73 e 2,15, ficou abaixo do normal.",
+  "F1, F2, P5b — o contraste medido do título C", ideia=True)
 b(C6,
-  "Para o Sudeste e o Sul, a previsão é de chuva entre a normal e acima da média.\nPara a temperatura, alta chance de ficar acima da média em grande parte do país.\nOu seja: a previsão põe a faixa de chuva de novo sobre o Centro-Sul, com calor acima do normal em volta dela.",
-  "F4 (CPTEC/INMET/Funceme dez–fev: chuva normal a acima no Sul/Sudeste; temperatura acima em grande parte do país)")
+  "Não é erro de ninguém. No mesmo boletim, a NOAA escreve que, mesmo com um El Niño muito forte, os impactos típicos ficam mais prováveis, mas não garantidos.",
+  "F3 ('higher, though not guaranteed')")
 b(C6,
-  "Tem mais uma pista, e ela puxa para o outro lado.\nA pesquisadora Alice Grimm, da Universidade Federal do Paraná, mostrou que, em anos de El Niño, a chuva da primavera no centro-leste do Brasil tende a se inverter em janeiro.\nPrimavera chuvosa costuma virar janeiro mais seco, e vice-versa. É tendência, não regra.",
-  "F6 (Grimm 2003, J. Climate 16: inversão primavera → janeiro, retroalimentação solo–atmosfera)")
-# ---------------- A RESPOSTA (título fechado aqui, > 80%) + pagamento do loop ----------------
+  "As três primaveras que medimos mostram no mapa o que o boletim diz em palavras: o centro da chuva muda de lugar.\nEm 2015, ficou no sul gaúcho. Em 2023, no Alto Uruguai. Em 2026, no centro-sul do Paraná.",
+  "P5 (máximos de cada ano: 2015 −31,6/−51,4; 2023 −27,6/−52,8; 2026 −24,75/−52,55)")
+b(C6,
+  "Se você mora no Sul, essa é a parte que importa: o mesmo tipo de El Niño pode encharcar a sua cidade numa primavera e passar mais ao norte na outra. O tamanho dele não diz onde.",
+  "P5, P5b — consequência para 'você'")
+b(C6,
+  "E o verão? O Painel El Niño do governo federal, no boletim de novembro, prevê para dezembro a fevereiro chuva entre a normal e acima da média em áreas do Sul e no Sudeste, e abaixo da média no Norte.\nÉ previsão de probabilidade para a estação inteira, não para um dia ou uma cidade.",
+  "F8 (Painel El Niño nº 6, nov/2026) — probabilidade com fonte e data")
+
+# ---------------- A RESPOSTA (título fechado aqui, > 75%) + pagamento do loop ----------------
 b(R,
-  "[serious] Então, por que o calor do Super El Niño parou antes de São Paulo?\nPorque nesta primavera a faixa de chuva parou em cima da cidade. Debaixo dela, nuvem e chuva recorde. Ao norte, sol e máximas acima do normal.\nEm 2023, a mesma faixa ficou no Rio Grande do Sul, e São Paulo teve 3,3 graus a mais.",
-  "P1, P3, P2, P4 — síntese pelos números do próprio vídeo", ideia=True)
+  "[serious] Então, este é o maior El Niño da história?\nPela régua tradicional da NOAA, sim: 2,73, o maior desde 1950.\nPela régua oficial, que desconta o piso dos trópicos, ainda não: 2,15, contra 2,40 de 1983. E a NOAA dava cerca de 60% de chance de ele virar o maior também nessa régua.",
+  "F1, F2, F3 — fecha o T1 (> 75%)", ideia=True)
 b(R,
-  "E para qual dos dois verões os números apontam?\nPara Cuiabá, o lado de 2024. Nos verões de El Niño forte, a cidade teve três vezes os dias de calor de um verão comum, e ficou fora da faixa de chuva.\nPara Goiânia, também o lado quente: ficou acima do normal nas três primaveras de El Niño forte que medimos.",
-  "P4 (Cuiabá 28,5 × 8,4 = 3,4×), P1/P2 (Goiânia +1,3 em 2026, +2,3 em 2023, +3,1 em 2015) — pagamento do loop do b04")
+  "As duas respostas são verdadeiras ao mesmo tempo, porque medem coisas diferentes. Uma mede o Pacífico com o piso dos trópicos embaixo. A outra mede só o quanto o Pacífico se destaca desse piso.",
+  "P2, F2 — síntese")
 b(R,
-  "Para São Paulo, depende da faixa.\nSe ela continuar em cima da cidade, como indica a previsão oficial de chuva, o verão fica mais perto do de 1983, com menos calor que a média dos El Niños.\nSe ela se desfizer em janeiro, como a pesquisa da UFPR mostra que pode acontecer, o lado de 2024 volta ao jogo. É tendência, não certeza.",
-  "F4, F6, P4 — pagamento do loop (São Paulo), com probabilidade")
+  "E a chuva da sua cidade não está em nenhuma das duas.\nO tamanho do El Niño é uma pergunta sobre o Pacífico. A chuva da sua cidade se lê no mapa da chuva: o do satélite, o das estações do INMET, mês a mês, e o boletim do Painel El Niño.",
+  "P5b, F8, F9 — pagamento do loop do b04 (em que mapa olhar)")
 b(R,
-  "Para o verão, uma dica de cada lado da linha. Do lado quente, em Cuiabá, Palmas ou Goiânia: água por perto, atividade ao ar livre nas horas mais frescas e atenção aos avisos do INMET.\nDebaixo da faixa, a atenção é com temporal e alagamento: mande o seu CEP por SMS para o 40199 e receba os alertas da Defesa Civil.\nE manda este vídeo para quem mora do outro lado da linha.",
-  "fecho útil (INMET; Defesa Civil 40199)",
-  tts_extra="Para o verão, uma dica de cada lado da linha. Do lado quente, em Cuiabá, Palmas ou Goiânia: água por perto, atividade ao ar livre nas horas mais frescas e atenção aos avisos do INMÉT. Debaixo da faixa, a atenção é com temporal e alagamento: mande o seu cép por ésse-ême-ésse para o quatro, zero, um, nove, nove e receba os alertas da Defesa Civil. E manda este vídeo para quem mora do outro lado da linha.")
+  "No Rio Grande do Sul, o El Niño mais fraco de 2023 molhou mais que o de 2026, o maior no termômetro antigo. No Paraná, foi o contrário.\nPara o verão, cadastre o seu CEP por SMS no 40199 e receba os alertas da Defesa Civil. E manda este vídeo para quem ouviu que este El Niño ia ser o maior de todos.",
+  "P5b; S1 (40199)",
+  tts_extra="No Rio Grande do Sul, o El Niño mais fraco de dois mil e vinte e três molhou mais que o de dois mil e vinte e seis, o maior no termômetro antigo. No Paraná, foi o contrário. Para o verão, cadastre o seu cép por ésse-ême-ésse no quatro, zero, um, nove, nove e receba os alertas da Defesa Civil. E manda este vídeo para quem ouviu que este El Niño ia ser o maior de todos.")
 
 if __name__ == "__main__":
     pasta = Path(__file__).parent
@@ -201,10 +188,10 @@ if __name__ == "__main__":
         print(f'{x["id"]} {int(t//60)}:{t%60:04.1f} {w:3d}p {x["cap"]}')
         t += w / r + 0.6
     print(f"total estimado {int(t//60)}:{t%60:04.1f}")
-    top = ["# ROTEIRO · Em Relevo 010 · Por que o calor do Super El Niño parou antes de São Paulo",
+    top = ["# ROTEIRO · Em Relevo 011 · Super El Niño: duas réguas e um mapa de chuva",
            "",
-           "Promessa: o Super El Niño não esquenta o Sudeste por igual — ele segura uma faixa de chuva no Centro-Sul; nesta primavera ela parou em cima de São Paulo (chuva recorde, máxima abaixo do normal na capital) e o calor ficou do outro lado da linha (Goiás, Brasília, Tocantins, Minas); com 44 verões de série, o verão de El Niño forte tem em média o dobro de dias de calor, com dois finais possíveis: 1982/83 chuvoso e fresco, 2023/24 seco e quente.",
-           "Títulos: T1 \"Por que o calor do Super El Niño parou antes de São Paulo\" / T2 \"A faixa de chuva que segurou o calor do Super El Niño\" / T3 \"Super El Niño: o verão do Sudeste pode repetir 1983 ou 2024\"",
+           "Promessa: pela régua tradicional da própria NOAA (ONI) o Super El Niño já é o maior desde 1950 (2,73); pela régua oficial desde fevereiro (RONI) ainda não (2,15 × 2,40 de 1983); e o Rio Grande do Sul, que ouviu falar na maior chuva, ficou abaixo do normal em outubro e novembro (81%, contra 194% em 2023). O vídeo mostra as duas réguas no mapa, por que discordam (o piso dos trópicos) e o que isso muda para a chuva da sua cidade.",
+           "Pares aprovados (crivo r3, 2 de 3): A = T1 \"Super El Niño: pelo termômetro antigo é o maior; pela NOAA, ainda não\" + Thumb A (conflito-xvy, QUAL RÉGUA?) · C = T3 \"O maior El Niño do termômetro antigo, e o RS com menos chuva que o normal na primavera\" + Thumb C (mapa-lugar, E A CHEIA?)",
            f"Gerado por `shared/roteiro.py` · {len(B)} blocos · {n} palavras · {ch} caracteres no TTS · ~{int(t//60)}:{int(t%60):02d} estimados (hook a ~198 pal/min, corpo ~173).",
            "", "| bloco | tempo est. | aba | texto (tela) | fonte |", "|---|---|---|---|---|"]
     for x, tt in linhas:
