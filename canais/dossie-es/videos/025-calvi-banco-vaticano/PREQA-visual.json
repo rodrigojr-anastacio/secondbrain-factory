@@ -1,0 +1,1369 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/dossie-es/videos/025-calvi-banco-vaticano/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.2959,
+ "contagem": {
+  "bloqueante": 0,
+  "alto": 14,
+  "medio": 31,
+  "baixo": 31
+ },
+ "bloqueante": false,
+ "problemas": [
+  {
+   "quadro": "Q03",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Na cena do Q03, o homem de jaqueta verde está cortado pela borda esquerda, e há um guindaste novo no fundo à direita que não aparece no Q01/Q02. É um movimento de câmera normal, nada a corrigir.",
+   "t": 2.2666666666666666,
+   "arquivo": "68.png"
+  },
+  {
+   "quadro": "Q04",
+   "categoria": "outro",
+   "severidade": "alto",
+   "descricao": "Sobreposição de duas cenas (enfermeira dentro de uma cabine telefônica sobre soldado ferido numa maca) com opacidade alta e quase estática, difícil de ler. Pode ser crossfade, mas há dúvida: o frame parece ter ficado preso no meio da transição. O telefone com fio atravessa o rosto da enfermeira.",
+   "t": 8.5,
+   "arquivo": "255.png"
+  },
+  {
+   "quadro": "Q05",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Placa de nome 'MICHELE SINDONA' no canto inferior esquerdo sobrepõe o vaso de flores e a mesa, ficando muito perto da borda inferior. É texto de código e legível, então só um aviso de enquadramento.",
+   "t": 16.5,
+   "arquivo": "495.png"
+  },
+  {
+   "quadro": "Q07",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Livro com chaves cruzadas na capa (símbolo do Vaticano) sem texto, mas o boné e o vulcão ao fundo sugerem a Sicília, o que mistura referências. É uma escolha de estilo, não um defeito claro.",
+   "t": 32.5,
+   "arquivo": "975.png"
+  },
+  {
+   "quadro": "Q08",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A placa de título 'LA REVISTA' cobre quase todo o topo da revista aberta, e o carimbo 'CLASIFICADO' sobrepõe o canto da placa. A leitura está ok, mas a composição está carregada. As colunas de texto borradas da revista são ilegíveis, o que parece intencional.",
+   "t": 35.4,
+   "arquivo": "1062.png"
+  },
+  {
+   "quadro": "Q10",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O quadro grande na parede, à direita, está vazio, com uma tela verde-escura lisa. Parece um espaço reservado ou uma pintura que não foi gerada. Pode ser intencional, mas fica estranho.",
+   "t": 40.5,
+   "arquivo": "1215.png"
+  },
+  {
+   "quadro": "Q13",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "Os guardas ao fundo usam uniformes verdes com quepe e correame que lembram uniformes militares europeus genéricos ou de época incerta, e o juiz usa toga vermelha e preta. A cena de tribunal não combina bem com a Itália dos anos 70-80, ao menos não de forma clara. É possível que seja estilo, mas vale conferir a época.",
+   "t": 64.5,
+   "arquivo": "1935.png"
+  },
+  {
+   "quadro": "Q14",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A bandeira atrás, à direita, parece a italiana mas está dobrada e cortada pela borda, com o verde e o vermelho desbotados. Num bar de Nova York isso é plausível, mas é preciso confirmar se a bandeira é a correta e se foi pedida no roteiro.",
+   "t": 72.5,
+   "arquivo": "2175.png"
+  },
+  {
+   "quadro": "Q16",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo cobre boa parte do centro da imagem, e atrás dela há uma cena cheia de gente e um bonde. Isso é estilo intencional, mas a placa esconde o bonde e parte do fundo. Uma placa 'EXPEDIENTE 2' fica visualmente apertada e colada ao carimbo 'CLASIFICADO'.",
+   "t": 94.46666666666667,
+   "arquivo": "2834.png"
+  },
+  {
+   "quadro": "Q17",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'EL CHEQUE' cobre o centro da imagem e o carimbo 'CLASIFICADO' ultrapassa a borda superior direita da placa. Provavelmente é o design intencional da placa de capítulo, mas vale conferir o encavalamento do carimbo sobre a placa.",
+   "t": 95.8,
+   "arquivo": "2874.png"
+  },
+  {
+   "quadro": "Q18",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A bandeira suíça tem a cruz branca correta, mas o enquadramento e a proporção estão levemente distorcidos. O mapa e o lago ao fundo trazem uma cidade genérica, não identificável como Suíça. Detalhe pequeno.",
+   "t": 96.5,
+   "arquivo": "2895.png"
+  },
+  {
+   "quadro": "Q19",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "As páginas do livro-razão têm linhas de texto/números borrados e ilegíveis. O mapa da Europa na parede ao fundo à direita aparece cortado e sem rótulos. A borrosidade parece intencional, mas é rabisco inventado pela IA.",
+   "t": 104.5,
+   "arquivo": "3135.png"
+  },
+  {
+   "quadro": "Q21",
+   "categoria": "texto_inventado",
+   "severidade": "alto",
+   "descricao": "As cédulas têm retratos e ornamentos gerados pela IA, com texto 'LIRE' legível, mas a numeração é inconsistente (a pilha traseira mostra '1000' e '5000' com padrões diferentes). Há também texto miúdo e ilegível nas bordas das cédulas, inventado pela IA.",
+   "t": 120.5,
+   "arquivo": "3615.png"
+  },
+  {
+   "quadro": "Q24",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A cena de 'El Decreto' parece uma cidade latino-americana (vulcão, ruínas), com carro de aparência anos 70/80 e prédio moderno. Não dá para confirmar se o lugar corresponde ao tema do capítulo. Há dúvida sobre lugar/época, e o carimbo 'CLASIFICADO' ultrapassa a borda superior da placa.",
+   "t": 144.33333333333334,
+   "arquivo": "4330.png"
+  },
+  {
+   "quadro": "Q27",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Documento sobre a mesa com texto borrado/ilegível (linhas cinza desfocadas) em vez de letras; é aceitável como estilo, mas o mapa ao fundo mostra a Europa com geografia vaga.",
+   "t": 152.5,
+   "arquivo": "4575.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Documento no primeiro plano com texto borrado ilegível; aceitável como estilo, apenas registrado.",
+   "t": 160.5,
+   "arquivo": "4815.png"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Placa em branco/em branco com moldura dourada no canto superior direito (balcão do banco) sem texto; ok como placeholder mas parece uma placa vazia deslocada. Cenário caribenho (Bahamas) coerente.",
+   "t": 168.5,
+   "arquivo": "5055.png"
+  },
+  {
+   "quadro": "Q30",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Uniformes militares com insígnias douradas (chama nas golas) e faixa de bandeira tricolor verde-branco-vermelho à esquerda, no que parece ser uma cena italiana. Dúvida entre estilo e anacronismo: a bandeira e a insígnia são bem visíveis, e o uniforme é de militar, não de banco/Vaticano.",
+   "t": 176.5,
+   "arquivo": "5295.png"
+  },
+  {
+   "quadro": "Q31",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Placa retangular branca em branco pendurada no prédio à esquerda; sem texto, mas aparece como painel vazio solto. Carros dos anos 70 coerentes com a época.",
+   "t": 192.5,
+   "arquivo": "5775.png"
+  },
+  {
+   "quadro": "Q36",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "A ação/certificado tem texto borrado e ilegível (título e linhas), com um desenho de fábrica no topo. Está desfocado de propósito e não dá para ler, então o risco é baixo, mas a IA escreveu texto falso no papel. Se o texto for percebido como rabisco, convém trocar por um rótulo do código ou deixar em branco como no Q37.",
+   "t": 216.5,
+   "arquivo": "6495.png"
+  },
+  {
+   "quadro": "Q38",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A máquina de escrever é um híbrido estranho, parece mais uma máquina de somar antiga com rolo de papel. O padre usa batina moderna e há um estandarte em branco na parede, sem texto. O detalhe é pequeno e discutível.",
+   "t": 232.5,
+   "arquivo": "6975.png"
+  },
+  {
+   "quadro": "Q39",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "O saguão tem palmeiras, arquitetura colonial e um carro antigo ao fundo, cenário tropical. Se a cena deveria ser o Banco do Vaticano ou a Itália, é lugar errado. Se for o Panamá, as Bahamas ou outro paraíso fiscal (caso das empresas de fachada), está certo. Confirmar com o roteiro.",
+   "t": 240.5,
+   "arquivo": "7215.png"
+  },
+  {
+   "quadro": "Q41",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Cena de Palermo com Fiat 500 e Vespa, plausível para os anos 60-70. Há uma placa redonda cinza lisa no poste à esquerda, sem texto, que parece estranha, mas é discreta.",
+   "t": 256.5,
+   "arquivo": "7695.png"
+  },
+  {
+   "quadro": "Q44",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Faixa marrom chapada na base (~13%) funciona como uma mesa. Provavelmente é intencional, mas o corte seco com o fundo azul parece uma faixa. Além disso, o pôster pequeno fica parcialmente coberto pelo carimbo 'DE REGALO', que prejudica a leitura do pôster.",
+   "t": 269.23333333333335,
+   "arquivo": "8077.png"
+  },
+  {
+   "quadro": "Q45",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "A placa 'ENLACE EN LA DESCRIPCIÓN' cobre o título do segundo pôster e boa parte do conteúdo dele. Também há um traço vermelho solto saindo da placa para baixo, sobre o pôster. O texto 'DOSSIER EN MINUTOS' no laptop aparece sobreposto e quase ilegível.",
+   "t": 272.5,
+   "arquivo": "8175.png"
+  },
+  {
+   "quadro": "Q46",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "A placa de capítulo cobre o rosto da mulher em primeiro plano (só o corpo aparece abaixo da placa). O carimbo 'CLASIFICADO' se sobrepõe à borda superior da placa. A cena tem um avião comercial moderno de fuselagem larga, possivelmente anacrônico para 1979.",
+   "t": 277.8,
+   "arquivo": "8334.png"
+  },
+  {
+   "quadro": "Q47",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "A etiqueta 'LUGAR Y FECHA / PALERMO,' cobre os olhos e a testa do homem em primeiro plano. A frase está incompleta, mas isso pode ser animação de digitação (sem defeito). Os dois letreiros pendurados no teto estão vazios, mas sem texto inventado.",
+   "t": 279.1333333333333,
+   "arquivo": "8374.png"
+  },
+  {
+   "quadro": "Q48",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A etiqueta 'LUGAR Y FECHA PALERMO, 1979' continua cobrindo os olhos do homem em primeiro plano. Por ser uma etiqueta de texto na tela, deveria ser reposicionada para não esconder o rosto.",
+   "t": 280.5,
+   "arquivo": "8415.png"
+  },
+  {
+   "quadro": "Q49",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "Maço de notas de dólar com 'Franklin' e '100' legível, num contexto de polícia europeia de uniforme antigo; as cédulas têm numerais/marcas inventados e o contexto parece anacrônico/incoerente (carro anos 30-40 com notas de US$100 modernas).",
+   "t": 288.5,
+   "arquivo": "8655.png"
+  },
+  {
+   "quadro": "Q50",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Cena de Palermo com carro da polícia Alfa Romeo e fita zebrada; detalhe pequeno: pessoa cortada na borda direita e árvore no canto, enquadramento normal. Dúvida leve sobre fita vermelha/branca de isolamento, mas sem defeito claro.",
+   "t": 296.5,
+   "arquivo": "8895.png"
+  },
+  {
+   "quadro": "Q52",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "Placa 'GIORGIO AMBROSOLI' no canto inferior esquerdo sobreposta à pilha de livros; é rótulo do código (provável), mas está parcialmente encostada na borda e cortada pela pilha; legível. Dúvida: se é legenda intencional ok, senão é texto na imagem.",
+   "t": 312.5,
+   "arquivo": "9375.png"
+  },
+  {
+   "quadro": "Q56",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Soldados de uniforme verde-oliva com cinto cruzado atrás do juiz, sem insígnia clara; o contexto (tribunal italiano anos 70-80) é duvidoso, pode ser uniforme de outra época.",
+   "t": 344.5,
+   "arquivo": "10335.png"
+  },
+  {
+   "quadro": "Q56",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Livro aberto com linhas de texto borradas/ilegíveis (rabiscos cinza) em vez de texto; discreto, mas lê-se como escrita falsa de IA.",
+   "t": 344.5,
+   "arquivo": "10335.png"
+  },
+  {
+   "quadro": "Q57",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "As notas na máquina têm retratos e estilo de cédulas genéricas, com texto de nota ilegível e inventado pela IA. Não ficam em primeiro plano, então o problema é pequeno.",
+   "t": 352.5,
+   "arquivo": "10575.png"
+  },
+  {
+   "quadro": "Q58",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'EXPEDIENTE 6 / LA HEROÍNA' cobre quase toda a área central e esconde o rosto do homem agachado à direita e as mãos do inspetor. É um cartão de capítulo intencional, mas a cobertura é grande. O carimbo 'CLASIFICADO' invade o rosto do personagem. Confirmar se é o estilo desejado.",
+   "t": 355.6333333333333,
+   "arquivo": "10669.png"
+  },
+  {
+   "quadro": "Q60",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "A legenda diz 'Nueva York, 1980', mas os uniformes são de estilo europeu antigo: policial de uniforme azul com talabarte e soldado de uniforme verde-oliva com quepe, em estilo dos anos 1940. Ao fundo há um mapa da Europa, que não combina com Nova York. Lugar e época divergem.",
+   "t": 360.5,
+   "arquivo": "10815.png"
+  },
+  {
+   "quadro": "Q60",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "A plaquinha 'LUGAR Y FECHA / NUEVA YORK, 1980' no canto superior esquerdo fica colada ao rosto e ao chapéu dos personagens e tem pouca margem. Legível, mas apertada.",
+   "t": 360.5,
+   "arquivo": "10815.png"
+  },
+  {
+   "quadro": "Q62",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Os carros e uniformes parecem dos anos 1950, e o contexto é Palermo. Se o trecho for de 1980, há leve descompasso de época. Dúvida entre estilo e defeito.",
+   "t": 384.5,
+   "arquivo": "11535.png"
+  },
+  {
+   "quadro": "Q67",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Os dois letreiros em branco, o do banco e o do poste, ficam vazios e chapados. Parecem placeholder, mas podem ser a intenção de evitar texto inventado, com rótulo a ser posto pelo código.",
+   "t": 424.5,
+   "arquivo": "12735.png"
+  },
+  {
+   "quadro": "Q68",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo cobre o centro do quadro e esconde parte da cena. Há dúvida se é intencional. O título 'EL BANCO DE LIMA' parece certo, mas a ilustração de fundo tem uma estátua equestre e um Fusca em cenário limenho, o que é coerente.",
+   "t": 428.93333333333334,
+   "arquivo": "12868.png"
+  },
+  {
+   "quadro": "Q71",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "A cena é de Lima, 1979, mas o casal usa roupas dos anos 1940 (terno trespassado, chapéu e luvas) e os carros na costa são sedãs antigos dos anos 30/40. Não combina com a época da narrativa.",
+   "t": 440.5,
+   "arquivo": "13215.png"
+  },
+  {
+   "quadro": "Q72",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Os pedestres usam ternos, chapéus e bigodes do início do século XX, em frente a um palácio de estilo europeu. Se a cena é de 1979, a época está errada. Há dúvida: pode ser flashback intencional.",
+   "t": 448.5,
+   "arquivo": "13455.png"
+  },
+  {
+   "quadro": "Q73",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O papel na máquina tem texto borrado ilegível. Está desfocado de propósito e não chega a ser texto falso legível. O mapa da Europa ao fundo e o relógio não têm rótulo visível.",
+   "t": 456.5,
+   "arquivo": "13695.png"
+  },
+  {
+   "quadro": "Q74",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A cena parece ser uma prisão italiana (campanário e telhados de terracota). Se a história se passa em outro lugar, é lugar errado. O policial tem um distintivo/insígnia no quepe e no ombro, que é um detalhe pequeno de uniforme.",
+   "t": 464.5,
+   "arquivo": "13935.png"
+  },
+  {
+   "quadro": "Q76",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Bandeira vermelha e branca à esquerda parece a do Peru, mas aparece cortada e sem o padrão exato (faixas verticais). Pode ser bandeira inventada ou imprecisa. Conferir se o contexto exige essa bandeira.",
+   "t": 488.5,
+   "arquivo": "14655.png"
+  },
+  {
+   "quadro": "Q77",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "O livro-registro tem linhas de texto borrado e pseudo-escrita ilegível, com um nome circulado em vermelho. Está desfocado, mas pode parecer letra falsa de IA. O rótulo real deve ser posto pelo código.",
+   "t": 496.5,
+   "arquivo": "14895.png"
+  },
+  {
+   "quadro": "Q78",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A cena da orla de Lima mostra um casal e carros com visual dos anos 1940, enquanto outras cenas do trecho (Q75, Q76) são anos 70 ou 80. Pode ser incoerência de época. O selo 'SUSCRÍBETE' é um CTA do código e é intencional.",
+   "t": 502.1666666666667,
+   "arquivo": "15065.png"
+  },
+  {
+   "quadro": "Q80",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Quadro quase idêntico ao Q79 (mesmo t=8:24), com o sino do CTA em outro estado de animação. Provavelmente é só a animação do botão 'SUSCRITO'. Conferir só se há duplicação indevida.",
+   "t": 504.5,
+   "arquivo": "15135.png"
+  },
+  {
+   "quadro": "Q83",
+   "categoria": "texto_cortado",
+   "severidade": "alto",
+   "descricao": "A etiqueta 'LUGAR Y FECHA / TRIESTE, 1' no canto superior esquerdo está truncada: a data está incompleta ('1') e o texto termina de forma abrupta. Se não for animação de digitação, é texto errado. Ela também cobre o topo da cabeça do homem à esquerda.",
+   "t": 512.5,
+   "arquivo": "15375.png"
+  },
+  {
+   "quadro": "Q84",
+   "categoria": "outro",
+   "severidade": "alto",
+   "descricao": "O quadro parece ter duas ou mais cenas sobrepostas, com listras horizontais e a imagem do homem misturada com o avião, o carro e o fundo. Pode ser um crossfade, mas as linhas horizontais nítidas lembram artefato. No canto inferior esquerdo há uma barra clara semitransparente, provavelmente um elemento de texto sem conteúdo. Se não for transição, é bloqueante.",
+   "t": 520.5,
+   "arquivo": "15615.png"
+  },
+  {
+   "quadro": "Q85",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "O passaporte tem brasão sabaudo com coroa real (Reino da Itália) em um contexto do Banco do Vaticano nos anos 80. Pode ser anacronismo, e o brasão é inventado. O interior do carro também parece antigo, dos anos 40. Há dúvida entre estilo e defeito.",
+   "t": 528.5,
+   "arquivo": "15855.png"
+  },
+  {
+   "quadro": "Q87",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A janela mostra um prédio com cúpula e colunas que lembra o Capitólio ou a Casa Branca dos EUA, em um dossiê sobre o Banco do Vaticano. Pode ser lugar errado. As notas de dólar com retrato são plausíveis, mas têm texto falso e minúsculo.",
+   "t": 544.5,
+   "arquivo": "16335.png"
+  },
+  {
+   "quadro": "Q88",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Ponte sobre o Tâmisa com a catedral de St Paul ao fundo, Londres (Blackfriars). O contexto é o caso Calvi, então o lugar faz sentido. O barco de polícia moderno e a bandeira vermelha pequena à direita podem ser anacrônicos. O andaime com lona verde sob o arco também deve ser conferido. A faixa de céu no topo é lisa e faz parte da cena, não é defeito.",
+   "t": 552.5,
+   "arquivo": "16575.png"
+  },
+  {
+   "quadro": "Q90",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'EXPEDIENTE 9 / EL MALETÍN' com o carimbo 'CLASIFICADO' cobre boa parte do centro do estúdio de TV e esconde o apresentador e a mesa. Provavelmente é intencional (placa de capítulo), mas o carimbo vermelho invade a borda da placa. Pode haver dúvida sobre a legibilidade do texto pequeno 'DOSSIER · EL BANCO DEL VATICANO · Nº 025', que tem pouco contraste.",
+   "t": 562.3333333333334,
+   "arquivo": "16870.png"
+  },
+  {
+   "quadro": "Q93",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Quadro em branco na parede ao fundo, ao lado da janela, sem texto. Está vazio, então não é defeito. Fica como observação de baixo risco.",
+   "t": 584.5,
+   "arquivo": "17535.png"
+  },
+  {
+   "quadro": "Q94",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Placas e painéis em branco no corredor (placa suspensa no alto à esquerda, cavalete no meio, painel na borda direita) estão vazios, sem texto falso. Parecem placeholders vazios, mas não há letra inventada. Registro só por precaução.",
+   "t": 592.5,
+   "arquivo": "17775.png"
+  },
+  {
+   "quadro": "Q96",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "A cena mostra assinatura de documento com homens em trajes e uniforme do início do século XX (terno de época, bigodes, uniforme militar da Primeira Guerra) em um dossiê sobre o Banco do Vaticano nos anos 80. Pode ser uma cena histórica intencional (Tratado de Latrão, 1929), mas fica incoerente com o resto do trecho se não houver contexto. O texto do documento aparece borrado, sem letra legível.",
+   "t": 608.5,
+   "arquivo": "18255.png"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Os carabinieri e o carro Alfa Romeo ficam coerentes com os anos 70-80. O brasão do Alfa no capô é pequeno. Sem defeito grave.",
+   "t": 616.5,
+   "arquivo": "18495.png"
+  },
+  {
+   "quadro": "Q98",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A ambulância com cruz vermelha tem desenho dos anos 40 (para-lamas arredondados), antiga para o contexto dos anos 80. É dúvida entre estilo e defeito.",
+   "t": 624.5,
+   "arquivo": "18735.png"
+  },
+  {
+   "quadro": "Q99",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo cobre rostos dos personagens em primeiro plano (a cabeça do homem de casaco verde e a da mulher de vermelho ficam atrás da caixa). O carimbo CLASIFICADO está em animação de entrada, semitransparente e grande, e passa por trás da placa. Pode ser só a animação, por isso fica como dúvida.",
+   "t": 632.5,
+   "arquivo": "18975.png"
+  },
+  {
+   "quadro": "Q101",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A placa de capítulo corta a cabeça do homem de casaco verde ao centro, deixando só o corpo visível sob a placa. É enquadramento de fundo com placa por cima, de efeito estético discutível.",
+   "t": 634.5333333333333,
+   "arquivo": "19036.png"
+  },
+  {
+   "quadro": "Q102",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "Os trajes (colete, gravata, boné de aba) e o carro de bancos estofados remetem aos anos 1930-40, mas a cena é da Itália dos anos 80. As cédulas no saco têm retrato feminino ilegível, tipo texto/arte inventada. A bandeira italiana está bem visível ao fundo.",
+   "t": 640.5,
+   "arquivo": "19215.png"
+  },
+  {
+   "quadro": "Q103",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "O soldado de uniforme verde com cinturão e o homem de óculos redondos têm visual de época anterior (anos 30-40), incompatível com um tribunal italiano dos anos 80. O livro aberto tem texto borrado/ilegível inventado pela IA, em bom destaque no primeiro plano.",
+   "t": 648.5,
+   "arquivo": "19455.png"
+  },
+  {
+   "quadro": "Q104",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Placa dourada em branco na coluna, sem texto. O brasão das chaves de São Pedro é aceitável para o Vaticano, mas é um símbolo detalhado desenhado pela IA. Pequeno risco, sem texto legível.",
+   "t": 656.5,
+   "arquivo": "19695.png"
+  },
+  {
+   "quadro": "Q105",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Palácio com águia coroada e figuras em trajes do século XIX, num trecho do vídeo ligado ao Banco do Vaticano/Itália moderna. Pode ser flashback intencional, mas confira se a época e o lugar batem com a narração.",
+   "t": 664.5,
+   "arquivo": "19935.png"
+  },
+  {
+   "quadro": "Q106",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Fragata moderna (radar, canhão) em vídeo sobre o Banco do Vaticano/Itália. Cena sem contexto claro, pode ser lugar/época errados (provável referência às Malvinas). Sem bandeira visível. Confirmar se bate com a narração.",
+   "t": 680.5,
+   "arquivo": "20415.png"
+  },
+  {
+   "quadro": "Q108",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A placa de capítulo 'LA FRENTE' cobre quase todo o rosto do personagem central (só os olhos aparecem). Pode ser intencional como cartela de capítulo, mas esconde o foco da cena.",
+   "t": 691.9,
+   "arquivo": "20757.png"
+  },
+  {
+   "quadro": "Q109",
+   "categoria": "moldura",
+   "severidade": "baixo",
+   "descricao": "O sinal automático indica faixa escura uniforme de ~4% na borda inferior (RGB 26,29,30). Visualmente é o fundo escuro do estrado/cabine, quase sem diferença. Provável falso positivo, mas vale conferir o recorte.",
+   "t": 693.2333333333333,
+   "arquivo": "20797.png"
+  },
+  {
+   "quadro": "Q110",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A etiqueta 'LUGAR Y FECHA 1991' no canto superior esquerdo tapa a cabeça do carabinieri. Tem pouco contraste e está colada à borda.",
+   "t": 696.5,
+   "arquivo": "20895.png"
+  },
+  {
+   "quadro": "Q113",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "As notas de dinheiro na mala têm grafismo e números ilegíveis inventados pela IA (um '1' no canto). É um detalhe pequeno, mas dá para ver.",
+   "t": 720.5,
+   "arquivo": "21615.png"
+  },
+  {
+   "quadro": "Q114",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A legenda 'ANTONINO GIUFFRÈ' tem estilo de tarja intencional, mas há dúvida sobre a escala: o monitor moderno com videoconferência e a câmera sugerem uma época bem posterior ao resto do dossiê. Pode ser intencional (depoimento por videoconferência), então fica só como alerta.",
+   "t": 728.5,
+   "arquivo": "21855.png"
+  },
+  {
+   "quadro": "Q115",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A folha na mesa tem linhas de texto borradas e ilegíveis. O mapa na parede ao fundo, à direita, mostra regiões sem rótulo e pode ser lido como lugar errado.",
+   "t": 736.5,
+   "arquivo": "22095.png"
+  },
+  {
+   "quadro": "Q116",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A terceira personagem, à direita, está quase toda cortada pela borda. Parece reenquadramento do Q115 e a mulher que fala fica fora do quadro. Pode atrapalhar a narrativa, mas é enquadramento normal.",
+   "t": 744.5,
+   "arquivo": "22335.png"
+  },
+  {
+   "quadro": "Q117",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O carimbo 'CLASIFICADO' invade a aba 'EXPEDIENTE CERRADO' e a placa do título, e fica por cima do personagem. O texto é legível, mas a sobreposição é apertada. A placa de capítulo tapa boa parte da cena.",
+   "t": 752.5,
+   "arquivo": "22575.png"
+  },
+  {
+   "quadro": "Q118",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Há duas placas de loja vazias à direita (uma retangular, uma redonda), sem texto. Não há letra inventada, só placas em branco que parecem placeholder.",
+   "t": 760.5,
+   "arquivo": "22815.png"
+  },
+  {
+   "quadro": "Q120",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A sobreposição de várias imagens (rosto, chaves, paisagem com vulcão e castelo, carro) tem aparência de crossfade. Se for transição, não é defeito. Se ficar parada, o rosto fica poluído e a leitura é fraca.",
+   "t": 776.5,
+   "arquivo": "23295.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 0.5,
+   "nome": "15.png",
+   "sinais": []
+  },
+  {
+   "id": "Q02",
+   "t": 0.9333333333333333,
+   "nome": "28.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 2.2666666666666666,
+   "nome": "68.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 8.5,
+   "nome": "255.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 16.5,
+   "nome": "495.png",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 24.5,
+   "nome": "735.png",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 32.5,
+   "nome": "975.png",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 35.4,
+   "nome": "1062.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 36.733333333333334,
+   "nome": "1102.png",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 40.5,
+   "nome": "1215.png",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 48.5,
+   "nome": "1455.png",
+   "sinais": []
+  },
+  {
+   "id": "Q12",
+   "t": 56.5,
+   "nome": "1695.png",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 64.5,
+   "nome": "1935.png",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 72.5,
+   "nome": "2175.png",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 80.5,
+   "nome": "2415.png",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 94.46666666666667,
+   "nome": "2834.png",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 95.8,
+   "nome": "2874.png",
+   "sinais": []
+  },
+  {
+   "id": "Q18",
+   "t": 96.5,
+   "nome": "2895.png",
+   "sinais": []
+  },
+  {
+   "id": "Q19",
+   "t": 104.5,
+   "nome": "3135.png",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 112.5,
+   "nome": "3375.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 120.5,
+   "nome": "3615.png",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 128.5,
+   "nome": "3855.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 136.5,
+   "nome": "4095.png",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 144.33333333333334,
+   "nome": "4330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q25",
+   "t": 144.5,
+   "nome": "4335.png",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 145.66666666666666,
+   "nome": "4370.png",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 152.5,
+   "nome": "4575.png",
+   "sinais": []
+  },
+  {
+   "id": "Q28",
+   "t": 160.5,
+   "nome": "4815.png",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 168.5,
+   "nome": "5055.png",
+   "sinais": []
+  },
+  {
+   "id": "Q30",
+   "t": 176.5,
+   "nome": "5295.png",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 192.5,
+   "nome": "5775.png",
+   "sinais": []
+  },
+  {
+   "id": "Q32",
+   "t": 200.5,
+   "nome": "6015.png",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 200.83333333333334,
+   "nome": "6025.png",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 202.16666666666666,
+   "nome": "6065.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 208.5,
+   "nome": "6255.png",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 216.5,
+   "nome": "6495.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 224.5,
+   "nome": "6735.png",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 232.5,
+   "nome": "6975.png",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 240.5,
+   "nome": "7215.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 248.5,
+   "nome": "7455.png",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 256.5,
+   "nome": "7695.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 261.23333333333335,
+   "nome": "7837.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 21% do quadro, cor RGB(19,17,15)",
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda esquerda: 19% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda direita: 19% do quadro, cor RGB(14,13,12)"
+   ]
+  },
+  {
+   "id": "Q43",
+   "t": 264.5,
+   "nome": "7935.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 12% do quadro, cor RGB(18,17,15)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda esquerda: 20% do quadro, cor RGB(14,13,12)",
+    "faixa uniforme na borda direita: 20% do quadro, cor RGB(14,13,12)"
+   ]
+  },
+  {
+   "id": "Q44",
+   "t": 269.23333333333335,
+   "nome": "8077.png",
+   "sinais": [
+    "faixa uniforme na borda base: 13% do quadro, cor RGB(44,32,23)",
+    "faixa uniforme na borda esquerda: 3% do quadro, cor RGB(26,31,37)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(27,31,37)"
+   ]
+  },
+  {
+   "id": "Q45",
+   "t": 272.5,
+   "nome": "8175.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(16,19,26)",
+    "faixa uniforme na borda base: 15% do quadro, cor RGB(20,16,15)",
+    "faixa uniforme na borda esquerda: 4% do quadro, cor RGB(13,16,21)"
+   ]
+  },
+  {
+   "id": "Q46",
+   "t": 277.8,
+   "nome": "8334.png",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 279.1333333333333,
+   "nome": "8374.png",
+   "sinais": []
+  },
+  {
+   "id": "Q48",
+   "t": 280.5,
+   "nome": "8415.png",
+   "sinais": []
+  },
+  {
+   "id": "Q49",
+   "t": 288.5,
+   "nome": "8655.png",
+   "sinais": []
+  },
+  {
+   "id": "Q50",
+   "t": 296.5,
+   "nome": "8895.png",
+   "sinais": []
+  },
+  {
+   "id": "Q51",
+   "t": 304.5,
+   "nome": "9135.png",
+   "sinais": []
+  },
+  {
+   "id": "Q52",
+   "t": 312.5,
+   "nome": "9375.png",
+   "sinais": []
+  },
+  {
+   "id": "Q53",
+   "t": 320.5,
+   "nome": "9615.png",
+   "sinais": []
+  },
+  {
+   "id": "Q54",
+   "t": 328.5,
+   "nome": "9855.png",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 336.5,
+   "nome": "10095.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 344.5,
+   "nome": "10335.png",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 352.5,
+   "nome": "10575.png",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 355.6333333333333,
+   "nome": "10669.png",
+   "sinais": []
+  },
+  {
+   "id": "Q59",
+   "t": 356.96666666666664,
+   "nome": "10709.png",
+   "sinais": []
+  },
+  {
+   "id": "Q60",
+   "t": 360.5,
+   "nome": "10815.png",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 376.5,
+   "nome": "11295.png",
+   "sinais": []
+  },
+  {
+   "id": "Q62",
+   "t": 384.5,
+   "nome": "11535.png",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 392.5,
+   "nome": "11775.png",
+   "sinais": []
+  },
+  {
+   "id": "Q64",
+   "t": 400.5,
+   "nome": "12015.png",
+   "sinais": []
+  },
+  {
+   "id": "Q65",
+   "t": 408.5,
+   "nome": "12255.png",
+   "sinais": []
+  },
+  {
+   "id": "Q66",
+   "t": 416.5,
+   "nome": "12495.png",
+   "sinais": []
+  },
+  {
+   "id": "Q67",
+   "t": 424.5,
+   "nome": "12735.png",
+   "sinais": []
+  },
+  {
+   "id": "Q68",
+   "t": 428.93333333333334,
+   "nome": "12868.png",
+   "sinais": []
+  },
+  {
+   "id": "Q69",
+   "t": 430.26666666666665,
+   "nome": "12908.png",
+   "sinais": []
+  },
+  {
+   "id": "Q70",
+   "t": 432.5,
+   "nome": "12975.png",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 440.5,
+   "nome": "13215.png",
+   "sinais": []
+  },
+  {
+   "id": "Q72",
+   "t": 448.5,
+   "nome": "13455.png",
+   "sinais": []
+  },
+  {
+   "id": "Q73",
+   "t": 456.5,
+   "nome": "13695.png",
+   "sinais": []
+  },
+  {
+   "id": "Q74",
+   "t": 464.5,
+   "nome": "13935.png",
+   "sinais": []
+  },
+  {
+   "id": "Q75",
+   "t": 472.5,
+   "nome": "14175.png",
+   "sinais": []
+  },
+  {
+   "id": "Q76",
+   "t": 488.5,
+   "nome": "14655.png",
+   "sinais": []
+  },
+  {
+   "id": "Q77",
+   "t": 496.5,
+   "nome": "14895.png",
+   "sinais": []
+  },
+  {
+   "id": "Q78",
+   "t": 502.1666666666667,
+   "nome": "15065.png",
+   "sinais": []
+  },
+  {
+   "id": "Q79",
+   "t": 504.1666666666667,
+   "nome": "15125.png",
+   "sinais": []
+  },
+  {
+   "id": "Q80",
+   "t": 504.5,
+   "nome": "15135.png",
+   "sinais": []
+  },
+  {
+   "id": "Q81",
+   "t": 510.1,
+   "nome": "15303.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 3% do quadro, cor RGB(13,20,29)"
+   ]
+  },
+  {
+   "id": "Q82",
+   "t": 511.43333333333334,
+   "nome": "15343.png",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 512.5,
+   "nome": "15375.png",
+   "sinais": []
+  },
+  {
+   "id": "Q84",
+   "t": 520.5,
+   "nome": "15615.png",
+   "sinais": []
+  },
+  {
+   "id": "Q85",
+   "t": 528.5,
+   "nome": "15855.png",
+   "sinais": []
+  },
+  {
+   "id": "Q86",
+   "t": 536.5,
+   "nome": "16095.png",
+   "sinais": []
+  },
+  {
+   "id": "Q87",
+   "t": 544.5,
+   "nome": "16335.png",
+   "sinais": []
+  },
+  {
+   "id": "Q88",
+   "t": 552.5,
+   "nome": "16575.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 5% do quadro, cor RGB(74,92,114)"
+   ]
+  },
+  {
+   "id": "Q89",
+   "t": 560.5,
+   "nome": "16815.png",
+   "sinais": []
+  },
+  {
+   "id": "Q90",
+   "t": 562.3333333333334,
+   "nome": "16870.png",
+   "sinais": []
+  },
+  {
+   "id": "Q91",
+   "t": 568.5,
+   "nome": "17055.png",
+   "sinais": []
+  },
+  {
+   "id": "Q92",
+   "t": 576.5,
+   "nome": "17295.png",
+   "sinais": []
+  },
+  {
+   "id": "Q93",
+   "t": 584.5,
+   "nome": "17535.png",
+   "sinais": []
+  },
+  {
+   "id": "Q94",
+   "t": 592.5,
+   "nome": "17775.png",
+   "sinais": []
+  },
+  {
+   "id": "Q95",
+   "t": 600.5,
+   "nome": "18015.png",
+   "sinais": []
+  },
+  {
+   "id": "Q96",
+   "t": 608.5,
+   "nome": "18255.png",
+   "sinais": []
+  },
+  {
+   "id": "Q97",
+   "t": 616.5,
+   "nome": "18495.png",
+   "sinais": []
+  },
+  {
+   "id": "Q98",
+   "t": 624.5,
+   "nome": "18735.png",
+   "sinais": []
+  },
+  {
+   "id": "Q99",
+   "t": 632.5,
+   "nome": "18975.png",
+   "sinais": []
+  },
+  {
+   "id": "Q100",
+   "t": 633.2,
+   "nome": "18996.png",
+   "sinais": []
+  },
+  {
+   "id": "Q101",
+   "t": 634.5333333333333,
+   "nome": "19036.png",
+   "sinais": []
+  },
+  {
+   "id": "Q102",
+   "t": 640.5,
+   "nome": "19215.png",
+   "sinais": []
+  },
+  {
+   "id": "Q103",
+   "t": 648.5,
+   "nome": "19455.png",
+   "sinais": []
+  },
+  {
+   "id": "Q104",
+   "t": 656.5,
+   "nome": "19695.png",
+   "sinais": []
+  },
+  {
+   "id": "Q105",
+   "t": 664.5,
+   "nome": "19935.png",
+   "sinais": []
+  },
+  {
+   "id": "Q106",
+   "t": 680.5,
+   "nome": "20415.png",
+   "sinais": []
+  },
+  {
+   "id": "Q107",
+   "t": 688.5,
+   "nome": "20655.png",
+   "sinais": []
+  },
+  {
+   "id": "Q108",
+   "t": 691.9,
+   "nome": "20757.png",
+   "sinais": []
+  },
+  {
+   "id": "Q109",
+   "t": 693.2333333333333,
+   "nome": "20797.png",
+   "sinais": [
+    "faixa uniforme na borda base: 4% do quadro, cor RGB(26,29,30)"
+   ]
+  },
+  {
+   "id": "Q110",
+   "t": 696.5,
+   "nome": "20895.png",
+   "sinais": []
+  },
+  {
+   "id": "Q111",
+   "t": 704.5,
+   "nome": "21135.png",
+   "sinais": []
+  },
+  {
+   "id": "Q112",
+   "t": 712.5,
+   "nome": "21375.png",
+   "sinais": []
+  },
+  {
+   "id": "Q113",
+   "t": 720.5,
+   "nome": "21615.png",
+   "sinais": []
+  },
+  {
+   "id": "Q114",
+   "t": 728.5,
+   "nome": "21855.png",
+   "sinais": []
+  },
+  {
+   "id": "Q115",
+   "t": 736.5,
+   "nome": "22095.png",
+   "sinais": []
+  },
+  {
+   "id": "Q116",
+   "t": 744.5,
+   "nome": "22335.png",
+   "sinais": []
+  },
+  {
+   "id": "Q117",
+   "t": 752.5,
+   "nome": "22575.png",
+   "sinais": []
+  },
+  {
+   "id": "Q118",
+   "t": 760.5,
+   "nome": "22815.png",
+   "sinais": []
+  },
+  {
+   "id": "Q119",
+   "t": 768.5,
+   "nome": "23055.png",
+   "sinais": []
+  },
+  {
+   "id": "Q120",
+   "t": 776.5,
+   "nome": "23295.png",
+   "sinais": []
+  }
+ ]
+}

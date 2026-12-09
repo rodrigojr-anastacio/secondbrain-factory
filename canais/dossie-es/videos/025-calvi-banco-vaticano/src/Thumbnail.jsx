@@ -1,12 +1,14 @@
 import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
 import { loadFont as loadStencil } from '@remotion/google-fonts/StardosStencil';
+import { loadFont as loadBrush } from '@remotion/google-fonts/CaveatBrush';
 import { TYPE, DISPLAY, PAPEL, ROJO, TINTA, PASTA } from './Video.jsx';
 
 const stencil = loadStencil('normal', { weights: ['700'] });
+const brush = loadBrush();
 
 // 025 Calvi y el banco del Vaticano. 3 conceitos (EMBALAGEM.md, crivo r3): A objeto-simbolo (cofre + escudo + coppola), B documento-evidencia (acción al portador), C cena-acao (Palermo 1979). Composição da etapa 2.
-// PENDENTE etapa 2: o corpo abaixo ainda é a composição do 024 (textos MAFIA DE CHICAGO / SIN CAPONE / CHICAGO 1931); reescrever com os textos do 025 (A "MAFIA SICILIANA"; B "AL PORTADOR" + "MAFIA SICILIANA" manuscrito; C "MAFIA SICILIANA" + sello "1979").
+// Textos: A "MAFIA SICILIANA" (papel sobre ardósia); B "AL PORTADOR" impresso + "MAFIA SICILIANA" manuscrito (Caveat Brush, ≠ Permanent Marker do 023 C); C "MAFIA SICILIANA" preto no céu + sello "1979".
 const Aba = () => (
   <div style={{ position: 'absolute', right: 34, top: 0, background: PASTA, padding: '14px 28px 12px', borderRadius: '0 0 14px 14px',
     fontFamily: TYPE, fontSize: 30, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 025</div>
@@ -16,36 +18,32 @@ const img = (n, st = {}) => <Img src={staticFile(`img/${n}.jpg`)} style={{ posit
 const A = () => (
   <AbsoluteFill style={{ background: '#2d3e57' }}>
     {img('thumb-A')}
-    <div style={{ position: 'absolute', left: 330, top: 118, transform: 'rotate(-4deg)', background: ROJO, padding: '8px 30px 0', border: `6px solid ${ROJO}`,
-      boxShadow: 'inset 0 0 0 4px rgba(0,0,0,.18), 5px 6px 0 rgba(0,0,0,.45)', fontFamily: DISPLAY, fontSize: 92, lineHeight: 1.05, color: PAPEL, letterSpacing: 8,
-      whiteSpace: 'nowrap', opacity: 0.95 }}>MAFIA DE CHICAGO</div>
+    <div style={{ position: 'absolute', left: 600, top: 160, fontFamily: DISPLAY, color: PAPEL, lineHeight: 0.92, letterSpacing: 4, textShadow: '6px 7px 0 rgba(0,0,0,.45)' }}>
+      <div style={{ fontSize: 196 }}>MAFIA</div><div style={{ fontSize: 196 }}>SICILIANA</div>
+    </div>
     <Aba />
   </AbsoluteFill>
 );
 
-// placas do letreiro na base (px de 1536x864 → escala 1280/1536): [x, y topo, largura, altura]
-const PLACAS = [[391, 155, 36, 82], [443, 157, 36, 82], [493, 161, 36, 82], [543, 166, 36, 82], [591, 186, 36, 76], [642, 196, 36, 76], [689, 206, 36, 76], [736, 216, 36, 72], [780, 221, 30, 68]];
 const B = () => (
-  <AbsoluteFill style={{ background: '#5b6b7b' }}>
+  <AbsoluteFill style={{ background: '#3b2a20' }}>
     {img('thumb-B')}
-    {'HOLLYWOOD'.split('').map((c, i) => {
-      const [x, y, w, h] = PLACAS[i]; const k = 1280 / 1536;
-      return <div key={i} style={{ position: 'absolute', left: x * k, top: y * k, width: w * k, height: h * k, display: 'flex', alignItems: 'center', justifyContent: 'center',
-        fontFamily: DISPLAY, fontSize: h * k * 0.92, color: '#1c1c1c', lineHeight: 1 }}>{c}</div>;
-    })}
-    <div style={{ position: 'absolute', right: 40, top: 70, textAlign: 'right', fontFamily: DISPLAY, fontSize: 190, lineHeight: 0.95, color: PAPEL, letterSpacing: 4,
-      textShadow: '6px 7px 0 rgba(0,0,0,.6)' }}>SIN<br />CAPONE</div>
+    <div style={{ position: 'absolute', left: 90, width: 260, top: 300, textAlign: 'center', fontFamily: DISPLAY, fontSize: 52, lineHeight: 0.95, letterSpacing: 6, color: '#1f3b24' }}>AL<br />PORTADOR</div>
+    <div style={{ position: 'absolute', left: 60, width: 1100, top: 510, textAlign: 'center', fontFamily: brush.fontFamily, fontSize: 150, lineHeight: 1, color: '#1A1A1A',
+      transform: 'rotate(-2.5deg)', whiteSpace: 'nowrap' }}>MAFIA SICILIANA</div>
     <Aba />
   </AbsoluteFill>
 );
 
 const C = () => (
-  <AbsoluteFill style={{ background: '#2E3A46' }}>
+  <AbsoluteFill style={{ background: '#aab4bd' }}>
     {img('thumb-C')}
-    <div style={{ position: 'absolute', left: 178, top: 484, width: 416, height: 206, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-      fontFamily: DISPLAY, color: '#f4f1e6', lineHeight: 0.95, letterSpacing: 4 }}>
-      <div style={{ fontSize: 100 }}>CHICAGO</div><div style={{ fontSize: 100 }}>1931</div>
+    <div style={{ position: 'absolute', right: 0, top: 78, width: 640, height: 250, background: 'linear-gradient(90deg, rgba(233,223,201,0) 0%, rgba(233,223,201,.88) 22%)' }} />
+    <div style={{ position: 'absolute', right: 40, top: 84, textAlign: 'right', fontFamily: DISPLAY, fontSize: 118, lineHeight: 0.94, color: '#1A1A1A', letterSpacing: 3 }}>
+      MAFIA<br />SICILIANA
     </div>
+    <div style={{ position: 'absolute', right: 46, top: 338, transform: 'rotate(-6deg)', background: ROJO, padding: '4px 26px 0', fontFamily: DISPLAY, fontSize: 84, color: PAPEL, letterSpacing: 6,
+      border: `4px solid ${PAPEL}`, boxShadow: '4px 5px 0 rgba(0,0,0,.45)' }}>1979</div>
     <Aba />
   </AbsoluteFill>
 );
