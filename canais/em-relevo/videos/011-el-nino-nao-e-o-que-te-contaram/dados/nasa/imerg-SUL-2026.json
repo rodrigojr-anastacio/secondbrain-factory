@@ -1,0 +1,212 @@
+{
+ "fonte": "NASA GPM IMERG V07 (GES DISC)",
+ "credito": "Chuva: NASA GPM IMERG (GES DISC), domínio público",
+ "licenca": "domínio público (dados da NASA)",
+ "produtos": [
+  "GPM_3IMERGDL.07"
+ ],
+ "arquivos": [
+  "3B-DAY-L.MS.MRG.3IMERG.20261001-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261002-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261003-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261004-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261005-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261006-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261007-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261008-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261009-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261010-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261011-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261012-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261013-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261014-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261015-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261016-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261017-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261018-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261019-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261020-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261021-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261022-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261023-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261024-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261025-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261026-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261027-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261028-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261029-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261030-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261031-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261101-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261102-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261103-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261104-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261105-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261106-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261107-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261108-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261109-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261110-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261111-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261112-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261113-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261114-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261115-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261116-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261117-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261118-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261119-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261120-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261121-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261122-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261123-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261124-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261125-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261126-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261127-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261128-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261129-S000000-E235959.V07C.nc4",
+  "3B-DAY-L.MS.MRG.3IMERG.20261130-S000000-E235959.V07C.nc4"
+ ],
+ "dias_sem_arquivo": [],
+ "periodo": {
+  "inicio": "2026-10-01",
+  "fim": "2026-11-30",
+  "dias": 61,
+  "texto_tela": "1 out – 30 nov 2026"
+ },
+ "regiao": "SUL",
+ "bbox_pedido": [
+  -58.0,
+  -34.2,
+  -47.8,
+  -22.2
+ ],
+ "bbox": [
+  -58.0,
+  -34.3,
+  -47.8,
+  -22.2
+ ],
+ "grade": {
+  "resolucao_graus": 0.1,
+  "linhas": 121,
+  "colunas": 102
+ },
+ "mm": {
+  "max": 875.9,
+  "max_lat": -24.75,
+  "max_lon": -52.55,
+  "medio_bbox": 420.0,
+  "max_terra": 875.9,
+  "max_terra_lat": -24.75,
+  "max_terra_lon": -52.55,
+  "medio_PR+SC+RS": 420.0
+ },
+ "escala": {
+  "vmin": 0,
+  "vmax": 1000,
+  "unidade": "mm",
+  "transparente_abaixo_mm": 30.0,
+  "paradas": [
+   {
+    "frac": 0.0,
+    "mm": 0.0,
+    "rgb": [
+     159,
+     232,
+     255
+    ],
+    "alfa": 0
+   },
+   {
+    "frac": 0.03,
+    "mm": 30.0,
+    "rgb": [
+     159,
+     232,
+     255
+    ],
+    "alfa": 90
+   },
+   {
+    "frac": 0.15,
+    "mm": 150.0,
+    "rgb": [
+     63,
+     216,
+     255
+    ],
+    "alfa": 170
+   },
+   {
+    "frac": 0.35,
+    "mm": 350.0,
+    "rgb": [
+     47,
+     123,
+     255
+    ],
+    "alfa": 205
+   },
+   {
+    "frac": 0.6,
+    "mm": 600.0,
+    "rgb": [
+     124,
+     58,
+     237
+    ],
+    "alfa": 225
+   },
+   {
+    "frac": 0.82,
+    "mm": 820.0,
+    "rgb": [
+     232,
+     64,
+     160
+    ],
+    "alfa": 238
+   },
+   {
+    "frac": 1.0,
+    "mm": 1000.0,
+    "rgb": [
+     255,
+     210,
+     63
+    ],
+    "alfa": 245
+   }
+  ]
+ },
+ "arquivos_saida": {
+  "camada": "imerg-SUL-2026-camada.png",
+  "camada_px": [
+   2048,
+   2429
+  ],
+  "world_file": "imerg-SUL-2026-camada.pgw",
+  "tela": "imerg-SUL-2026-tela.png"
+ },
+ "georreferencia": "plate carrée: lon = oeste + (x+0,5)·(leste−oeste)/largura; lat = norte − (y+0,5)·(norte−sul)/altura",
+ "mascara": true,
+ "anomalia": {
+  "climatologia": "IMERG mensal GPM_3IMERGM.07, 2001–2020 (anos com dado por mês: {10: 20, 11: 20})",
+  "metodo": "esperado = soma, dia a dia, da média diária do mês na climatologia; anomalia = acumulado − esperado",
+  "mm_esperado_medio_bbox": 342.1,
+  "mm_anomalia_max": 458.7,
+  "mm_anomalia_media_bbox": 55.0,
+  "pct_da_media_max": 216.0,
+  "escala_mm": [
+   -500,
+   500
+  ],
+  "arquivos": [
+   "imerg-SUL-2026-anomalia-camada.png",
+   "imerg-SUL-2026-anomalia-tela.png"
+  ],
+  "pct_da_media_area": 115.0
+ }
+}

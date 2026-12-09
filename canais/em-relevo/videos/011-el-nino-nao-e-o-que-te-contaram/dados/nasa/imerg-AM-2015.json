@@ -1,0 +1,212 @@
+{
+ "fonte": "NASA GPM IMERG V07 (GES DISC)",
+ "credito": "Chuva: NASA GPM IMERG (GES DISC), domínio público",
+ "licenca": "domínio público (dados da NASA)",
+ "produtos": [
+  "GPM_3IMERGDF.07"
+ ],
+ "arquivos": [
+  "3B-DAY.MS.MRG.3IMERG.20151001-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151002-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151003-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151004-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151005-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151006-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151007-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151008-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151009-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151010-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151011-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151012-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151013-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151014-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151015-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151016-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151017-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151018-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151019-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151020-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151021-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151022-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151023-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151024-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151025-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151026-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151027-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151028-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151029-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151030-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151031-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151101-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151102-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151103-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151104-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151105-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151106-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151107-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151108-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151109-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151110-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151111-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151112-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151113-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151114-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151115-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151116-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151117-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151118-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151119-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151120-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151121-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151122-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151123-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151124-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151125-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151126-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151127-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151128-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151129-S000000-E235959.V07B.nc4",
+  "3B-DAY.MS.MRG.3IMERG.20151130-S000000-E235959.V07B.nc4"
+ ],
+ "dias_sem_arquivo": [],
+ "periodo": {
+  "inicio": "2015-10-01",
+  "fim": "2015-11-30",
+  "dias": 61,
+  "texto_tela": "1 out – 30 nov 2015"
+ },
+ "regiao": "AM",
+ "bbox_pedido": [
+  -73.9,
+  -9.9,
+  -56.0,
+  2.5
+ ],
+ "bbox": [
+  -74.0,
+  -10.0,
+  -56.0,
+  2.5
+ ],
+ "grade": {
+  "resolucao_graus": 0.1,
+  "linhas": 125,
+  "colunas": 180
+ },
+ "mm": {
+  "max": 513.0,
+  "max_lat": -1.45,
+  "max_lon": -69.25,
+  "medio_bbox": 243.9,
+  "max_terra": 513.0,
+  "max_terra_lat": -1.45,
+  "max_terra_lon": -69.25,
+  "medio_AM": 243.9
+ },
+ "escala": {
+  "vmin": 0,
+  "vmax": 500,
+  "unidade": "mm",
+  "transparente_abaixo_mm": 15.0,
+  "paradas": [
+   {
+    "frac": 0.0,
+    "mm": 0.0,
+    "rgb": [
+     159,
+     232,
+     255
+    ],
+    "alfa": 0
+   },
+   {
+    "frac": 0.03,
+    "mm": 15.0,
+    "rgb": [
+     159,
+     232,
+     255
+    ],
+    "alfa": 90
+   },
+   {
+    "frac": 0.15,
+    "mm": 75.0,
+    "rgb": [
+     63,
+     216,
+     255
+    ],
+    "alfa": 170
+   },
+   {
+    "frac": 0.35,
+    "mm": 175.0,
+    "rgb": [
+     47,
+     123,
+     255
+    ],
+    "alfa": 205
+   },
+   {
+    "frac": 0.6,
+    "mm": 300.0,
+    "rgb": [
+     124,
+     58,
+     237
+    ],
+    "alfa": 225
+   },
+   {
+    "frac": 0.82,
+    "mm": 410.0,
+    "rgb": [
+     232,
+     64,
+     160
+    ],
+    "alfa": 238
+   },
+   {
+    "frac": 1.0,
+    "mm": 500.0,
+    "rgb": [
+     255,
+     210,
+     63
+    ],
+    "alfa": 245
+   }
+  ]
+ },
+ "arquivos_saida": {
+  "camada": "imerg-AM-2015-camada.png",
+  "camada_px": [
+   2048,
+   1422
+  ],
+  "world_file": "imerg-AM-2015-camada.pgw",
+  "tela": "imerg-AM-2015-tela.png"
+ },
+ "georreferencia": "plate carrée: lon = oeste + (x+0,5)·(leste−oeste)/largura; lat = norte − (y+0,5)·(norte−sul)/altura",
+ "mascara": true,
+ "anomalia": {
+  "climatologia": "IMERG mensal GPM_3IMERGM.07, 2001–2020 (anos com dado por mês: {10: 20, 11: 20})",
+  "metodo": "esperado = soma, dia a dia, da média diária do mês na climatologia; anomalia = acumulado − esperado",
+  "mm_esperado_medio_bbox": 370.2,
+  "mm_anomalia_max": 48.3,
+  "mm_anomalia_media_bbox": -128.4,
+  "pct_da_media_max": 114.0,
+  "escala_mm": [
+   -300,
+   300
+  ],
+  "arquivos": [
+   "imerg-AM-2015-anomalia-camada.png",
+   "imerg-AM-2015-anomalia-tela.png"
+  ],
+  "pct_da_media_area": 66.0
+ }
+}
