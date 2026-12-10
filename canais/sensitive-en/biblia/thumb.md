@@ -33,4 +33,17 @@ O **controle** (até haver placar do canal) = P1. P2 e P3 exploram. Os 3 padrõe
 ## Aprendizados
 - 09/12/2026 · piloto: trio 1 reprovado pelo Rodrigo (fora do padrão vencedor); trio r3 → crivo da casa aprovou A (`rosto-emocao`, "SENSITIVE PEOPLE HEAR IT") e C (`cena-acao`, "THEY NOTICE FIRST"), reprovou B ("“I'M FINE.”" repetia o título; 2 mulheres parecidas). Bases Codex em `videos/001-notice-everything/thumbs/bases*.json`.
 - 10/12/2026 · piloto: Rodrigo pediu uma 3ª thumb no padrão vencedor → **D** (`videos/001-notice-everything/thumbs/D-CONCEITO.md`): silhueta contraluz de verdade (a C é `cena-acao` com a Mira iluminada), figura à esquerda, texto à direita, "YOU REPLAY IT ALL NIGHT" (consequência em 2ª pessoa que **responde** o T2 "…What Happens Next?" sem repetir a frase). Crivo: D1 (mesa, cabeça na mão) aprovada; D2 (em pé na porta) reprovada: corpo inteiro com rosto coberto lê como "cansada chegando", não angústia, e a bolsa/porta não casam com "ALL NIGHT". Gesto de angústia (cabeça na mão) > pose de corpo inteiro.
+- 10/12/2026 · piloto, **thumbs v2** (`videos/001-notice-everything/thumbs/v2/`, `CRIVO.md` lá): 3 conceitos aprovados pelo Rodrigo a partir das refs dele (T1 "you can tell" máscara × rosto rachado; T2 "I'M FINE." giz no preto, sombra chorando; T3 "you feel too much" festa de silhuetas × Mira real sobrecarregada). Bases Codex sem texto (US$ 0); faixa/texto/marca em Pillow (`thumbs/v2/compor.py`).
+  - Lições do crivo: a testemunha pequena (T1) some a 168 px se não for ≥ ~35% da altura e recortada por uma luz atrás; ondas finas em tom sobre tom (T3) não leem no feed: pedir no prompt "clearly visible pale pink lines… converge from both sides… do not surround her head" (arco desenhado no código pareceu risco/chuva, descartado); faixa branca no topo exige que a cabeça da figura comece abaixo de ~25% da altura (reduzir a base ou pedir no prompt).
+
+## Hipótese 10/12/2026 (refs do Rodrigo): padrão "metáfora + frase ao espectador"
+Fonte: 6 thumbs de vídeos com muitas views no nicho mandadas pelo Rodrigo (cópias em `videos/001-notice-everything/thumbs/v2/refs/`: Surreal Mind "you see too much", "final message to empaths", "extreme rare personality"; "Let It Die"; "DREAMS ARE REAL"; "I STOPPED CHASING LOVE."). Sem placar nosso ainda: é **Hipótese** até o "Testar e comparar".
+- Fundo escuro e **uma cor forte dominante** (vermelho em 4 de 6).
+- Texto de **2–4 palavras no topo**, de borda a borda, contraste máximo: **faixa branca com preto minúsculo serifado** (Surreal Mind; nosso: Cormorant Garamond 700) **ou** caixa-alta amarela/branca (Anton).
+- O texto é **uma frase dita ao espectador** ("you see too much", "you can tell").
+- **Uma metáfora visual central, nunca literal** (máscara, sombra, olho chorando, multidão).
+- Figuras **sem rosto detalhado** (silhueta, forma, traço) em relação **1 × muitos** ou **gigante × pequeno**; quando a Mira aparece, ela é a única "real" (T3).
+- **Marca pequena no canto inferior esquerdo** ("feels too / deeply", Cormorant 700 papel, 2 linhas), como o "surreal / mind".
+- Convive com as regras 1–6 acima: esta família troca o Anton branco+amarelo pelo par faixa branca/Anton amarelo e aceita fundo vermelho escuro; o resto (escuro, emoção legível, texto fora do rosto, base sem texto) vale igual. **Risco** (crivo): texto a uma palavra de uma ref ("you feel too much" × "you see too much") com a mesma faixa e o mesmo vermelho pode parecer derivado no feed.
+
 (placar `embalagem_variantes.py placar --canal <slug>` e CTR do Studio, com data)
