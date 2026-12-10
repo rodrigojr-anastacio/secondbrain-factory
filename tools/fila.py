@@ -185,7 +185,7 @@ def disparar(con, job, dry, retomada=False):
             cmd += ["--resume", job["session_id"]]
     if retomada and not dry:
         CJ.limpar_aguarda(nome)
-    full = ["systemd-run", "--user", "--scope", f"--unit={unit}", "-p", "MemoryMax=3500M", "-p", "MemorySwapMax=512M", "-q"] + cmd
+    full = ["systemd-run", "--user", "--scope", f"--unit={unit}", "-p", "MemoryMax=6000M", "-p", "MemorySwapMax=512M", "-q"] + cmd
     logar(f"{'retomar' if retomada else 'iniciar'} → {unit} ({job['motor']}/{job['modelo']})", nome, "job_inicio", dry=dry)
     if dry:
         return
@@ -619,7 +619,7 @@ def cmd_capacidade(a):
             pico_medio = sum(picos) / len(picos)
             base = max(total - (v[3] if v[0] and v[2] else mi["MemAvailable"]) - sum(m for m in medias[-int(v[2] or 1):]), 0) if v[0] else 0
             cabem = int(max(total - 1536 - base, 0) // pico_medio)
-            L += ["", f"Pico médio por job {pico_medio:.0f} MB (anon = memória não recuperável; o cache de arquivo do scope, que infla `memory.current`/`peak`, o kernel libera sob pressão). Base da VPS fora dos jobs ≈ {base / 1024:.1f} GB. **Cabem ~{cabem} job(s) com folga de 1,5 GB** (limite técnico: `MemoryMax=3500M` por job; CPU de 2 vCPU limita render a 1 por vez)."]
+            L += ["", f"Pico médio por job {pico_medio:.0f} MB (anon = memória não recuperável; o cache de arquivo do scope, que infla `memory.current`/`peak`, o kernel libera sob pressão). Base da VPS fora dos jobs ≈ {base / 1024:.1f} GB. **Cabem ~{cabem} job(s) com folga de 1,5 GB** (limite técnico: `MemoryMax=6000M` por job; CPU de 2 vCPU limita render a 1 por vez)."]
         else:
             L += ["", "Sem amostras por job ainda (próximos ticks preenchem)."]
         # --- Max
