@@ -1,6 +1,7 @@
-# Bíblia: canal de psicologia para pessoas sensíveis (`sensitive-en`, nome a definir)
+# Bíblia: Feels Too Deeply (@FeelsTooDeeply) · canal de psicologia para pessoas sensíveis (`sensitive-en`)
 
-**Canal:** inglês, sem rosto, narração calma + ilustração tinta/aquarela com personagem recorrente (**Mira**) + planos reais de banco (Pexels). Nome e handle: **o Rodrigo decide depois de ver o piloto** (regra: **sem "Empath" no nome**, porta aberta para os vizinhos do público). Slug provisório `sensitive-en`; renomear a pasta só depois da escolha. Configuração técnica: `../canal.yaml`. Escolhas pendentes: `../ESCOLHAS.md`.
+**Canal:** inglês, sem rosto, narração calma + ilustração tinta/aquarela com personagem recorrente (**Mira**) + planos reais de banco (Pexels). Nome: **Feels Too Deeply** (@FeelsTooDeeply), escolhido pelo Rodrigo em 10/12/2026 depois do piloto. Slug técnico `sensitive-en` mantido (pasta, banco, scripts). Configuração técnica: `../canal.yaml`. Escolhas pendentes: `../ESCOLHAS.md`.
+**O canal não depende da Mira (Rodrigo, 10/12/2026):** ele escolheu um nome genérico de propósito, para poder trocar a personagem e a voz no futuro sem mexer na marca. A Mira continua sendo a personagem dos vídeos (bastidores), mas **nome, avatar e capa não a mostram nem a citam**; a identidade do canal são os símbolos do design system (janela acesa à noite, xícara, luz ocre no escuro) e a tipografia Cormorant (`visual.md` §10).
 **Público:** pessoas sensíveis, empatas, deep thinkers (quem "sente tudo", nota tudo, se cansa de gente e se culpa por isso). Quer escutar e relaxar: o canal é **tranquilo** (Rodrigo, 09/12/2026).
 **Origem:** pesquisa `pesquisa/psico-sensivel-2026-12-09/RELATORIO.md` (415 vídeos, 15 vencedores e 2 floppados transcritos) e escolha de nicho em `pesquisa/psicologia-ampla-2026-12-08/`. Estilo visual = **D2** escurecido (`visual.md`).
 

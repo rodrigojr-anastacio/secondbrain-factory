@@ -128,6 +128,14 @@ Tipografia desde 09/12/2026 (Rodrigo: thumbs no padrão das vencedoras): **Anton
 - Thumb a 320×180: texto fora do rosto, ≤ 4 palavras legíveis.
 - **Anatomia (10/12/2026, obrigatório):** em toda imagem com a Mira (ou outra pessoa) **segurando objetos**, conte braços e mãos olhando a imagem (recorte o tronco se precisar): exatamente 2 braços, 2 mãos, cada mão com um papel claro. O pré-QA visual e o QA conferem isso. No prompt de cena com 2 objetos nas mãos, escreva a anatomia: "exactly two arms; one hand holds <A>, the other hand holds <B>; no third arm, no arm hanging at her side or in a pocket". Lição do piloto 001: I034 (3:23, telefone + chaleira) saiu com 3 braços (o 3º no bolso), passou no pré-QA e no QA e só o Rodrigo viu; com a anatomia explícita, 2 de 2 tentativas saíram certas.
 
+## 10. Identidade do canal (10/12/2026)
+Nome **Feels Too Deeply** (@FeelsTooDeeply), escolhido pelo Rodrigo por ser genérico: a marca **não depende da Mira nem da voz** (dá para trocar as duas sem mexer no canal). Arquivos em `../identidade/` (crivo em `../identidade/CRIVO.md`; bases, prompts e `compor.py` em `../identidade/fonte/`).
+- **Avatar (800×800):** símbolo do design system, **nunca rosto nem a Mira**. Opções aprovadas no crivo: `avatar-1` (janela acesa à noite, ocre no tinta; lê a 40 px; **recomendado**) e `avatar-2` (caneca com vapor). Reprovados: `avatar-3` (ondulação na água some a 40 px) e `avatar-4` (silhueta de cabeça baixa: lê "depressão", figura masculina destoa dos vídeos). Regra: o símbolo ocupa o centro ~55% (recorte em círculo), fundo escuro liso nas bordas, conferir a 98 e a 40 px em fundo claro e escuro.
+- **Capa (2560×1440):** cena sem gente (ou figura distante), tinta + **uma** luz ocre dentro da área segura 1546×423 (y 508–932), texto à esquerda da luz, nunca em cima dela. `capa-1` lago + cabana acesa; `capa-2` janela de chuva + abajur + caneca (**recomendada**: mesma luz do avatar-1 vista por dentro).
+- **Tipografia da marca:** **Cormorant Garamond** (nome 600, ~152 px na capa; linha em itálico 500, ~58 px), papel `#EDE6D8`, traço ocre de 116×4 px entre nome e linha. Anton fica só na thumb (feed); a marca fala com a voz das cartelas do vídeo (§5).
+- **Linha curta:** "Psychology for people who feel everything."
+- Gerar bases com `tools/img_codex.py sensitive-en … --sem-refs` (sem a ref da Mira) e compor o texto no código; capa a partir de 1536×864 ampliado (a textura de aquarela aguenta o upscale de 1,67×).
+
 ## Aprovado pelo Rodrigo no piloto 001 (10/12/2026, depois de assistir o vídeo inteiro): padrão para os próximos
 - **Constância da Mira:** "parece a mesma em todas as tomadas". Manter o método: `refs/personagem-ref.jpg` em toda chamada + prompt que nomeia "Mira" e não descreve a roupa (§1).
 - **Música de fundo:** piano calmo contínuo, tom e volume ok (ducking −9 dB sob a voz; `voz.md` §Áudio). Não mexer.

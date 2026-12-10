@@ -1,6 +1,6 @@
 # Escolhas para o Rodrigo · canal sensitive-en · 09/12/2026
 
-Pronto: bíblia completa (`biblia/`), design system das imagens (`biblia/visual.md` + `biblia/refs/`), Remotion-base com 12 componentes de movimento (`remotion/`), backlog de 20 temas, embalagem do piloto aprovada no crivo. **Faltam 2 decisões suas para rodar o piloto: voz e título.** Nome do canal: depois do piloto (slug provisório `sensitive-en`).
+Pronto: bíblia completa (`biblia/`), design system das imagens (`biblia/visual.md` + `biblia/refs/`), Remotion-base com 12 componentes de movimento (`remotion/`), backlog de 20 temas, embalagem do piloto aprovada no crivo. **Faltam 2 decisões suas para rodar o piloto: voz e título.** Nome do canal: depois do piloto (slug provisório `sensitive-en`). **Decidido em 10/12/2026: Feels Too Deeply (@FeelsTooDeeply)**; identidade em `identidade/`.
 
 ## 1. Voz (mesmo trecho de ~30 s do gancho do piloto)
 Arquivos em `canais/sensitive-en/amostras/` (fora do git; 650–950 KB cada).
