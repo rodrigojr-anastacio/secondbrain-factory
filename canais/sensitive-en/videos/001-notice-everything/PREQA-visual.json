@@ -1,0 +1,1314 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/sensitive-en/videos/001-notice-everything/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.2709,
+ "contagem": {
+  "bloqueante": 0,
+  "alto": 5,
+  "medio": 23,
+  "baixo": 30
+ },
+ "bloqueante": false,
+ "problemas": [
+  {
+   "quadro": "Q03",
+   "categoria": "elemento_fora",
+   "severidade": "alto",
+   "descricao": "Plano real de duas mulheres num café, em foto realista com blazer vermelho vivo e branco. Foge do estilo ilustrado da bíblia (paleta sem vermelho vivo, traço D2). Pode ser um 'plano real' previsto no design system, mas a saturação do vermelho destoa e a dúvida precisa ser confirmada.",
+   "t": 4.4,
+   "arquivo": "132.png"
+  },
+  {
+   "quadro": "Q03",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "Marca d'água ou texto pequeno e ilegível, parecido com 'half a note', sobre a borda da mesa, no centro-baixo do quadro. Parece resíduo do stock e deve ser removido.",
+   "t": 4.4,
+   "arquivo": "132.png"
+  },
+  {
+   "quadro": "Q05",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A Mira aparece cortada do pescoço para cima, só com casaco e bolsa. Pode ser enquadramento intencional. O casaco por cima do cardigã na chuva é variação permitida, mas o corte deixa o quadro estranho, com o corpo ocupando o centro.",
+   "t": 19.333333333333332,
+   "arquivo": "580.png"
+  },
+  {
+   "quadro": "Q06",
+   "categoria": "tela_preta",
+   "severidade": "medio",
+   "descricao": "Quadro quase preto, com bokeh de chuva e luzes vermelhas e brancas saturadas (vermelho vivo fora da paleta). Pode ser transição ou plano intencional. A legenda 'the café is gone,' tem contraste muito baixo, quase ilegível, na parte inferior.",
+   "t": 26.233333333333334,
+   "arquivo": "787.png"
+  },
+  {
+   "quadro": "Q10",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O formulário 'Income Tax Questionnaire' tem texto miúdo ilegível e a assinatura 'Bill Sanch'. É um plano real de formulário, com texto de fundo desfocado, então o risco é baixo. Conferir se a assinatura e o texto cabem no contexto do vídeo.",
+   "t": 91.0,
+   "arquivo": "2730.png"
+  },
+  {
+   "quadro": "Q12",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusa uma faixa uniforme de 4% na borda inferior (RGB 74,65,55). Visualmente é só asfalto escuro com vinheta, sem faixa chapada evidente. Provável falso positivo; vale conferir a borda inferior.",
+   "t": 118.83333333333333,
+   "arquivo": "3565.png"
+  },
+  {
+   "quadro": "Q15",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Colagem de quatro fotos de Mira. A foto inferior esquerda corta parte do rosto da segunda pessoa, e as fotos se sobrepõem ao canto da xícara e do abajur. Pode ser intencional como montagem. Na dúvida entre estilo e defeito, registro como médio.",
+   "t": 151.0,
+   "arquivo": "4530.png"
+  },
+  {
+   "quadro": "Q19",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda 'without meaning to,' cai sobre a borda da mesa, em tom claro sobre madeira clara, com legibilidade um pouco fraca.",
+   "t": 196.0,
+   "arquivo": "5880.png"
+  },
+  {
+   "quadro": "Q21",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Foto realista de stock (ressonância magnética, pessoas reais) em canal de ilustração D2 da Mira. A quebra de estilo parece intencional, para citar o estudo, mas a dúvida é estilo ou defeito. A citação 'Jagiellowicz et al., 2011' fica pequena, no canto inferior esquerdo, e tem pouco contraste. Está perto da legenda 'sensitivity to subtleties.', mas sem sobrepor.",
+   "t": 218.73333333333332,
+   "arquivo": "6562.png"
+  },
+  {
+   "quadro": "Q21",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "O sinal automático acusa faixa uniforme de ~3% na borda esquerda (RGB 109,98,80). No quadro, a borda esquerda parece só um tom bege/sépia do estilo da foto, sem faixa evidente. Vale conferir no render final.",
+   "t": 218.73333333333332,
+   "arquivo": "6562.png"
+  },
+  {
+   "quadro": "Q22",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "A legenda 'And here's the part' fica sobre as fotos na mesa, com contraste muito baixo e quase ilegível. O quadro parece estar em crossfade com outra cena, com sobreposições translúcidas visíveis (plantas e molduras fantasma). Se não for transição, é defeito.",
+   "t": 241.0,
+   "arquivo": "7230.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "legenda",
+   "severidade": "alto",
+   "descricao": "Legenda 'The cup at your' quase invisível: texto cinza-claro de baixo contraste sobre o cardigã e a mão, ilegível na parte inferior do quadro.",
+   "t": 301.0,
+   "arquivo": "9030.png"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "legenda",
+   "severidade": "alto",
+   "descricao": "Legenda 'a different cupboard' praticamente ilegível: texto cinza sobre a prateleira escura e o fundo bege, contraste muito baixo.",
+   "t": 304.3,
+   "arquivo": "9129.png"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Cena de prateleira com tom bege/lavado e granulado forte, sem a paleta escura da bíblia (fundo bege quase claro, quase branco). Pode ser plano real intencional, mas destoa do low-key do canal; dúvida entre estilo e defeito.",
+   "t": 304.3,
+   "arquivo": "9129.png"
+  },
+  {
+   "quadro": "Q30",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Fumaça da xícara vira uma faixa ocre que sobe até o topo e termina num círculo ocre esquisito, parecendo artefato de IA. Pode ser intencional como acento ocre.",
+   "t": 316.0,
+   "arquivo": "9480.png"
+  },
+  {
+   "quadro": "Q32",
+   "categoria": "legenda",
+   "severidade": "alto",
+   "descricao": "Legenda no rodapé (aprox. 'now it ends out in') quase invisível sobre o tapete e as botas escuras, impossível de ler.",
+   "t": 331.0,
+   "arquivo": "9930.png"
+  },
+  {
+   "quadro": "Q33",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Dupla exposição: um fantasma translúcido da Mira (rosto e corpo) aparece à esquerda sobre o sofá e a janela, além de linhas finas claras cruzando o rosto e o peito. Pode ser um crossfade entre duas cenas capturado no meio. Se for um quadro estático, é defeito; confirmar o frame.",
+   "t": 361.0,
+   "arquivo": "10830.png"
+  },
+  {
+   "quadro": "Q38",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A personagem em primeiro plano à esquerda está cortada pela borda e fora de foco, quase sem leitura. O enquadramento por cima do ombro é normal, mas a Mira só aparece como mancha de cabelo e cardigã. Contraste pouco legível.",
+   "t": 406.0,
+   "arquivo": "12180.png"
+  },
+  {
+   "quadro": "Q39",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O parceiro recorrente deveria ter cabelo escuro curto, mas aparece com cabelo castanho encaracolado mais volumoso. Pequena inconsistência com a bíblia. A cena também mostra a Mira de pé ao lado de uma máquina de ressonância, em enquadramento correto.",
+   "t": 421.0,
+   "arquivo": "12630.png"
+  },
+  {
+   "quadro": "Q42",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "A legenda 'a radio picking up' no rodapé é quase invisível: texto minúsculo, cinza sobre a mão/fundo, contraste muito baixo. Fica ilegível. Os sinais de faixa nas bordas são só o fundo liso desfocado e a vinheta, não defeito.",
+   "t": 453.73333333333335,
+   "arquivo": "13612.png"
+  },
+  {
+   "quadro": "Q42",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A imagem é uma foto realista com granulação, fora do traço ilustrado D2 da bíblia visual. Pode ser um plano real intencional (a bíblia prevê 'plano real'), mas vale confirmar o grading. O texto 'fm radio...' no rádio é leve texto inventado pela IA, pouco visível.",
+   "t": 453.73333333333335,
+   "arquivo": "13612.png"
+  },
+  {
+   "quadro": "Q44",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A Mira está com o cardigã mostarda, mas sem o casaco da cena anterior (Q43), o que pode quebrar a continuidade. Quase não se nota; é apenas uma observação de continuidade.",
+   "t": 481.0,
+   "arquivo": "14430.png"
+  },
+  {
+   "quadro": "Q48",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Uma luz/abajur cortado aparece no canto superior esquerdo, sobre o fundo escuro da ilustração botânica. É um elemento solto, sem contexto, que parece um resíduo. Vale conferir se é intencional.",
+   "t": 526.0,
+   "arquivo": "15780.png"
+  },
+  {
+   "quadro": "Q50",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Foto realista de orquídea (sapatinho-de-vênus) com legenda 'Tulips, in the middle.', e a imagem não é tulipa. Possível erro de imagem versus fala. Estilo fotográfico difere da ilustração do canal (dúvida: inserção intencional de plano real). Bordas escuras são vinheta do fundo, não defeito.",
+   "t": 549.1,
+   "arquivo": "16473.png"
+  },
+  {
+   "quadro": "Q52",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "Legenda 'The theory suggests a' fica sobre a madeira escura do rádio, com contraste médio. Provável frase em revelação, não defeito.",
+   "t": 571.0,
+   "arquivo": "17130.png"
+  },
+  {
+   "quadro": "Q53",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Cena de escritório com Mira e muitos figurantes ao fundo; a cena tem laptop, papéis e vaso de planta. Legenda 'It's a volume knob.' sobrepõe-se a livros e papéis na mesa, com contraste fraco. Legibilidade reduzida.",
+   "t": 581.7333333333333,
+   "arquivo": "17452.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Mira aparece com vestido de renda/floral longo e sandálias de salto no quarto, fora da roupa fixa (camiseta creme, calça cinza, botinas). O cardigã mostarda está presente, mas o vestido não consta nas variações permitidas. Pode ser dúvida de estilo/roteiro (cena de alegria), mas foge do design system. Rosto cortado pelo topo do quadro.",
+   "t": 601.0,
+   "arquivo": "18030.png"
+  },
+  {
+   "quadro": "Q58",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A Mira está sentada ao lado de outra mulher, que usa cachecol cinza e lê uma carta, com a mão no queixo. A cena é coerente com o canal. O tom do quadro está bem enevoado, com névoa leitosa na parte inferior esquerda que reduz o contraste.",
+   "t": 631.0,
+   "arquivo": "18930.png"
+  },
+  {
+   "quadro": "Q59",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Sinal automático de faixas uniformes nas bordas esquerda (8%) e direita (6%). Na imagem aparecem como escurecimento/vinheta nas laterais de uma foto granulada de caneca de chá. Pode ser vinheta intencional, mas a faixa direita parece chapada. Conferir se não é moldura escura.",
+   "t": 646.0,
+   "arquivo": "19380.png"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Foto realista de cervos, sem o traço ilustrado D2 da bíblia visual. Pode ser plano real intencional do canal, mas vale confirmar o estilo.",
+   "t": 676.0,
+   "arquivo": "20280.png"
+  },
+  {
+   "quadro": "Q62",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Foto realista de cervos, sem o traço ilustrado D2. Possível plano real intencional; confirmar. Há um cervo atrás com a cabeça cortada de forma estranha, à esquerda da cabeça principal, sem importância.",
+   "t": 677.6333333333333,
+   "arquivo": "20329.png"
+  },
+  {
+   "quadro": "Q63",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "Crédito 'Wolf et al. 2008 · PNAS' no canto inferior esquerdo é muito pequeno e de baixo contraste sobre as pedras e o capim, de leitura difícil.",
+   "t": 691.0,
+   "arquivo": "20730.png"
+  },
+  {
+   "quadro": "Q65",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos de faixa uniforme nas bordas são só a cartela de fundo tinta com vinheta intencional. Texto 'THING 6 / You see the consequences first' legível e centralizado. Sem defeito real; registro apenas por cautela.",
+   "t": 732.1,
+   "arquivo": "21963.png"
+  },
+  {
+   "quadro": "Q67",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Plano real muito escuro e desfocado (mãos no notebook e celular), com bordas quase pretas. Luminância baixa, mas não é tela preta. Na dúvida entre estilo low-key e defeito, registro por legibilidade fraca do plano.",
+   "t": 750.3666666666667,
+   "arquivo": "22511.png"
+  },
+  {
+   "quadro": "Q68",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Mesmo plano escuro e desfocado de Q67, com a mão esverdeada pelo reflexo da tela. Pode ser estilo intencional; legibilidade fraca.",
+   "t": 751.0,
+   "arquivo": "22530.png"
+  },
+  {
+   "quadro": "Q69",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda 'Depth takes time.' fica sobre as fotos na mesa, com contraste fraco sobre a área clara. Ainda legível.",
+   "t": 781.0,
+   "arquivo": "23430.png"
+  },
+  {
+   "quadro": "Q70",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Plano real colorizado em sépia/bege dessaturado, com céu bege liso, fora da paleta escura e fria do canal. Na dúvida entre estilo e defeito, registro. Também há cartazes com texto ilegível ao fundo, mas pequenos e reais.",
+   "t": 784.6333333333333,
+   "arquivo": "23539.png"
+  },
+  {
+   "quadro": "Q70",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda 'the crossing who waits' parece frase truncada ou gramaticalmente estranha. Pode ser um trecho de legenda em andamento; vale conferir com o roteiro.",
+   "t": 784.6333333333333,
+   "arquivo": "23539.png"
+  },
+  {
+   "quadro": "Q75",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Plano real (foto) de máquina de espresso muito desbotado, com névoa bege e granulação forte; os ícones do painel parecem texto/símbolos ilegíveis. Pode destoar do estilo ilustrado do canal e do tom escuro e low-key da bíblia; confirmar se é um plano real intencional.",
+   "t": 843.3333333333334,
+   "arquivo": "25300.png"
+  },
+  {
+   "quadro": "Q76",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Os arcos de vibração do celular são aceitáveis, mas o aparelho tem aspecto de iPhone com marca reconhecível. Detalhe pequeno, sem texto legível.",
+   "t": 856.0,
+   "arquivo": "25680.png"
+  },
+  {
+   "quadro": "Q78",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Faixas/bandeirolas penduradas no teto do supermercado, e as placas ao fundo ficam sem texto legível. Discreto, mas a bíblia pede cuidado com cores: as faixas mostarda e verde são aceitáveis. Registrado só por precaução.",
+   "t": 886.0,
+   "arquivo": "26580.png"
+  },
+  {
+   "quadro": "Q83",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Plano real do casaco/cachecol muito escuro, com grande área quase preta à esquerda (~24% do quadro). Provavelmente vinheta intencional, mas a legibilidade do plano é fraca.",
+   "t": 945.0333333333333,
+   "arquivo": "28351.png"
+  },
+  {
+   "quadro": "Q86",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "Mira aparece com um feixe de luz dourado saindo dos olhos até o grupo da mesa; é efeito estilizado e pode ser intencional, mas a leitura é estranha (parece um holofote/raio). Há dúvida entre estilo e defeito.",
+   "t": 991.0,
+   "arquivo": "29730.png"
+  },
+  {
+   "quadro": "Q87",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Plano real de rua noturna desfocada com cores saturadas (vermelho, ciano nas luzes) que fogem da paleta do canal (proibido ciano/vermelho vivo). Os pontos de luz são pequenos, então o desvio é discreto.",
+   "t": 997.5,
+   "arquivo": "29925.png"
+  },
+  {
+   "quadro": "Q89",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos apontam faixa uniforme nas quatro bordas (~31–33%, RGB ~21,26,38), mas é só vinheta escura intencional da cartela (cor tinta do canal), com gradiente suave e texto centralizado legível. Não é defeito; registrado só por conta do alerta automático.",
+   "t": 1006.8,
+   "arquivo": "30204.png"
+  },
+  {
+   "quadro": "Q95",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda 'It spends far more' fica sobre a mão e a colcha da personagem, com contraste fraco contra o tecido cinza. Dá para ler, mas é um pouco frágil.",
+   "t": 1082.3666666666666,
+   "arquivo": "32471.png"
+  },
+  {
+   "quadro": "Q96",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "A legenda 'Maybe her mother.' fica sobre as cartas e papéis claros do tampo da mesa, com baixo contraste (texto claro sobre papel bege). A leitura fica difícil.",
+   "t": 1096.0,
+   "arquivo": "32880.png"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Dois relógios digitais \"AM 1:00\" aparecem juntos: um grande no alto à direita flutuando no escuro e outro na tela do laptop. Parece HUD duplicado, e o relógio grande fica sem apoio (sem objeto físico). Os sinais automáticos de faixa escura nas bordas (topo 17%, base 8%, direita 10%) provavelmente são vinheta escura intencional, mas a faixa do topo é larga e merece conferência.",
+   "t": 1102.4333333333334,
+   "arquivo": "33073.png"
+  },
+  {
+   "quadro": "Q102",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "Na tela do tablet, o texto manuscrito ao lado dos checkboxes é ilegível, com letras falsas (\"Circle\" borrado). Está desfocado, então é pouco evidente. A faixa à direita é a mão/braço em primeiro plano, não é defeito.",
+   "t": 1171.0,
+   "arquivo": "35130.png"
+  },
+  {
+   "quadro": "Q103",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "Mesmo texto manuscrito ilegível/inventado na tela do tablet ao lado dos checkboxes, desfocado. A citação \"Greven et al., 2019 · Neuroscience & Biobehavioral Reviews\" no canto inferior esquerdo está pequena e com baixo contraste sobre a mão, mas legível.",
+   "t": 1173.7333333333333,
+   "arquivo": "35212.png"
+  },
+  {
+   "quadro": "Q107",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Enquadramento corta a personagem do peito para cima (só tronco e calça), a cabeça fica fora do quadro. Pode ser intencional como plano de parallax, mas confirme que não é um corte indesejado.",
+   "t": 1206.2333333333333,
+   "arquivo": "36187.png"
+  },
+  {
+   "quadro": "Q110",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda 'at one in the morning.' fica sobre a xícara e o pires, o que atrapalha um pouco a leitura.",
+   "t": 1231.0,
+   "arquivo": "36930.png"
+  },
+  {
+   "quadro": "Q111",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda 'Then stop,' fica sobre o tampo claro da mesa com pouco contraste e leitura fraca.",
+   "t": 1261.0,
+   "arquivo": "37830.png"
+  },
+  {
+   "quadro": "Q112",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda 'Either way,' fica sobre a borda da mesa e perto da vela e das xícaras, com contraste fraco sobre a madeira clara. A leitura é um pouco difícil.",
+   "t": 1276.0,
+   "arquivo": "38280.png"
+  },
+  {
+   "quadro": "Q113",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "Legenda 'a family visit.' muito pequena e de baixo contraste sobre o cardigã/calça, difícil de ler.",
+   "t": 1291.0,
+   "arquivo": "38730.png"
+  },
+  {
+   "quadro": "Q114",
+   "categoria": "outro",
+   "severidade": "alto",
+   "descricao": "Foto realista de homem de costas com camisa xadrez numa floresta, fora do estilo ilustrado D2 do canal (traço fino, Mira). Parece imagem de banco/foto; a legenda 'A dark room.' não combina com a cena de floresta.",
+   "t": 1297.6666666666667,
+   "arquivo": "38930.png"
+  },
+  {
+   "quadro": "Q114",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "Legenda 'A dark room.' quase ilegível: texto escuro sobre fundo escuro, contraste muito baixo na parte inferior.",
+   "t": 1297.6666666666667,
+   "arquivo": "38930.png"
+  },
+  {
+   "quadro": "Q114",
+   "categoria": "tela_preta",
+   "severidade": "baixo",
+   "descricao": "Quadro muito escuro em geral (floresta em penumbra); luminância baixa, mas há conteúdo visível, então não é tela preta.",
+   "t": 1297.6666666666667,
+   "arquivo": "38930.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 1.0,
+   "nome": "30.png",
+   "sinais": []
+  },
+  {
+   "id": "Q02",
+   "t": 1.3333333333333333,
+   "nome": "40.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 4.4,
+   "nome": "132.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 16.0,
+   "nome": "480.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 19.333333333333332,
+   "nome": "580.png",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 26.233333333333334,
+   "nome": "787.png",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 46.0,
+   "nome": "1380.png",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 61.0,
+   "nome": "1830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 76.0,
+   "nome": "2280.png",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 91.0,
+   "nome": "2730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 92.86666666666666,
+   "nome": "2786.png",
+   "sinais": []
+  },
+  {
+   "id": "Q12",
+   "t": 118.83333333333333,
+   "nome": "3565.png",
+   "sinais": [
+    "faixa uniforme na borda base: 4% do quadro, cor RGB(74,65,55)"
+   ]
+  },
+  {
+   "id": "Q13",
+   "t": 121.0,
+   "nome": "3630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 136.0,
+   "nome": "4080.png",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 151.0,
+   "nome": "4530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 166.0,
+   "nome": "4980.png",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 179.9,
+   "nome": "5397.png",
+   "sinais": []
+  },
+  {
+   "id": "Q18",
+   "t": 181.0,
+   "nome": "5430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q19",
+   "t": 196.0,
+   "nome": "5880.png",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 211.0,
+   "nome": "6330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 218.73333333333332,
+   "nome": "6562.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 3% do quadro, cor RGB(109,98,80)"
+   ]
+  },
+  {
+   "id": "Q22",
+   "t": 241.0,
+   "nome": "7230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 252.0,
+   "nome": "7560.png",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 256.0,
+   "nome": "7680.png",
+   "sinais": []
+  },
+  {
+   "id": "Q25",
+   "t": 271.0,
+   "nome": "8130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 286.0,
+   "nome": "8580.png",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 287.8,
+   "nome": "8634.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 28% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 28% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q28",
+   "t": 301.0,
+   "nome": "9030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 304.3,
+   "nome": "9129.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 8% do quadro, cor RGB(100,93,78)",
+    "faixa uniforme na borda direita: 9% do quadro, cor RGB(91,84,69)"
+   ]
+  },
+  {
+   "id": "Q30",
+   "t": 316.0,
+   "nome": "9480.png",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 322.9,
+   "nome": "9687.png",
+   "sinais": [
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(75,66,54)"
+   ]
+  },
+  {
+   "id": "Q32",
+   "t": 331.0,
+   "nome": "9930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 361.0,
+   "nome": "10830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 376.0,
+   "nome": "11280.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 382.9,
+   "nome": "11487.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 30% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 30% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q36",
+   "t": 387.1,
+   "nome": "11613.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 391.0,
+   "nome": "11730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 406.0,
+   "nome": "12180.png",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 421.0,
+   "nome": "12630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 436.0,
+   "nome": "13080.png",
+   "sinais": [
+    "faixa uniforme na borda direita: 7% do quadro, cor RGB(16,21,24)"
+   ]
+  },
+  {
+   "id": "Q41",
+   "t": 451.0,
+   "nome": "13530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 453.73333333333335,
+   "nome": "13612.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 14% do quadro, cor RGB(66,62,53)",
+    "faixa uniforme na borda base: 5% do quadro, cor RGB(58,51,45)",
+    "faixa uniforme na borda esquerda: 9% do quadro, cor RGB(65,58,49)",
+    "faixa uniforme na borda direita: 11% do quadro, cor RGB(60,56,49)"
+   ]
+  },
+  {
+   "id": "Q43",
+   "t": 466.26666666666665,
+   "nome": "13988.png",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 481.0,
+   "nome": "14430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q45",
+   "t": 491.4,
+   "nome": "14742.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 33% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q46",
+   "t": 496.0,
+   "nome": "14880.png",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 511.0,
+   "nome": "15330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q48",
+   "t": 526.0,
+   "nome": "15780.png",
+   "sinais": []
+  },
+  {
+   "id": "Q49",
+   "t": 541.0,
+   "nome": "16230.png",
+   "sinais": []
+  },
+  {
+   "id": "Q50",
+   "t": 549.1,
+   "nome": "16473.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(24,30,34)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(24,29,33)",
+    "faixa uniforme na borda esquerda: 15% do quadro, cor RGB(23,28,34)",
+    "faixa uniforme na borda direita: 12% do quadro, cor RGB(22,28,33)"
+   ]
+  },
+  {
+   "id": "Q51",
+   "t": 556.0,
+   "nome": "16680.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(24,30,34)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(24,29,33)",
+    "faixa uniforme na borda esquerda: 14% do quadro, cor RGB(22,28,34)",
+    "faixa uniforme na borda direita: 12% do quadro, cor RGB(22,28,33)"
+   ]
+  },
+  {
+   "id": "Q52",
+   "t": 571.0,
+   "nome": "17130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q53",
+   "t": 581.7333333333333,
+   "nome": "17452.png",
+   "sinais": []
+  },
+  {
+   "id": "Q54",
+   "t": 601.0,
+   "nome": "18030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 616.0,
+   "nome": "18480.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 621.0666666666667,
+   "nome": "18632.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 33% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q57",
+   "t": 625.2666666666667,
+   "nome": "18758.png",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 631.0,
+   "nome": "18930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q59",
+   "t": 646.0,
+   "nome": "19380.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 8% do quadro, cor RGB(50,42,38)",
+    "faixa uniforme na borda direita: 6% do quadro, cor RGB(37,34,33)"
+   ]
+  },
+  {
+   "id": "Q60",
+   "t": 661.0,
+   "nome": "19830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 676.0,
+   "nome": "20280.png",
+   "sinais": []
+  },
+  {
+   "id": "Q62",
+   "t": 677.6333333333333,
+   "nome": "20329.png",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 691.0,
+   "nome": "20730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q64",
+   "t": 721.0,
+   "nome": "21630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q65",
+   "t": 732.1,
+   "nome": "21963.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 28% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 28% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q66",
+   "t": 736.0,
+   "nome": "22080.png",
+   "sinais": []
+  },
+  {
+   "id": "Q67",
+   "t": 750.3666666666667,
+   "nome": "22511.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 26% do quadro, cor RGB(30,31,35)",
+    "faixa uniforme na borda esquerda: 20% do quadro, cor RGB(22,28,34)",
+    "faixa uniforme na borda direita: 19% do quadro, cor RGB(38,37,40)"
+   ]
+  },
+  {
+   "id": "Q68",
+   "t": 751.0,
+   "nome": "22530.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 14% do quadro, cor RGB(30,31,35)",
+    "faixa uniforme na borda esquerda: 17% do quadro, cor RGB(22,28,34)",
+    "faixa uniforme na borda direita: 20% do quadro, cor RGB(39,38,40)"
+   ]
+  },
+  {
+   "id": "Q69",
+   "t": 781.0,
+   "nome": "23430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q70",
+   "t": 784.6333333333333,
+   "nome": "23539.png",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 796.0,
+   "nome": "23880.png",
+   "sinais": []
+  },
+  {
+   "id": "Q72",
+   "t": 811.0,
+   "nome": "24330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q73",
+   "t": 826.0,
+   "nome": "24780.png",
+   "sinais": []
+  },
+  {
+   "id": "Q74",
+   "t": 840.1,
+   "nome": "25203.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 29% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 29% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q75",
+   "t": 843.3333333333334,
+   "nome": "25300.png",
+   "sinais": [
+    "faixa uniforme na borda base: 7% do quadro, cor RGB(76,71,59)",
+    "faixa uniforme na borda direita: 12% do quadro, cor RGB(75,71,59)"
+   ]
+  },
+  {
+   "id": "Q76",
+   "t": 856.0,
+   "nome": "25680.png",
+   "sinais": []
+  },
+  {
+   "id": "Q77",
+   "t": 871.0,
+   "nome": "26130.png",
+   "sinais": []
+  },
+  {
+   "id": "Q78",
+   "t": 886.0,
+   "nome": "26580.png",
+   "sinais": []
+  },
+  {
+   "id": "Q79",
+   "t": 901.0,
+   "nome": "27030.png",
+   "sinais": []
+  },
+  {
+   "id": "Q80",
+   "t": 931.0,
+   "nome": "27930.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 33% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q81",
+   "t": 931.2666666666667,
+   "nome": "27938.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 33% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q82",
+   "t": 935.4666666666667,
+   "nome": "28064.png",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 945.0333333333333,
+   "nome": "28351.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 24% do quadro, cor RGB(22,28,34)"
+   ]
+  },
+  {
+   "id": "Q84",
+   "t": 946.0,
+   "nome": "28380.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 23% do quadro, cor RGB(22,28,34)"
+   ]
+  },
+  {
+   "id": "Q85",
+   "t": 976.0,
+   "nome": "29280.png",
+   "sinais": []
+  },
+  {
+   "id": "Q86",
+   "t": 991.0,
+   "nome": "29730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q87",
+   "t": 997.5,
+   "nome": "29925.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 8% do quadro, cor RGB(23,29,34)"
+   ]
+  },
+  {
+   "id": "Q88",
+   "t": 1006.0,
+   "nome": "30180.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 31% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 31% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q89",
+   "t": 1006.8,
+   "nome": "30204.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 31% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 31% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q90",
+   "t": 1014.7333333333333,
+   "nome": "30442.png",
+   "sinais": []
+  },
+  {
+   "id": "Q91",
+   "t": 1021.0,
+   "nome": "30630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q92",
+   "t": 1036.0,
+   "nome": "31080.png",
+   "sinais": []
+  },
+  {
+   "id": "Q93",
+   "t": 1051.0,
+   "nome": "31530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q94",
+   "t": 1066.0,
+   "nome": "31980.png",
+   "sinais": []
+  },
+  {
+   "id": "Q95",
+   "t": 1082.3666666666666,
+   "nome": "32471.png",
+   "sinais": []
+  },
+  {
+   "id": "Q96",
+   "t": 1096.0,
+   "nome": "32880.png",
+   "sinais": []
+  },
+  {
+   "id": "Q97",
+   "t": 1102.4333333333334,
+   "nome": "33073.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 17% do quadro, cor RGB(23,29,34)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(22,28,33)",
+    "faixa uniforme na borda direita: 10% do quadro, cor RGB(22,28,33)"
+   ]
+  },
+  {
+   "id": "Q98",
+   "t": 1111.0,
+   "nome": "33330.png",
+   "sinais": []
+  },
+  {
+   "id": "Q99",
+   "t": 1117.7666666666667,
+   "nome": "33533.png",
+   "sinais": []
+  },
+  {
+   "id": "Q100",
+   "t": 1126.0,
+   "nome": "33780.png",
+   "sinais": []
+  },
+  {
+   "id": "Q101",
+   "t": 1156.0,
+   "nome": "34680.png",
+   "sinais": []
+  },
+  {
+   "id": "Q102",
+   "t": 1171.0,
+   "nome": "35130.png",
+   "sinais": [
+    "faixa uniforme na borda direita: 8% do quadro, cor RGB(45,36,34)"
+   ]
+  },
+  {
+   "id": "Q103",
+   "t": 1173.7333333333333,
+   "nome": "35212.png",
+   "sinais": [
+    "faixa uniforme na borda direita: 7% do quadro, cor RGB(45,36,34)"
+   ]
+  },
+  {
+   "id": "Q104",
+   "t": 1181.3333333333333,
+   "nome": "35440.png",
+   "sinais": []
+  },
+  {
+   "id": "Q105",
+   "t": 1186.0,
+   "nome": "35580.png",
+   "sinais": []
+  },
+  {
+   "id": "Q106",
+   "t": 1202.0333333333333,
+   "nome": "36061.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 33% do quadro, cor RGB(21,26,38)",
+    "faixa uniforme na borda base: 33% do quadro, cor RGB(22,27,37)",
+    "faixa uniforme na borda esquerda: 33% do quadro, cor RGB(22,28,39)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(21,26,37)"
+   ]
+  },
+  {
+   "id": "Q107",
+   "t": 1206.2333333333333,
+   "nome": "36187.png",
+   "sinais": []
+  },
+  {
+   "id": "Q108",
+   "t": 1215.8,
+   "nome": "36474.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 24% do quadro, cor RGB(56,43,36)"
+   ]
+  },
+  {
+   "id": "Q109",
+   "t": 1216.0,
+   "nome": "36480.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 23% do quadro, cor RGB(56,43,36)"
+   ]
+  },
+  {
+   "id": "Q110",
+   "t": 1231.0,
+   "nome": "36930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q111",
+   "t": 1261.0,
+   "nome": "37830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q112",
+   "t": 1276.0,
+   "nome": "38280.png",
+   "sinais": []
+  },
+  {
+   "id": "Q113",
+   "t": 1291.0,
+   "nome": "38730.png",
+   "sinais": []
+  },
+  {
+   "id": "Q114",
+   "t": 1297.6666666666667,
+   "nome": "38930.png",
+   "sinais": []
+  },
+  {
+   "id": "Q115",
+   "t": 1306.0,
+   "nome": "39180.png",
+   "sinais": []
+  },
+  {
+   "id": "Q116",
+   "t": 1321.0,
+   "nome": "39630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q117",
+   "t": 1336.0,
+   "nome": "40080.png",
+   "sinais": []
+  },
+  {
+   "id": "Q118",
+   "t": 1348.2333333333333,
+   "nome": "40447.png",
+   "sinais": []
+  },
+  {
+   "id": "Q119",
+   "t": 1351.0,
+   "nome": "40530.png",
+   "sinais": []
+  },
+  {
+   "id": "Q120",
+   "t": 1356.8333333333333,
+   "nome": "40705.png",
+   "sinais": []
+  }
+ ]
+}

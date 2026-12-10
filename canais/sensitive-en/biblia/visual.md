@@ -125,3 +125,11 @@ Tipografia desde 09/12/2026 (Rodrigo: thumbs no padrão das vencedoras): **Anton
 - Contagem: ilustração/foto real/vídeo real/cartela dentro de ±3 p.p. de 75/8/7/10; ≥ 1 foto + 1 vídeo real no 1º minuto; planos do 1º minuto ≤ 5 s; depois de 2:30 nenhum plano < 6 s salvo real/cartela.
 - Nenhum SFX no mix (só voz + piano).
 - Thumb a 320×180: texto fora do rosto, ≤ 4 palavras legíveis.
+
+## Aprendizados do piloto 001 (10/12/2026, render e montagem)
+- **Prompt com "ao lado de um segundo painel"/"depois"/"then glancing" faz o Codex gerar dois quadros ou duas Miras na mesma imagem** (I072, I118 no 001): escreva sempre "one single scene, exactly one Mira, no panels, no split frame". Roupa: se a cena exige vestido, a Mira some do design; evite.
+- Parallax: o recorte `M*` sai do chroma já enquadrado igual ao fundo `F*` (mesmo 16:9): coloque a camada em x=-71, y=-40, altura 1160 (escala 1,07), brilho 0,74. M02/M08 (corpo sem cabeça) funcionam como plano médio de passagem.
+- Legenda cream sobre ilustração clara fica ilegível (pré-QA pegou 3): degradê escuro de 300 px no rodapé.
+- Foto real com texto legível (caixa "1997") denuncia: ampliar no objeto ou trocar.
+- Piano: sintetizar em pedaços de 100 s com crossfade de 4 s (1 peça de 23 min = OOM de 5 GB no numpy do `piano.py`).
+- Voz a 1,0: ~21,7 min de fala para 3.022 palavras (≈ 139 ppm).
