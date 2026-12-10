@@ -3,7 +3,7 @@
 Base: `pesquisa/psico-sensivel-2026-12-09/RELATORIO.md` §1 (gancho), §2 (roteiro), §7 (riscos). Roteiro **escrito nativamente em inglês**, nunca traduzido; forma modelada dos vencedores, conteúdo e fontes nossos (detector de cópia `tools/similaridade_roteiro.py` < 30 e `skills/roteiro/CRIVO-ANGULO.md`).
 
 ## Tamanho e ritmo
-- **20–30 min**, alvo 24–26 min = **~3.600–3.900 palavras** a ~150 ppm (narração sem rosto vencedora: 120–157 ppm). Nunca > 30 min.
+- **20–30 min**, alvo 24–26 min = **~2.900–3.300 palavras** a ~122 ppm (Emily drama-3, Rodrigo 09/12/2026; a meta de palavras depende do ppm da voz: palavras = minutos × ppm) (narração sem rosto vencedora: 120–157 ppm). Nunca > 30 min.
 - Frases curtas e médias, respiradas; pausas marcadas por quebra de bloco (a voz é por frase). Leitura para "escutar e relaxar": sem cliffhanger gritado, sem "BUT WAIT".
 
 ## Gancho (0:00–0:30) — obrigatório
@@ -44,4 +44,4 @@ Amigo que entende, calmo, sem guru: "you might", "a lot of sensitive people find
 - [ ] Nº de itens = o do título; lado sombrio ~2/3; 3 regras; fecho que devolve o título.
 - [ ] Nada clínico/diagnóstico; HSP dito como traço.
 - [ ] Detector de cópia < 30; crivo de ângulo aprovado.
-- [ ] ~3.600–3.900 palavras.
+- [ ] ~2.900–3.300 palavras (a 122 ppm; recalcule se a voz mudar).

@@ -12,16 +12,17 @@ pesquisa:
 formula:
   modelo: "vencedores sem rosto do tema (Apex/Too Aware, Jung Thoughts, Psychtify, Mythic Psyche, Kati Morton): cena reconhecível + virada; estágios ou sinais numerados; lado sombrio ~2/3; 3 regras; fecho aforístico"
   duracao_min: 20-30             # 74% vencedores nessa faixa (RELATORIO §4); nunca > 30
-  palavras: ~3.600-3.900          # ~150 ppm
+  palavras: ~2.900-3.300          # a ~122 ppm (Emily drama-3, Rodrigo 09/12/2026)
   estrutura: "biblia/roteiro.md (modelo de 25 min)"
 cadencia: "decisão do Rodrigo (fora do noturna.env)"
 teto_usd_video: 3                # alvo ~US$ 2,5: Fish ~US$ 2 + Runpod ~0,2 + Codex 0 + Pexels 0
 voz:
   motor: fish
-  voz: ""                        # A DEFINIR pelo Rodrigo entre as 3 amostras de ESCOLHAS.md (amostras/voz-*.mp3)
-  modelo: s2.1-pro               # provisório; ver ESCOLHAS.md (s2.1-pro × drama-3)
+  voz: "a325095a7cc049cebf39b1de9464fc73"   # Emily (biblioteca Fish), escolhida pelo Rodrigo em 09/12/2026
+  modelo: drama-3                # Rodrigo 09/12/2026 (amostra voz-emily-drama-3.mp3)
+  velocidade: 0.92               # prosody.speed das amostras (ppm 122 medido com ela)
   modo: por_frase
-  ppm: 150                       # alvo 140-155 (narração sem rosto lenta: RELATORIO §2)
+  ppm: 122                       # medido na amostra Emily drama-3 (velocidade 0,92)
   sintetica: true
   tom: "calmo, próximo, sem pressa; quem conta é um amigo que entende, não um guru nem um trailer"
 audio:

@@ -13,3 +13,5 @@
 - Expedientes, graphic novel, sello rojo (`dossie-es`). **Biografia linear longa** ("L'histoire complète de Legolas", 15 min: 408 views, 41%) (v2: substitui o antigo "vídeos de 15 min").
 - Parallax 2.5D e vídeo de IA (v2: fora; só atmosfera em camadas de código e motion de mapas/números).
 - Rosto parecido com ator dos filmes; figuras de perto com rosto em destaque (prefira figura pequena, de costas, perfil encapuzado: lição das amostras Radagast, 04/12/2026).
+
+> **Aviso (09/12/2026):** o canal `sensitive-en` (psicologia em inglês, pessoas altamente sensíveis; estilo tinta+aquarela com a personagem Mira, texto Anton branco/amarelo, planos reais Pexels, voz Emily drama-3) é outra caixinha: nada do molde, do visual, da voz ou dos crivos dele vale aqui, e nada daqui vale lá.

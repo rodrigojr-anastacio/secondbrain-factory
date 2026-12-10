@@ -42,3 +42,5 @@ O arquivo `.sql` tem ainda a visão vídeo a vídeo (views e % assistido no últ
 
 ## Garimpo 2026-12-07 — Hipótese: "What If You Were Born as X?" com bonecos redondos
 Born in Lore (40 d, 16,05 mi, 9 de 13 vídeos > 500 mil) usa bonecos de cabeça redonda + 2ª pessoa + vida inteira por capítulos numerados; thumb dividida bebê com raiva × personagem realista, 2 blocos de texto curtos; hook em escada de 4 choques. Original é IP de games; para nós, só figuras históricas. Sem dado próprio: testar 1 vídeo antes de virar regra. Fonte: `pesquisa/tendencias/2026-12-07-analise.md`.
+
+> **Aviso (09/12/2026):** o canal `sensitive-en` (psicologia em inglês, pessoas altamente sensíveis; estilo tinta+aquarela com a personagem Mira, texto Anton branco/amarelo, planos reais Pexels, voz Emily drama-3) é outra caixinha: nada do molde, do visual, da voz ou dos crivos dele vale aqui, e nada daqui vale lá.

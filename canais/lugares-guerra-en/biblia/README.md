@@ -15,3 +15,5 @@
 - Material sem licença livre (IWM, Getty, AP Images, TV, documentário de terceiros, colorização moderna, CC BY-SA no vídeo). Notícia quente como estreia.
 
 **Sinal de mercado (12/11/2026):** WTS 5,18 mi em 40 dias, mediana sem o hit 29,4 mil; Forgotten Fleet 7,27 mi (Pearl Harbor/navios); 21 clones do Iwo Jima com mediana de 28 views; es/pt/fr/de sem o formato. Fonte: `pesquisa/lugares-guerra/CONCORRENCIA.md`.
+
+> **Aviso (09/12/2026):** o canal `sensitive-en` (psicologia em inglês, pessoas altamente sensíveis; estilo tinta+aquarela com a personagem Mira, texto Anton branco/amarelo, planos reais Pexels, voz Emily drama-3) é outra caixinha: nada do molde, do visual, da voz ou dos crivos dele vale aqui, e nada daqui vale lá.

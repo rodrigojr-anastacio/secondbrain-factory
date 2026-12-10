@@ -1,0 +1,169 @@
+{
+ "pasta": "../canais/sensitive-en/videos/001-notice-everything",
+ "roteiro": "../canais/sensitive-en/videos/001-notice-everything/blocos.json",
+ "idioma": "en",
+ "blocos": 101,
+ "nota": 0.7,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [],
+ "referencias": [
+  {
+   "cobertura": 0.009900990099009901,
+   "ordem": 0.0,
+   "ngramas": 0.0014204545454545455,
+   "sim_media": 0.13025345124627558,
+   "gemeos": 1,
+   "blocos": 101,
+   "posicoes": [
+    [
+     101,
+     122
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 101,
+     "cos": 0.33,
+     "nosso": "If you want, tell me in the comments the last thing you noticed that nobody else did.",
+     "ref": "signs felt most accurate to your own experience? Tell me in the comments. I genuinely want to know. Subscribe if you have not already, and I will see you in the next one."
+    }
+   ],
+   "ref": "../canais/sensitive-en/videos/001-notice-everything/ref/manada-Wc2CLHYusMs.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 1995,
+   "nota": 0.7,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.009900990099009901,
+   "ordem": 0.0,
+   "ngramas": 0.0007102272727272727,
+   "sim_media": 0.13633036014261038,
+   "gemeos": 1,
+   "blocos": 101,
+   "posicoes": [
+    [
+     9,
+     16
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 9,
+     "cos": 0.3,
+     "nosso": "In nineteen ninety-seven, she and her husband, Arthur Aron, published a set of studies and a twenty-seven item questionnaire. They called the trait sensory processing sensitivity. Most people just say highly sensitive.",
+     "ref": "group, this sensitivity is simply inborn. Science calls them highly sensitive persons, HSP. People who carry the trait known as sensory processing"
+    }
+   ],
+   "ref": "../canais/sensitive-en/videos/001-notice-everything/ref/manada-7jBy6_KSCXg.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 2711,
+   "nota": 0.6,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0007102272727272727,
+   "sim_media": 0.13596086557902134,
+   "gemeos": 0,
+   "blocos": 101,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/001-notice-everything/ref/manada-SoXWxrvXB1A.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3603,
+   "nota": 0.1,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.10722893571738146,
+   "gemeos": 0,
+   "blocos": 101,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/001-notice-everything/ref/manada-89UQsagDZKU.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 1139,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.11423163114328931,
+   "gemeos": 0,
+   "blocos": 101,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/001-notice-everything/ref/manada-MSjxku9XYlE.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 990,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.1020347347144099,
+   "gemeos": 0,
+   "blocos": 101,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/001-notice-everything/ref/manada-Tmeg_yelhh4.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 1686,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.15383550431913673,
+   "gemeos": 0,
+   "blocos": 101,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/001-notice-everything/ref/manada-lEuMw1EtZdg.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 5440,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12621803626410646,
+   "gemeos": 0,
+   "blocos": 101,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/001-notice-everything/ref/manada-mT0iOshKFb4.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 1418,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+[
+ {
+  "id": "M01",
+  "bloco": "N01",
+  "uso": "parallax-mira (chroma.py)",
+  "prompt": "Mira sitting at a café table, holding a mug with both hands, looking across at someone off-frame, attentive, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges"
+ },
+ {
+  "id": "I001",
+  "prompt": "close-up of her friend Lena (short straight jet-black hair, grey turtleneck) at the café table saying something with a polite smile, her eyes sliding sideways toward the door, warm pendant lamp, Mira's shoulder blurred in the foreground",
+  "bloco": "N01"
+ },
+ {
+  "id": "I002",
+  "prompt": "a small cozy café at night, a round wooden table by a rain-streaked window: three other friends laughing and talking, blurred and warm, while Mira alone has gone still, eyes fixed on Lena, a subtle tension in her posture",
+  "bloco": "N02"
+ },
+ {
+  "id": "I003",
+  "prompt": "extreme close-up of Mira's eyes and brows, alert and quiet, warm lamplight on one side of her face, cool slate shadow on the other",
+  "bloco": "N02"
+ },
+ {
+  "id": "I004",
+  "prompt": "Mira at the café table, two blurred hands of friends pointing at her playfully, one gesture warm and one dismissive, her small uncertain smile",
+  "bloco": "N03"
+ },
+ {
+  "id": "M02",
+  "bloco": "N03",
+  "uso": "parallax-mira (chroma.py)",
+  "prompt": "Mira standing, seen from the side, coat over her cardigan, looking down, thoughtful, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges"
+ },
+ {
+  "id": "I005",
+  "prompt": "Mira walking home alone at night on a wet pavement under a single streetlamp, rain, seen from behind, lots of dark empty space",
+  "bloco": "N03"
+ },
+ {
+  "id": "I006",
+  "prompt": "Mira lying awake in bed at night, eyes open staring at the ceiling, cold blue moonlight from a window, faint phone glow on the pillow",
+  "bloco": "N04"
+ },
+ {
+  "id": "I007",
+  "prompt": "a soft ghostly watercolor memory floating above Mira in bed: the café table and Lena's face, faded and translucent, dark bedroom",
+  "bloco": "N04"
+ },
+ {
+  "id": "I008",
+  "prompt": "close-up of Mira in bed, one hand over her mouth, eyes wide in the dark, cold moonlight across her face",
+  "bloco": "N05"
+ },
+ {
+  "id": "I009",
+  "prompt": "top-down view of Mira lying awake in bed, crumpled moss-green sheet, dark phone beside the pillow, cold blue window light crossing diagonally",
+  "bloco": "N05"
+ },
+ {
+  "id": "I011",
+  "prompt": "Mira sitting by her window at dawn with a mug, wrapped in a blanket, calm and tired, soft muted dawn light, mist outside",
+  "bloco": "N06"
+ },
+ {
+  "id": "I012",
+  "prompt": "close-up of Mira's hands wrapped around a warm mug at dawn, the mustard cardigan sleeves over her knuckles, soft light",
+  "bloco": "N06"
+ },
+ {
+  "id": "I013",
+  "prompt": "an open notebook on a wooden desk with eight small pencil sketches of everyday things: a cup, a phone, an ear, a door, a window, a coat, a chair, a lamp; warm desk lamp, dark room",
+  "bloco": "N06"
+ },
+ {
+  "id": "I014",
+  "prompt": "Mira writing in that notebook at her desk at night, warm desk lamp, shoulders relaxed, a cup of tea beside her",
+  "bloco": "N06"
+ },
+ {
+  "id": "I015",
+  "prompt": "Mira and a kind older woman sitting on a park bench in autumn, talking calmly, seen from a distance, soft overcast light",
+  "bloco": "N07"
+ },
+ {
+  "id": "I017",
+  "prompt": "Mira walking along the autumn park path, hands in her cardigan pockets, a small relieved smile, seen from the side",
+  "bloco": "N07"
+ },
+ {
+  "id": "I018",
+  "prompt": "a 1990s psychology office with a cassette tape recorder on a desk, an interviewer (a woman with curly grey-brown hair, back to us) listening to Mira, who is talking with her hands, warm lamp, books",
+  "bloco": "N08"
+ },
+ {
+  "id": "I021",
+  "prompt": "Mira reading an old printed questionnaire at a library table, pen in hand, a small surprised recognition on her face, warm lamp",
+  "bloco": "N09"
+ },
+ {
+  "id": "I022",
+  "prompt": "three translucent watercolor circles overlapping on dark paper, each tinted slate, moss and umber, with a small figure of Mira standing in the area where only her own circle is",
+  "bloco": "N10"
+ },
+ {
+  "id": "I023",
+  "prompt": "Mira at a busy party, not shy or hiding, talking warmly with one person in a quieter corner, the crowd blurred behind",
+  "bloco": "N10"
+ },
+ {
+  "id": "I025",
+  "prompt": "Mira on a crowded train platform at dusk, one face among many, quietly noticing a child's balloon drifting away while everyone else looks at their phones",
+  "bloco": "N11"
+ },
+ {
+  "id": "I027",
+  "prompt": "Mira standing on a hillside at dawn looking out over the misty valley, calm, wind in her hair, seen from behind at a distance",
+  "bloco": "N12"
+ },
+ {
+  "id": "I028",
+  "prompt": "four small watercolor vignettes arranged on a dark desk like postcards: Mira thinking deeply with a book, Mira covering her ears in a loud street, Mira comforting a crying friend, Mira noticing a tiny flower in a crack of pavement",
+  "bloco": "N13"
+ },
+ {
+  "id": "I029",
+  "prompt": "Mira crouching on a city sidewalk looking closely at a tiny flower growing from a crack, morning light",
+  "bloco": "N13"
+ },
+ {
+  "id": "I030",
+  "prompt": "a small cozy café at night, a round wooden table by a rain-streaked window seen from outside through the rainy window, Mira and Lena small inside under the warm lamp, the street dark",
+  "bloco": "N14"
+ },
+ {
+  "id": "M03",
+  "bloco": "N15",
+  "uso": "parallax-mira (chroma.py)",
+  "prompt": "Mira from the chest up, head slightly tilted, listening closely, holding a mug, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges"
+ },
+ {
+  "id": "I031",
+  "prompt": "abstract watercolor of a thin wavering line of sound, like a melody, drifting from Lena's lips across the dark café air, one note dipping lower in ochre",
+  "bloco": "N15"
+ },
+ {
+  "id": "I032",
+  "prompt": "a warm memory montage in soft watercolor: Lena laughing on a beach, Lena singing in a car, Lena waving at a party, arranged like faded photographs on a dark wall",
+  "bloco": "N16"
+ },
+ {
+  "id": "I033",
+  "prompt": "Mira at the café table looking at Lena with gentle concern, Lena looking down into her cup, warm lamp between them",
+  "bloco": "N16"
+ },
+ {
+  "id": "I034",
+  "prompt": "Mira in her kitchen holding her phone to her ear, pausing mid-motion with a kettle, a small worried frown, evening lamp",
+  "bloco": "N16b"
+ },
+ {
+  "id": "I035",
+  "prompt": "an office: a colleague in a grey cardigan at his desk saying something with a tight polite smile, Mira at the next desk noticing, flat office light",
+  "bloco": "N16b"
+ },
+ {
+  "id": "I037",
+  "prompt": "Mira leaning close over two printed photographs on a table, comparing them slowly with a fingertip, patient focus, warm desk lamp",
+  "bloco": "N18"
+ },
+ {
+  "id": "I039",
+  "prompt": "Mira at the café, glancing back over her shoulder at Lena for a second time as she reaches for her coat, warm lamp, rain on the window",
+  "bloco": "N19"
+ },
+ {
+  "id": "I041",
+  "prompt": "Mira at the café table with her eyes half closed, listening, warm lamp on one side of her face, rain on the window behind",
+  "bloco": "N19b"
+ },
+ {
+  "id": "I042",
+  "prompt": "the café table with friends talking in a warm blur, while Mira sits slightly apart, her gaze resting on her untouched cup, a faint sound-wave of the word drifting in the air",
+  "bloco": "N20"
+ },
+ {
+  "id": "I043",
+  "prompt": "close-up of Mira's face lit by her phone screen in a dark room, a small frown, thumb hovering",
+  "bloco": "N21"
+ },
+ {
+  "id": "I044",
+  "prompt": "Mira standing in her mother's warm kitchen, holding a cup, looking at the open cupboard with a puzzled little pause, afternoon light",
+  "bloco": "N23"
+ },
+ {
+  "id": "I046",
+  "prompt": "Mira sitting on the floor with headphones, eyes closed, listening to a song, then one eyebrow slightly raised, warm lamp, dark room",
+  "bloco": "N24"
+ },
+ {
+  "id": "I047",
+  "prompt": "Mira touching a slightly dry leaf of a houseplant on her windowsill, morning light, gentle attention",
+  "bloco": "N24b"
+ },
+ {
+  "id": "I048",
+  "prompt": "Mira on an apartment stairwell in the morning with her bag, pausing to glance at a neighbor's closed dark door, cool light",
+  "bloco": "N24b"
+ },
+ {
+  "id": "I049",
+  "prompt": "Mira at her desk at work in the afternoon, her phone face-up beside the keyboard, glancing at it again instead of working, flat office light",
+  "bloco": "N25"
+ },
+ {
+  "id": "I050",
+  "prompt": "a single tiny phone resting on one pan of an old brass balance scale, weighing it down heavily, dark background, warm rim light",
+  "bloco": "N25"
+ },
+ {
+  "id": "I051",
+  "prompt": "Mira on her sofa reading a reply on her phone, a small exhale, half relieved and half unconvinced, warm lamp",
+  "bloco": "N25b"
+ },
+ {
+  "id": "M04",
+  "bloco": "N26",
+  "uso": "parallax-mira (chroma.py)",
+  "prompt": "Mira from the waist up, one hand resting lightly on her chest, eyes on someone off-frame, worried, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges"
+ },
+ {
+  "id": "I053",
+  "prompt": "Mira at a small supermarket checkout in the evening, placing a few groceries on the belt, pausing with a faint frown as she looks at the young cashier (curly auburn hair in a bun, green uniform), flat warm shop light",
+  "bloco": "N26b"
+ },
+ {
+  "id": "I054",
+  "prompt": "close-up of the young cashier (curly auburn hair in a bun, green uniform) scanning an item with a polite smile, her eyes faintly red-rimmed, Mira's blurred mustard sleeve in the foreground",
+  "bloco": "N26b"
+ },
+ {
+  "id": "I055",
+  "prompt": "a young couple in a calm research lab, the man in a grey sweater lying on the MRI bed, Mira-like researcher absent; soft dim slate light, the woman partner smiling at him from the doorway",
+  "bloco": "N27"
+ },
+ {
+  "id": "I058",
+  "prompt": "Mira listening to a friend tell a sad story on a sofa, Mira's own eyes glistening slightly, warm lamp, cozy dim living room",
+  "bloco": "N28"
+ },
+ {
+  "id": "I059",
+  "prompt": "Mira at the café talking with friends, while faint translucent grey watercolor ripples drift from her friend Lena (short straight jet-black hair, grey turtleneck) toward Mira",
+  "bloco": "N28b"
+ },
+ {
+  "id": "I060",
+  "prompt": "Mira leaving the café at night, pulling on her coat, a faint translucent grey watercolor cloud resting on her shoulders, warm doorway light behind her",
+  "bloco": "N29"
+ },
+ {
+  "id": "I061",
+  "prompt": "Mira on the night bus home, head against the window, rain streaks, city lights blurred, tired",
+  "bloco": "N29"
+ },
+ {
+  "id": "I062",
+  "prompt": "her friend Lena (short straight jet-black hair, grey turtleneck) walking away under an umbrella in the rain at night, Mira watching her go from the café doorway, warm light behind Mira",
+  "bloco": "N29b"
+ },
+ {
+  "id": "I063",
+  "prompt": "Mira laughing freely with Lena at a sunny outdoor café table, Lena's face bright, both genuinely happy, soft warm daylight",
+  "bloco": "N30"
+ },
+ {
+  "id": "I065",
+  "prompt": "Mira stopping in a small record shop with her eyes closed as a song plays, a hand over her heart, a small smile, warm light",
+  "bloco": "N31"
+ },
+ {
+  "id": "I066",
+  "prompt": "on a city bus, a stranger offering their seat to an old woman, seen from Mira's seat, Mira watching with soft eyes",
+  "bloco": "N31"
+ },
+ {
+  "id": "I068",
+  "prompt": "Mira in a dark cinema, her face lit by the screen, smiling with tears in her eyes, people blurred around her",
+  "bloco": "N31b"
+ },
+ {
+  "id": "I070",
+  "prompt": "Mira gently watering the flourishing plant on her windowsill in morning light, the wilted one beside it",
+  "bloco": "N32"
+ },
+ {
+  "id": "I072",
+  "prompt": "Mira in a crowded harsh office under flat fluorescent light looking drained, beside a second panel of Mira in a quiet warm room reading happily",
+  "bloco": "N33"
+ },
+ {
+  "id": "I073",
+  "prompt": "Mira lowering the brightness of a desk lamp in a calm, tidy home office in the evening, a plant and a cup of tea, relaxed",
+  "bloco": "N33b"
+ },
+ {
+  "id": "I075",
+  "prompt": "Mira coming home after a happy wedding party, still in a nice dress with her cardigan over it, sitting on the edge of her bed with her shoes off, smiling but exhausted, dim lamp",
+  "bloco": "N34"
+ },
+ {
+  "id": "I076",
+  "prompt": "Mira curled up alone on a sofa with a blanket and a book on a quiet evening, a suitcase still half unpacked by the door, a warm lamp",
+  "bloco": "N34b"
+ },
+ {
+  "id": "M05",
+  "bloco": "N35",
+  "uso": "parallax-mira (chroma.py)",
+  "prompt": "Mira seated, chin resting on her hand, thinking, eyes narrowed slightly, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges"
+ },
+ {
+  "id": "I077",
+  "prompt": "a memory in faded watercolor: Lena on a park bench a week earlier, frowning at a letter, Mira beside her",
+  "bloco": "N35"
+ },
+ {
+  "id": "I078",
+  "prompt": "close-up of her friend Lena (short straight jet-black hair, grey turtleneck) turning her phone face-down on the café table, tense fingers",
+  "bloco": "N36"
+ },
+ {
+  "id": "I081",
+  "prompt": "Mira quietly sliding a small pack of tissues across a table toward a friend whose eyes are just starting to well up, warm lamp",
+  "bloco": "N37b"
+ },
+ {
+  "id": "I082",
+  "prompt": "Mira walking on a city street at dusk with her phone to her ear, a caring expression, shop lights behind her",
+  "bloco": "N37b"
+ },
+ {
+  "id": "I086",
+  "prompt": "Mira at home at night pinning small sketches to a corkboard with ochre string, building a web of connections, warm lamp, slight unease",
+  "bloco": "N40"
+ },
+ {
+  "id": "I087",
+  "prompt": "Mira at the café table with three faint translucent versions of herself around her: one leaning toward Lena to speak, one holding a phone, one simply sitting closer; warm lamp",
+  "bloco": "N41"
+ },
+ {
+  "id": "I088",
+  "prompt": "Mira's hand hovering near Lena's hand on the café table, not quite touching, warm lamp, two cups",
+  "bloco": "N41"
+ },
+ {
+  "id": "I089",
+  "prompt": "Mira on her sofa at night, thumb over her phone, two crumpled paper notes on the cushion beside her, lamp",
+  "bloco": "N42"
+ },
+ {
+  "id": "I090",
+  "prompt": "Mira at her kitchen table late at night with her phone and a cold cup of tea, deleting a message, the clock on the wall past midnight",
+  "bloco": "N42b"
+ },
+ {
+  "id": "I091",
+  "prompt": "Mira at a pedestrian crossing, pausing at the curb for one extra second while a cyclist rushes past in front of her, other pedestrians looking at their phones, overcast city light",
+  "bloco": "N44"
+ },
+ {
+  "id": "I092",
+  "prompt": "the café table: friends laughing at a joke while Mira glances with concern at a quiet young man at the end of the table, warm lamp",
+  "bloco": "N44b"
+ },
+ {
+  "id": "I093",
+  "prompt": "a busy waiter rushing past with a full tray, Mira at her table lowering her half-raised hand, patient, café at night",
+  "bloco": "N44b"
+ },
+ {
+  "id": "I094",
+  "prompt": "the café table at night, the friends leaning in laughing over a phone full of beach photos, while Mira holds her own phone with an unsent message, her mouth half open to speak, warm lamp",
+  "bloco": "N45"
+ },
+ {
+  "id": "I095",
+  "prompt": "Mira standing motionless in front of her open fridge late at night, its cold light on her tired face, dark kitchen",
+  "bloco": "N45b"
+ },
+ {
+  "id": "I096",
+  "prompt": "wide view of a small cozy café at night, a round wooden table by a rain-streaked window now crowded and noisy, a barista steaming milk, a phone buzzing on a nearby table, the door open letting in cold air, Mira small in the middle of it",
+  "bloco": "N46"
+ },
+ {
+  "id": "I099",
+  "prompt": "Mira at the noisy café table with her shoulders slightly raised, still smiling politely, eyes a little glassy, fluorescent light",
+  "bloco": "N47"
+ },
+ {
+  "id": "I100",
+  "prompt": "Mira in her dark kitchen at night, pausing with her head tilted toward the humming fridge, the rest of the flat silent, cold fridge-door glow",
+  "bloco": "N47b"
+ },
+ {
+  "id": "I101",
+  "prompt": "Mira in a bright busy supermarket aisle at evening rush, a basket on her arm, shoulders slightly raised, overhead speakers and promo signs everywhere",
+  "bloco": "N47b"
+ },
+ {
+  "id": "I103",
+  "prompt": "Mira on a sofa with a friend, describing something with her hands shaped like a full container, the friend nodding knowingly, warm lamp",
+  "bloco": "N48"
+ },
+ {
+  "id": "M06",
+  "bloco": "N50",
+  "uso": "parallax-mira (chroma.py)",
+  "prompt": "Mira seated, looking down, slightly withdrawn, fingers on the edge of the table, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges"
+ },
+ {
+  "id": "I105",
+  "prompt": "the café friends seen from Mira's point of view, their faces softly melting into blurred watercolor, the laughter shapes smudged",
+  "bloco": "N50"
+ },
+ {
+  "id": "I106",
+  "prompt": "Mira at the café staring at a menu with unfocused eyes, the words blurring, warm lamp",
+  "bloco": "N51b"
+ },
+ {
+  "id": "I107",
+  "prompt": "Mira at home answering her partner (a man with short dark hair and a grey sweater) a little sharply, then pressing her lips together with regret, dim evening light",
+  "bloco": "N51b"
+ },
+ {
+  "id": "I108",
+  "prompt": "Mira looking at her own reflection in the dark café window, the reflection looks far more tired than she seems to realize, rain on the glass",
+  "bloco": "N52"
+ },
+ {
+  "id": "I109",
+  "prompt": "Mira at the café, a soft beam of warm light flowing from her eyes outward toward her friends and the room, while she herself sits in shadow",
+  "bloco": "N52b"
+ },
+ {
+  "id": "M07",
+  "bloco": "N54",
+  "uso": "parallax-mira (chroma.py)",
+  "prompt": "Mira sitting up in bed hugging her knees, staring ahead, sleepless, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges"
+ },
+ {
+  "id": "I110",
+  "prompt": "Mira lying in bed at night, above her a strip of three translucent watercolor frames like film stills replaying the café: Lena's smile, the door, Mira's own face",
+  "bloco": "N55"
+ },
+ {
+  "id": "I111",
+  "prompt": "Mira in the shower, forehead against the tiles, eyes closed, lips moving silently as if rehearsing, steam, cold blue light (shoulders up, tasteful, fully modest framing)",
+  "bloco": "N56"
+ },
+ {
+  "id": "I112",
+  "prompt": "Mira at the bathroom mirror at night, quietly talking to her own reflection, cold light, toothbrush in hand",
+  "bloco": "N56b"
+ },
+ {
+  "id": "I113",
+  "prompt": "close-up of Mira in the dark, cold moonlight, a single tear on her cheek, looking up at the ceiling",
+  "bloco": "N57"
+ },
+ {
+  "id": "I114",
+  "prompt": "Mira lying awake in bed, above her several small translucent watercolor versions of the same café table floating in the dark, each slightly different",
+  "bloco": "N58"
+ },
+ {
+  "id": "I116",
+  "prompt": "her friend Lena (short straight jet-black hair, grey turtleneck) alone in her own apartment at night, sitting at her kitchen table with a pile of letters and her phone, tired, lost in her own thoughts",
+  "bloco": "N58b"
+ },
+ {
+  "id": "I117",
+  "prompt": "Mira at the café counter discreetly paying for two drinks while Lena is away from the table, warm lamp",
+  "bloco": "N59"
+ },
+ {
+  "id": "I118",
+  "prompt": "Mira on her sofa at night sending a funny video on her phone, a tired hopeful half-smile, then glancing at the clock",
+  "bloco": "N59"
+ },
+ {
+  "id": "I119",
+  "prompt": "Mira alone in a kitchen late at night washing two cups, one lamp on, her phone face-up on the counter with no reply",
+  "bloco": "N60"
+ },
+ {
+  "id": "I120",
+  "prompt": "Mira holding her umbrella over a friend in the rain while she herself gets wet, night street, single streetlamp",
+  "bloco": "N60b"
+ },
+ {
+  "id": "I121",
+  "prompt": "a warm family dinner table, Mira's brother (curly brown hair, striped shirt) holding up a cup like evidence and laughing, the parents laughing, Mira smiling a little stiffly",
+  "bloco": "N61"
+ },
+ {
+  "id": "I122",
+  "prompt": "Mira alone by a dark window at night, her reflection beside her, a cold cup of tea",
+  "bloco": "N62"
+ },
+ {
+  "id": "I124",
+  "prompt": "Mira at her window in the morning with a mug, looking out calmly, soft light, a fresh notebook on the sill",
+  "bloco": "N64"
+ },
+ {
+  "id": "M08",
+  "bloco": "N65",
+  "uso": "parallax-mira (chroma.py)",
+  "prompt": "Mira standing with a mug of tea, relaxed, a small calm smile, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges"
+ },
+ {
+  "id": "I125",
+  "prompt": "close-up of a notebook page with four tiny pencil sketches in a row: a musical note, a door, a phone, a teacup, warm morning light",
+  "bloco": "N67"
+ },
+ {
+  "id": "I126",
+  "prompt": "close-up of the same notebook page, now with four sketches on top and five small question marks underneath, Mira's hand resting the pencil down, calm, warm lamp",
+  "bloco": "N67b"
+ },
+ {
+  "id": "I127",
+  "prompt": "Mira and her friend Lena (short straight jet-black hair, grey turtleneck) at the café table, Mira nodding toward Lena's cup of tea with a light, curious smile, warm pendant lamp",
+  "bloco": "N68"
+ },
+ {
+  "id": "I128",
+  "prompt": "close-up of a cup of tea on the café table between two pairs of hands, warm lamp, rain on the window behind",
+  "bloco": "N68"
+ },
+ {
+  "id": "I130",
+  "prompt": "Mira and her friend Lena (short straight jet-black hair, grey turtleneck) at the café table, Lena laughing a little, a small real smile, Mira smiling back, warm lamp",
+  "bloco": "N69"
+ },
+ {
+  "id": "I131",
+  "prompt": "Mira closing her front door behind her after an evening out, leaning back against it with her eyes closed, a dim warm hallway lamp",
+  "bloco": "N70"
+ },
+ {
+  "id": "I132",
+  "prompt": "Mira lying on her bed in a dark room with the lights off, headphones on, eyes closed, peaceful, faint blue window light",
+  "bloco": "N71"
+ },
+ {
+  "id": "I133",
+  "prompt": "Mira sitting on a small balcony at dusk with a cup of tea, eyes closed, soft city lights below, calm",
+  "bloco": "N71"
+ },
+ {
+  "id": "I134",
+  "prompt": "Mira in bed in soft morning light reading her phone, a slow relieved smile spreading, sunlight on the sheets",
+  "bloco": "N72"
+ },
+ {
+  "id": "I135",
+  "prompt": "Mira and her friend Lena (short straight jet-black hair, grey turtleneck) walking side by side on a misty morning street with coffee cups, not talking, comfortable, soft dawn light",
+  "bloco": "N73"
+ },
+ {
+  "id": "I136",
+  "prompt": "Mira sitting on a park bench in soft morning light, looking at her hands, thoughtful and gentle with herself",
+  "bloco": "N73b"
+ },
+ {
+  "id": "M09",
+  "bloco": "N74",
+  "uso": "parallax-mira (chroma.py)",
+  "prompt": "Mira seated, looking out of the window, calm and present, a faint smile, on a solid flat pure chroma-key green background (#00B140), uniform, no floor, no shadow, no scenery, clean edges"
+ },
+ {
+  "id": "I137",
+  "prompt": "Mira at the café window table at dawn, gently placing a second cup of coffee in front of an empty chair, warm and quiet",
+  "bloco": "N75"
+ },
+ {
+  "id": "I138",
+  "prompt": "Mira walking away down a misty street at sunrise, seen from behind, the mustard cardigan the only warm color, calm",
+  "bloco": "N75"
+ }
+]

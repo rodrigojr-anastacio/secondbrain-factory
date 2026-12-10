@@ -1,6 +1,7 @@
 # Voz e áudio: canal sensitive-en
 
 ## Voz (A DEFINIR pelo Rodrigo; amostras em `../ESCOLHAS.md`)
+- **Escolha do Rodrigo (09/12/2026): Emily (`a325095a7cc049cebf39b1de9464fc73`) em drama-3, ~122 ppm** (amostra `../amostras/voz-emily-drama-3.mp3`). Gravado no `canal.yaml`. Roteiro dimensionado por esse ppm (~2.900–3.300 palavras para 24–26 min).
 - 3 candidatas Fish (biblioteca, en, calmas; 2 femininas + 1 masculina), cada uma em **s2.1-pro** e **drama-3**, lendo o mesmo gancho do piloto (409 bytes, 75 palavras), velocidade 0,92: `../amostras/voz-<nome>-<modelo>.mp3` (09/12/2026).
 - Até a escolha: `canal.yaml` sem voz. Depois de escolhida: gravar id + modelo + velocidade no `canal.yaml` e aqui.
 - **Ritmo-alvo 140–155 ppm** (vencedores narrados sem rosto: 120–157; RELATORIO §2). O drama-3 sai ~20% mais lento que o s2.1-pro com a mesma velocidade (medido nas amostras: 122–143 × 154–173 ppm).

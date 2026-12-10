@@ -12,3 +12,5 @@
 - A versão pt-BR adiada (`../arquivo-ptbr/`) está arquivada: não serve de regra.
 
 **Sinal de mercado (garimpo 05/11/2026, `trends.py`):** Archive in Minutes chegou a 2,04 mi views em 20 vídeos e 13,8 mil inscritos em 21 dias (+484 mil em 1 semana); os mais fortes são SS (382 mil), Gestapo (363 mil) e KGB (237 mil), CIA 147 mil. Confirma organizações como tema; CIA ficou abaixo de SS/Gestapo (Hipótese: temas ligados à 2ª Guerra rendem mais).
+
+> **Aviso (09/12/2026):** o canal `sensitive-en` (psicologia em inglês, pessoas altamente sensíveis; estilo tinta+aquarela com a personagem Mira, texto Anton branco/amarelo, planos reais Pexels, voz Emily drama-3) é outra caixinha: nada do molde, do visual, da voz ou dos crivos dele vale aqui, e nada daqui vale lá.
