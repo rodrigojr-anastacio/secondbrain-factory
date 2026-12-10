@@ -32,3 +32,8 @@ Base: `pesquisa/psico-sensivel-2026-12-09/RELATORIO.md` §6 (263 vencedores × 1
 
 ## Aprendizados
 (registrar CTR por título/padrão aqui depois do piloto, com data e fonte do Studio)
+
+## Teste de palavra-chave: "sensitive" × "empath" (Rodrigo, 10/12/2026)
+- 001 publicado com "sensitive" no título, de propósito, apesar de "empath" estar em 74% dos títulos vencedores da pesquisa. Objetivo: medir se "sensitive" performa (busca/sugerido) e o canal se diferencia da manada "empath".
+- Título: What a Sensitive Person Feels When You Say "I'm Fine". Testar e comparar: T1 "you can tell" × T2 "I'M FINE." × T3 "you feel too much". A T4 ("duas mentes") ficou guardada.
+- Ler o resultado (CTR por thumb, impressões por origem) antes de fixar a palavra-chave dos próximos. **Hipótese** até lá.
