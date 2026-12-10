@@ -6,7 +6,7 @@ Legenda: **[O]** observado nos arquivos acima · **[I]** inferência · **Hipót
 
 <!-- backlog-vivo:inicio (gerado por tools/rotinas/backlog.py; não edite à mão) -->
 
-## Backlog vivo (07/12/2026 09:43)
+## Backlog vivo (10/12/2026 09:39)
 
 Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); esta seção é espelho, gerada por `tools/rotinas/backlog.py md`. Reordenação seg/qui depois do garimpo (rotina `backlog`); a produção noturna (`tools/rotinas/noturna.py`) produz 1 vídeo por canal nas noites de sáb, dom, seg e ter (20:00), pegando o 1º item agendado; a data abaixo é a **noite de produção**; quem escolhe o dia de ir ao ar é o Rodrigo (a fábrica só sugere a janela). Nota = (demanda × encaixe × urgência)^(1/3). Item em produção ou além é congelado.
 
@@ -14,8 +14,6 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 
 | noite | pode ir ao ar | tema | status |
 |---|---|---|---|
-| seg 07/12 | qua ou sex | — (vaga) | |
-| ter 08/12 | sex ou sáb | — (vaga) | |
 | sáb 12/12 | dom ou seg | — (vaga) | |
 | dom 13/12 | seg ou qua | — (vaga) | |
 | seg 14/12 | qua ou sex | — (vaga) | |
@@ -23,6 +21,7 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 | sáb 19/12 | dom ou seg | — (vaga) | |
 | dom 20/12 | seg ou qua | — (vaga) | |
 | seg 21/12 | qua ou sex | — (vaga) | |
+| ter 22/12 | sex ou sáb | — (vaga) | |
 
 ### Temas (ordem da fila)
 
