@@ -88,3 +88,14 @@
 - Canal de 8 a 40 dias pode passar de 700 mil views por vídeo: Abismo Cósmico (8 d, 5.250 inscritos, 722 mil) e Born in Lore (40 d, 71 mil, 6,8 mi).
 - Curtas de IA com ferramenta/concurso no título: 3,1 mi vs 3.904 views no mesmo canal; não modelável.
 - Fonte: `pesquisa/tendencias/2026-12-07-batch.md`.
+
+## 2026-12-10 — 23 vídeos
+- Títulos "What If You..." 2ª pessoa — 2 canais, 7 vídeos, máx. 919k, mediana do grupo ~48k (alta variância)
+- Pergunta aberta de lacuna ("What Was Inside?") — 2 canais, 5 vídeos, 315 a 1,66M
+- "You" como alvo no título — 3 canais, 11 vídeos
+- Thumb com texto de 1 a 4 palavras + seta para um único objeto — 5 dos 6 vídeos acima de 500k têm foco único sem rosto real
+- Número específico no título (40 seconds, 10,000 years, 100%) — 3 canais, 4 vídeos, 625 a 559k
+- Thumb falsa "BREAKING NEWS/NASA LIVE/CNN" — 1 canal, 3 vídeos, mediana 5,5k views (fraco)
+- Canais com ≤5k inscritos geraram 4 vídeos acima de 900k — o formato carrega, não o canal; mas cada fórmula tem só 1 canal de prova
+- Variância intra-canal de até 90x (IF Animations: 10k vs 919k) — validar fórmula com 3 ou mais vídeos
+- Fonte: `pesquisa/tendencias/2026-12-10-batch.md`.
