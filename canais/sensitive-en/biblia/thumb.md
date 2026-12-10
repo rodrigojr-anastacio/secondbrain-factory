@@ -32,4 +32,5 @@ O **controle** (até haver placar do canal) = P1. P2 e P3 exploram. Os 3 padrõe
 
 ## Aprendizados
 - 09/12/2026 · piloto: trio 1 reprovado pelo Rodrigo (fora do padrão vencedor); trio r3 → crivo da casa aprovou A (`rosto-emocao`, "SENSITIVE PEOPLE HEAR IT") e C (`cena-acao`, "THEY NOTICE FIRST"), reprovou B ("“I'M FINE.”" repetia o título; 2 mulheres parecidas). Bases Codex em `videos/001-notice-everything/thumbs/bases*.json`.
+- 10/12/2026 · piloto: Rodrigo pediu uma 3ª thumb no padrão vencedor → **D** (`videos/001-notice-everything/thumbs/D-CONCEITO.md`): silhueta contraluz de verdade (a C é `cena-acao` com a Mira iluminada), figura à esquerda, texto à direita, "YOU REPLAY IT ALL NIGHT" (consequência em 2ª pessoa que **responde** o T2 "…What Happens Next?" sem repetir a frase). Crivo: D1 (mesa, cabeça na mão) aprovada; D2 (em pé na porta) reprovada: corpo inteiro com rosto coberto lê como "cansada chegando", não angústia, e a bolsa/porta não casam com "ALL NIGHT". Gesto de angústia (cabeça na mão) > pose de corpo inteiro.
 (placar `embalagem_variantes.py placar --canal <slug>` e CTR do Studio, com data)

@@ -33,3 +33,20 @@ Fish US$ 0,83 · Gemini US$ 0,05 · Runpod ≈ US$ 0,35 · pré-QA visual US$ 0,
 - Rodrigo: thumb C × C-alt ("IT HITS LATER"); recuperar a B?; declarar "Uso de IA = Sim" no Studio.
 - Velocidade 1.0 em vez de 0,92 (canal.yaml e roteiro dimensionados para 0,92 → 26 min): confirmar se é a escolha final para os próximos.
 - Subir ao Drive: o vigia/orquestrador.
+
+## Ajuste 10/12 (feedback do Rodrigo depois de assistir o vídeo inteiro)
+**Erro apontado:** 3:23 ("sweetheart" on the phone), a Mira na cozinha com **3 braços** (mão no telefone, mão na chaleira e um braço no bolso). Foi o único erro; ele aprovou a constância da Mira, o piano e a virada de capítulo com silêncio + banner (registrado na bíblia).
+| item | resultado |
+|---|---|
+| plano | **I034** (bloco N16b), 198,65–206,40 s = quadros 5.960–6.192; único uso da imagem (nenhum outro plano a reusa) |
+| imagem nova | Codex, 2 tentativas na 1ª rodada com anatomia explícita ("exactly two arms… one hand holds the phone to her ear, the other hand holds the kettle; no third arm"); **I034a escolhida**: conferida olhando e com recorte do tronco: 2 braços, 2 mãos (telefone + chaleira). Original guardada fora do git (`$TMPDIR/s001-aj/I034-3bracos-original.jpg`). Prompt atualizado em `roteiro.py`, `cenas.json`, `storyboard.json`, `STORYBOARD.md` |
+| re-render (Runpod) | o plano começa em 3:18,6, ainda na parte 1: **parte 2 inteira** (quadros 6.000–11.999, RTX A4500, SSIM 480p mín. 0,990) + **trecho 5.900–5.999** da parte 1 (a partir do keyframe de 196,67 s; RTX 3090; 100/100 quadros). Stills de referência velhos do I034 (5994, 6015) tirados do cache antes. Nenhum Pod ligado no fim (conferido pela API nos 2 renders) |
+| junção | concat **sem recodificar**: original 0–5.899 (`-frames:v 5900`, GOP fechado) + 5.900–5.999 novo + parte 2 nova + original 12.000–fim; áudio do original copiado |
+| duração | **41.189 quadros = 1.372,967 s**, igual ao original (Δ 0 s); h264 High 1920×1080 30 fps + aac |
+| QA rápido | pts contínuos (nenhum salto ≠ 1 quadro); decodificação 190–410 s sem erro; blackdetect 190–410 s: nenhuma tela preta; **áudio idêntico** (md5 do stream igual ao do original); quadros 196,6 / 196,7 / 198,7 / 199,9 / 200,05 / 203 / 400,1 s conferidos olhando: emendas limpas e o quadro de 3:23 com 2 braços |
+| arquivos | `out/video.mp4` = `entrega/video.mp4` (cmp igual). **Não subido ao Drive** (o orquestrador sobe) |
+| custo | Runpod US$ 0,0165 + US$ 0,0243; Codex US$ 0 |
+
+### Thumb D (10/12)
+`entrega/thumb-D.jpg` (1280×720, 150 KB): silhueta contraluz da Mira à mesa, cabeça na mão; "YOU REPLAY IT ALL NIGHT"; casa com T2 "A Sensitive Person Hears "I'm Fine." What Happens Next?" (pago em 0:29 e 16:57). Conceito `thumbs/D-CONCEITO.md`; crivo `thumbs/D/CRIVO-D.md` (D1 aprovada, D2 reprovada). `youtube.txt`: teste **A × C × D**. Custo Codex US$ 0.
+**Custo total do ajuste: ≈ US$ 0,04** (Runpod; teto US$ 1,5).

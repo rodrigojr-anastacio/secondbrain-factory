@@ -119,12 +119,20 @@ Tipografia desde 09/12/2026 (Rodrigo: thumbs no padrão das vencedoras): **Anton
 - **Tamanho mínimo legível:** a 160 px de largura (1/8), a altura de letra precisa de ≥ 11 px → caixa alta ≥ 90 px na arte 1280×720 (alvo 180–200 px em Anton). Máx. 3 linhas, 3–5 palavras.
 - **O texto nunca toca o rosto** (Rodrigo, 09/12/2026): o prompt da base já descreve a zona vazia ("the LEFT half is a calm dark slate-blue wash, empty"); confira a prévia de 320 px antes de entregar.
 - Base sempre sem texto (Codex, 1536×864 → 1280×720), sem moldura, sem rosto real.
+- **P2 espelhado em silhueta contraluz (10/12/2026, thumb D do piloto, crivo aprovou):** Mira à esquerda (~60% da altura) como silhueta quase preta com fio de luz ocre no cabelo/cardigã, rosto escondido, gesto legível (cabeça na mão), 1 luz atrás (janela); ~55% direitos preto chapado com o texto Anton alinhado à esquerda em x≈680 (`thumb_texto.py --zona esq --x 680 --largura 560`). Gramática das vencedoras #4/#5 (pintura escura com silhueta, 5/16 venc × 0/16 flop). Opcional: clarear 10–15% só a figura para o mostarda ler a 320 px.
 
 ## 9. QA visual do canal (além da skill `qa`)
 - Mira reconhecível em todas as cenas dela (cabelo, cardigã mostarda, pinta); nenhum texto gerado na imagem; nenhuma moldura.
 - Contagem: ilustração/foto real/vídeo real/cartela dentro de ±3 p.p. de 75/8/7/10; ≥ 1 foto + 1 vídeo real no 1º minuto; planos do 1º minuto ≤ 5 s; depois de 2:30 nenhum plano < 6 s salvo real/cartela.
 - Nenhum SFX no mix (só voz + piano).
 - Thumb a 320×180: texto fora do rosto, ≤ 4 palavras legíveis.
+- **Anatomia (10/12/2026, obrigatório):** em toda imagem com a Mira (ou outra pessoa) **segurando objetos**, conte braços e mãos olhando a imagem (recorte o tronco se precisar): exatamente 2 braços, 2 mãos, cada mão com um papel claro. O pré-QA visual e o QA conferem isso. No prompt de cena com 2 objetos nas mãos, escreva a anatomia: "exactly two arms; one hand holds <A>, the other hand holds <B>; no third arm, no arm hanging at her side or in a pocket". Lição do piloto 001: I034 (3:23, telefone + chaleira) saiu com 3 braços (o 3º no bolso), passou no pré-QA e no QA e só o Rodrigo viu; com a anatomia explícita, 2 de 2 tentativas saíram certas.
+
+## Aprovado pelo Rodrigo no piloto 001 (10/12/2026, depois de assistir o vídeo inteiro): padrão para os próximos
+- **Constância da Mira:** "parece a mesma em todas as tomadas". Manter o método: `refs/personagem-ref.jpg` em toda chamada + prompt que nomeia "Mira" e não descreve a roupa (§1).
+- **Música de fundo:** piano calmo contínuo, tom e volume ok (ducking −9 dB sob a voz; `voz.md` §Áudio). Não mexer.
+- **Virada de capítulo:** cartela ("banner") com **silêncio de voz** (só o piano) por ~3 s. Manter em todo bloco (§5).
+- Único erro: anatomia (3 braços em 3:23) → regra de anatomia no §9.
 
 ## Aprendizados do piloto 001 (10/12/2026, render e montagem)
 - **Prompt com "ao lado de um segundo painel"/"depois"/"then glancing" faz o Codex gerar dois quadros ou duas Miras na mesma imagem** (I072, I118 no 001): escreva sempre "one single scene, exactly one Mira, no panels, no split frame". Roupa: se a cena exige vestido, a Mira some do design; evite.

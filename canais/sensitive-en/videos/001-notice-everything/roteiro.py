@@ -153,7 +153,7 @@ B("N16", """Her "I'm fine" came out half a note lower than usual. And you know h
     ("ia", "Mira at the café table looking at Lena with gentle concern, Lena looking down into her cup, warm lamp between them", "kb+luz"),
 ])
 B("N16b", """It isn't only friends. Your mother says "hi, sweetheart" on the phone, one beat slower than usual, and you're already asking what happened. A colleague says "sure, no problem," and you hear the problem.""", [
-    ("ia", "Mira in her kitchen holding her phone to her ear, pausing mid-motion with a kettle, a small worried frown, evening lamp", "kb"),
+    ("ia", "One single scene, exactly one Mira, no panels, no split frame. Mira standing at the counter in her kitchen in the evening, medium shot from the waist up at eye level, holding her phone to her ear with her right hand while her left hand holds the handle of a kettle resting on the counter, pausing mid-motion with a small worried frown, a warm evening lamp, dark window behind. Anatomy is critical: Mira has exactly two arms and two hands; one hand holds the phone to her ear, the other hand holds the kettle; no third arm, no extra hand, no arm hanging at her side or in a pocket.", "kb"),
     ("ia", "an office: a colleague in a grey cardigan at his desk saying something with a tight polite smile, Mira at the next desk noticing, flat office light", "kb"),
 ])
 B("N17", """That's the S in Aron's model, sensitivity to subtleties. In a brain-scan study from twenty eleven, Jadwiga Jagiellowicz and colleagues showed people pairs of photos. Some changed in a small way. Some in an obvious way.""", [
