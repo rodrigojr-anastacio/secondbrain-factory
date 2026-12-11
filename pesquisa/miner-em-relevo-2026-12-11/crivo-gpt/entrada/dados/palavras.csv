@@ -1,0 +1,1276 @@
+corpus,termo,tipo,n_outliers,pct_outliers,n_comuns,pct_comuns,lift,N_outliers,N_comuns
+titulos_de_nicho,de,palavra,152,28.0,389,24.84,1.13,542,1566
+titulos_de_nicho,que,palavra,136,25.1,303,19.35,1.3,542,1566
+titulos_de_nicho,brasil,palavra,111,20.5,400,25.54,0.8,542,1566
+titulos_de_nicho,da,palavra,77,14.2,269,17.18,0.83,542,1566
+titulos_de_nicho,mundo,palavra,75,13.8,166,10.6,1.3,542,1566
+titulos_de_nicho,mais,palavra,67,12.4,134,8.56,1.44,542,1566
+titulos_de_nicho,no,palavra,66,12.2,201,12.84,0.95,542,1566
+titulos_de_nicho,os,palavra,64,11.8,108,6.9,1.71,542,1566
+titulos_de_nicho,el,palavra,56,10.3,110,7.02,1.47,542,1566
+titulos_de_nicho,el niño,bigrama,55,10.1,104,6.64,1.52,542,1566
+titulos_de_nicho,niño,palavra,55,10.1,104,6.64,1.52,542,1566
+titulos_de_nicho,terra,palavra,52,9.6,89,5.68,1.68,542,1566
+titulos_de_nicho,por,palavra,48,8.9,104,6.64,1.33,542,1566
+titulos_de_nicho,em,palavra,46,8.5,158,10.09,0.84,542,1566
+titulos_de_nicho,na,palavra,45,8.3,106,6.77,1.22,542,1566
+titulos_de_nicho,do mundo,bigrama,43,7.9,91,5.81,1.36,542,1566
+titulos_de_nicho,cnn,palavra,41,7.6,31,1.98,3.76,542,1566
+titulos_de_nicho,super,palavra,39,7.2,60,3.83,1.86,542,1566
+titulos_de_nicho,history,palavra,39,7.2,104,6.64,1.08,542,1566
+titulos_de_nicho,se,palavra,38,7.0,61,3.9,1.79,542,1566
+titulos_de_nicho,do brasil,bigrama,37,6.8,66,4.21,1.61,542,1566
+titulos_de_nicho,super el,bigrama,37,6.8,58,3.7,1.83,542,1566
+titulos_de_nicho,com,palavra,35,6.5,93,5.94,1.08,542,1566
+titulos_de_nicho,não,palavra,32,5.9,71,4.53,1.29,542,1566
+titulos_de_nicho,um,palavra,31,5.7,65,4.15,1.37,542,1566
+titulos_de_nicho,o que,bigrama,30,5.5,61,3.9,1.41,542,1566
+titulos_de_nicho,por que,bigrama,30,5.5,68,4.34,1.27,542,1566
+titulos_de_nicho,curiosidades,palavra,29,5.4,25,1.6,3.29,542,1566
+titulos_de_nicho,como,palavra,27,5.0,76,4.85,1.02,542,1566
+titulos_de_nicho,de curiosidades,bigrama,27,5.0,23,1.47,3.32,542,1566
+titulos_de_nicho,a terra,bigrama,26,4.8,25,1.6,2.95,542,1566
+titulos_de_nicho,pode,palavra,26,4.8,49,3.13,1.52,542,1566
+titulos_de_nicho,para,palavra,26,4.8,140,8.94,0.54,542,1566
+titulos_de_nicho,mistérios,palavra,24,4.4,88,5.62,0.78,542,1566
+titulos_de_nicho,o brasil,bigrama,22,4.1,71,4.53,0.89,542,1566
+titulos_de_nicho,ao,palavra,22,4.1,50,3.19,1.26,542,1566
+titulos_de_nicho,geobrasil,palavra,22,4.1,81,5.17,0.78,542,1566
+titulos_de_nicho,no brasil,bigrama,21,3.9,53,3.38,1.13,542,1566
+titulos_de_nicho,sul,palavra,21,3.9,55,3.51,1.09,542,1566
+titulos_de_nicho,geografia,palavra,21,3.9,22,1.4,2.7,542,1566
+titulos_de_nicho,que o,bigrama,20,3.7,36,2.3,1.58,542,1566
+titulos_de_nicho,completo,palavra,19,3.5,42,2.68,1.29,542,1566
+titulos_de_nicho,o mundo,bigrama,19,3.5,42,2.68,1.29,542,1566
+titulos_de_nicho,rio,palavra,19,3.5,17,1.09,3.14,542,1566
+titulos_de_nicho,hora,palavra,19,3.5,12,0.77,4.39,542,1566
+titulos_de_nicho,dos,palavra,18,3.3,72,4.6,0.72,542,1566
+titulos_de_nicho,sobre,palavra,18,3.3,34,2.17,1.51,542,1566
+titulos_de_nicho,e se,bigrama,18,3.3,20,1.28,2.54,542,1566
+titulos_de_nicho,está,palavra,18,3.3,59,3.77,0.87,542,1566
+titulos_de_nicho,da terra,bigrama,17,3.1,49,3.13,0.99,542,1566
+titulos_de_nicho,brasileira,palavra,17,3.1,11,0.7,4.27,542,1566
+titulos_de_nicho,horas,palavra,17,3.1,18,1.15,2.66,542,1566
+titulos_de_nicho,vai,palavra,17,3.1,50,3.19,0.97,542,1566
+titulos_de_nicho,vida,palavra,16,3.0,53,3.38,0.86,542,1566
+titulos_de_nicho,planeta,palavra,16,3.0,44,2.81,1.04,542,1566
+titulos_de_nicho,você,palavra,16,3.0,24,1.53,1.89,542,1566
+titulos_de_nicho,eua,palavra,15,2.8,78,4.98,0.55,542,1566
+titulos_de_nicho,novo,palavra,15,2.8,20,1.28,2.12,542,1566
+titulos_de_nicho,horas de,bigrama,15,2.8,14,0.89,2.99,542,1566
+titulos_de_nicho,escola,palavra,15,2.8,50,3.19,0.86,542,1566
+titulos_de_nicho,brasil escola,bigrama,15,2.8,46,2.94,0.93,542,1566
+titulos_de_nicho,documentário,palavra,14,2.6,82,5.24,0.49,542,1566
+titulos_de_nicho,maior,palavra,14,2.6,38,2.43,1.05,542,1566
+titulos_de_nicho,sabia,palavra,14,2.6,7,0.45,5.4,542,1566
+titulos_de_nicho,dia,palavra,14,2.6,13,0.83,3.0,542,1566
+titulos_de_nicho,se a,bigrama,13,2.4,3,0.19,10.74,542,1566
+titulos_de_nicho,não sabia,bigrama,13,2.4,7,0.45,5.01,542,1566
+titulos_de_nicho,história,palavra,13,2.4,53,3.38,0.7,542,1566
+titulos_de_nicho,1 hora,bigrama,13,2.4,8,0.51,4.42,542,1566
+titulos_de_nicho,hora de,bigrama,13,2.4,8,0.51,4.42,542,1566
+titulos_de_nicho,amazônia,palavra,12,2.2,32,2.04,1.07,542,1566
+titulos_de_nicho,já,palavra,12,2.2,17,1.09,1.98,542,1566
+titulos_de_nicho,3 horas,bigrama,12,2.2,10,0.64,3.3,542,1566
+titulos_de_nicho,que você,bigrama,12,2.2,10,0.64,3.3,542,1566
+titulos_de_nicho,uma,palavra,11,2.0,57,3.64,0.55,542,1566
+titulos_de_nicho,américa,palavra,11,2.0,25,1.6,1.25,542,1566
+titulos_de_nicho,niño pode,bigrama,11,2.0,15,0.96,2.05,542,1566
+titulos_de_nicho,curiosidades de,bigrama,11,2.0,5,0.32,5.78,542,1566
+titulos_de_nicho,brasileiro,palavra,11,2.0,9,0.57,3.35,542,1566
+titulos_de_nicho,grande,palavra,11,2.0,18,1.15,1.72,542,1566
+titulos_de_nicho,ciclone,palavra,11,2.0,21,1.34,1.48,542,1566
+titulos_de_nicho,você não,bigrama,11,2.0,10,0.64,3.03,542,1566
+titulos_de_nicho,metsul,palavra,11,2.0,246,15.71,0.13,542,1566
+titulos_de_nicho,maiores,palavra,10,1.8,6,0.38,4.45,542,1566
+titulos_de_nicho,tempo,palavra,10,1.8,84,5.36,0.34,542,1566
+titulos_de_nicho,estão,palavra,10,1.8,13,0.83,2.14,542,1566
+titulos_de_nicho,curiosidades que,bigrama,10,1.8,5,0.32,5.26,542,1566
+titulos_de_nicho,parados na,bigrama,10,1.8,1,0.06,19.27,542,1566
+titulos_de_nicho,na fronteira,bigrama,10,1.8,3,0.19,8.26,542,1566
+titulos_de_nicho,parados,palavra,10,1.8,1,0.06,19.27,542,1566
+titulos_de_nicho,fronteira history,bigrama,10,1.8,1,0.06,19.27,542,1566
+titulos_de_nicho,fronteira,palavra,10,1.8,13,0.83,2.14,542,1566
+titulos_de_nicho,alerta,palavra,10,1.8,37,2.36,0.77,542,1566
+titulos_de_nicho,entenda,palavra,9,1.7,52,3.32,0.5,542,1566
+titulos_de_nicho,inexplicável,palavra,9,1.7,5,0.32,4.73,542,1566
+titulos_de_nicho,é o,bigrama,9,1.7,13,0.83,1.93,542,1566
+titulos_de_nicho,pela,palavra,9,1.7,21,1.34,1.21,542,1566
+titulos_de_nicho,selvagem,palavra,9,1.7,31,1.98,0.83,542,1566
+titulos_de_nicho,entre,palavra,9,1.7,10,0.64,2.48,542,1566
+titulos_de_nicho,natureza,palavra,9,1.7,30,1.92,0.85,542,1566
+titulos_de_nicho,das,palavra,9,1.7,28,1.79,0.91,542,1566
+titulos_de_nicho,da história,bigrama,9,1.7,36,2.3,0.71,542,1566
+titulos_de_nicho,população,palavra,9,1.7,4,0.26,5.78,542,1566
+titulos_de_nicho,crise,palavra,9,1.7,22,1.4,1.16,542,1566
+titulos_de_nicho,ep,palavra,9,1.7,3,0.19,7.43,542,1566
+titulos_de_nicho,lula,palavra,9,1.7,23,1.47,1.11,542,1566
+titulos_de_nicho,pf,palavra,9,1.7,0,0.0,52.04,542,1566
+titulos_de_nicho,que a,bigrama,8,1.5,19,1.21,1.19,542,1566
+titulos_de_nicho,américa latina,bigrama,8,1.5,2,0.13,9.25,542,1566
+titulos_de_nicho,latina,palavra,8,1.5,2,0.13,9.25,542,1566
+titulos_de_nicho,do sul,bigrama,8,1.5,22,1.4,1.03,542,1566
+titulos_de_nicho,veja,palavra,8,1.5,6,0.38,3.56,542,1566
+titulos_de_nicho,minutos,palavra,8,1.5,10,0.64,2.2,542,1566
+titulos_de_nicho,relevo,palavra,8,1.5,3,0.19,6.61,542,1566
+titulos_de_nicho,tornados,palavra,8,1.5,9,0.57,2.43,542,1566
+titulos_de_nicho,guerra,palavra,8,1.5,51,3.26,0.45,542,1566
+titulos_de_nicho,clima,palavra,8,1.5,31,1.98,0.73,542,1566
+titulos_de_nicho,prime time,bigrama,8,1.5,2,0.13,9.25,542,1566
+titulos_de_nicho,time,palavra,8,1.5,4,0.26,5.14,542,1566
+titulos_de_nicho,cnn prime,bigrama,8,1.5,1,0.06,15.42,542,1566
+titulos_de_nicho,prime,palavra,8,1.5,2,0.13,9.25,542,1566
+titulos_de_nicho,mudar,palavra,8,1.5,17,1.09,1.32,542,1566
+titulos_de_nicho,novo dia,bigrama,8,1.5,6,0.38,3.56,542,1566
+titulos_de_nicho,cnn novo,bigrama,8,1.5,6,0.38,3.56,542,1566
+titulos_de_nicho,meio,palavra,8,1.5,5,0.32,4.21,542,1566
+titulos_de_nicho,que os,bigrama,8,1.5,10,0.64,2.2,542,1566
+titulos_de_nicho,cientistas,palavra,8,1.5,22,1.4,1.03,542,1566
+titulos_de_nicho,no sul,bigrama,8,1.5,19,1.21,1.19,542,1566
+titulos_de_nicho,mistérios da,bigrama,8,1.5,35,2.23,0.65,542,1566
+titulos_de_nicho,episódio,palavra,8,1.5,14,0.89,1.6,542,1566
+titulos_de_nicho,live cnn,bigrama,8,1.5,5,0.32,4.21,542,1566
+titulos_de_nicho,live,palavra,8,1.5,5,0.32,4.21,542,1566
+titulos_de_nicho,trump,palavra,8,1.5,96,6.13,0.24,542,1566
+titulos_de_nicho,relatórios,palavra,8,1.5,0,0.0,46.26,542,1566
+titulos_de_nicho,predadores,palavra,7,1.3,24,1.53,0.83,542,1566
+titulos_de_nicho,a ciência,bigrama,7,1.3,7,0.45,2.7,542,1566
+titulos_de_nicho,ciência,palavra,7,1.3,10,0.64,1.93,542,1566
+titulos_de_nicho,sobre o,bigrama,7,1.3,13,0.83,1.5,542,1566
+titulos_de_nicho,fatos,palavra,7,1.3,7,0.45,2.7,542,1566
+titulos_de_nicho,de geografia,bigrama,7,1.3,1,0.06,13.49,542,1566
+titulos_de_nicho,global,palavra,7,1.3,14,0.89,1.4,542,1566
+titulos_de_nicho,estados,palavra,7,1.3,12,0.77,1.62,542,1566
+titulos_de_nicho,tipos,palavra,7,1.3,3,0.19,5.78,542,1566
+titulos_de_nicho,natureza vida,bigrama,7,1.3,21,1.34,0.94,542,1566
+titulos_de_nicho,deserto,palavra,7,1.3,11,0.7,1.76,542,1566
+titulos_de_nicho,grandes,palavra,7,1.3,38,2.43,0.53,542,1566
+titulos_de_nicho,niño 2026,bigrama,7,1.3,0,0.0,40.48,542,1566
+titulos_de_nicho,caso,palavra,7,1.3,11,0.7,1.76,542,1566
+titulos_de_nicho,prof,palavra,7,1.3,0,0.0,40.48,542,1566
+titulos_de_nicho,rodrigo rodrigues,bigrama,7,1.3,0,0.0,40.48,542,1566
+titulos_de_nicho,rodrigo,palavra,7,1.3,0,0.0,40.48,542,1566
+titulos_de_nicho,rodrigues,palavra,7,1.3,0,0.0,40.48,542,1566
+titulos_de_nicho,geobrasil prof,bigrama,7,1.3,0,0.0,40.48,542,1566
+titulos_de_nicho,prof rodrigo,bigrama,7,1.3,0,0.0,40.48,542,1566
+titulos_de_nicho,jn,palavra,7,1.3,0,0.0,40.48,542,1566
+titulos_de_nicho,ser,palavra,7,1.3,24,1.53,0.83,542,1566
+titulos_de_nicho,do planeta,bigrama,7,1.3,18,1.15,1.09,542,1566
+titulos_de_nicho,verdade,palavra,7,1.3,9,0.57,2.13,542,1566
+titulos_de_nicho,foi,palavra,7,1.3,22,1.4,0.9,542,1566
+titulos_de_nicho,luz,palavra,7,1.3,3,0.19,5.78,542,1566
+titulos_de_nicho,até,palavra,7,1.3,20,1.28,0.99,542,1566
+titulos_de_nicho,massa,palavra,7,1.3,10,0.64,1.93,542,1566
+titulos_de_nicho,sob,palavra,7,1.3,11,0.7,1.76,542,1566
+titulos_de_nicho,bastidores cnn,bigrama,7,1.3,7,0.45,2.7,542,1566
+titulos_de_nicho,bastidores,palavra,7,1.3,8,0.51,2.38,542,1566
+titulos_de_nicho,episódio completo,bigrama,7,1.3,11,0.7,1.76,542,1566
+titulos_de_nicho,da pf,bigrama,7,1.3,0,0.0,40.48,542,1566
+titulos_de_nicho,revelados,palavra,7,1.3,18,1.15,1.09,542,1566
+titulos_de_nicho,mistérios revelados,bigrama,7,1.3,18,1.15,1.09,542,1566
+titulos_de_nicho,cnn brasil,bigrama,7,1.3,2,0.13,8.1,542,1566
+titulos_de_nicho,lugares,palavra,6,1.1,14,0.89,1.2,542,1566
+titulos_de_nicho,a maior,bigrama,6,1.1,10,0.64,1.65,542,1566
+titulos_de_nicho,anos,palavra,6,1.1,23,1.47,0.74,542,1566
+titulos_de_nicho,o rio,bigrama,6,1.1,1,0.06,11.56,542,1566
+titulos_de_nicho,tem,palavra,6,1.1,15,0.96,1.12,542,1566
+titulos_de_nicho,documentário animal,bigrama,6,1.1,31,1.98,0.55,542,1566
+titulos_de_nicho,animal,palavra,6,1.1,35,2.23,0.49,542,1566
+titulos_de_nicho,ainda,palavra,6,1.1,8,0.51,2.04,542,1566
+titulos_de_nicho,todos os,bigrama,6,1.1,11,0.7,1.51,542,1566
+titulos_de_nicho,todos,palavra,6,1.1,14,0.89,1.2,542,1566
+titulos_de_nicho,de tornados,bigrama,6,1.1,0,0.0,34.69,542,1566
+titulos_de_nicho,explicados,palavra,6,1.1,6,0.38,2.67,542,1566
+titulos_de_nicho,animaisselvagens,palavra,6,1.1,22,1.4,0.77,542,1566
+titulos_de_nicho,animaisselvagens natureza,bigrama,6,1.1,21,1.34,0.81,542,1566
+titulos_de_nicho,climas,palavra,6,1.1,2,0.13,6.94,542,1566
+titulos_de_nicho,climas do,bigrama,6,1.1,2,0.13,6.94,542,1566
+titulos_de_nicho,temporais,palavra,6,1.1,12,0.77,1.39,542,1566
+titulos_de_nicho,características,palavra,6,1.1,0,0.0,34.69,542,1566
+titulos_de_nicho,onde,palavra,6,1.1,22,1.4,0.77,542,1566
+titulos_de_nicho,irã,palavra,6,1.1,35,2.23,0.49,542,1566
+titulos_de_nicho,cidades,palavra,6,1.1,8,0.51,2.04,542,1566
+titulos_de_nicho,geografia do,bigrama,6,1.1,1,0.06,11.56,542,1566
+titulos_de_nicho,era,palavra,6,1.1,3,0.19,4.96,542,1566
+titulos_de_nicho,nos,palavra,6,1.1,16,1.02,1.05,542,1566
+titulos_de_nicho,grandes mistérios,bigrama,6,1.1,33,2.11,0.52,542,1566
+titulos_de_nicho,misterioso,palavra,6,1.1,12,0.77,1.39,542,1566
+titulos_de_nicho,mistério,palavra,6,1.1,29,1.85,0.59,542,1566
+titulos_de_nicho,análise,palavra,6,1.1,2,0.13,6.94,542,1566
+titulos_de_nicho,do super,bigrama,6,1.1,7,0.45,2.31,542,1566
+titulos_de_nicho,ww,palavra,6,1.1,1,0.06,11.56,542,1566
+titulos_de_nicho,pântano,palavra,6,1.1,5,0.32,3.15,542,1566
+titulos_de_nicho,novos relatórios,bigrama,6,1.1,0,0.0,34.69,542,1566
+titulos_de_nicho,novos,palavra,6,1.1,1,0.06,11.56,542,1566
+titulos_de_nicho,hora h,bigrama,6,1.1,2,0.13,6.94,542,1566
+titulos_de_nicho,temporada 1,bigrama,6,1.1,0,0.0,34.69,542,1566
+titulos_de_nicho,1 ep,bigrama,6,1.1,0,0.0,34.69,542,1566
+titulos_de_nicho,temporada,palavra,6,1.1,2,0.13,6.94,542,1566
+titulos_de_nicho,latina temporada,bigrama,6,1.1,0,0.0,34.69,542,1566
+titulos_de_nicho,trato,palavra,6,1.1,0,0.0,34.69,542,1566
+titulos_de_nicho,trato feito,bigrama,6,1.1,0,0.0,34.69,542,1566
+titulos_de_nicho,feito,palavra,6,1.1,0,0.0,34.69,542,1566
+titulos_de_nicho,lugares mais,bigrama,5,0.9,8,0.51,1.7,542,1566
+titulos_de_nicho,região,palavra,5,0.9,3,0.19,4.13,542,1566
+titulos_de_nicho,documentário completo,bigrama,5,0.9,27,1.72,0.53,542,1566
+titulos_de_nicho,parques,palavra,5,0.9,0,0.0,28.91,542,1566
+titulos_de_nicho,nacional,palavra,5,0.9,1,0.06,9.64,542,1566
+titulos_de_nicho,parque,palavra,5,0.9,0,0.0,28.91,542,1566
+titulos_de_nicho,parque nacional,bigrama,5,0.9,0,0.0,28.91,542,1566
+titulos_de_nicho,parques do,bigrama,5,0.9,0,0.0,28.91,542,1566
+titulos_de_nicho,brasileiros,palavra,5,0.9,13,0.83,1.07,542,1566
+titulos_de_nicho,cidade,palavra,5,0.9,17,1.09,0.83,542,1566
+titulos_de_nicho,na terra,bigrama,5,0.9,5,0.32,2.63,542,1566
+titulos_de_nicho,inexplicável com,bigrama,5,0.9,4,0.26,3.21,542,1566
+titulos_de_nicho,william,palavra,5,0.9,3,0.19,4.13,542,1566
+titulos_de_nicho,shatner,palavra,5,0.9,3,0.19,4.13,542,1566
+titulos_de_nicho,william shatner,bigrama,5,0.9,3,0.19,4.13,542,1566
+titulos_de_nicho,com william,bigrama,5,0.9,3,0.19,4.13,542,1566
+titulos_de_nicho,continente,palavra,5,0.9,5,0.32,2.63,542,1566
+titulos_de_nicho,climático,palavra,5,0.9,2,0.13,5.78,542,1566
+titulos_de_nicho,aula,palavra,5,0.9,20,1.28,0.71,542,1566
+titulos_de_nicho,tornados mais,bigrama,5,0.9,2,0.13,5.78,542,1566
+titulos_de_nicho,os tipos,bigrama,5,0.9,2,0.13,5.78,542,1566
+titulos_de_nicho,tipos de,bigrama,5,0.9,3,0.19,4.13,542,1566
+titulos_de_nicho,qual,palavra,5,0.9,5,0.32,2.63,542,1566
+titulos_de_nicho,pior,palavra,5,0.9,12,0.77,1.16,542,1566
+titulos_de_nicho,relevo brasileiro,bigrama,5,0.9,0,0.0,28.91,542,1566
+titulos_de_nicho,rio grande,bigrama,5,0.9,2,0.13,5.78,542,1566
+titulos_de_nicho,grande do,bigrama,5,0.9,2,0.13,5.78,542,1566
+titulos_de_nicho,como o,bigrama,5,0.9,12,0.77,1.16,542,1566
+titulos_de_nicho,são,palavra,5,0.9,19,1.21,0.74,542,1566
+titulos_de_nicho,população brasileira,bigrama,5,0.9,1,0.06,9.64,542,1566
+titulos_de_nicho,segredo,palavra,5,0.9,10,0.64,1.38,542,1566
+titulos_de_nicho,final,palavra,5,0.9,3,0.19,4.13,542,1566
+titulos_de_nicho,atingir,palavra,5,0.9,5,0.32,2.63,542,1566
+titulos_de_nicho,ano,palavra,5,0.9,5,0.32,2.63,542,1566
+titulos_de_nicho,mudar o,bigrama,5,0.9,2,0.13,5.78,542,1566
+titulos_de_nicho,agora,palavra,5,0.9,6,0.38,2.22,542,1566
+titulos_de_nicho,previsão,palavra,5,0.9,73,4.66,0.2,542,1566
+titulos_de_nicho,brasil e,bigrama,5,0.9,14,0.89,1.0,542,1566
+titulos_de_nicho,morte,palavra,5,0.9,5,0.32,2.63,542,1566
+titulos_de_nicho,no mundo,bigrama,5,0.9,14,0.89,1.0,542,1566
+titulos_de_nicho,fim,palavra,5,0.9,29,1.85,0.49,542,1566
+titulos_de_nicho,trás,palavra,5,0.9,6,0.38,2.22,542,1566
+titulos_de_nicho,china,palavra,5,0.9,42,2.68,0.34,542,1566
+titulos_de_nicho,três,palavra,5,0.9,7,0.45,1.93,542,1566
+titulos_de_nicho,curiosidades do,bigrama,5,0.9,6,0.38,2.22,542,1566
+titulos_de_nicho,homem,palavra,5,0.9,8,0.51,1.7,542,1566
+titulos_de_nicho,sem,palavra,5,0.9,14,0.89,1.0,542,1566
+titulos_de_nicho,o melhor,bigrama,5,0.9,2,0.13,5.78,542,1566
+titulos_de_nicho,melhor,palavra,5,0.9,3,0.19,4.13,542,1566
+titulos_de_nicho,de parados,bigrama,5,0.9,0,0.0,28.91,542,1566
+titulos_de_nicho,melhor de,bigrama,5,0.9,0,0.0,28.91,542,1566
+titulos_de_nicho,desafio,palavra,5,0.9,2,0.13,5.78,542,1566
+titulos_de_nicho,milei,palavra,5,0.9,7,0.45,1.93,542,1566
+titulos_de_nicho,mercosul,palavra,5,0.9,8,0.51,1.7,542,1566
+titulos_de_nicho,forte,palavra,5,0.9,10,0.64,1.38,542,1566
+titulos_de_nicho,para o,bigrama,5,0.9,14,0.89,1.0,542,1566
+titulos_de_nicho,passado,palavra,5,0.9,5,0.32,2.63,542,1566
+titulos_de_nicho,ovnis,palavra,5,0.9,5,0.32,2.63,542,1566
+titulos_de_nicho,e o,bigrama,5,0.9,19,1.21,0.74,542,1566
+titulos_de_nicho,sp,palavra,5,0.9,6,0.38,2.22,542,1566
+titulos_de_nicho,master,palavra,5,0.9,0,0.0,28.91,542,1566
+titulos_de_nicho,stf,palavra,5,0.9,4,0.26,3.21,542,1566
+titulos_de_nicho,pressão,palavra,5,0.9,3,0.19,4.13,542,1566
+titulos_de_nicho,revelados history,bigrama,5,0.9,18,1.15,0.78,542,1566
+titulos_de_nicho,limite,palavra,5,0.9,4,0.26,3.21,542,1566
+titulos_de_nicho,sistema,palavra,5,0.9,7,0.45,1.93,542,1566
+titulos_de_nicho,feito history,bigrama,5,0.9,0,0.0,28.91,542,1566
+titulos_de_nicho,pântano history,bigrama,5,0.9,4,0.26,3.21,542,1566
+titulos_de_nicho,diz,palavra,5,0.9,6,0.38,2.22,542,1566
+titulos_de_nicho,girar,palavra,4,0.7,0,0.0,23.13,542,1566
+titulos_de_nicho,os lugares,bigrama,4,0.7,3,0.19,3.3,542,1566
+titulos_de_nicho,nunca,palavra,4,0.7,7,0.45,1.54,542,1566
+titulos_de_nicho,vulcão,palavra,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,brasil o,bigrama,4,0.7,6,0.38,1.78,542,1566
+titulos_de_nicho,pantanal,palavra,4,0.7,5,0.32,2.1,542,1566
+titulos_de_nicho,os mais,bigrama,4,0.7,2,0.13,4.63,542,1566
+titulos_de_nicho,rios,palavra,4,0.7,7,0.45,1.54,542,1566
+titulos_de_nicho,fenômeno,palavra,4,0.7,5,0.32,2.1,542,1566
+titulos_de_nicho,tudo,palavra,4,0.7,9,0.57,1.22,542,1566
+titulos_de_nicho,após,palavra,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,a vida,bigrama,4,0.7,10,0.64,1.1,542,1566
+titulos_de_nicho,shatner history,bigrama,4,0.7,3,0.19,3.3,542,1566
+titulos_de_nicho,profundo,palavra,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,na amazônia,bigrama,4,0.7,11,0.7,1.01,542,1566
+titulos_de_nicho,com o,bigrama,4,0.7,8,0.51,1.36,542,1566
+titulos_de_nicho,toda,palavra,4,0.7,3,0.19,3.3,542,1566
+titulos_de_nicho,estados do,bigrama,4,0.7,0,0.0,23.13,542,1566
+titulos_de_nicho,vão,palavra,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,território,palavra,4,0.7,11,0.7,1.01,542,1566
+titulos_de_nicho,conceitos,palavra,4,0.7,1,0.06,7.71,542,1566
+titulos_de_nicho,lugar,palavra,4,0.7,8,0.51,1.36,542,1566
+titulos_de_nicho,sobrevivência,palavra,4,0.7,21,1.34,0.54,542,1566
+titulos_de_nicho,brutal,palavra,4,0.7,19,1.21,0.59,542,1566
+titulos_de_nicho,a guerra,bigrama,4,0.7,18,1.15,0.63,542,1566
+titulos_de_nicho,pela sobrevivência,bigrama,4,0.7,6,0.38,1.78,542,1566
+titulos_de_nicho,no rio,bigrama,4,0.7,2,0.13,4.63,542,1566
+titulos_de_nicho,israel,palavra,4,0.7,10,0.64,1.1,542,1566
+titulos_de_nicho,eles,palavra,4,0.7,5,0.32,2.1,542,1566
+titulos_de_nicho,o segredo,bigrama,4,0.7,7,0.45,1.54,542,1566
+titulos_de_nicho,o clima,bigrama,4,0.7,14,0.89,0.8,542,1566
+titulos_de_nicho,entenda o,bigrama,4,0.7,23,1.47,0.49,542,1566
+titulos_de_nicho,seu,palavra,4,0.7,8,0.51,1.36,542,1566
+titulos_de_nicho,de geopolítica,bigrama,4,0.7,1,0.06,7.71,542,1566
+titulos_de_nicho,geopolítica,palavra,4,0.7,3,0.19,3.3,542,1566
+titulos_de_nicho,espaço,palavra,4,0.7,9,0.57,1.22,542,1566
+titulos_de_nicho,hidrografia,palavra,4,0.7,2,0.13,4.63,542,1566
+titulos_de_nicho,bacias,palavra,4,0.7,1,0.06,7.71,542,1566
+titulos_de_nicho,poder,palavra,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,seca,palavra,4,0.7,7,0.45,1.54,542,1566
+titulos_de_nicho,que vai,bigrama,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,colapso,palavra,4,0.7,11,0.7,1.01,542,1566
+titulos_de_nicho,tornado,palavra,4,0.7,12,0.77,0.93,542,1566
+titulos_de_nicho,extinção,palavra,4,0.7,0,0.0,23.13,542,1566
+titulos_de_nicho,terra ao,bigrama,4,0.7,1,0.06,7.71,542,1566
+titulos_de_nicho,norte,palavra,4,0.7,9,0.57,1.22,542,1566
+titulos_de_nicho,com a,bigrama,4,0.7,7,0.45,1.54,542,1566
+titulos_de_nicho,o maior,bigrama,4,0.7,11,0.7,1.01,542,1566
+titulos_de_nicho,os maiores,bigrama,4,0.7,2,0.13,4.63,542,1566
+titulos_de_nicho,primeiro,palavra,4,0.7,5,0.32,2.1,542,1566
+titulos_de_nicho,o fim,bigrama,4,0.7,7,0.45,1.54,542,1566
+titulos_de_nicho,os eua,bigrama,4,0.7,16,1.02,0.7,542,1566
+titulos_de_nicho,proibido,palavra,4,0.7,3,0.19,3.3,542,1566
+titulos_de_nicho,por trás,bigrama,4,0.7,6,0.38,1.78,542,1566
+titulos_de_nicho,levar,palavra,4,0.7,5,0.32,2.1,542,1566
+titulos_de_nicho,império,palavra,4,0.7,12,0.77,0.93,542,1566
+titulos_de_nicho,extremo,palavra,4,0.7,12,0.77,0.93,542,1566
+titulos_de_nicho,verdade sobre,bigrama,4,0.7,6,0.38,1.78,542,1566
+titulos_de_nicho,a verdade,bigrama,4,0.7,7,0.45,1.54,542,1566
+titulos_de_nicho,ele,palavra,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,vezes,palavra,4,0.7,1,0.06,7.71,542,1566
+titulos_de_nicho,em um,bigrama,4,0.7,7,0.45,1.54,542,1566
+titulos_de_nicho,pública,palavra,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,chuvas,palavra,4,0.7,0,0.0,23.13,542,1566
+titulos_de_nicho,ameaça,palavra,4,0.7,12,0.77,0.93,542,1566
+titulos_de_nicho,primeira,palavra,4,0.7,8,0.51,1.36,542,1566
+titulos_de_nicho,alerta de,bigrama,4,0.7,15,0.96,0.75,542,1566
+titulos_de_nicho,governo,palavra,4,0.7,9,0.57,1.22,542,1566
+titulos_de_nicho,descoberta,palavra,4,0.7,8,0.51,1.36,542,1566
+titulos_de_nicho,pode mudar,bigrama,4,0.7,5,0.32,2.1,542,1566
+titulos_de_nicho,que pode,bigrama,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,mais forte,bigrama,4,0.7,1,0.06,7.71,542,1566
+titulos_de_nicho,niño vai,bigrama,4,0.7,10,0.64,1.1,542,1566
+titulos_de_nicho,km,palavra,4,0.7,6,0.38,1.78,542,1566
+titulos_de_nicho,da luz,bigrama,4,0.7,1,0.06,7.71,542,1566
+titulos_de_nicho,velocidade da,bigrama,4,0.7,1,0.06,7.71,542,1566
+titulos_de_nicho,velocidade,palavra,4,0.7,3,0.19,3.3,542,1566
+titulos_de_nicho,alienígenas,palavra,4,0.7,9,0.57,1.22,542,1566
+titulos_de_nicho,alienígenas do,bigrama,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,do passado,bigrama,4,0.7,4,0.26,2.57,542,1566
+titulos_de_nicho,g1,palavra,4,0.7,6,0.38,1.78,542,1566
+titulos_de_nicho,mas,palavra,4,0.7,5,0.32,2.1,542,1566
+titulos_de_nicho,de um,bigrama,4,0.7,3,0.19,3.3,542,1566
+titulos_de_nicho,ministros,palavra,4,0.7,0,0.0,23.13,542,1566
+titulos_de_nicho,chegou,palavra,4,0.7,2,0.13,4.63,542,1566
+titulos_de_nicho,do pântano,bigrama,4,0.7,5,0.32,2.1,542,1566
+titulos_de_nicho,mistérios do,bigrama,4,0.7,9,0.57,1.22,542,1566
+titulos_de_nicho,fase,palavra,4,0.7,5,0.32,2.1,542,1566
+titulos_de_nicho,relatórios da,bigrama,4,0.7,0,0.0,23.13,542,1566
+titulos_de_nicho,sob fogo,bigrama,4,0.7,0,0.0,23.13,542,1566
+titulos_de_nicho,desafio sob,bigrama,4,0.7,0,0.0,23.13,542,1566
+titulos_de_nicho,fogo,palavra,4,0.7,1,0.06,7.71,542,1566
+titulos_de_nicho,fogo américa,bigrama,4,0.7,0,0.0,23.13,542,1566
+titulos_de_nicho,possível,palavra,4,0.7,6,0.38,1.78,542,1566
+todos,de,palavra,365,30.6,954,25.41,1.2,1194,3755
+todos,que,palavra,299,25.0,831,22.13,1.13,1194,3755
+todos,da,palavra,165,13.8,555,14.78,0.93,1194,3755
+todos,cnn,palavra,152,12.7,101,2.69,4.71,1194,3755
+todos,no,palavra,133,11.1,358,9.53,1.17,1194,3755
+todos,em,palavra,126,10.6,343,9.13,1.15,1194,3755
+todos,brasil,palavra,111,9.3,400,10.65,0.87,1194,3755
+todos,por,palavra,109,9.1,274,7.3,1.25,1194,3755
+todos,mais,palavra,106,8.9,278,7.4,1.2,1194,3755
+todos,os,palavra,105,8.8,277,7.38,1.19,1194,3755
+todos,na,palavra,103,8.6,275,7.32,1.18,1194,3755
+todos,com,palavra,99,8.3,214,5.7,1.45,1194,3755
+todos,para,palavra,94,7.9,237,6.31,1.25,1194,3755
+todos,history,palavra,88,7.4,218,5.81,1.27,1194,3755
+todos,o que,bigrama,83,7.0,174,4.63,1.5,1194,3755
+todos,mundo,palavra,75,6.3,166,4.42,1.42,1194,3755
+todos,não,palavra,72,6.0,192,5.11,1.18,1194,3755
+todos,se,palavra,71,5.9,159,4.23,1.4,1194,3755
+todos,por que,bigrama,61,5.1,164,4.37,1.17,1194,3755
+todos,el,palavra,56,4.7,115,3.06,1.53,1194,3755
+todos,como,palavra,55,4.6,196,5.22,0.88,1194,3755
+todos,el niño,bigrama,55,4.6,104,2.77,1.66,1194,3755
+todos,niño,palavra,55,4.6,104,2.77,1.66,1194,3755
+todos,um,palavra,54,4.5,146,3.89,1.16,1194,3755
+todos,terra,palavra,52,4.4,89,2.37,1.83,1194,3755
+todos,completo,palavra,51,4.3,51,1.36,3.12,1194,3755
+todos,ao,palavra,49,4.1,130,3.46,1.18,1194,3755
+todos,novo,palavra,48,4.0,45,1.2,3.32,1194,3755
+todos,pode,palavra,47,3.9,91,2.42,1.62,1194,3755
+todos,sobre,palavra,46,3.9,105,2.8,1.37,1194,3755
+todos,está,palavra,45,3.8,128,3.41,1.1,1194,3755
+todos,do mundo,bigrama,43,3.6,91,2.42,1.48,1194,3755
+todos,vida,palavra,41,3.4,181,4.82,0.71,1194,3755
+todos,super,palavra,40,3.4,62,1.65,2.01,1194,3755
+todos,hora,palavra,40,3.4,28,0.75,4.42,1194,3755
+todos,ajuste,palavra,40,3.4,27,0.72,4.58,1194,3755
+todos,dos,palavra,38,3.2,195,5.19,0.61,1194,3755
+todos,do brasil,bigrama,37,3.1,66,1.76,1.75,1194,3755
+todos,uma,palavra,37,3.1,136,3.62,0.85,1194,3755
+todos,super el,bigrama,37,3.1,58,1.54,1.99,1194,3755
+todos,vai,palavra,37,3.1,84,2.24,1.38,1194,3755
+todos,fiscal,palavra,36,3.0,30,0.8,3.71,1194,3755
+todos,trato,palavra,34,2.8,22,0.59,4.75,1194,3755
+todos,trato feito,bigrama,34,2.8,22,0.59,4.75,1194,3755
+todos,feito,palavra,34,2.8,24,0.64,4.37,1194,3755
+todos,você,palavra,33,2.8,88,2.34,1.17,1194,3755
+todos,dia,palavra,33,2.8,33,0.88,3.1,1194,3755
+todos,e se,bigrama,32,2.7,54,1.44,1.85,1194,3755
+todos,live cnn,bigrama,32,2.7,16,0.43,6.1,1194,3755
+todos,live,palavra,32,2.7,18,0.48,5.44,1194,3755
+todos,prime time,bigrama,31,2.6,10,0.27,9.29,1194,3755
+todos,time,palavra,31,2.6,12,0.32,7.8,1194,3755
+todos,prime,palavra,31,2.6,10,0.27,9.29,1194,3755
+todos,lula,palavra,31,2.6,50,1.33,1.93,1194,3755
+todos,episódio,palavra,31,2.6,14,0.37,6.73,1194,3755
+todos,inexplicável,palavra,30,2.5,16,0.43,5.72,1194,3755
+todos,cnn prime,bigrama,30,2.5,6,0.16,14.52,1194,3755
+todos,episódio completo,bigrama,30,2.5,11,0.29,8.21,1194,3755
+todos,curiosidades,palavra,29,2.4,25,0.67,3.58,1194,3755
+todos,guerra,palavra,29,2.4,129,3.44,0.7,1194,3755
+todos,que o,bigrama,28,2.3,72,1.92,1.21,1194,3755
+todos,bastidores,palavra,28,2.3,24,0.64,3.6,1194,3755
+todos,que a,bigrama,27,2.3,52,1.38,1.62,1194,3755
+todos,de curiosidades,bigrama,27,2.3,23,0.61,3.61,1194,3755
+todos,eua,palavra,27,2.3,202,5.38,0.42,1194,3755
+todos,ajuste fiscal,bigrama,27,2.3,24,0.64,3.47,1194,3755
+todos,cnn 360,bigrama,27,2.3,18,0.48,4.59,1194,3755
+todos,bastidores cnn,bigrama,27,2.3,22,0.59,3.77,1194,3755
+todos,a terra,bigrama,26,2.2,25,0.67,3.21,1194,3755
+todos,natureza,palavra,26,2.2,135,3.6,0.6,1194,3755
+todos,entenda,palavra,25,2.1,120,3.2,0.65,1194,3755
+todos,veja,palavra,25,2.1,28,0.75,2.76,1194,3755
+todos,ep,palavra,25,2.1,11,0.29,6.84,1194,3755
+todos,tudo,palavra,24,2.0,42,1.12,1.78,1194,3755
+todos,mistérios,palavra,24,2.0,88,2.34,0.85,1194,3755
+todos,gdp,palavra,24,2.0,112,2.98,0.67,1194,3755
+todos,enem,palavra,24,2.0,50,1.33,1.49,1194,3755
+todos,hora h,bigrama,24,2.0,10,0.27,7.19,1194,3755
+todos,américa,palavra,23,1.9,34,0.91,2.1,1194,3755
+todos,governo,palavra,23,1.9,26,0.69,2.73,1194,3755
+todos,novo dia,bigrama,23,1.9,13,0.35,5.36,1194,3755
+todos,cnn novo,bigrama,23,1.9,13,0.35,5.36,1194,3755
+todos,o brasil,bigrama,22,1.8,71,1.89,0.97,1194,3755
+todos,geobrasil,palavra,22,1.8,81,2.16,0.85,1194,3755
+todos,feito history,bigrama,22,1.8,16,0.43,4.19,1194,3755
+todos,já,palavra,21,1.8,35,0.93,1.86,1194,3755
+todos,no brasil,bigrama,21,1.8,53,1.41,1.23,1194,3755
+todos,sul,palavra,21,1.8,55,1.46,1.19,1194,3755
+todos,geografia,palavra,21,1.8,22,0.59,2.94,1194,3755
+todos,natureza vida,bigrama,21,1.8,111,2.96,0.59,1194,3755
+todos,per,palavra,21,1.8,96,2.56,0.68,1194,3755
+todos,gdp per,bigrama,21,1.8,92,2.45,0.71,1194,3755
+todos,per capita,bigrama,21,1.8,94,2.5,0.7,1194,3755
+todos,capita,palavra,21,1.8,94,2.5,0.7,1194,3755
+todos,análise,palavra,21,1.8,16,0.43,4.0,1194,3755
+todos,pela,palavra,20,1.7,56,1.49,1.11,1194,3755
+todos,história,palavra,20,1.7,107,2.85,0.59,1194,3755
+todos,animaisselvagens,palavra,20,1.7,122,3.25,0.51,1194,3755
+todos,animaisselvagens natureza,bigrama,20,1.7,110,2.93,0.57,1194,3755
+todos,caso,palavra,20,1.7,37,0.99,1.68,1194,3755
+todos,ser,palavra,20,1.7,44,1.17,1.41,1194,3755
+todos,pf,palavra,20,1.7,0,0.0,125.83,1194,3755
+todos,o mundo,bigrama,19,1.6,42,1.12,1.41,1194,3755
+todos,américa latina,bigrama,19,1.6,10,0.27,5.69,1194,3755
+todos,latina,palavra,19,1.6,11,0.29,5.2,1194,3755
+todos,rio,palavra,19,1.6,17,0.45,3.42,1194,3755
+todos,israel,palavra,19,1.6,40,1.07,1.48,1194,3755
+todos,horas,palavra,19,1.6,22,0.59,2.66,1194,3755
+todos,jn,palavra,19,1.6,0,0.0,119.54,1194,3755
+todos,estão,palavra,19,1.6,39,1.04,1.51,1194,3755
+todos,trump,palavra,19,1.6,254,6.76,0.23,1194,3755
+todos,us$,palavra,19,1.6,96,2.56,0.62,1194,3755
+todos,sem,palavra,19,1.6,60,1.6,0.99,1194,3755
+todos,temporada,palavra,19,1.6,5,0.13,10.87,1194,3755
+todos,inexplicável com,bigrama,18,1.5,12,0.32,4.53,1194,3755
+todos,selvagem,palavra,18,1.5,72,1.92,0.78,1194,3755
+todos,das,palavra,18,1.5,70,1.86,0.8,1194,3755
+todos,irã,palavra,18,1.5,145,3.86,0.39,1194,3755
+todos,são,palavra,18,1.5,60,1.6,0.94,1194,3755
+todos,fim,palavra,18,1.5,68,1.81,0.83,1194,3755
+todos,foi,palavra,17,1.4,61,1.62,0.87,1194,3755
+todos,anos,palavra,17,1.4,59,1.57,0.9,1194,3755
+todos,da terra,bigrama,17,1.4,49,1.3,1.08,1194,3755
+todos,grande,palavra,17,1.4,34,0.91,1.55,1194,3755
+todos,brasileira,palavra,17,1.4,11,0.29,4.65,1194,3755
+todos,horas de,bigrama,17,1.4,15,0.4,3.45,1194,3755
+todos,tempo,palavra,17,1.4,94,2.5,0.57,1194,3755
+todos,que você,bigrama,17,1.4,44,1.17,1.2,1194,3755
+todos,capita us$,bigrama,17,1.4,82,2.18,0.65,1194,3755
+todos,countries,palavra,17,1.4,133,3.54,0.4,1194,3755
+todos,ww,palavra,17,1.4,6,0.16,8.23,1194,3755
+todos,diz,palavra,17,1.4,22,0.59,2.38,1194,3755
+todos,tem,palavra,16,1.3,41,1.09,1.21,1194,3755
+todos,william,palavra,16,1.3,11,0.29,4.38,1194,3755
+todos,shatner,palavra,16,1.3,11,0.29,4.38,1194,3755
+todos,william shatner,bigrama,16,1.3,11,0.29,4.38,1194,3755
+todos,com william,bigrama,16,1.3,11,0.29,4.38,1194,3755
+todos,minutos,palavra,16,1.3,24,0.64,2.05,1194,3755
+todos,planeta,palavra,16,1.3,44,1.17,1.13,1194,3755
+todos,1 hora,bigrama,16,1.3,11,0.29,4.38,1194,3755
+todos,do ajuste,bigrama,16,1.3,8,0.21,5.92,1194,3755
+todos,senado,palavra,16,1.3,5,0.13,9.15,1194,3755
+todos,latina temporada,bigrama,16,1.3,2,0.05,20.13,1194,3755
+todos,se a,bigrama,15,1.3,8,0.21,5.55,1194,3755
+todos,maior,palavra,15,1.3,60,1.6,0.78,1194,3755
+todos,sabia,palavra,15,1.3,14,0.37,3.25,1194,3755
+todos,hora de,bigrama,15,1.3,10,0.27,4.49,1194,3755
+todos,sobrevivência,palavra,15,1.3,61,1.62,0.77,1194,3755
+todos,escola,palavra,15,1.3,55,1.46,0.85,1194,3755
+todos,brasil escola,bigrama,15,1.3,46,1.23,1.01,1194,3755
+todos,que os,bigrama,15,1.3,36,0.96,1.29,1194,3755
+todos,cientistas,palavra,15,1.3,54,1.44,0.87,1194,3755
+todos,china,palavra,15,1.3,93,2.48,0.5,1194,3755
+todos,documentário,palavra,14,1.2,82,2.18,0.53,1194,3755
+todos,não sabia,bigrama,14,1.2,11,0.29,3.83,1194,3755
+todos,após,palavra,14,1.2,11,0.29,3.83,1194,3755
+todos,entre,palavra,14,1.2,26,0.69,1.66,1194,3755
+todos,estados,palavra,14,1.2,26,0.69,1.66,1194,3755
+todos,verdade,palavra,14,1.2,43,1.15,1.01,1194,3755
+todos,crise,palavra,14,1.2,47,1.25,0.93,1194,3755
+todos,para o,bigrama,14,1.2,29,0.77,1.49,1194,3755
+todos,temporada 1,bigrama,14,1.2,1,0.03,29.36,1194,3755
+todos,1 ep,bigrama,14,1.2,1,0.03,29.36,1194,3755
+todos,sob,palavra,14,1.2,16,0.43,2.67,1194,3755
+todos,g1,palavra,14,1.2,21,0.56,2.05,1194,3755
+todos,aprova,palavra,14,1.2,6,0.16,6.78,1194,3755
+todos,maiores,palavra,13,1.1,13,0.35,3.03,1194,3755
+todos,é o,bigrama,13,1.1,23,0.61,1.74,1194,3755
+todos,shatner history,bigrama,13,1.1,11,0.29,3.56,1194,3755
+todos,todos os,bigrama,13,1.1,25,0.67,1.6,1194,3755
+todos,todos,palavra,13,1.1,30,0.8,1.34,1194,3755
+todos,3 horas,bigrama,13,1.1,10,0.27,3.89,1194,3755
+todos,deve,palavra,13,1.1,17,0.45,2.34,1194,3755
+todos,nos,palavra,13,1.1,46,1.23,0.88,1194,3755
+todos,você não,bigrama,13,1.1,19,0.51,2.1,1194,3755
+todos,master,palavra,13,1.1,2,0.05,16.36,1194,3755
+todos,netanyahu,palavra,13,1.1,11,0.29,3.56,1194,3755
+todos,oficial,palavra,12,1.0,26,0.69,1.42,1194,3755
+todos,lua,palavra,12,1.0,29,0.77,1.28,1194,3755
+todos,predadores,palavra,12,1.0,63,1.68,0.59,1194,3755
+todos,amazônia,palavra,12,1.0,32,0.85,1.16,1194,3755
+todos,ciência,palavra,12,1.0,32,0.85,1.16,1194,3755
+todos,até,palavra,12,1.0,39,1.04,0.96,1194,3755
+todos,a guerra,bigrama,12,1.0,29,0.77,1.28,1194,3755
+todos,pela sobrevivência,bigrama,12,1.0,28,0.75,1.32,1194,3755
+todos,com a,bigrama,12,1.0,13,0.35,2.8,1194,3755
+todos,pelo,palavra,12,1.0,40,1.07,0.93,1194,3755
+todos,fogo,palavra,12,1.0,19,0.51,1.94,1194,3755
+todos,alerta,palavra,12,1.0,42,1.12,0.89,1194,3755
+todos,alienígenas,palavra,12,1.0,17,0.45,2.16,1194,3755
+todos,desafio,palavra,12,1.0,7,0.19,5.03,1194,3755
+todos,contra,palavra,12,1.0,102,2.72,0.37,1194,3755
+todos,pacote,palavra,12,1.0,7,0.19,5.03,1194,3755
+todos,oficial mk,bigrama,11,0.9,20,0.53,1.69,1194,3755
+todos,mk music,bigrama,11,0.9,20,0.53,1.69,1194,3755
+todos,music,palavra,11,0.9,20,0.53,1.69,1194,3755
+todos,mk,palavra,11,0.9,20,0.53,1.69,1194,3755
+todos,a ciência,bigrama,11,0.9,24,0.64,1.41,1194,3755
+todos,que é,bigrama,11,0.9,22,0.59,1.54,1194,3755
+todos,sobre o,bigrama,11,0.9,39,1.04,0.88,1194,3755
+todos,real,palavra,11,0.9,17,0.45,1.98,1194,3755
+todos,vivo,palavra,11,0.9,59,1.57,0.58,1194,3755
+todos,ao vivo,bigrama,11,0.9,54,1.44,0.63,1194,3755
+todos,poder,palavra,11,0.9,9,0.24,3.64,1194,3755
+todos,niño pode,bigrama,11,0.9,15,0.4,2.23,1194,3755
+todos,da história,bigrama,11,0.9,53,1.41,0.65,1194,3755
+todos,curiosidades de,bigrama,11,0.9,5,0.13,6.29,1194,3755
+todos,isso,palavra,11,0.9,36,0.96,0.95,1194,3755
+todos,brasileiro,palavra,11,0.9,9,0.24,3.64,1194,3755
+todos,segredo,palavra,11,0.9,21,0.56,1.61,1194,3755
+todos,ciclone,palavra,11,0.9,21,0.56,1.61,1194,3755
+todos,nova,palavra,11,0.9,52,1.38,0.66,1194,3755
+todos,milei,palavra,11,0.9,16,0.43,2.1,1194,3755
+todos,era,palavra,11,0.9,13,0.35,2.56,1194,3755
+todos,vez,palavra,11,0.9,9,0.24,3.64,1194,3755
+todos,r$,palavra,11,0.9,4,0.11,7.69,1194,3755
+todos,metsul,palavra,11,0.9,246,6.55,0.14,1194,3755
+todos,by gdp,bigrama,11,0.9,19,0.51,1.77,1194,3755
+todos,sistema,palavra,11,0.9,17,0.45,1.98,1194,3755
+todos,passado,palavra,11,0.9,17,0.45,1.98,1194,3755
+todos,que pode,bigrama,11,0.9,11,0.29,3.01,1194,3755
+todos,stf,palavra,11,0.9,9,0.24,3.64,1194,3755
+todos,congresso,palavra,11,0.9,11,0.29,3.01,1194,3755
+todos,o enem,bigrama,11,0.9,12,0.32,2.77,1194,3755
+todos,eisenkot,palavra,11,0.9,4,0.11,7.69,1194,3755
+todos,pec,palavra,11,0.9,12,0.32,2.77,1194,3755
+todos,câmara,palavra,11,0.9,13,0.35,2.56,1194,3755
+todos,clipe oficial,bigrama,10,0.8,20,0.53,1.53,1194,3755
+todos,clipe,palavra,10,0.8,20,0.53,1.53,1194,3755
+todos,nunca,palavra,10,0.8,35,0.93,0.89,1194,3755
+todos,fatos,palavra,10,0.8,12,0.32,2.52,1194,3755
+todos,e a,bigrama,10,0.8,36,0.96,0.86,1194,3755
+todos,explicados,palavra,10,0.8,15,0.4,2.03,1194,3755
+todos,tipos,palavra,10,0.8,6,0.16,4.84,1194,3755
+todos,o segredo,bigrama,10,0.8,14,0.37,2.17,1194,3755
+todos,entenda o,bigrama,10,0.8,51,1.36,0.61,1194,3755
+todos,agora,palavra,10,0.8,20,0.53,1.53,1194,3755
+todos,meio,palavra,10,0.8,8,0.21,3.7,1194,3755
+todos,acontecendo,palavra,10,0.8,15,0.4,2.03,1194,3755
+todos,de r$,bigrama,10,0.8,2,0.05,12.58,1194,3755
+todos,sp,palavra,10,0.8,9,0.24,3.31,1194,3755
+todos,curiosidades que,bigrama,10,0.8,5,0.13,5.72,1194,3755
+todos,richest,palavra,10,0.8,26,0.69,1.19,1194,3755
+todos,countries in,bigrama,10,0.8,54,1.44,0.58,1194,3755
+todos,e o,bigrama,10,0.8,43,1.15,0.72,1194,3755
+todos,parados na,bigrama,10,0.8,1,0.03,20.97,1194,3755
+todos,na fronteira,bigrama,10,0.8,3,0.08,8.99,1194,3755
+todos,parados,palavra,10,0.8,1,0.03,20.97,1194,3755
+todos,fronteira history,bigrama,10,0.8,1,0.03,20.97,1194,3755
+todos,fronteira,palavra,10,0.8,13,0.35,2.33,1194,3755
+todos,alemanha,palavra,10,0.8,27,0.72,1.14,1194,3755
+todos,rússia,palavra,10,0.8,77,2.05,0.41,1194,3755
+todos,alienígenas do,bigrama,10,0.8,8,0.21,3.7,1194,3755
+todos,do passado,bigrama,10,0.8,9,0.24,3.31,1194,3755
+todos,sob fogo,bigrama,10,0.8,1,0.03,20.97,1194,3755
+todos,desafio sob,bigrama,10,0.8,1,0.03,20.97,1194,3755
+todos,fogo américa,bigrama,10,0.8,1,0.03,20.97,1194,3755
+todos,corte,palavra,10,0.8,8,0.21,3.7,1194,3755
+todos,ministros,palavra,10,0.8,4,0.11,6.99,1194,3755
+todos,fazer,palavra,9,0.8,12,0.32,2.26,1194,3755
+todos,global,palavra,9,0.8,27,0.72,1.03,1194,3755
+todos,ainda,palavra,9,0.8,22,0.59,1.26,1194,3755
+todos,fantástico,palavra,9,0.8,1,0.03,18.87,1194,3755
+todos,ter,palavra,9,0.8,27,0.72,1.03,1194,3755
+todos,onde,palavra,9,0.8,37,0.99,0.75,1194,3755
+todos,população,palavra,9,0.8,4,0.11,6.29,1194,3755
+todos,grandes,palavra,9,0.8,46,1.23,0.61,1194,3755
+todos,que vai,bigrama,9,0.8,9,0.24,2.98,1194,3755
+todos,mudar,palavra,9,0.8,30,0.8,0.93,1194,3755
+todos,5x2,palavra,9,0.8,3,0.08,8.09,1194,3755
+todos,que está,bigrama,9,0.8,20,0.53,1.38,1194,3755
+todos,áfrica,palavra,9,0.8,32,0.85,0.87,1194,3755
+todos,trás,palavra,9,0.8,17,0.45,1.62,1194,3755
+todos,flávio,palavra,9,0.8,16,0.43,1.72,1194,3755
+todos,lula e,bigrama,9,0.8,6,0.16,4.36,1194,3755
+todos,podem,palavra,9,0.8,25,0.67,1.11,1194,3755
+todos,the richest,bigrama,9,0.8,19,0.51,1.45,1194,3755
+todos,richest countries,bigrama,9,0.8,17,0.45,1.62,1194,3755
+todos,futuro,palavra,9,0.8,15,0.4,1.83,1194,3755
+todos,da pf,bigrama,9,0.8,0,0.0,56.62,1194,3755
+todos,pec do,bigrama,9,0.8,4,0.11,6.29,1194,3755
+todos,tse,palavra,9,0.8,3,0.08,8.09,1194,3755
+todos,especialista,palavra,9,0.8,3,0.08,8.09,1194,3755
+todos,big,palavra,9,0.8,8,0.21,3.33,1194,3755
+todos,a vida,bigrama,8,0.7,19,0.51,1.29,1194,3755
+todos,do sul,bigrama,8,0.7,22,0.59,1.12,1194,3755
+todos,novas,palavra,8,0.7,7,0.19,3.36,1194,3755
+todos,previsões,palavra,8,0.7,1,0.03,16.78,1194,3755
+todos,faz,palavra,8,0.7,25,0.67,0.99,1194,3755
+todos,espaço,palavra,8,0.7,25,0.67,0.99,1194,3755
+todos,a verdade,bigrama,8,0.7,23,0.61,1.07,1194,3755
+todos,top,palavra,8,0.7,89,2.37,0.28,1194,3755
+todos,relevo,palavra,8,0.7,3,0.08,7.19,1194,3755
+todos,tornados,palavra,8,0.7,9,0.24,2.65,1194,3755
+todos,características,palavra,8,0.7,0,0.0,50.33,1194,3755
+todos,eles,palavra,8,0.7,29,0.77,0.85,1194,3755
+todos,clima,palavra,8,0.7,31,0.83,0.8,1194,3755
+todos,mas,palavra,8,0.7,25,0.67,0.99,1194,3755
+todos,mercado,palavra,8,0.7,19,0.51,1.29,1194,3755
+todos,pl,palavra,8,0.7,2,0.05,10.07,1194,3755
+todos,está acontecendo,bigrama,8,0.7,12,0.32,2.01,1194,3755
+todos,por trás,bigrama,8,0.7,16,0.43,1.53,1194,3755
+todos,revela,palavra,8,0.7,10,0.27,2.4,1194,3755
+todos,debate,palavra,8,0.7,8,0.21,2.96,1194,3755
+todos,unidos,palavra,8,0.7,26,0.69,0.95,1194,3755
+todos,estados unidos,bigrama,8,0.7,19,0.51,1.29,1194,3755
+todos,argentina,palavra,8,0.7,28,0.75,0.88,1194,3755
+todos,menos,palavra,8,0.7,4,0.11,5.59,1194,3755
+todos,no sul,bigrama,8,0.7,19,0.51,1.29,1194,3755
+todos,mistérios da,bigrama,8,0.7,35,0.93,0.71,1194,3755
+todos,homem,palavra,8,0.7,21,0.56,1.17,1194,3755
+todos,luz,palavra,8,0.7,6,0.16,3.87,1194,3755
+todos,primeira,palavra,8,0.7,13,0.35,1.86,1194,3755
+todos,mortais,palavra,8,0.7,20,0.53,1.23,1194,3755
+todos,caso master,bigrama,8,0.7,1,0.03,16.78,1194,3755
+todos,veja análise,bigrama,8,0.7,9,0.24,2.65,1194,3755
+todos,nas,palavra,8,0.7,36,0.96,0.69,1194,3755
+todos,maratona,palavra,8,0.7,0,0.0,50.33,1194,3755
+todos,relatórios,palavra,8,0.7,0,0.0,50.33,1194,3755
+todos,cai,palavra,8,0.7,9,0.24,2.65,1194,3755
+todos,de israel,bigrama,8,0.7,3,0.08,7.19,1194,3755
+todos,senado aprova,bigrama,8,0.7,0,0.0,50.33,1194,3755
+todos,nesta,palavra,8,0.7,10,0.27,2.4,1194,3755
+todos,no tse,bigrama,8,0.7,2,0.05,10.07,1194,3755
+todos,techs,palavra,8,0.7,1,0.03,16.78,1194,3755
+todos,big techs,bigrama,8,0.7,1,0.03,16.78,1194,3755
+todos,antes,palavra,7,0.6,19,0.51,1.13,1194,3755
+todos,mar,palavra,7,0.6,28,0.75,0.77,1194,3755
+todos,de geografia,bigrama,7,0.6,1,0.03,14.68,1194,3755
+todos,algo,palavra,7,0.6,14,0.37,1.52,1194,3755
+todos,chinês,palavra,7,0.6,3,0.08,6.29,1194,3755
+todos,verdade sobre,bigrama,7,0.6,16,0.43,1.33,1194,3755
+todos,bíblia,palavra,7,0.6,10,0.27,2.1,1194,3755
+todos,os tipos,bigrama,7,0.6,4,0.11,4.89,1194,3755
+todos,tipos de,bigrama,7,0.6,6,0.16,3.39,1194,3755
+todos,pior,palavra,7,0.6,24,0.64,0.9,1194,3755
+todos,quando,palavra,7,0.6,32,0.85,0.68,1194,3755
+todos,temporais,palavra,7,0.6,12,0.32,1.76,1194,3755
+todos,savana,palavra,7,0.6,46,1.23,0.47,1194,3755
+todos,deserto,palavra,7,0.6,11,0.29,1.91,1194,3755
+todos,como o,bigrama,7,0.6,21,0.56,1.02,1194,3755
+todos,niño 2026,bigrama,7,0.6,0,0.0,44.04,1194,3755
+todos,prof,palavra,7,0.6,2,0.05,8.81,1194,3755
+todos,rodrigo rodrigues,bigrama,7,0.6,0,0.0,44.04,1194,3755
+todos,rodrigo,palavra,7,0.6,0,0.0,44.04,1194,3755
+todos,rodrigues,palavra,7,0.6,0,0.0,44.04,1194,3755
+todos,geobrasil prof,bigrama,7,0.6,0,0.0,44.04,1194,3755
+todos,prof rodrigo,bigrama,7,0.6,0,0.0,44.04,1194,3755
+todos,resumo,palavra,7,0.6,12,0.32,1.76,1194,3755
+todos,norte,palavra,7,0.6,23,0.61,0.94,1194,3755
+todos,do planeta,bigrama,7,0.6,18,0.48,1.19,1194,3755
+todos,segunda,palavra,7,0.6,13,0.35,1.63,1194,3755
+todos,ele,palavra,7,0.6,22,0.59,0.98,1194,3755
+todos,pântano,palavra,7,0.6,5,0.13,4.0,1194,3755
+todos,fim do,bigrama,7,0.6,30,0.8,0.72,1194,3755
+todos,o fim,bigrama,7,0.6,20,0.53,1.07,1194,3755
+todos,ninguém,palavra,7,0.6,48,1.28,0.45,1194,3755
+todos,militar,palavra,7,0.6,32,0.85,0.68,1194,3755
+todos,escala,palavra,7,0.6,12,0.32,1.76,1194,3755
+todos,bolsonaro,palavra,7,0.6,20,0.53,1.07,1194,3755
+todos,vivo clipe,bigrama,7,0.6,13,0.35,1.63,1194,3755
+todos,bilhões,palavra,7,0.6,23,0.61,0.94,1194,3755
+todos,em 2027,bigrama,7,0.6,7,0.19,2.94,1194,3755
+todos,o melhor,bigrama,7,0.6,5,0.13,4.0,1194,3755
+todos,melhor,palavra,7,0.6,8,0.21,2.59,1194,3755
+todos,na alemanha,bigrama,7,0.6,6,0.16,3.39,1194,3755
+todos,física,palavra,7,0.6,14,0.37,1.52,1194,3755
+todos,ovnis,palavra,7,0.6,19,0.51,1.13,1194,3755
+todos,kassio,palavra,7,0.6,0,0.0,44.04,1194,3755
+todos,mortos,palavra,7,0.6,2,0.05,8.81,1194,3755
+todos,massa,palavra,7,0.6,17,0.45,1.26,1194,3755
+todos,universo,palavra,7,0.6,66,1.76,0.33,1194,3755
+todos,o irã,bigrama,7,0.6,27,0.72,0.8,1194,3755
+todos,alienígena,palavra,7,0.6,15,0.4,1.42,1194,3755
+todos,censura,palavra,7,0.6,18,0.48,1.19,1194,3755
+todos,sem censura,bigrama,7,0.6,17,0.45,1.26,1194,3755
+todos,relíquias,palavra,7,0.6,19,0.51,1.13,1194,3755
+todos,carro,palavra,7,0.6,11,0.29,1.91,1194,3755
+todos,inexplicável américa,bigrama,7,0.6,1,0.03,14.68,1194,3755
+todos,deixa,palavra,7,0.6,10,0.27,2.1,1194,3755
+todos,revelados,palavra,7,0.6,22,0.59,0.98,1194,3755
+todos,mistérios revelados,bigrama,7,0.6,18,0.48,1.19,1194,3755
+todos,cnn brasil,bigrama,7,0.6,2,0.05,8.81,1194,3755
+todos,pacote fiscal,bigrama,7,0.6,4,0.11,4.89,1194,3755
+todos,unip,palavra,7,0.6,0,0.0,44.04,1194,3755
+todos,seria,palavra,6,0.5,9,0.24,1.99,1194,3755
+todos,lugares,palavra,6,0.5,19,0.51,0.97,1194,3755
+todos,sol,palavra,6,0.5,7,0.19,2.52,1194,3755
+todos,região,palavra,6,0.5,3,0.08,5.39,1194,3755
+todos,funciona,palavra,6,0.5,15,0.4,1.22,1194,3755
+todos,parque,palavra,6,0.5,0,0.0,37.75,1194,3755
+todos,a maior,bigrama,6,0.5,16,0.43,1.14,1194,3755
+todos,tudo que,bigrama,6,0.5,8,0.21,2.22,1194,3755
+todos,vão,palavra,6,0.5,18,0.48,1.02,1194,3755
+todos,seu,palavra,6,0.5,26,0.69,0.71,1194,3755
+todos,o rio,bigrama,6,0.5,1,0.03,12.58,1194,3755
+todos,o chinês,bigrama,6,0.5,0,0.0,37.75,1194,3755
+todos,acerta,palavra,6,0.5,2,0.05,7.55,1194,3755
+todos,chinês que,bigrama,6,0.5,0,0.0,37.75,1194,3755
+todos,nasa,palavra,6,0.5,26,0.69,0.71,1194,3755
+todos,imagens,palavra,6,0.5,10,0.27,1.8,1194,3755
+todos,documentário animal,bigrama,6,0.5,31,0.83,0.6,1194,3755
+todos,animal,palavra,6,0.5,38,1.01,0.49,1194,3755
+todos,com o,bigrama,6,0.5,19,0.51,0.97,1194,3755
+todos,the world,bigrama,6,0.5,72,1.92,0.26,1194,3755
+todos,world,palavra,6,0.5,78,2.08,0.24,1194,3755
+todos,suas,palavra,6,0.5,10,0.27,1.8,1194,3755
+todos,e suas,bigrama,6,0.5,0,0.0,37.75,1194,3755
+todos,de tornados,bigrama,6,0.5,0,0.0,37.75,1194,3755
+todos,explicados em,bigrama,6,0.5,8,0.21,2.22,1194,3755
+todos,caçadores,palavra,6,0.5,17,0.45,1.08,1194,3755
+todos,krakatau,palavra,6,0.5,7,0.19,2.52,1194,3755
+todos,climas,palavra,6,0.5,2,0.05,7.55,1194,3755
+todos,climas do,bigrama,6,0.5,2,0.05,7.55,1194,3755
+todos,realmente,palavra,6,0.5,20,0.53,0.92,1194,3755
+todos,cidades,palavra,6,0.5,8,0.21,2.22,1194,3755
+todos,final,palavra,6,0.5,15,0.4,1.22,1194,3755
+todos,atingir,palavra,6,0.5,5,0.13,3.43,1194,3755
+todos,ano,palavra,6,0.5,13,0.35,1.4,1194,3755
+todos,geografia do,bigrama,6,0.5,1,0.03,12.58,1194,3755
+todos,se você,bigrama,6,0.5,13,0.35,1.4,1194,3755
+todos,operação,palavra,6,0.5,12,0.32,1.51,1194,3755
+todos,previsão,palavra,6,0.5,74,1.97,0.25,1194,3755
+todos,marte,palavra,6,0.5,15,0.4,1.22,1194,3755
+todos,dentro,palavra,6,0.5,15,0.4,1.22,1194,3755
+todos,que acontece,bigrama,6,0.5,6,0.16,2.9,1194,3755
+todos,acontece,palavra,6,0.5,7,0.19,2.52,1194,3755
+todos,de lula,bigrama,6,0.5,7,0.19,2.52,1194,3755
+todos,descoberta,palavra,6,0.5,23,0.61,0.8,1194,3755
+todos,primeiro,palavra,6,0.5,10,0.27,1.8,1194,3755
+todos,mundial,palavra,6,0.5,19,0.51,0.97,1194,3755
+todos,estamos,palavra,6,0.5,17,0.45,1.08,1194,3755
+todos,eleições,palavra,6,0.5,19,0.51,0.97,1194,3755
+todos,artificial,palavra,6,0.5,14,0.37,1.3,1194,3755
+todos,empresas,palavra,6,0.5,4,0.11,4.19,1194,3755
+todos,proibido,palavra,6,0.5,5,0.13,3.43,1194,3755
+todos,cada,palavra,6,0.5,8,0.21,2.22,1194,3755
+todos,momentos,palavra,6,0.5,25,0.67,0.74,1194,3755
+todos,melhores,palavra,6,0.5,19,0.51,0.97,1194,3755
+todos,melhores momentos,bigrama,6,0.5,16,0.43,1.14,1194,3755
+todos,luta,palavra,6,0.5,24,0.64,0.77,1194,3755
+todos,daniel,palavra,6,0.5,1,0.03,12.58,1194,3755
+todos,economia,palavra,6,0.5,12,0.32,1.51,1194,3755
+todos,crime,palavra,6,0.5,9,0.24,1.99,1194,3755
+todos,ep completo,bigrama,6,0.5,0,0.0,37.75,1194,3755
+todos,grandes mistérios,bigrama,6,0.5,33,0.88,0.56,1194,3755
+todos,misterioso,palavra,6,0.5,12,0.32,1.51,1194,3755
+todos,antártida,palavra,6,0.5,8,0.21,2.22,1194,3755
+todos,descobriu,palavra,6,0.5,5,0.13,3.43,1194,3755
+todos,próxima,palavra,6,0.5,10,0.27,1.8,1194,3755
+todos,putin,palavra,6,0.5,76,2.02,0.25,1194,3755
+todos,chegou,palavra,6,0.5,5,0.13,3.43,1194,3755
+todos,precisa,palavra,6,0.5,8,0.21,2.22,1194,3755
+todos,possível,palavra,6,0.5,12,0.32,1.51,1194,3755
+todos,melhor de,bigrama,6,0.5,2,0.05,7.55,1194,3755
+todos,europa,palavra,6,0.5,47,1.25,0.4,1194,3755
+todos,ucrânia,palavra,6,0.5,45,1.2,0.41,1194,3755
+todos,ataques,palavra,6,0.5,17,0.45,1.08,1194,3755
+todos,moraes,palavra,6,0.5,3,0.08,5.39,1194,3755
+todos,e kassio,bigrama,6,0.5,0,0.0,37.75,1194,3755
+todos,fachin,palavra,6,0.5,3,0.08,5.39,1194,3755
+todos,mistério,palavra,6,0.5,29,0.77,0.64,1194,3755
+todos,o novo,bigrama,6,0.5,7,0.19,2.52,1194,3755
+todos,brics,palavra,6,0.5,10,0.27,1.8,1194,3755
+todos,do super,bigrama,6,0.5,7,0.19,2.52,1194,3755
+todos,arquivos,palavra,6,0.5,16,0.43,1.14,1194,3755
+todos,corte de,bigrama,6,0.5,3,0.08,5.39,1194,3755
+todos,de um,bigrama,6,0.5,9,0.24,1.99,1194,3755
+todos,polícia,palavra,6,0.5,3,0.08,5.39,1194,3755
+todos,no enem,bigrama,6,0.5,8,0.21,2.22,1194,3755
+todos,de ajuste,bigrama,6,0.5,4,0.11,4.19,1194,3755
+todos,novo ajuste,bigrama,6,0.5,1,0.03,12.58,1194,3755
+todos,novos relatórios,bigrama,6,0.5,0,0.0,37.75,1194,3755
+todos,novos,palavra,6,0.5,6,0.16,2.9,1194,3755
+todos,julgamento,palavra,6,0.5,4,0.11,4.19,1194,3755
+todos,zero,palavra,6,0.5,7,0.19,2.52,1194,3755
+todos,do zero,bigrama,6,0.5,6,0.16,2.9,1194,3755
+todos,diz especialista,bigrama,6,0.5,2,0.05,7.55,1194,3755
+todos,nesta quarta,bigrama,6,0.5,1,0.03,12.58,1194,3755
+todos,quarta,palavra,6,0.5,4,0.11,4.19,1194,3755
+todos,bancos,palavra,6,0.5,4,0.11,4.19,1194,3755
+todos,afd,palavra,6,0.5,4,0.11,4.19,1194,3755
+todos,taxa,palavra,6,0.5,2,0.05,7.55,1194,3755
+todos,projeto,palavra,6,0.5,16,0.43,1.14,1194,3755
+todos,o grande,bigrama,6,0.5,7,0.19,2.52,1194,3755
+todos,emendas,palavra,6,0.5,4,0.11,4.19,1194,3755
+todos,diplomação,palavra,6,0.5,2,0.05,7.55,1194,3755
+todos,como seria,bigrama,5,0.4,6,0.16,2.42,1194,3755
+todos,lugares mais,bigrama,5,0.4,8,0.21,1.85,1194,3755
+todos,se o,bigrama,5,0.4,8,0.21,1.85,1194,3755
+todos,como funciona,bigrama,5,0.4,9,0.24,1.66,1194,3755
+todos,documentário completo,bigrama,5,0.4,27,0.72,0.57,1194,3755
+todos,mudou,palavra,5,0.4,9,0.24,1.66,1194,3755
+todos,erupção,palavra,5,0.4,6,0.16,2.42,1194,3755
+todos,perigosos,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,parques,palavra,5,0.4,2,0.05,6.29,1194,3755
+todos,nacional,palavra,5,0.4,3,0.08,4.49,1194,3755
+todos,parque nacional,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,parques do,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,água,palavra,5,0.4,15,0.4,1.01,1194,3755
+todos,brasileiros,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,cidade,palavra,5,0.4,17,0.45,0.9,1194,3755
+todos,coisas,palavra,5,0.4,24,0.64,0.64,1194,3755
+todos,esse,palavra,5,0.4,12,0.32,1.26,1194,3755
+todos,só,palavra,5,0.4,10,0.27,1.5,1194,3755
+todos,na terra,bigrama,5,0.4,5,0.13,2.86,1194,3755
+todos,países,palavra,5,0.4,16,0.43,0.95,1194,3755
+todos,continente,palavra,5,0.4,5,0.13,2.86,1194,3755
+todos,pessoas,palavra,5,0.4,30,0.8,0.52,1194,3755
+todos,animais,palavra,5,0.4,36,0.96,0.43,1194,3755
+todos,segredos,palavra,5,0.4,30,0.8,0.52,1194,3755
+todos,realidade,palavra,5,0.4,6,0.16,2.42,1194,3755
+todos,ou,palavra,5,0.4,32,0.85,0.48,1194,3755
+todos,aprender,palavra,5,0.4,6,0.16,2.42,1194,3755
+todos,acerta tudo,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,que acerta,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,tudo faz,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,novas previsões,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,faz novas,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,previsões para,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,do espaço,bigrama,5,0.4,4,0.11,3.5,1194,3755
+todos,jh,palavra,5,0.4,2,0.05,6.29,1194,3755
+todos,vídeo,palavra,5,0.4,9,0.24,1.66,1194,3755
+todos,matéria,palavra,5,0.4,4,0.11,3.5,1194,3755
+todos,te,palavra,5,0.4,26,0.69,0.59,1194,3755
+todos,livro,palavra,5,0.4,15,0.4,1.01,1194,3755
+todos,da bíblia,bigrama,5,0.4,4,0.11,3.5,1194,3755
+todos,climático,palavra,5,0.4,3,0.08,4.49,1194,3755
+todos,especial,palavra,5,0.4,7,0.19,2.1,1194,3755
+todos,largest,palavra,5,0.4,70,1.86,0.22,1194,3755
+todos,aula,palavra,5,0.4,23,0.61,0.67,1194,3755
+todos,tornados mais,bigrama,5,0.4,2,0.05,6.29,1194,3755
+todos,qual,palavra,5,0.4,15,0.4,1.01,1194,3755
+todos,anak krakatau,bigrama,5,0.4,5,0.13,2.86,1194,3755
+todos,anak,palavra,5,0.4,6,0.16,2.42,1194,3755
+todos,relevo brasileiro,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,lugar,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,guerra pela,bigrama,5,0.4,6,0.16,2.42,1194,3755
+todos,rio grande,bigrama,5,0.4,2,0.05,6.29,1194,3755
+todos,grande do,bigrama,5,0.4,2,0.05,6.29,1194,3755
+todos,do que,bigrama,5,0.4,17,0.45,0.9,1194,3755
+todos,assustador,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,sobre a,bigrama,5,0.4,15,0.4,1.01,1194,3755
+todos,população brasileira,bigrama,5,0.4,1,0.03,10.49,1194,3755
+todos,o caso,bigrama,5,0.4,29,0.77,0.53,1194,3755
+todos,geopolítica,palavra,5,0.4,7,0.19,2.1,1194,3755
+todos,mudar o,bigrama,5,0.4,3,0.08,4.49,1194,3755
+todos,aconteceu,palavra,5,0.4,17,0.45,0.9,1194,3755
+todos,o tempo,bigrama,5,0.4,8,0.21,1.85,1194,3755
+todos,existe,palavra,5,0.4,26,0.69,0.59,1194,3755
+todos,humanos,palavra,5,0.4,12,0.32,1.26,1194,3755
+todos,ação,palavra,5,0.4,6,0.16,2.42,1194,3755
+todos,brasil e,bigrama,5,0.4,14,0.37,1.08,1194,3755
+todos,a crise,bigrama,5,0.4,5,0.13,2.86,1194,3755
+todos,assustadoras,palavra,5,0.4,9,0.24,1.66,1194,3755
+todos,extremo,palavra,5,0.4,15,0.4,1.01,1194,3755
+todos,assunto,palavra,5,0.4,1,0.03,10.49,1194,3755
+todos,o assunto,bigrama,5,0.4,1,0.03,10.49,1194,3755
+todos,verde,palavra,5,0.4,4,0.11,3.5,1194,3755
+todos,fase,palavra,5,0.4,12,0.32,1.26,1194,3755
+todos,país,palavra,5,0.4,28,0.75,0.55,1194,3755
+todos,tecnologias,palavra,5,0.4,2,0.05,6.29,1194,3755
+todos,deve ser,bigrama,5,0.4,2,0.05,6.29,1194,3755
+todos,não é,bigrama,5,0.4,19,0.51,0.81,1194,3755
+todos,o maior,bigrama,5,0.4,15,0.4,1.01,1194,3755
+todos,os maiores,bigrama,5,0.4,6,0.16,2.42,1194,3755
+todos,encontraram,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,criaturas,palavra,5,0.4,14,0.37,1.08,1194,3755
+todos,morte,palavra,5,0.4,19,0.51,0.81,1194,3755
+todos,segunda guerra,bigrama,5,0.4,3,0.08,4.49,1194,3755
+todos,perdeu,palavra,5,0.4,9,0.24,1.66,1194,3755
+todos,está se,bigrama,5,0.4,7,0.19,2.1,1194,3755
+todos,pé,palavra,5,0.4,3,0.08,4.49,1194,3755
+todos,inteligência artificial,bigrama,5,0.4,11,0.29,1.37,1194,3755
+todos,inteligência,palavra,5,0.4,15,0.4,1.01,1194,3755
+todos,chefe,palavra,5,0.4,3,0.08,4.49,1194,3755
+todos,do pântano,bigrama,5,0.4,5,0.13,2.86,1194,3755
+todos,no mundo,bigrama,5,0.4,14,0.37,1.08,1194,3755
+todos,ia,palavra,5,0.4,11,0.29,1.37,1194,3755
+todos,corpo,palavra,5,0.4,8,0.21,1.85,1194,3755
+todos,quase,palavra,5,0.4,19,0.51,0.81,1194,3755
+todos,haiti,palavra,5,0.4,4,0.11,3.5,1194,3755
+todos,nos eua,bigrama,5,0.4,17,0.45,0.9,1194,3755
+todos,vs,palavra,5,0.4,26,0.69,0.59,1194,3755
+todos,km,palavra,5,0.4,7,0.19,2.1,1194,3755
+todos,mil,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,r$ 100,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,presidente,palavra,5,0.4,8,0.21,1.85,1194,3755
+todos,será,palavra,5,0.4,28,0.75,0.55,1194,3755
+todos,estado,palavra,5,0.4,12,0.32,1.26,1194,3755
+todos,hoje,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,em sp,bigrama,5,0.4,2,0.05,6.29,1194,3755
+todos,para a,bigrama,5,0.4,63,1.68,0.25,1194,3755
+todos,a china,bigrama,5,0.4,23,0.61,0.67,1194,3755
+todos,buraco,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,fim da,bigrama,5,0.4,20,0.53,0.77,1194,3755
+todos,a história,bigrama,5,0.4,34,0.91,0.46,1194,3755
+todos,acabou,palavra,5,0.4,11,0.29,1.37,1194,3755
+todos,descobertas,palavra,5,0.4,14,0.37,1.08,1194,3755
+todos,vezes,palavra,5,0.4,5,0.13,2.86,1194,3755
+todos,três,palavra,5,0.4,8,0.21,1.85,1194,3755
+todos,curiosidades do,bigrama,5,0.4,6,0.16,2.42,1194,3755
+todos,assustadores,palavra,5,0.4,9,0.24,1.66,1194,3755
+todos,homem que,bigrama,5,0.4,8,0.21,1.85,1194,3755
+todos,humanidade,palavra,5,0.4,17,0.45,0.9,1194,3755
+todos,a humanidade,bigrama,5,0.4,10,0.27,1.5,1194,3755
+todos,quem,palavra,5,0.4,31,0.83,0.5,1194,3755
+todos,combate,palavra,5,0.4,3,0.08,4.49,1194,3755
+todos,solar,palavra,5,0.4,7,0.19,2.1,1194,3755
+todos,sistema solar,bigrama,5,0.4,6,0.16,2.42,1194,3755
+todos,em um,bigrama,5,0.4,8,0.21,1.85,1194,3755
+todos,james,palavra,5,0.4,20,0.53,0.77,1194,3755
+todos,de parados,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,na lua,bigrama,5,0.4,3,0.08,4.49,1194,3755
+todos,crimes de,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,toffoli e,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,crimes,palavra,5,0.4,5,0.13,2.86,1194,3755
+todos,moraes toffoli,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,toffoli,palavra,5,0.4,1,0.03,10.49,1194,3755
+todos,vinicius,palavra,5,0.4,1,0.03,10.49,1194,3755
+todos,mendonça,palavra,5,0.4,0,0.0,31.46,1194,3755
+todos,força,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,desde,palavra,5,0.4,3,0.08,4.49,1194,3755
+todos,feito episódio,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,ameaça,palavra,5,0.4,26,0.69,0.59,1194,3755
+todos,o brics,bigrama,5,0.4,3,0.08,4.49,1194,3755
+todos,investigação,palavra,5,0.4,1,0.03,10.49,1194,3755
+todos,mercosul,palavra,5,0.4,8,0.21,1.85,1194,3755
+todos,forte,palavra,5,0.4,13,0.35,1.17,1194,3755
+todos,de uma,bigrama,5,0.4,7,0.19,2.1,1194,3755
+todos,impactos,palavra,5,0.4,3,0.08,4.49,1194,3755
+todos,guia,palavra,5,0.4,6,0.16,2.42,1194,3755
+todos,recebe,palavra,5,0.4,16,0.43,0.95,1194,3755
+todos,o futuro,bigrama,5,0.4,7,0.19,2.1,1194,3755
+todos,morto,palavra,5,0.4,2,0.05,6.29,1194,3755
+todos,rj,palavra,5,0.4,2,0.05,6.29,1194,3755
+todos,disputa,palavra,5,0.4,3,0.08,4.49,1194,3755
+todos,caçadores de,bigrama,5,0.4,12,0.32,1.26,1194,3755
+todos,de relíquias,bigrama,5,0.4,12,0.32,1.26,1194,3755
+todos,pressão,palavra,5,0.4,7,0.19,2.1,1194,3755
+todos,revelados history,bigrama,5,0.4,18,0.48,0.85,1194,3755
+todos,relator,palavra,5,0.4,0,0.0,31.46,1194,3755
+todos,aprova pec,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,alckmin,palavra,5,0.4,0,0.0,31.46,1194,3755
+todos,e alckmin,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,arquivos desclassificados,bigrama,5,0.4,8,0.21,1.85,1194,3755
+todos,desclassificados,palavra,5,0.4,9,0.24,1.66,1194,3755
+todos,limite,palavra,5,0.4,9,0.24,1.66,1194,3755
+todos,feira,palavra,5,0.4,6,0.16,2.42,1194,3755
+todos,vê,palavra,5,0.4,6,0.16,2.42,1194,3755
+todos,passado history,bigrama,5,0.4,8,0.21,1.85,1194,3755
+todos,feito melhores,bigrama,5,0.4,4,0.11,3.5,1194,3755
+todos,texto,palavra,5,0.4,2,0.05,6.29,1194,3755
+todos,análise hora,bigrama,5,0.4,2,0.05,6.29,1194,3755
+todos,fortuna,palavra,5,0.4,4,0.11,3.5,1194,3755
+todos,uma fortuna,bigrama,5,0.4,4,0.11,3.5,1194,3755
+todos,escala 5x2,bigrama,5,0.4,2,0.05,6.29,1194,3755
+todos,pântano history,bigrama,5,0.4,4,0.11,3.5,1194,3755
+todos,juros,palavra,5,0.4,6,0.16,2.42,1194,3755
+todos,resolvendo o,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,a unip,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,enem com,bigrama,5,0.4,0,0.0,31.46,1194,3755
+todos,resolvendo,palavra,5,0.4,1,0.03,10.49,1194,3755
+todos,grande debate,bigrama,5,0.4,4,0.11,3.5,1194,3755
+todos,pr,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,câmeras,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,girar,palavra,4,0.3,0,0.0,25.17,1194,3755
+todos,os lugares,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,isolados,palavra,4,0.3,8,0.21,1.48,1194,3755
+todos,jornada,palavra,4,0.3,9,0.24,1.32,1194,3755
+todos,vulcão,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,brasil o,bigrama,4,0.3,6,0.16,1.94,1194,3755
+todos,mais perigosos,bigrama,4,0.3,8,0.21,1.48,1194,3755
+todos,pantanal,palavra,4,0.3,6,0.16,1.94,1194,3755
+todos,água e,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,titanic,palavra,4,0.3,2,0.05,5.03,1194,3755
+todos,os mais,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,rios,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,da américa,bigrama,4,0.3,10,0.27,1.2,1194,3755
+todos,fenômeno,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,da vida,bigrama,4,0.3,11,0.29,1.09,1194,3755
+todos,que vão,bigrama,4,0.3,10,0.27,1.2,1194,3755
+todos,10 fatos,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,tecnologia,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,século,palavra,4,0.3,11,0.29,1.09,1194,3755
+todos,tsunami,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,e não,bigrama,4,0.3,5,0.13,2.29,1194,3755
+todos,nível,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,mostra,palavra,4,0.3,11,0.29,1.09,1194,3755
+todos,profundo,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,tempestades,palavra,4,0.3,24,0.64,0.51,1194,3755
+todos,na amazônia,bigrama,4,0.3,11,0.29,1.09,1194,3755
+todos,floresta,palavra,4,0.3,23,0.61,0.54,1194,3755
+todos,10 minutos,bigrama,4,0.3,6,0.16,1.94,1194,3755
+todos,toda,palavra,4,0.3,8,0.21,1.48,1194,3755
+todos,estados do,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,explica,palavra,4,0.3,10,0.27,1.2,1194,3755
+todos,incríveis,palavra,4,0.3,11,0.29,1.09,1194,3755
+todos,nosso,palavra,4,0.3,12,0.32,1.01,1194,3755
+todos,ricardo,palavra,4,0.3,29,0.77,0.43,1194,3755
+todos,completa,palavra,4,0.3,28,0.75,0.44,1194,3755
+todos,consequências,palavra,4,0.3,8,0.21,1.48,1194,3755
+todos,raros,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,em 8,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,que não,bigrama,4,0.3,28,0.75,0.44,1194,3755
+todos,artemis,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,artemis 2,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,volta,palavra,4,0.3,19,0.51,0.65,1194,3755
+todos,território,palavra,4,0.3,11,0.29,1.09,1194,3755
+todos,conceitos,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,brutal,palavra,4,0.3,48,1.28,0.26,1194,3755
+todos,no rio,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,impossível,palavra,4,0.3,16,0.43,0.76,1194,3755
+todos,o lugar,bigrama,4,0.3,7,0.19,1.68,1194,3755
+todos,lugar mais,bigrama,4,0.3,8,0.21,1.48,1194,3755
+todos,sabe,palavra,4,0.3,8,0.21,1.48,1194,3755
+todos,o clima,bigrama,4,0.3,14,0.37,0.87,1194,3755
+todos,9 minutos,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,de geopolítica,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,energia,palavra,4,0.3,11,0.29,1.09,1194,3755
+todos,hidrografia,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,regiões,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,bacias,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,e os,bigrama,4,0.3,9,0.24,1.32,1194,3755
+todos,muda,palavra,4,0.3,15,0.4,0.81,1194,3755
+todos,seca,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,que aconteceu,bigrama,4,0.3,13,0.35,0.93,1194,3755
+todos,depois,palavra,4,0.3,13,0.35,0.93,1194,3755
+todos,explicadas,palavra,4,0.3,6,0.16,1.94,1194,3755
+todos,sérgio sacani,bigrama,4,0.3,11,0.29,1.09,1194,3755
+todos,sacani,palavra,4,0.3,11,0.29,1.09,1194,3755
+todos,sérgio,palavra,4,0.3,15,0.4,0.81,1194,3755
+todos,afirma,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,colapso,palavra,4,0.3,17,0.45,0.72,1194,3755
+todos,tornado,palavra,4,0.3,12,0.32,1.01,1194,3755
+todos,dos estados,bigrama,4,0.3,10,0.27,1.2,1194,3755
+todos,ar,palavra,4,0.3,17,0.45,0.72,1194,3755
+todos,extinção,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,terra ao,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,perigo,palavra,4,0.3,22,0.59,0.56,1194,3755
+todos,bolsonarismo,palavra,4,0.3,0,0.0,25.17,1194,3755
+todos,lei,palavra,4,0.3,13,0.35,0.93,1194,3755
+todos,guerra mundial,bigrama,4,0.3,8,0.21,1.48,1194,3755
+todos,hitler,palavra,4,0.3,10,0.27,1.2,1194,3755
+todos,dias,palavra,4,0.3,47,1.25,0.26,1194,3755
+todos,chernobyl,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,caçada,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,do norte,bigrama,4,0.3,15,0.4,0.81,1194,3755
+todos,reais,palavra,4,0.3,15,0.4,0.81,1194,3755
+todos,áfrica selvagem,bigrama,4,0.3,6,0.16,1.94,1194,3755
+todos,os eua,bigrama,4,0.3,34,0.91,0.36,1194,3755
+todos,humano,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,proibido de,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,bukele,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,momento,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,ex,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,peste,palavra,4,0.3,2,0.05,5.03,1194,3755
+todos,origem,palavra,4,0.3,8,0.21,1.48,1194,3755
+todos,negra,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,peste negra,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,km h,bigrama,4,0.3,5,0.13,2.29,1194,3755
+todos,aos,palavra,4,0.3,12,0.32,1.01,1194,3755
+todos,levar,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,céu,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,2026 o,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,para 2027,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,império,palavra,4,0.3,12,0.32,1.01,1194,3755
+todos,encontrou,palavra,4,0.3,9,0.24,1.32,1194,3755
+todos,se for,bigrama,4,0.3,11,0.29,1.09,1194,3755
+todos,novembro,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,começou,palavra,4,0.3,10,0.27,1.2,1194,3755
+todos,é real,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,de vida,bigrama,4,0.3,8,0.21,1.48,1194,3755
+todos,menos de,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,janeiro,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,que podem,bigrama,4,0.3,6,0.16,1.94,1194,3755
+todos,fica,palavra,4,0.3,6,0.16,1.94,1194,3755
+todos,o mar,bigrama,4,0.3,6,0.16,1.94,1194,3755
+todos,mais assustadores,bigrama,4,0.3,5,0.13,2.29,1194,3755
+todos,tudo o,bigrama,4,0.3,4,0.11,2.8,1194,3755
+todos,leões,palavra,4,0.3,20,0.53,0.61,1194,3755
+todos,sobre os,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,valer,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,que realmente,bigrama,4,0.3,10,0.27,1.2,1194,3755
+todos,acontecendo no,bigrama,4,0.3,5,0.13,2.29,1194,3755
+todos,na antártida,bigrama,4,0.3,4,0.11,2.8,1194,3755
+todos,ao fim,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,do sistema,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,você precisa,bigrama,4,0.3,4,0.11,2.8,1194,3755
+todos,saber,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,precisa saber,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,encontrado,palavra,4,0.3,10,0.27,1.2,1194,3755
+todos,primeira vez,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,james webb,bigrama,4,0.3,18,0.48,0.68,1194,3755
+todos,pela primeira,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,webb,palavra,4,0.3,19,0.51,0.65,1194,3755
+todos,a argentina,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,rachou,palavra,4,0.3,2,0.05,5.03,1194,3755
+todos,dólares,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,cair,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,poder militar,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,virou,palavra,4,0.3,19,0.51,0.65,1194,3755
+todos,gigante,palavra,4,0.3,9,0.24,1.32,1194,3755
+todos,prova,palavra,4,0.3,15,0.4,0.81,1194,3755
+todos,indícios,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,pública,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,execução,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,segurança,palavra,4,0.3,12,0.32,1.01,1194,3755
+todos,drumond,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,do tempo,bigrama,4,0.3,72,1.92,0.17,1194,3755
+todos,dos eua,bigrama,4,0.3,44,1.17,0.28,1194,3755
+todos,capaz de,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,capaz,palavra,4,0.3,2,0.05,5.03,1194,3755
+todos,chuvas,palavra,4,0.3,0,0.0,25.17,1194,3755
+todos,alerta de,bigrama,4,0.3,17,0.45,0.72,1194,3755
+todos,de governo,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,pode mudar,bigrama,4,0.3,7,0.19,1.68,1194,3755
+todos,mais forte,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,ainda não,bigrama,4,0.3,6,0.16,1.94,1194,3755
+todos,niño vai,bigrama,4,0.3,10,0.27,1.2,1194,3755
+todos,do universo,bigrama,4,0.3,44,1.17,0.28,1194,3755
+todos,muito,palavra,4,0.3,14,0.37,0.87,1194,3755
+todos,chega,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,voador,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,ep 1,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,da luz,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,velocidade da,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,velocidade,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,pgr,palavra,4,0.3,0,0.0,25.17,1194,3755
+todos,pode ser,bigrama,4,0.3,12,0.32,1.01,1194,3755
+todos,sinais,palavra,4,0.3,8,0.21,1.48,1194,3755
+todos,sinal,palavra,4,0.3,6,0.16,1.94,1194,3755
+todos,censura recebe,bigrama,4,0.3,15,0.4,0.81,1194,3755
+todos,3i atlas,bigrama,4,0.3,4,0.11,2.8,1194,3755
+todos,3i,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,atlas,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,mais mortais,bigrama,4,0.3,6,0.16,1.94,1194,3755
+todos,bicheiro,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,supremo,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,prevê,palavra,4,0.3,4,0.11,2.8,1194,3755
+todos,o sistema,bigrama,4,0.3,10,0.27,1.2,1194,3755
+todos,no rj,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,todas,palavra,4,0.3,13,0.35,0.93,1194,3755
+todos,de ministros,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,no caso,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,rick,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,pede,palavra,4,0.3,5,0.13,2.29,1194,3755
+todos,relíquias episódio,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,cai no,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,que cai,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,pacote de,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,fiscal cnn,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,novo pacote,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,aumenta,palavra,4,0.3,8,0.21,1.48,1194,3755
+todos,ep 2,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,ministro,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,de netanyahu,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,gadi,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,gadi eisenkot,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,mistérios do,bigrama,4,0.3,9,0.24,1.32,1194,3755
+todos,relatórios da,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,mantém,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,combate ao,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,ao crime,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,zero guia,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,guia completo,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,como aprender,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,especialista cnn,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,americas,palavra,4,0.3,14,0.37,0.87,1194,3755
+todos,quer,palavra,4,0.3,32,0.85,0.39,1194,3755
+todos,feira 9,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,9 cnn,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,quarta feira,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,era netanyahu,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,nikolas,palavra,4,0.3,0,0.0,25.17,1194,3755
+todos,durante,palavra,4,0.3,6,0.16,1.94,1194,3755
+todos,taxação,palavra,4,0.3,2,0.05,5.03,1194,3755
+todos,câmara aprova,bigrama,4,0.3,4,0.11,2.8,1194,3755
+todos,europe,palavra,4,0.3,16,0.43,0.76,1194,3755
+todos,temporada 2,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,2 ep,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,política,palavra,4,0.3,11,0.29,1.09,1194,3755
+todos,medidas,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,agro,palavra,4,0.3,7,0.19,1.68,1194,3755
+todos,skinwalker history,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,skinwalker,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,uma vez,bigrama,4,0.3,3,0.08,3.6,1194,3755
+todos,motta,palavra,4,0.3,0,0.0,25.17,1194,3755
+todos,do stf,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,políticos,palavra,4,0.3,1,0.03,8.39,1194,3755
+todos,momentos history,bigrama,4,0.3,4,0.11,2.8,1194,3755
+todos,semana,palavra,4,0.3,58,1.54,0.22,1194,3755
+todos,taxa de,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,suas tecnologias,bigrama,4,0.3,0,0.0,25.17,1194,3755
+todos,podcast,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,aumento,palavra,4,0.3,3,0.08,3.6,1194,3755
+todos,diplomação no,bigrama,4,0.3,1,0.03,8.39,1194,3755
+todos,spain,palavra,4,0.3,2,0.05,5.03,1194,3755
+todos,spain gdp,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,x spain,bigrama,4,0.3,2,0.05,5.03,1194,3755
+todos,de emendas,bigrama,4,0.3,2,0.05,5.03,1194,3755
