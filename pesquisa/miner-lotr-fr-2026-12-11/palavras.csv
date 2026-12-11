@@ -1,0 +1,589 @@
+corpus,termo,tipo,n_outliers,pct_outliers,n_comuns,pct_comuns,lift,N_outliers,N_comuns
+titulos_de_nicho,de,palavra,86,32.7,331,37.49,0.87,263,883
+titulos_de_nicho,tolkien,palavra,78,29.7,220,24.92,1.19,263,883
+titulos_de_nicho,rings,palavra,54,20.5,75,8.49,2.4,263,883
+titulos_de_nicho,la,palavra,51,19.4,132,14.95,1.29,263,883
+titulos_de_nicho,the rings,bigrama,50,19.0,55,6.23,3.03,263,883
+titulos_de_nicho,le,palavra,48,18.3,132,14.95,1.22,263,883
+titulos_de_nicho,des,palavra,47,17.9,150,16.99,1.05,263,883
+titulos_de_nicho,les,palavra,40,15.2,99,11.21,1.35,263,883
+titulos_de_nicho,du,palavra,38,14.4,110,12.46,1.16,263,883
+titulos_de_nicho,explained,palavra,37,14.1,54,6.12,2.28,263,883
+titulos_de_nicho,sauron,palavra,36,13.7,85,9.63,1.42,263,883
+titulos_de_nicho,anneaux,palavra,33,12.5,142,16.08,0.78,263,883
+titulos_de_nicho,tolkien explained,bigrama,31,11.8,35,3.96,2.94,263,883
+titulos_de_nicho,lore,palavra,29,11.0,58,6.57,1.67,263,883
+titulos_de_nicho,de la,bigrama,27,10.3,45,5.1,1.99,263,883
+titulos_de_nicho,terre,palavra,24,9.1,43,4.87,1.85,263,883
+titulos_de_nicho,terre du,bigrama,23,8.7,39,4.42,1.96,263,883
+titulos_de_nicho,milieu,palavra,23,8.7,38,4.3,2.01,263,883
+titulos_de_nicho,du milieu,bigrama,23,8.7,38,4.3,2.01,263,883
+titulos_de_nicho,la terre,bigrama,22,8.4,32,3.62,2.28,263,883
+titulos_de_nicho,r r,bigrama,21,8.0,40,4.53,1.74,263,883
+titulos_de_nicho,j r,bigrama,21,8.0,39,4.42,1.79,263,883
+titulos_de_nicho,r tolkien,bigrama,21,8.0,39,4.42,1.79,263,883
+titulos_de_nicho,lord,palavra,20,7.6,40,4.53,1.66,263,883
+titulos_de_nicho,lord of,bigrama,20,7.6,39,4.42,1.7,263,883
+titulos_de_nicho,morgoth,palavra,20,7.6,33,3.74,2.01,263,883
+titulos_de_nicho,l'histoire,palavra,20,7.6,30,3.4,2.2,263,883
+titulos_de_nicho,seigneur des,bigrama,20,7.6,103,11.66,0.65,263,883
+titulos_de_nicho,seigneur,palavra,20,7.6,103,11.66,0.65,263,883
+titulos_de_nicho,power,palavra,19,7.2,28,3.17,2.24,263,883
+titulos_de_nicho,des anneaux,bigrama,19,7.2,111,12.57,0.57,263,883
+titulos_de_nicho,hobbit,palavra,19,7.2,46,5.21,1.37,263,883
+titulos_de_nicho,lore of,bigrama,18,6.8,8,0.91,7.12,263,883
+titulos_de_nicho,rings of,bigrama,16,6.1,26,2.94,2.03,263,883
+titulos_de_nicho,of power,bigrama,16,6.1,27,3.06,1.96,263,883
+titulos_de_nicho,mémoires de,bigrama,16,6.1,13,1.47,3.98,263,883
+titulos_de_nicho,mémoires,palavra,16,6.1,13,1.47,3.98,263,883
+titulos_de_nicho,lecture,palavra,16,6.1,4,0.45,11.95,263,883
+titulos_de_nicho,le hobbit,bigrama,16,6.1,10,1.13,5.12,263,883
+titulos_de_nicho,lecture le,bigrama,16,6.1,0,0.0,107.56,263,883
+titulos_de_nicho,gandalf,palavra,15,5.7,33,3.74,1.51,263,883
+titulos_de_nicho,rings the,bigrama,15,5.7,24,2.72,2.06,263,883
+titulos_de_nicho,the lord,bigrama,15,5.7,36,4.08,1.38,263,883
+titulos_de_nicho,earth,palavra,15,5.7,51,5.78,0.98,263,883
+titulos_de_nicho,middle earth,bigrama,15,5.7,51,5.78,0.98,263,883
+titulos_de_nicho,middle,palavra,15,5.7,52,5.89,0.96,263,883
+titulos_de_nicho,hobbit chapitre,bigrama,15,5.7,0,0.0,100.84,263,883
+titulos_de_nicho,chapitre,palavra,15,5.7,1,0.11,33.61,263,883
+titulos_de_nicho,lotr,palavra,14,5.3,76,8.61,0.62,263,883
+titulos_de_nicho,pouvoir,palavra,14,5.3,45,5.1,1.03,263,883
+titulos_de_nicho,et,palavra,13,4.9,62,7.02,0.7,263,883
+titulos_de_nicho,de pouvoir,bigrama,13,4.9,44,4.98,0.98,263,883
+titulos_de_nicho,anneaux de,bigrama,13,4.9,44,4.98,0.98,263,883
+titulos_de_nicho,power season,bigrama,12,4.6,14,1.59,2.78,263,883
+titulos_de_nicho,season,palavra,12,4.6,14,1.59,2.78,263,883
+titulos_de_nicho,history,palavra,11,4.2,5,0.57,6.72,263,883
+titulos_de_nicho,4k,palavra,11,4.2,5,0.57,6.72,263,883
+titulos_de_nicho,silmarillion,palavra,11,4.2,58,6.57,0.63,263,883
+titulos_de_nicho,les anneaux,bigrama,11,4.2,34,3.85,1.07,263,883
+titulos_de_nicho,que,palavra,10,3.8,67,7.59,0.5,263,883
+titulos_de_nicho,ring,palavra,9,3.4,16,1.81,1.83,263,883
+titulos_de_nicho,complete,palavra,9,3.4,2,0.23,12.1,263,883
+titulos_de_nicho,history of,bigrama,9,3.4,4,0.45,6.72,263,883
+titulos_de_nicho,balrog,palavra,9,3.4,12,1.36,2.42,263,883
+titulos_de_nicho,king,palavra,9,3.4,7,0.79,4.03,263,883
+titulos_de_nicho,nazgûl,palavra,9,3.4,18,2.04,1.64,263,883
+titulos_de_nicho,l'anneau,palavra,9,3.4,19,2.15,1.55,263,883
+titulos_de_nicho,histoire,palavra,9,3.4,16,1.81,1.83,263,883
+titulos_de_nicho,saison,palavra,9,3.4,29,3.28,1.03,263,883
+titulos_de_nicho,en,palavra,9,3.4,50,5.66,0.6,263,883
+titulos_de_nicho,moria,palavra,8,3.0,15,1.7,1.73,263,883
+titulos_de_nicho,the history,bigrama,8,3.0,3,0.34,7.68,263,883
+titulos_de_nicho,aragorn,palavra,8,3.0,13,1.47,1.99,263,883
+titulos_de_nicho,de sauron,bigrama,8,3.0,21,2.38,1.25,263,883
+titulos_de_nicho,l'histoire de,bigrama,8,3.0,7,0.79,3.59,263,883
+titulos_de_nicho,le seigneur,bigrama,8,3.0,36,4.08,0.74,263,883
+titulos_de_nicho,du seigneur,bigrama,8,3.0,34,3.85,0.78,263,883
+titulos_de_nicho,season 1,bigrama,8,3.0,5,0.57,4.89,263,883
+titulos_de_nicho,saison 3,bigrama,8,3.0,26,2.94,1.01,263,883
+titulos_de_nicho,the ring,bigrama,7,2.7,12,1.36,1.88,263,883
+titulos_de_nicho,the complete,bigrama,7,2.7,2,0.23,9.41,263,883
+titulos_de_nicho,of middle,bigrama,7,2.7,18,2.04,1.27,263,883
+titulos_de_nicho,the king,bigrama,7,2.7,4,0.45,5.23,263,883
+titulos_de_nicho,return of,bigrama,7,2.7,4,0.45,5.23,263,883
+titulos_de_nicho,the return,bigrama,7,2.7,4,0.45,5.23,263,883
+titulos_de_nicho,return,palavra,7,2.7,5,0.57,4.28,263,883
+titulos_de_nicho,enfin,palavra,7,2.7,7,0.79,3.14,263,883
+titulos_de_nicho,plus,palavra,7,2.7,12,1.36,1.88,263,883
+titulos_de_nicho,anéis,palavra,7,2.7,33,3.74,0.7,263,883
+titulos_de_nicho,pourquoi,palavra,7,2.7,21,2.38,1.09,263,883
+titulos_de_nicho,1 clip,bigrama,7,2.7,5,0.57,4.28,263,883
+titulos_de_nicho,clip 4k,bigrama,7,2.7,5,0.57,4.28,263,883
+titulos_de_nicho,galadriel,palavra,7,2.7,13,1.47,1.74,263,883
+titulos_de_nicho,clip,palavra,7,2.7,5,0.57,4.28,263,883
+titulos_de_nicho,histoire de,bigrama,7,2.7,8,0.91,2.77,263,883
+titulos_de_nicho,tolkien en,bigrama,7,2.7,28,3.17,0.83,263,883
+titulos_de_nicho,bref,palavra,7,2.7,28,3.17,0.83,263,883
+titulos_de_nicho,en bref,bigrama,7,2.7,28,3.17,0.83,263,883
+titulos_de_nicho,clipzone heroes,bigrama,6,2.3,0,0.0,40.33,263,883
+titulos_de_nicho,heroes villains,bigrama,6,2.3,0,0.0,40.33,263,883
+titulos_de_nicho,heroes,palavra,6,2.3,1,0.11,13.44,263,883
+titulos_de_nicho,villains,palavra,6,2.3,0,0.0,40.33,263,883
+titulos_de_nicho,clipzone,palavra,6,2.3,0,0.0,40.33,263,883
+titulos_de_nicho,the fellowship,bigrama,6,2.3,11,1.25,1.75,263,883
+titulos_de_nicho,fellowship,palavra,6,2.3,11,1.25,1.75,263,883
+titulos_de_nicho,travels of,bigrama,6,2.3,0,0.0,40.33,263,883
+titulos_de_nicho,travels,palavra,6,2.3,0,0.0,40.33,263,883
+titulos_de_nicho,complete travels,bigrama,6,2.3,0,0.0,40.33,263,883
+titulos_de_nicho,orcs,palavra,6,2.3,7,0.79,2.69,263,883
+titulos_de_nicho,expliqué,palavra,6,2.3,4,0.45,4.48,263,883
+titulos_de_nicho,qui,palavra,6,2.3,6,0.68,3.1,263,883
+titulos_de_nicho,l'histoire des,bigrama,6,2.3,3,0.34,5.76,263,883
+titulos_de_nicho,âge,palavra,6,2.3,6,0.68,3.1,263,883
+titulos_de_nicho,por,palavra,6,2.3,23,2.6,0.86,263,883
+titulos_de_nicho,elfes,palavra,6,2.3,10,1.13,1.92,263,883
+titulos_de_nicho,pouvoir saison,bigrama,6,2.3,17,1.93,1.15,263,883
+titulos_de_nicho,toute,palavra,6,2.3,12,1.36,1.61,263,883
+titulos_de_nicho,fellowship of,bigrama,5,1.9,10,1.13,1.6,263,883
+titulos_de_nicho,compilation,palavra,5,1.9,6,0.68,2.59,263,883
+titulos_de_nicho,age,palavra,5,1.9,4,0.45,3.73,263,883
+titulos_de_nicho,númenor,palavra,5,1.9,16,1.81,1.02,263,883
+titulos_de_nicho,mordor,palavra,5,1.9,19,2.15,0.86,263,883
+titulos_de_nicho,tolkien lore,bigrama,5,1.9,16,1.81,1.02,263,883
+titulos_de_nicho,valar,palavra,5,1.9,24,2.72,0.69,263,883
+titulos_de_nicho,fëanor,palavra,5,1.9,5,0.57,3.06,263,883
+titulos_de_nicho,anneaux enfin,bigrama,5,1.9,3,0.34,4.8,263,883
+titulos_de_nicho,dos,palavra,5,1.9,52,5.89,0.32,263,883
+titulos_de_nicho,il,palavra,5,1.9,13,1.47,1.24,263,883
+titulos_de_nicho,de morgoth,bigrama,5,1.9,10,1.13,1.6,263,883
+titulos_de_nicho,completa,palavra,5,1.9,7,0.79,2.24,263,883
+titulos_de_nicho,avant,palavra,5,1.9,9,1.02,1.77,263,883
+titulos_de_nicho,le silmarillion,bigrama,5,1.9,27,3.06,0.61,263,883
+titulos_de_nicho,por que,bigrama,5,1.9,15,1.7,1.08,263,883
+titulos_de_nicho,two towers,bigrama,4,1.5,9,1.02,1.42,263,883
+titulos_de_nicho,the two,bigrama,4,1.5,9,1.02,1.42,263,883
+titulos_de_nicho,towers,palavra,4,1.5,9,1.02,1.42,263,883
+titulos_de_nicho,two,palavra,4,1.5,9,1.02,1.42,263,883
+titulos_de_nicho,war,palavra,4,1.5,5,0.57,2.44,263,883
+titulos_de_nicho,war of,bigrama,4,1.5,3,0.34,3.84,263,883
+titulos_de_nicho,lore documentary,bigrama,4,1.5,8,0.91,1.58,263,883
+titulos_de_nicho,documentary,palavra,4,1.5,8,0.91,1.58,263,883
+titulos_de_nicho,khazad,palavra,4,1.5,3,0.34,3.84,263,883
+titulos_de_nicho,of morgoth,bigrama,4,1.5,0,0.0,26.89,263,883
+titulos_de_nicho,balrogs,palavra,4,1.5,10,1.13,1.28,263,883
+titulos_de_nicho,first,palavra,4,1.5,7,0.79,1.79,263,883
+titulos_de_nicho,the silmarillion,bigrama,4,1.5,2,0.23,5.38,263,883
+titulos_de_nicho,silmarillion explained,bigrama,4,1.5,0,0.0,26.89,263,883
+titulos_de_nicho,earth tolkien,bigrama,4,1.5,4,0.45,2.99,263,883
+titulos_de_nicho,la moria,bigrama,4,1.5,5,0.57,2.44,263,883
+titulos_de_nicho,tolkien's,palavra,4,1.5,26,2.94,0.51,263,883
+titulos_de_nicho,the valar,bigrama,4,1.5,5,0.57,2.44,263,883
+titulos_de_nicho,valinor,palavra,4,1.5,2,0.23,5.38,263,883
+titulos_de_nicho,l'histoire complète,bigrama,4,1.5,9,1.02,1.42,263,883
+titulos_de_nicho,complète,palavra,4,1.5,10,1.13,1.28,263,883
+titulos_de_nicho,chute,palavra,4,1.5,14,1.59,0.93,263,883
+titulos_de_nicho,le plus,bigrama,4,1.5,1,0.11,8.96,263,883
+titulos_de_nicho,os,palavra,4,1.5,44,4.98,0.3,263,883
+titulos_de_nicho,senhor,palavra,4,1.5,37,4.19,0.36,263,883
+titulos_de_nicho,dos anéis,bigrama,4,1.5,23,2.6,0.57,263,883
+titulos_de_nicho,senhor dos,bigrama,4,1.5,34,3.85,0.39,263,883
+titulos_de_nicho,completa de,bigrama,4,1.5,3,0.34,3.84,263,883
+titulos_de_nicho,a história,bigrama,4,1.5,7,0.79,1.79,263,883
+titulos_de_nicho,história completa,bigrama,4,1.5,7,0.79,1.79,263,883
+titulos_de_nicho,história,palavra,4,1.5,9,1.02,1.42,263,883
+titulos_de_nicho,rois,palavra,4,1.5,0,0.0,26.89,263,883
+titulos_de_nicho,nains,palavra,4,1.5,9,1.02,1.42,263,883
+titulos_de_nicho,dans,palavra,4,1.5,15,1.7,0.87,263,883
+titulos_de_nicho,des elfes,bigrama,4,1.5,4,0.45,2.99,263,883
+titulos_de_nicho,véritable histoire,bigrama,4,1.5,8,0.91,1.58,263,883
+titulos_de_nicho,véritable,palavra,4,1.5,8,0.91,1.58,263,883
+titulos_de_nicho,saruman,palavra,4,1.5,18,2.04,0.73,263,883
+titulos_de_nicho,la véritable,bigrama,4,1.5,8,0.91,1.58,263,883
+titulos_de_nicho,de l'anneau,bigrama,4,1.5,9,1.02,1.42,263,883
+titulos_de_nicho,et la,bigrama,4,1.5,5,0.57,2.44,263,883
+titulos_de_nicho,de númenor,bigrama,4,1.5,12,1.36,1.08,263,883
+titulos_de_nicho,de gandalf,bigrama,4,1.5,5,0.57,2.44,263,883
+titulos_de_nicho,tt,palavra,4,1.5,16,1.81,0.81,263,883
+titulos_de_nicho,toute l'histoire,bigrama,4,1.5,11,1.25,1.17,263,883
+titulos_de_nicho,vraiment,palavra,4,1.5,5,0.57,2.44,263,883
+todos,de,palavra,160,30.0,893,30.84,0.97,534,2896
+todos,4k,palavra,120,22.5,280,9.67,2.32,534,2896
+todos,clip 4k,bigrama,98,18.4,224,7.73,2.37,534,2896
+todos,clip,palavra,98,18.4,224,7.73,2.37,534,2896
+todos,les,palavra,87,16.3,320,11.05,1.47,534,2896
+todos,tolkien,palavra,78,14.6,220,7.6,1.92,534,2896
+todos,lecture,palavra,74,13.9,186,6.42,2.15,534,2896
+todos,la,palavra,67,12.5,436,15.06,0.83,534,2896
+todos,le,palavra,65,12.2,411,14.19,0.86,534,2896
+todos,rings,palavra,57,10.7,84,2.9,3.66,534,2896
+todos,the rings,bigrama,53,9.9,61,2.11,4.68,534,2896
+todos,des,palavra,53,9.9,274,9.46,1.05,534,2896
+todos,tome,palavra,46,8.6,128,4.42,1.94,534,2896
+todos,heroes,palavra,43,8.1,73,2.52,3.17,534,2896
+todos,villains,palavra,43,8.1,72,2.49,3.22,534,2896
+todos,clipzone,palavra,43,8.1,72,2.49,3.22,534,2896
+todos,du,palavra,43,8.1,197,6.8,1.18,534,2896
+todos,clipzone heroes,bigrama,42,7.9,72,2.49,3.14,534,2896
+todos,heroes villains,bigrama,42,7.9,72,2.49,3.14,534,2896
+todos,natsu,palavra,41,7.7,55,1.9,4.01,534,2896
+todos,de l'apothicaire,bigrama,41,7.7,55,1.9,4.01,534,2896
+todos,hyuga,palavra,41,7.7,55,1.9,4.01,534,2896
+todos,l'apothicaire,palavra,41,7.7,55,1.9,4.01,534,2896
+todos,les carnets,bigrama,41,7.7,55,1.9,4.01,534,2896
+todos,carnets,palavra,41,7.7,55,1.9,4.01,534,2896
+todos,carnets de,bigrama,41,7.7,55,1.9,4.01,534,2896
+todos,lecture les,bigrama,41,7.7,67,2.31,3.3,534,2896
+todos,hyuga natsu,bigrama,41,7.7,55,1.9,4.01,534,2896
+todos,explained,palavra,39,7.3,70,2.42,3.0,534,2896
+todos,chapitre,palavra,37,6.9,149,5.15,1.34,534,2896
+todos,sauron,palavra,36,6.7,85,2.94,2.28,534,2896
+todos,lore,palavra,33,6.2,96,3.31,1.86,534,2896
+todos,anneaux,palavra,33,6.2,142,4.9,1.26,534,2896
+todos,chapitres,palavra,32,6.0,15,0.52,11.2,534,2896
+todos,tolkien explained,bigrama,31,5.8,35,1.21,4.74,534,2896
+todos,et,palavra,29,5.4,216,7.46,0.73,534,2896
+todos,season,palavra,29,5.4,86,2.97,1.82,534,2896
+todos,de la,bigrama,27,5.1,100,3.45,1.46,534,2896
+todos,lecture le,bigrama,26,4.9,15,0.52,9.1,534,2896
+todos,terre,palavra,24,4.5,45,1.55,2.86,534,2896
+todos,power,palavra,23,4.3,40,1.38,3.08,534,2896
+todos,terre du,bigrama,23,4.3,39,1.35,3.16,534,2896
+todos,milieu,palavra,23,4.3,39,1.35,3.16,534,2896
+todos,du milieu,bigrama,23,4.3,39,1.35,3.16,534,2896
+todos,la terre,bigrama,22,4.1,32,1.1,3.67,534,2896
+todos,r r,bigrama,21,3.9,40,1.38,2.81,534,2896
+todos,j r,bigrama,21,3.9,39,1.35,2.88,534,2896
+todos,l'histoire,palavra,21,3.9,55,1.9,2.05,534,2896
+todos,r tolkien,bigrama,21,3.9,39,1.35,2.88,534,2896
+todos,lore of,bigrama,21,3.9,14,0.48,7.86,534,2896
+todos,lord,palavra,20,3.7,44,1.52,2.44,534,2896
+todos,lord of,bigrama,20,3.7,41,1.42,2.61,534,2896
+todos,morgoth,palavra,20,3.7,33,1.14,3.24,534,2896
+todos,seigneur des,bigrama,20,3.7,103,3.56,1.05,534,2896
+todos,seigneur,palavra,20,3.7,108,3.73,1.0,534,2896
+todos,tome 1,bigrama,20,3.7,19,0.66,5.56,534,2896
+todos,l'apothicaire chapitres,bigrama,20,3.7,8,0.28,12.76,534,2896
+todos,earth,palavra,19,3.6,63,2.18,1.62,534,2896
+todos,des anneaux,bigrama,19,3.6,111,3.83,0.92,534,2896
+todos,hobbit,palavra,19,3.6,46,1.59,2.22,534,2896
+todos,1 hyuga,bigrama,18,3.4,2,0.07,39.06,534,2896
+todos,rings of,bigrama,16,3.0,27,0.93,3.16,534,2896
+todos,of power,bigrama,16,3.0,29,1.0,2.94,534,2896
+todos,mémoires de,bigrama,16,3.0,13,0.45,6.43,534,2896
+todos,mémoires,palavra,16,3.0,13,0.45,6.43,534,2896
+todos,le hobbit,bigrama,16,3.0,10,0.35,8.27,534,2896
+todos,gandalf,palavra,15,2.8,33,1.14,2.43,534,2896
+todos,rings the,bigrama,15,2.8,24,0.83,3.32,534,2896
+todos,the lord,bigrama,15,2.8,36,1.24,2.23,534,2896
+todos,middle earth,bigrama,15,2.8,51,1.76,1.58,534,2896
+todos,middle,palavra,15,2.8,52,1.8,1.55,534,2896
+todos,hobbit chapitre,bigrama,15,2.8,0,0.0,162.75,534,2896
+todos,2 clip,bigrama,15,2.8,29,1.0,2.76,534,2896
+todos,robocop,palavra,15,2.8,3,0.1,23.25,534,2896
+todos,l'apothicaire chapitre,bigrama,15,2.8,42,1.45,1.91,534,2896
+todos,lotr,palavra,14,2.6,76,2.62,0.99,534,2896
+todos,pouvoir,palavra,14,2.6,45,1.55,1.67,534,2896
+todos,saison,palavra,14,2.6,198,6.84,0.38,534,2896
+todos,série,palavra,14,2.6,76,2.62,0.99,534,2896
+todos,history,palavra,13,2.4,20,0.69,3.44,534,2896
+todos,king,palavra,13,2.4,24,0.83,2.88,534,2896
+todos,anéis,palavra,13,2.4,78,2.69,0.9,534,2896
+todos,de pouvoir,bigrama,13,2.4,44,1.52,1.58,534,2896
+todos,anneaux de,bigrama,13,2.4,44,1.52,1.58,534,2896
+todos,que,palavra,13,2.4,125,4.32,0.56,534,2896
+todos,age,palavra,12,2.2,12,0.41,5.21,534,2896
+todos,power season,bigrama,12,2.2,14,0.48,4.49,534,2896
+todos,monsters,palavra,12,2.2,16,0.55,3.95,534,2896
+todos,complete,palavra,11,2.1,9,0.31,6.28,534,2896
+todos,silmarillion,palavra,11,2.1,58,2.0,1.02,534,2896
+todos,histoire,palavra,11,2.1,82,2.83,0.72,534,2896
+todos,un,palavra,11,2.1,56,1.93,1.06,534,2896
+todos,les anneaux,bigrama,11,2.1,34,1.17,1.73,534,2896
+todos,legacy,palavra,11,2.1,12,0.41,4.77,534,2896
+todos,ring,palavra,10,1.9,21,0.73,2.52,534,2896
+todos,history of,bigrama,10,1.9,16,0.55,3.29,534,2896
+todos,season 1,bigrama,10,1.9,23,0.79,2.31,534,2896
+todos,saison 3,bigrama,10,1.9,91,3.14,0.59,534,2896
+todos,en,palavra,10,1.9,95,3.28,0.57,534,2896
+todos,monarch legacy,bigrama,10,1.9,10,0.35,5.17,534,2896
+todos,of monsters,bigrama,10,1.9,11,0.38,4.72,534,2896
+todos,legacy of,bigrama,10,1.9,10,0.35,5.17,534,2896
+todos,monarch,palavra,10,1.9,12,0.41,4.34,534,2896
+todos,vs,palavra,10,1.9,33,1.14,1.62,534,2896
+todos,season 2,bigrama,10,1.9,35,1.21,1.53,534,2896
+todos,battle,palavra,9,1.7,20,0.69,2.38,534,2896
+todos,compilation,palavra,9,1.7,18,0.62,2.64,534,2896
+todos,balrog,palavra,9,1.7,12,0.41,3.91,534,2896
+todos,nazgûl,palavra,9,1.7,18,0.62,2.64,534,2896
+todos,plus,palavra,9,1.7,40,1.38,1.21,534,2896
+todos,qui,palavra,9,1.7,57,1.97,0.85,534,2896
+todos,1 clip,bigrama,9,1.7,18,0.62,2.64,534,2896
+todos,l'anneau,palavra,9,1.7,19,0.66,2.5,534,2896
+todos,avant,palavra,9,1.7,32,1.1,1.5,534,2896
+todos,tt,palavra,9,1.7,43,1.48,1.12,534,2896
+todos,chapitre 1,bigrama,9,1.7,4,0.14,10.85,534,2896
+todos,trek,palavra,9,1.7,4,0.14,10.85,534,2896
+todos,star trek,bigrama,9,1.7,4,0.14,10.85,534,2896
+todos,star,palavra,9,1.7,25,0.86,1.91,534,2896
+todos,season 3,bigrama,9,1.7,21,0.73,2.27,534,2896
+todos,tome 2,bigrama,9,1.7,19,0.66,2.5,534,2896
+todos,moria,palavra,8,1.5,15,0.52,2.8,534,2896
+todos,the history,bigrama,8,1.5,13,0.45,3.21,534,2896
+todos,aragorn,palavra,8,1.5,13,0.45,3.21,534,2896
+todos,de sauron,bigrama,8,1.5,21,0.73,2.02,534,2896
+todos,l'histoire de,bigrama,8,1.5,15,0.52,2.8,534,2896
+todos,part,palavra,8,1.5,24,0.83,1.77,534,2896
+todos,le seigneur,bigrama,8,1.5,36,1.24,1.19,534,2896
+todos,the king,bigrama,8,1.5,8,0.28,5.11,534,2896
+todos,return,palavra,8,1.5,6,0.21,6.68,534,2896
+todos,du seigneur,bigrama,8,1.5,34,1.17,1.26,534,2896
+todos,os,palavra,8,1.5,88,3.04,0.49,534,2896
+todos,dos,palavra,8,1.5,108,3.73,0.4,534,2896
+todos,pourquoi,palavra,8,1.5,61,2.11,0.71,534,2896
+todos,âge,palavra,8,1.5,6,0.21,6.68,534,2896
+todos,superman,palavra,8,1.5,18,0.62,2.35,534,2896
+todos,batman,palavra,8,1.5,25,0.86,1.7,534,2896
+todos,final,palavra,8,1.5,27,0.93,1.58,534,2896
+todos,ne,palavra,8,1.5,28,0.97,1.52,534,2896
+todos,ça,palavra,8,1.5,36,1.24,1.19,534,2896
+todos,ça fé,bigrama,8,1.5,7,0.24,5.79,534,2896
+todos,fé peuuur,bigrama,8,1.5,7,0.24,5.79,534,2896
+todos,peuuur,palavra,8,1.5,7,0.24,5.79,534,2896
+todos,fé,palavra,8,1.5,7,0.24,5.79,534,2896
+todos,château,palavra,8,1.5,1,0.03,28.93,534,2896
+todos,jones,palavra,8,1.5,0,0.0,86.8,534,2896
+todos,le château,bigrama,8,1.5,1,0.03,28.93,534,2896
+todos,hurle,palavra,8,1.5,0,0.0,86.8,534,2896
+todos,hurle diana,bigrama,8,1.5,0,0.0,86.8,534,2896
+todos,wynne,palavra,8,1.5,0,0.0,86.8,534,2896
+todos,wynne jones,bigrama,8,1.5,0,0.0,86.8,534,2896
+todos,trilogie de,bigrama,8,1.5,0,0.0,86.8,534,2896
+todos,trilogie,palavra,8,1.5,3,0.1,12.4,534,2896
+todos,château de,bigrama,8,1.5,1,0.03,28.93,534,2896
+todos,hurle chapitres,bigrama,8,1.5,0,0.0,86.8,534,2896
+todos,la trilogie,bigrama,8,1.5,3,0.1,12.4,534,2896
+todos,diana wynne,bigrama,8,1.5,0,0.0,86.8,534,2896
+todos,série la,bigrama,8,1.5,0,0.0,86.8,534,2896
+todos,de hurle,bigrama,8,1.5,0,0.0,86.8,534,2896
+todos,diana,palavra,8,1.5,1,0.03,28.93,534,2896
+todos,2 hyuga,bigrama,8,1.5,0,0.0,86.8,534,2896
+todos,the ring,bigrama,7,1.3,17,0.59,2.17,534,2896
+todos,the complete,bigrama,7,1.3,7,0.24,5.06,534,2896
+todos,first,palavra,7,1.3,17,0.59,2.17,534,2896
+todos,of middle,bigrama,7,1.3,18,0.62,2.05,534,2896
+todos,return of,bigrama,7,1.3,5,0.17,6.9,534,2896
+todos,the return,bigrama,7,1.3,4,0.14,8.44,534,2896
+todos,enfin,palavra,7,1.3,41,1.42,0.92,534,2896
+todos,senhor,palavra,7,1.3,85,2.94,0.44,534,2896
+todos,dos anéis,bigrama,7,1.3,53,1.83,0.71,534,2896
+todos,senhor dos,bigrama,7,1.3,82,2.83,0.46,534,2896
+todos,galadriel,palavra,7,1.3,13,0.45,2.81,534,2896
+todos,por,palavra,7,1.3,31,1.07,1.21,534,2896
+todos,histoire de,bigrama,7,1.3,8,0.28,4.47,534,2896
+todos,her,palavra,7,1.3,12,0.41,3.04,534,2896
+todos,tolkien en,bigrama,7,1.3,28,0.97,1.33,534,2896
+todos,bref,palavra,7,1.3,29,1.0,1.29,534,2896
+todos,en bref,bigrama,7,1.3,28,0.97,1.33,534,2896
+todos,avec,palavra,7,1.3,61,2.11,0.62,534,2896
+todos,world,palavra,7,1.3,20,0.69,1.85,534,2896
+todos,crew,palavra,7,1.3,6,0.21,5.84,534,2896
+todos,robocop 2014,bigrama,7,1.3,0,0.0,75.95,534,2896
+todos,place,palavra,7,1.3,13,0.45,2.81,534,2896
+todos,robocop 2,bigrama,7,1.3,3,0.1,10.85,534,2896
+todos,age of,bigrama,7,1.3,1,0.03,25.32,534,2896
+todos,jamais,palavra,7,1.3,13,0.45,2.81,534,2896
+todos,vous,palavra,7,1.3,52,1.8,0.72,534,2896
+todos,5 hyuga,bigrama,7,1.3,12,0.41,3.04,534,2896
+todos,tome 5,bigrama,7,1.3,25,0.86,1.49,534,2896
+todos,the fellowship,bigrama,6,1.1,13,0.45,2.41,534,2896
+todos,fellowship,palavra,6,1.1,13,0.45,2.41,534,2896
+todos,war,palavra,6,1.1,30,1.04,1.07,534,2896
+todos,travels of,bigrama,6,1.1,1,0.03,21.7,534,2896
+todos,travels,palavra,6,1.1,1,0.03,21.7,534,2896
+todos,complete travels,bigrama,6,1.1,1,0.03,21.7,534,2896
+todos,orcs,palavra,6,1.1,13,0.45,2.41,534,2896
+todos,prime,palavra,6,1.1,29,1.0,1.1,534,2896
+todos,video,palavra,6,1.1,29,1.0,1.1,534,2896
+todos,bombadil,palavra,6,1.1,11,0.38,2.83,534,2896
+todos,tom,palavra,6,1.1,12,0.41,2.6,534,2896
+todos,tom bombadil,bigrama,6,1.1,10,0.35,3.1,534,2896
+todos,expliqué,palavra,6,1.1,26,0.9,1.23,534,2896
+todos,fin,palavra,6,1.1,99,3.42,0.33,534,2896
+todos,sur,palavra,6,1.1,96,3.31,0.34,534,2896
+todos,l'histoire des,bigrama,6,1.1,7,0.24,4.34,534,2896
+todos,elfes,palavra,6,1.1,10,0.35,3.1,534,2896
+todos,tout,palavra,6,1.1,31,1.07,1.03,534,2896
+todos,pouvoir saison,bigrama,6,1.1,17,0.59,1.86,534,2896
+todos,darkness,palavra,6,1.1,3,0.1,9.3,534,2896
+todos,blade,palavra,6,1.1,6,0.21,5.01,534,2896
+todos,toute,palavra,6,1.1,17,0.59,1.86,534,2896
+todos,takes,palavra,6,1.1,8,0.28,3.83,534,2896
+todos,titans,palavra,6,1.1,2,0.07,13.02,534,2896
+todos,monsters season,bigrama,6,1.1,5,0.17,5.92,534,2896
+todos,through,palavra,6,1.1,9,0.31,3.43,534,2896
+todos,his,palavra,6,1.1,15,0.52,2.1,534,2896
+todos,2014 clip,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,tomb,palavra,6,1.1,7,0.24,4.34,534,2896
+todos,lara croft,bigrama,6,1.1,7,0.24,4.34,534,2896
+todos,raider,palavra,6,1.1,7,0.24,4.34,534,2896
+todos,lara,palavra,6,1.1,7,0.24,4.34,534,2896
+todos,croft,palavra,6,1.1,7,0.24,4.34,534,2896
+todos,tomb raider,bigrama,6,1.1,7,0.24,4.34,534,2896
+todos,croft tomb,bigrama,6,1.1,7,0.24,4.34,534,2896
+todos,of extinction,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,transformers,palavra,6,1.1,0,0.0,65.1,534,2896
+todos,transformers age,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,extinction,palavra,6,1.1,0,0.0,65.1,534,2896
+todos,por que,bigrama,6,1.1,20,0.69,1.59,534,2896
+todos,s3,palavra,6,1.1,30,1.04,1.07,534,2896
+todos,chp,palavra,6,1.1,0,0.0,65.1,534,2896
+todos,disputez,palavra,6,1.1,0,0.0,65.1,534,2896
+todos,peuuur ne,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,spectre de,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,un spectre,bigrama,6,1.1,1,0.03,21.7,534,2896
+todos,ne vous,bigrama,6,1.1,2,0.07,13.02,534,2896
+todos,gudule chp,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,avec un,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,jamais avec,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,vous disputez,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,disputez jamais,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,de gudule,bigrama,6,1.1,0,0.0,65.1,534,2896
+todos,spectre,palavra,6,1.1,1,0.03,21.7,534,2896
+todos,gudule,palavra,6,1.1,0,0.0,65.1,534,2896
+todos,tome 4,bigrama,6,1.1,14,0.48,2.24,534,2896
+todos,two,palavra,5,0.9,16,0.55,1.64,534,2896
+todos,fellowship of,bigrama,5,0.9,10,0.35,2.58,534,2896
+todos,lore documentary,bigrama,5,0.9,19,0.66,1.39,534,2896
+todos,documentary,palavra,5,0.9,20,0.69,1.32,534,2896
+todos,the first,bigrama,5,0.9,8,0.28,3.19,534,2896
+todos,númenor,palavra,5,0.9,16,0.55,1.64,534,2896
+todos,what's,palavra,5,0.9,13,0.45,2.01,534,2896
+todos,life,palavra,5,0.9,19,0.66,1.39,534,2896
+todos,mordor,palavra,5,0.9,19,0.66,1.39,534,2896
+todos,2 4k,bigrama,5,0.9,8,0.28,3.19,534,2896
+todos,deadly,palavra,5,0.9,5,0.17,4.93,534,2896
+todos,tolkien lore,bigrama,5,0.9,16,0.55,1.64,534,2896
+todos,prime video,bigrama,5,0.9,28,0.97,0.95,534,2896
+todos,valar,palavra,5,0.9,24,0.83,1.11,534,2896
+todos,last,palavra,5,0.9,17,0.59,1.55,534,2896
+todos,fëanor,palavra,5,0.9,5,0.17,4.93,534,2896
+todos,complète,palavra,5,0.9,12,0.41,2.17,534,2896
+todos,chez,palavra,5,0.9,9,0.31,2.86,534,2896
+todos,chute,palavra,5,0.9,18,0.62,1.47,534,2896
+todos,anneaux enfin,bigrama,5,0.9,3,0.1,7.75,534,2896
+todos,il,palavra,5,0.9,35,1.21,0.76,534,2896
+todos,ce,palavra,5,0.9,65,2.24,0.41,534,2896
+todos,de morgoth,bigrama,5,0.9,10,0.35,2.58,534,2896
+todos,completa,palavra,5,0.9,10,0.35,2.58,534,2896
+todos,premier,palavra,5,0.9,13,0.45,2.01,534,2896
+todos,indispensable,palavra,5,0.9,9,0.31,2.86,534,2896
+todos,récap,palavra,5,0.9,11,0.38,2.36,534,2896
+todos,indispensable avant,bigrama,5,0.9,9,0.31,2.86,534,2896
+todos,roi,palavra,5,0.9,15,0.52,1.75,534,2896
+todos,le silmarillion,bigrama,5,0.9,27,0.93,0.99,534,2896
+todos,makes,palavra,5,0.9,3,0.1,7.75,534,2896
+todos,potter and,bigrama,5,0.9,6,0.21,4.17,534,2896
+todos,harry,palavra,5,0.9,24,0.83,1.11,534,2896
+todos,potter,palavra,5,0.9,25,0.86,1.06,534,2896
+todos,harry potter,bigrama,5,0.9,23,0.79,1.15,534,2896
+todos,justice,palavra,5,0.9,3,0.1,7.75,534,2896
+todos,black,palavra,5,0.9,15,0.52,1.75,534,2896
+todos,go,palavra,5,0.9,3,0.1,7.75,534,2896
+todos,enterprise,palavra,5,0.9,1,0.03,18.08,534,2896
+todos,fight,palavra,5,0.9,13,0.45,2.01,534,2896
+todos,escapes,palavra,5,0.9,4,0.14,6.03,534,2896
+todos,the final,bigrama,5,0.9,8,0.28,3.19,534,2896
+todos,expanse season,bigrama,5,0.9,11,0.38,2.36,534,2896
+todos,the expanse,bigrama,5,0.9,11,0.38,2.36,534,2896
+todos,expanse,palavra,5,0.9,11,0.38,2.36,534,2896
+todos,the shell,bigrama,5,0.9,2,0.07,10.85,534,2896
+todos,ghost,palavra,5,0.9,3,0.1,7.75,534,2896
+todos,shell,palavra,5,0.9,2,0.07,10.85,534,2896
+todos,ghost in,bigrama,5,0.9,2,0.07,10.85,534,2896
+todos,shell clip,bigrama,5,0.9,1,0.03,18.08,534,2896
+todos,man,palavra,5,0.9,53,1.83,0.51,534,2896
+todos,extinction clip,bigrama,5,0.9,0,0.0,54.25,534,2896
+todos,3 clip,bigrama,5,0.9,10,0.35,2.58,534,2896
+todos,turns,palavra,5,0.9,15,0.52,1.75,534,2896
+todos,annonce,palavra,5,0.9,26,0.9,1.02,534,2896
+todos,de poder,bigrama,5,0.9,27,0.93,0.99,534,2896
+todos,anéis de,bigrama,5,0.9,26,0.9,1.02,534,2896
+todos,poder,palavra,5,0.9,29,1.0,0.92,534,2896
+todos,l'apothicaire prologue,bigrama,5,0.9,2,0.07,10.85,534,2896
+todos,prologue,palavra,5,0.9,4,0.14,6.03,534,2896
+todos,4 hyuga,bigrama,5,0.9,2,0.07,10.85,534,2896
+todos,two towers,bigrama,4,0.7,9,0.31,2.28,534,2896
+todos,the two,bigrama,4,0.7,9,0.31,2.28,534,2896
+todos,towers,palavra,4,0.7,9,0.31,2.28,534,2896
+todos,battle of,bigrama,4,0.7,4,0.14,4.82,534,2896
+todos,war of,bigrama,4,0.7,6,0.21,3.34,534,2896
+todos,khazad,palavra,4,0.7,3,0.1,6.2,534,2896
+todos,of morgoth,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,balrogs,palavra,4,0.7,10,0.35,2.07,534,2896
+todos,movies,palavra,4,0.7,3,0.1,6.2,534,2896
+todos,the movies,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,king of,bigrama,4,0.7,5,0.17,3.95,534,2896
+todos,the silmarillion,bigrama,4,0.7,2,0.07,8.68,534,2896
+todos,silmarillion explained,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,earth tolkien,bigrama,4,0.7,4,0.14,4.82,534,2896
+todos,la moria,bigrama,4,0.7,5,0.17,3.95,534,2896
+todos,tolkien's,palavra,4,0.7,26,0.9,0.82,534,2896
+todos,before,palavra,4,0.7,12,0.41,1.74,534,2896
+todos,the valar,bigrama,4,0.7,5,0.17,3.95,534,2896
+todos,kingdoms,palavra,4,0.7,35,1.21,0.61,534,2896
+todos,valinor,palavra,4,0.7,4,0.14,4.82,534,2896
+todos,story,palavra,4,0.7,11,0.38,1.89,534,2896
+todos,l'histoire complète,bigrama,4,0.7,11,0.38,1.89,534,2896
+todos,dangereux,palavra,4,0.7,2,0.07,8.68,534,2896
+todos,le plus,bigrama,4,0.7,9,0.31,2.28,534,2896
+todos,après,palavra,4,0.7,22,0.76,0.96,534,2896
+todos,smaug,palavra,4,0.7,11,0.38,1.89,534,2896
+todos,completa de,bigrama,4,0.7,3,0.1,6.2,534,2896
+todos,a história,bigrama,4,0.7,11,0.38,1.89,534,2896
+todos,história completa,bigrama,4,0.7,9,0.31,2.28,534,2896
+todos,história,palavra,4,0.7,14,0.48,1.5,534,2896
+todos,la chute,bigrama,4,0.7,17,0.59,1.24,534,2896
+todos,chute de,bigrama,4,0.7,13,0.45,1.61,534,2896
+todos,rois,palavra,4,0.7,2,0.07,8.68,534,2896
+todos,nains,palavra,4,0.7,9,0.31,2.28,534,2896
+todos,dans,palavra,4,0.7,116,4.01,0.19,534,2896
+todos,des elfes,bigrama,4,0.7,4,0.14,4.82,534,2896
+todos,véritable histoire,bigrama,4,0.7,8,0.28,2.55,534,2896
+todos,véritable,palavra,4,0.7,10,0.35,2.07,534,2896
+todos,saruman,palavra,4,0.7,18,0.62,1.17,534,2896
+todos,la véritable,bigrama,4,0.7,10,0.35,2.07,534,2896
+todos,de l'anneau,bigrama,4,0.7,9,0.31,2.28,534,2896
+todos,et la,bigrama,4,0.7,8,0.28,2.55,534,2896
+todos,de númenor,bigrama,4,0.7,12,0.41,1.74,534,2896
+todos,pour,palavra,4,0.7,105,3.63,0.21,534,2896
+todos,dormir,palavra,4,0.7,168,5.8,0.13,534,2896
+todos,de gandalf,bigrama,4,0.7,5,0.17,3.95,534,2896
+todos,expliqués,palavra,4,0.7,21,0.73,1.01,534,2896
+todos,ils,palavra,4,0.7,11,0.38,1.89,534,2896
+todos,au,palavra,4,0.7,31,1.07,0.69,534,2896
+todos,back,palavra,4,0.7,9,0.31,2.28,534,2896
+todos,c'est,palavra,4,0.7,43,1.48,0.5,534,2896
+todos,toute l'histoire,bigrama,4,0.7,14,0.48,1.5,534,2896
+todos,vraiment,palavra,4,0.7,12,0.41,1.74,534,2896
+todos,analyse,palavra,4,0.7,199,6.87,0.11,534,2896
+todos,teen titans,bigrama,4,0.7,1,0.03,14.47,534,2896
+todos,teen,palavra,4,0.7,1,0.03,14.47,534,2896
+todos,ii,palavra,4,0.7,14,0.48,1.5,534,2896
+todos,titan,palavra,4,0.7,5,0.17,3.95,534,2896
+todos,mission,palavra,4,0.7,10,0.35,2.07,534,2896
+todos,against,palavra,4,0.7,13,0.45,1.61,534,2896
+todos,into darkness,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,trek into,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,the enterprise,bigrama,4,0.7,1,0.03,14.47,534,2896
+todos,darkness clip,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,dominion clip,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,dominion,palavra,4,0.7,0,0.0,43.4,534,2896
+todos,jurassic,palavra,4,0.7,0,0.0,43.4,534,2896
+todos,jurassic world,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,world dominion,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,lantern,palavra,4,0.7,4,0.14,4.82,534,2896
+todos,compilation clipzone,bigrama,4,0.7,9,0.31,2.28,534,2896
+todos,nightmare,palavra,4,0.7,5,0.17,3.95,534,2896
+todos,dredd,palavra,4,0.7,3,0.1,6.2,534,2896
+todos,dredd clip,bigrama,4,0.7,2,0.07,8.68,534,2896
+todos,leviathan,palavra,4,0.7,4,0.14,4.82,534,2896
+todos,a quiet,bigrama,4,0.7,13,0.45,1.61,534,2896
+todos,quiet,palavra,4,0.7,13,0.45,1.61,534,2896
+todos,finds,palavra,4,0.7,4,0.14,4.82,534,2896
+todos,quiet place,bigrama,4,0.7,13,0.45,1.61,534,2896
+todos,raider clip,bigrama,4,0.7,1,0.03,14.47,534,2896
+todos,space,palavra,4,0.7,21,0.73,1.01,534,2896
+todos,riddick,palavra,4,0.7,1,0.03,14.47,534,2896
+todos,invasion,palavra,4,0.7,19,0.66,1.11,534,2896
+todos,bande annonce,bigrama,4,0.7,22,0.76,0.96,534,2896
+todos,bande,palavra,4,0.7,22,0.76,0.96,534,2896
+todos,pas,palavra,4,0.7,57,1.97,0.38,534,2896
+todos,1 à,bigrama,4,0.7,6,0.21,3.34,534,2896
+todos,à 4,bigrama,4,0.7,3,0.1,6.2,534,2896
+todos,chapitres 1,bigrama,4,0.7,0,0.0,43.4,534,2896
+todos,1 tome,bigrama,4,0.7,4,0.14,4.82,534,2896
+todos,aventures,palavra,4,0.7,41,1.42,0.52,534,2896
+todos,des désastreuses,bigrama,4,0.7,41,1.42,0.52,534,2896
+todos,snicket,palavra,4,0.7,41,1.42,0.52,534,2896
+todos,aventures des,bigrama,4,0.7,41,1.42,0.52,534,2896
+todos,baudelaire,palavra,4,0.7,41,1.42,0.52,534,2896
+todos,orphelins,palavra,4,0.7,41,1.42,0.52,534,2896
+todos,des orphelins,bigrama,4,0.7,41,1.42,0.52,534,2896
+todos,orphelins baudelaire,bigrama,4,0.7,41,1.42,0.52,534,2896
+todos,baudelaire tome,bigrama,4,0.7,41,1.42,0.52,534,2896
+todos,lecture des,bigrama,4,0.7,41,1.42,0.52,534,2896
+todos,désastreuses aventures,bigrama,4,0.7,41,1.42,0.52,534,2896
+todos,l snicket,bigrama,4,0.7,41,1.42,0.52,534,2896
+todos,désastreuses,palavra,4,0.7,41,1.42,0.52,534,2896
