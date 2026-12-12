@@ -1,0 +1,170 @@
+{
+ "pergunta (?)": {
+  "en": 0.72,
+  "es": 0.99,
+  "pt": 1.16,
+  "fr": 0.89,
+  "pequenos(<50k med)": 0.96
+ },
+ "por que / why": {
+  "en": 0.84,
+  "es": 1.33,
+  "pt": 1.38,
+  "fr": 0.97,
+  "pequenos(<50k med)": 1.07
+ },
+ "o que aconteceu com / what happened": {
+  "en": 0.93,
+  "es": 0.93,
+  "pt": 2.99,
+  "fr": null,
+  "pequenos(<50k med)": 1.72
+ },
+ "lacuna (isto/this/a verdade/o segredo)": {
+  "en": 1.01,
+  "es": 0.87,
+  "pt": 1.01,
+  "fr": 0.0,
+  "pequenos(<50k med)": 0.98
+ },
+ "contradição (não é/mito/mentira/errado)": {
+  "en": 0.9,
+  "es": 0.7,
+  "pt": 0.0,
+  "fr": 0.0,
+  "pequenos(<50k med)": 0.96
+ },
+ "confissão/troca (parei/I quit/I stopped)": {
+  "en": 1.26,
+  "es": null,
+  "pt": null,
+  "fr": null,
+  "pequenos(<50k med)": 0.0
+ },
+ "proibido/escondido": {
+  "en": 1.05,
+  "es": 1.47,
+  "pt": 0.84,
+  "fr": 0.8,
+  "pequenos(<50k med)": 1.2
+ },
+ "estaca extrema (maior/pior/único/nunca)": {
+  "en": 1.14,
+  "es": 0.99,
+  "pt": 1.23,
+  "fr": 5.38,
+  "pequenos(<50k med)": 1.11
+ },
+ "2ª pessoa (você/you/tu)": {
+  "en": 0.91,
+  "es": 0.87,
+  "pt": 0.76,
+  "fr": 1.75,
+  "pequenos(<50k med)": 0.87
+ },
+ "número no título": {
+  "en": 1.24,
+  "es": 0.91,
+  "pt": 1.16,
+  "fr": 0.75,
+  "pequenos(<50k med)": 1.16
+ },
+ "número chocante (mil/milhões/$)": {
+  "en": 2.65,
+  "es": 0.53,
+  "pt": 1.97,
+  "fr": 1.25,
+  "pequenos(<50k med)": 2.25
+ },
+ "negatividade/medo": {
+  "en": 1.15,
+  "es": 1.22,
+  "pt": 1.02,
+  "fr": 1.25,
+  "pequenos(<50k med)": 1.18
+ },
+ "mistério sem resposta": {
+  "en": 0.99,
+  "es": 1.13,
+  "pt": 1.24,
+  "fr": 0.0,
+  "pequenos(<50k med)": 1.14
+ },
+ "como/how (explicativo)": {
+  "en": 1.04,
+  "es": 1.09,
+  "pt": 1.08,
+  "fr": 0.0,
+  "pequenos(<50k med)": 1.09
+ },
+ "CAIXA ALTA (palavra ≥4 letras)": {
+  "en": 1.29,
+  "es": 1.04,
+  "pt": 0.98,
+  "fr": 0.72,
+  "pequenos(<50k med)": 1.23
+ },
+ "título curto (≤6 palavras)": {
+  "en": 0.64,
+  "es": 0.37,
+  "pt": 0.89,
+  "fr": 1.09,
+  "pequenos(<50k med)": 0.61
+ },
+ "lista/ranking (N coisas)": {
+  "en": 1.12,
+  "es": 0.61,
+  "pt": 1.07,
+  "fr": 0.0,
+  "pequenos(<50k med)": 1.17
+ },
+ "geracional/nostalgia (if you were born/anos 80)": {
+  "en": 2.2,
+  "es": 0.0,
+  "pt": 1.71,
+  "fr": 0.0,
+  "pequenos(<50k med)": 1.77
+ },
+ "ilegal/banido/sumiu (perda)": {
+  "en": 2.18,
+  "es": 0.82,
+  "pt": 1.33,
+  "fr": null,
+  "pequenos(<50k med)": 1.76
+ },
+ "tipo de pessoa (people who / psychology of)": {
+  "en": 2.51,
+  "es": 0.93,
+  "pt": 0.41,
+  "fr": null,
+  "pequenos(<50k med)": 2.01
+ },
+ "parênteses (complemento/promessa)": {
+  "en": 0.91,
+  "es": 0.81,
+  "pt": 1.2,
+  "fr": 0.35,
+  "pequenos(<50k med)": 0.79
+ },
+ "emoji": {
+  "en": 3.08,
+  "es": 0.59,
+  "pt": 1.99,
+  "fr": 0.69,
+  "pequenos(<50k med)": 2.2
+ },
+ "dois pontos/barra/pipe (rótulo)": {
+  "en": 1.2,
+  "es": 1.19,
+  "pt": 1.02,
+  "fr": 1.25,
+  "pequenos(<50k med)": 1.14
+ },
+ "tempo/cronologia (\"em X minutos\", ano)": {
+  "en": 1.88,
+  "es": 1.19,
+  "pt": 1.7,
+  "fr": 0.82,
+  "pequenos(<50k med)": 1.57
+ }
+}
