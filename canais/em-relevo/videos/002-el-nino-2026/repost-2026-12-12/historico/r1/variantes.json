@@ -1,0 +1,9 @@
+{
+ "video": "em-relevo/002-el-nino-2026",
+ "youtube_videos_id": null,
+ "youtube_id_antigo": "FeSLzHvlkbo",
+ "data": "2026-12-12",
+ "A": {"titulo": "O Pacífico SUFOCOU Manaus e ENCHARCOU Santa Catarina. E agora?", "gatilho": "verbo físico forte + lugar reconhecível (FINAL/miner: PARTINDO, ENGOLIU) + lacuna do agora; ameaça ao espectador na thumb", "padrao_titulo": "agente + verbo físico + 2 lugares + 'E agora?'", "padrao_thumb": "mapa-lugar", "texto_thumb": "SUA CIDADE?", "arquivo": "thumb-A.jpg", "recomendado": true},
+ "B": {"titulo": "13× o limite de FUMAÇA em Manaus: o Super El Niño já chegou", "gatilho": "#2 número chocante", "padrao_titulo": "número absurdo + lugar + afirmação", "padrao_thumb": "numero-estatistica", "texto_thumb": "581 mm EM 1 MÊS", "arquivo": "thumb-B.jpg"},
+ "C": {"titulo": "O Super El Niño chega ao PICO no meio do seu verão", "gatilho": "#10 perigo/ameaça direta + época (2ª pessoa amarrada: 'seu verão')", "padrao_titulo": "ameaça com prazo ao espectador", "padrao_thumb": "cena-acao", "texto_thumb": "CADÊ MANAUS?", "arquivo": "thumb-C.jpg"}
+}

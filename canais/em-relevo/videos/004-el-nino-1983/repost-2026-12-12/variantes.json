@@ -1,0 +1,43 @@
+{
+  "video": "canais/em-relevo/videos/004-el-nino-1983",
+  "youtube_id_antigo": "2WH4ducITO0",
+  "data": "2026-12-12",
+  "tipo": "repost",
+  "recomendada": "A",
+  "variantes": {
+    "A": {
+      "titulo": "Em 1983, o El Niño já PARTIU o Brasil em dois",
+      "caracteres": 45,
+      "gatilho": "verbo físico forte + lugar reconhecível (onda \"o Brasil partido em dois\"; miner §2 fórmula 1; MANUAL §5 em-relevo)",
+      "padrao_thumb": "conflito-xvy",
+      "texto_thumb": "SECOU / ALAGOU",
+      "arquivo": "thumb-A.jpg",
+      "base": "limites estaduais IBGE, mapa feito em código (Python/PIL), sem IA",
+      "status_r2": "MANTIDO",
+      "composicao_remotion": "RepostA"
+    },
+    "B": {
+      "titulo": "Um rio chegou a 10 METROS no Sul enquanto o sertão secava",
+      "caracteres": 57,
+      "gatilho": "número chocante (MANUAL §2 #2, pt 1,97×)",
+      "padrao_thumb": "cena-acao",
+      "texto_thumb": "SEM ÁGUA NENHUMA",
+      "arquivo": "thumb-B.jpg",
+      "base": "Marina P P Lima / Wikimedia Commons, CC BY-SA 4.0 (Sert%C3%A3o_%C3%A1rido.JPG), mostrada no vídeo em 4:17; rótulo na thumb: SERTÃO (NE) · ESTIAGEM · 2013",
+      "status_r2": "título MANTIDO, thumb REESCRITA",
+      "composicao_remotion": "RepostB2"
+    },
+    "C": {
+      "titulo": "1983, o ano em que o sertão passou FOME e o Sul AFUNDOU",
+      "caracteres": 55,
+      "gatilho": "geração/época (MANUAL §2 #3, \"o ano em que\") + perda (#4, fome) + verbo físico",
+      "padrao_thumb": "documento-evidencia",
+      "texto_thumb": "4 VEZES O NORMAL",
+      "arquivo": "thumb-C.jpg",
+      "base": "hidrograma da cota diária do rio Iguaçu em União da Vitória, out/1982–set/1983 (ANA HidroWeb 65310000), desenhado em código; normal 2,5 m (Defesa Civil); pico 10,42 m em 18/07/1983",
+      "composicao_remotion": "RepostC3",
+      "status_r2": "REESCRITO (título e thumb)"
+    }
+  },
+  "rodada": 2
+}

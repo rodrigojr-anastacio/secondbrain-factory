@@ -1,0 +1,36 @@
+{
+ "video": "em-relevo/005-enchente-porto-alegre-2024",
+ "youtube_id_antigo": "5OZV77PbSw8",
+ "data": "2026-12-12",
+ "recomendada": "A",
+ "variantes": {
+  "A": {
+   "titulo": "PORTO ALEGRE Afundou com uma Chuva Que Caiu Longe Dali",
+   "gatilho": "paradoxo concreto (#9) + verbo físico forte + lugar",
+   "padrao_thumb": "cena-acao",
+   "texto_thumb": "AEROPORTO SUBMERSO",
+   "arquivo": "thumb-A.jpg",
+   "base": "Ricardo Stuckert/PR, Wikimedia Commons, CC BY-SA 2.0",
+   "status_r2": "REESCRITO (só o texto da thumb)"
+  },
+  "B": {
+   "titulo": "PORTO ALEGRE Debaixo d'Água: Passou o RECORDE de 1941",
+   "gatilho": "estaca extrema/recorde (#12) + número na thumb (#2)",
+   "padrao_thumb": "numero-estatistica",
+   "texto_thumb": "GUAÍBA 5,35 m",
+   "arquivo": "thumb-B.jpg",
+   "base": "Gustavo Garbino/PMPA, Wikimedia Commons, licença Attribution (Mercado Público, 05/05/2024)",
+   "status_r2": "REESCRITO (par inteiro)"
+  },
+  "C": {
+   "titulo": "PORTO ALEGRE Vive Numa ARMADILHA de Água (e Ela Continua Lá)",
+   "gatilho": "perigo/ameaça que continua (#10) + escondido/armadilha (#8)",
+   "padrao_thumb": "documento-evidencia",
+   "texto_thumb": "DESCEU TUDO",
+   "arquivo": "thumb-C.jpg",
+   "base": "NASA GPM IMERG (GES DISC) + NASA Blue Marble NG via GIBS, domínio público; limites IBGE",
+   "status_r2": "MANTIDO"
+  }
+ },
+ "rodada": 2
+}

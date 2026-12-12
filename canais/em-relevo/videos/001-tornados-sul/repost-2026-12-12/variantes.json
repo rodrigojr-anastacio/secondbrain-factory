@@ -1,0 +1,11 @@
+{
+  "video": "em-relevo/001-tornados-sul",
+  "youtube_id_antigo": "bG6-E4qjXYc",
+  "data": "2026-12-12",
+  "rodada": 2,
+  "variantes": {
+    "A": {"titulo": "Tornado de 250 km/h em MARINGÁ: onde o PRÓXIMO pode cair?", "gatilho_titulo": "perigo/ameaça direta ao espectador (MANUAL §2 #10) + número chocante (#2) + lugar reconhecível", "padrao_thumb": "cena-acao", "texto_thumb": "SUA CIDADE?", "thumb": "foto CC BY 4.0 de base de tempestade sobre cidade + elipse + rótulo PIRACICABA (SP) · JAN 2025", "status_r2": "titulo MANTIDO, thumb REESCRITA", "arquivo": "thumb-A.jpg", "recomendado": true},
+    "B": {"titulo": "O Brasil bateu RECORDE de tornados. Culpa de quem?", "gatilho_titulo": "estaca extrema/recorde (#12) + pergunta que acusa (§2, escalada de conflito)", "padrao_thumb": "numero-estatistica", "texto_thumb": "92 EM 1 ANO", "thumb": "fundo escuro de tempestade, 92 funis escalando de cinza para vermelho, 92º circulado", "status_r2": "titulo MANTIDO, thumb REESCRITA", "arquivo": "thumb-B.jpg"},
+    "C": {"titulo": "Por que a Amazônia e os Andes fabricam TORNADOS no Sul?", "gatilho_titulo": "por que + paradoxo concreto (#9) + verbo físico forte", "padrao_thumb": "mapa-lugar", "texto_thumb": "DA AMAZÔNIA?", "thumb": "América do Sul em satélite (Blue Marble), seta Amazônia → Andes → Sul, 7 X vermelhos", "status_r2": "titulo MANTIDO, thumb REESCRITA", "arquivo": "thumb-C.jpg"}
+  }
+}

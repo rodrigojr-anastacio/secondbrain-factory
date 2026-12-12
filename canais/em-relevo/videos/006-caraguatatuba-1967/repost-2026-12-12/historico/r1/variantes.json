@@ -1,0 +1,40 @@
+{
+  "video_id": 47,
+  "canal": "em-relevo",
+  "pasta": "canais/em-relevo/videos/006-caraguatatuba-1967",
+  "data": "2026-12-12",
+  "tipo": "1a subida com embalagem nova (linha apelativa; mesmo arquivo de out/)",
+  "recomendado_A": "A",
+  "variantes": [
+    {
+      "variante": "A",
+      "titulo": "1967, 2023: por que a Serra do Mar VOLTOU a desabar?",
+      "caracteres": 52,
+      "gatilho_titulo": "#9 Por que (paradoxo concreto: a mesma serra cai de novo) + #5 cronologia (1967, 2023)",
+      "padrao_thumb": "documento-evidencia",
+      "thumb_descricao": "Sentinel-2 de 25/02/2023 em close das encostas de São Sebastião rasgadas em faixas laranja, elipse e seta vermelhas até o bairro, 'ATÉ AS CASAS'",
+      "texto_thumb": "ATÉ AS CASAS",
+      "arquivo": "thumb-A.jpg"
+    },
+    {
+      "variante": "B",
+      "titulo": "Caraguatatuba cresceu embaixo da serra que DESABOU em 1967",
+      "caracteres": 58,
+      "gatilho_titulo": "#10 perigo/ameaça (a cidade embaixo da serra que já caiu) + paradoxo",
+      "padrao_thumb": "mapa-lugar",
+      "thumb_descricao": "still do nosso mapa: planície de Caraguatatuba cercada de encostas > 40% em vermelho, pino + seta vermelha, triângulo de alerta, 'MORA AQUI?'",
+      "texto_thumb": "MORA AQUI?",
+      "arquivo": "thumb-B.jpg"
+    },
+    {
+      "variante": "C",
+      "titulo": "683 mm em 1 dia: o que essa chuva fez com o litoral de SP",
+      "caracteres": 57,
+      "gatilho_titulo": "#2 número chocante (683 mm em 24 h) + #7 'o que ... fez'",
+      "padrao_thumb": "cena-acao",
+      "thumb_descricao": "foto real ao nível do chão: bicicleta enterrada na lama numa rua de São Sebastião (19/02/2023), sem pessoas, 'VEIO DA SERRA'",
+      "texto_thumb": "VEIO DA SERRA",
+      "arquivo": "thumb-C.jpg"
+    }
+  ]
+}

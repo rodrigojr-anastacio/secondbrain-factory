@@ -1,0 +1,36 @@
+{
+  "video": "canais/em-relevo/videos/004-el-nino-1983",
+  "youtube_id_antigo": "2WH4ducITO0",
+  "data": "2026-12-12",
+  "tipo": "repost",
+  "recomendada": "A",
+  "variantes": {
+    "A": {
+      "titulo": "Em 1983, o El Niño já PARTIU o Brasil em dois",
+      "caracteres": 45,
+      "gatilho": "verbo físico forte + lugar reconhecível (onda \"o Brasil partido em dois\"; miner §2 fórmula 1; MANUAL §5 em-relevo)",
+      "padrao_thumb": "conflito-xvy",
+      "texto_thumb": "SECOU / ALAGOU",
+      "arquivo": "thumb-A.jpg",
+      "base": "limites estaduais IBGE, mapa feito em código (Python/PIL), sem IA"
+    },
+    "B": {
+      "titulo": "Um rio chegou a 10 METROS no Sul enquanto o sertão secava",
+      "caracteres": 57,
+      "gatilho": "número chocante (MANUAL §2 #2, pt 1,97×)",
+      "padrao_thumb": "cena-acao",
+      "texto_thumb": "5º ANO SEGUIDO",
+      "arquivo": "thumb-B.jpg",
+      "base": "LeoNunes / Wikimedia Commons, CC BY-SA 3.0 (Seca_no_Brasil.jpg), cortada sem o rosto"
+    },
+    "C": {
+      "titulo": "Super El Niño: em 1983, o PIOR veio quando ele já acabava",
+      "caracteres": 57,
+      "gatilho": "perigo/ameaça (MANUAL §2 #10) amarrado a paradoxo concreto (#9)",
+      "padrao_thumb": "antes-depois",
+      "texto_thumb": "VIROU LAGO",
+      "arquivo": "thumb-C.jpg",
+      "base": "Landsat 4 MSS 03/07/1983 × 04/08/1983 (USGS, domínio público), água medida por B4/B3 < 0,7 pintada em ciano"
+    }
+  }
+}

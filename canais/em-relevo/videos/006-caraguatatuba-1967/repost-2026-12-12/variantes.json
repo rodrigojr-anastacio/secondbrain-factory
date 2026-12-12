@@ -1,0 +1,45 @@
+{
+  "video_id": 47,
+  "canal": "em-relevo",
+  "pasta": "canais/em-relevo/videos/006-caraguatatuba-1967",
+  "data": "2026-12-12",
+  "tipo": "1a subida com embalagem nova (linha apelativa; mesmo arquivo de out/)",
+  "recomendado_A": "A",
+  "variantes": [
+    {
+      "variante": "A",
+      "titulo": "1967, 2023: por que a Serra do Mar VOLTOU a desabar?",
+      "caracteres": 52,
+      "gatilho_titulo": "#9 Por que (paradoxo concreto: a mesma serra cai de novo) + #5 cronologia (1967, 2023)",
+      "padrao_thumb": "documento-evidencia",
+      "thumb_descricao": "Sentinel-2 de 25/02/2023 em close das encostas de São Sebastião rasgadas em faixas laranja, elipse e seta vermelhas até o bairro, 'DEZENAS DE UMA VEZ'",
+      "texto_thumb": "DEZENAS DE UMA VEZ",
+      "arquivo": "thumb-A.jpg",
+      "status_r2": "REESCRITO (só texto da thumb)"
+    },
+    {
+      "variante": "B",
+      "titulo": "Caraguatatuba cresceu embaixo da serra que DESABOU em 1967",
+      "caracteres": 58,
+      "gatilho_titulo": "#10 perigo/ameaça (a cidade embaixo da serra que já caiu) + paradoxo",
+      "padrao_thumb": "mapa-lugar",
+      "thumb_descricao": "still do nosso mapa: planície de Caraguatatuba cercada de encostas > 40% em vermelho, pino + seta vermelha, etiqueta CARAGUATATUBA (SP), 'ERA FAZENDA' (sem ⚠, sem pergunta)",
+      "texto_thumb": "ERA FAZENDA",
+      "arquivo": "thumb-B.jpg",
+      "status_r2": "REESCRITO (só a thumb)"
+    },
+    {
+      "variante": "C",
+      "titulo": "Litoral de SP: a chuva que NEM o satélite da NASA conseguiu medir",
+      "caracteres": 65,
+      "gatilho_titulo": "#13 mistério/inexplicável + #8 escondido com objeto concreto (o satélite da NASA estimou < 110 mm onde caíram 683)",
+      "padrao_thumb": "cena-acao",
+      "thumb_descricao": "foto real ao nível do chão, sem pessoas: solo laranja arrancado na beira da estrada, Ubatuba (19/02/2023), seta vermelha na borda do asfalto, 'SEM CHÃO'",
+      "texto_thumb": "SEM CHÃO",
+      "arquivo": "thumb-C.jpg",
+      "status_r2": "REESCRITO (título e thumb)"
+    }
+  ],
+  "rodada": 2,
+  "nota_r2": "crivo r1 reprovou 0/3: A troca só o texto da thumb; B troca só a thumb (sem ⚠ e sem pergunta de moradia); C troca título e thumb. Versão r1 em historico/r1/."
+}
