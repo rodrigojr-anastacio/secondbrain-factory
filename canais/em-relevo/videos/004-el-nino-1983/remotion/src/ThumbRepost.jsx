@@ -1,6 +1,7 @@
 // Thumbs do repost (12/12/2026) · 004 El Niño 1983. Bases em public/repost/ (geradas em código, sem IA):
 // A conflito-xvy: Brasil partido (IBGE), Sul ciano × sertão rachado · B cena-acao: mãos com torrão seco (LeoNunes, CC BY-SA 3.0)
 // C antes-depois (r1, histórico): Landsat 4 MSS 3 jul × 4 ago 1983. r2: B2 = sertão 2013 (Marina P P Lima, CC BY-SA 4.0, mostrada no vídeo em 4:17);
+// r3: B3 = mesma foto, texto "NEM METADE / DA CHUVA" (Mombaça, 0:28–0:32) no alto à direita, etiqueta embaixo à direita.
 // C3 documento-evidencia = hidrograma da cota diária real do Iguaçu em União da Vitória, out/1982–set/1983 (ANA 65310000; hidro-repost.js), normal 2,5 m (Defesa Civil) × 10,42 m em 18/07/1983.
 import React, { useState, useLayoutEffect } from 'react';
 import { AbsoluteFill, Img, staticFile, delayRender, continueRender } from 'remotion';
@@ -70,6 +71,15 @@ export const ThumbRepost = ({ v }) => {
         <div style={{ position: 'absolute', left: 60, top: 10, fontFamily: 'Anton', fontSize: 255, lineHeight: 1.0, color: C.amarelo, textShadow: sombra, ...stroke(16) }}>SEM ÁGUA<br /><span style={{ color: C.branco }}>NENHUMA</span></div>
         <div style={{ position: 'absolute', left: 70, top: 540, width: 700, height: 22, background: C.vermelho, boxShadow: '0 8px 20px rgba(0,0,0,0.5)' }} />
         <Etiqueta style={{ left: 40, bottom: 40, fontSize: 44 }}>SERTÃO (NE) · ESTIAGEM · 2013</Etiqueta>
+      </>}
+      {v === 'B3' && <>
+        <Img src={staticFile('repost/base-b2.jpg')} style={{ width: 1920, height: 1080 }} />
+        <AbsoluteFill style={{ background: 'linear-gradient(200deg, rgba(14,20,38,0.45) 0%, rgba(14,20,38,0.15) 35%, rgba(14,20,38,0) 55%)' }} />
+        <div style={{ position: 'absolute', right: 60, top: 20, textAlign: 'right', fontFamily: 'Anton', lineHeight: 1.0, color: C.branco, textShadow: sombra, ...stroke(16) }}>
+          <div style={{ fontSize: 235 }}>NEM <span style={{ color: C.amarelo }}>METADE</span></div>
+          <div style={{ fontSize: 235 }}>DA CHUVA</div>
+        </div>
+        <Etiqueta style={{ right: 40, bottom: 40, fontSize: 44 }}>SERTÃO (NE) · ESTIAGEM · 2013</Etiqueta>
       </>}
       {v === 'C3' && <>
         <AbsoluteFill style={{ background: 'linear-gradient(180deg, #16233F 0%, #0E1426 100%)' }} />

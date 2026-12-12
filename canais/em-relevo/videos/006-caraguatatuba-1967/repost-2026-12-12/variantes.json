@@ -15,31 +15,35 @@
       "thumb_descricao": "Sentinel-2 de 25/02/2023 em close das encostas de São Sebastião rasgadas em faixas laranja, elipse e seta vermelhas até o bairro, 'DEZENAS DE UMA VEZ'",
       "texto_thumb": "DEZENAS DE UMA VEZ",
       "arquivo": "thumb-A.jpg",
-      "status_r2": "REESCRITO (só texto da thumb)"
+      "status_r2": "REESCRITO (só texto da thumb)",
+      "status_r3": "MANTIDO (aprovado no crivo r2, 76)"
     },
     {
       "variante": "B",
       "titulo": "Caraguatatuba cresceu embaixo da serra que DESABOU em 1967",
       "caracteres": 58,
       "gatilho_titulo": "#10 perigo/ameaça (a cidade embaixo da serra que já caiu) + paradoxo",
-      "padrao_thumb": "mapa-lugar",
-      "thumb_descricao": "still do nosso mapa: planície de Caraguatatuba cercada de encostas > 40% em vermelho, pino + seta vermelha, etiqueta CARAGUATATUBA (SP), 'ERA FAZENDA' (sem ⚠, sem pergunta)",
-      "texto_thumb": "ERA FAZENDA",
+      "padrao_thumb": "cena-lugar",
+      "thumb_descricao": "foto real de Caraguatatuba vista do alto da serra (basiliovideo/Panoramio, Commons CC BY-SA 3.0, 2007): encosta de mata na frente, cidade inteira embaixo, mar atrás; seta vermelha do texto até a cidade; '135 MIL EMBAIXO' numa linha no alto (sem ⚠, sem pergunta, sem mapa/pino)",
+      "texto_thumb": "135 MIL EMBAIXO",
       "arquivo": "thumb-B.jpg",
-      "status_r2": "REESCRITO (só a thumb)"
+      "status_r2": "REESCRITO (só a thumb)",
+      "status_r3": "REESCRITO (só a thumb)"
     },
     {
       "variante": "C",
-      "titulo": "Litoral de SP: a chuva que NEM o satélite da NASA conseguiu medir",
-      "caracteres": 65,
-      "gatilho_titulo": "#13 mistério/inexplicável + #8 escondido com objeto concreto (o satélite da NASA estimou < 110 mm onde caíram 683)",
+      "titulo": "700 metros de parede a 6 km do mar: a ARMADILHA do litoral de SP",
+      "caracteres": 64,
+      "gatilho_titulo": "#2 número chocante com objeto concreto (a parede de 700 m a menos de 6 km do mar, 0:23/0:44) + perigo (armadilha)",
       "padrao_thumb": "cena-acao",
-      "thumb_descricao": "foto real ao nível do chão, sem pessoas: solo laranja arrancado na beira da estrada, Ubatuba (19/02/2023), seta vermelha na borda do asfalto, 'SEM CHÃO'",
-      "texto_thumb": "SEM CHÃO",
+      "thumb_descricao": "mesma foto real ao nível do chão (Ubatuba, 19/02/2023, CC BY 2.0): terra laranja descolada na beira da estrada; 'DESCOLOU' numa linha embaixo à esquerda, seta até a borda do asfalto, etiqueta no alto à esquerda",
+      "texto_thumb": "DESCOLOU",
       "arquivo": "thumb-C.jpg",
-      "status_r2": "REESCRITO (título e thumb)"
+      "status_r2": "REESCRITO (título e thumb)",
+      "status_r3": "REESCRITO (título e texto/diagramação da thumb)"
     }
   ],
-  "rodada": 2,
-  "nota_r2": "crivo r1 reprovou 0/3: A troca só o texto da thumb; B troca só a thumb (sem ⚠ e sem pergunta de moradia); C troca título e thumb. Versão r1 em historico/r1/."
+  "rodada": 3,
+  "nota_r2": "crivo r1 reprovou 0/3: A troca só o texto da thumb; B troca só a thumb (sem ⚠ e sem pergunta de moradia); C troca título e thumb. Versão r1 em historico/r1/.",
+  "nota_r3": "crivo r2 aprovou 1/3: A mantido; B troca só a thumb (foto real da cidade sob a serra + 135 MIL EMBAIXO, fora da diagramação da 005-C); C troca título (sai NASA, entra a parede de 700 m) e texto da thumb (sai SEM CHÃO). Versão r2 em historico/r2/."
 }

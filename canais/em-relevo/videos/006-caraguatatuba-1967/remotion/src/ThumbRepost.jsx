@@ -1,8 +1,9 @@
 // Repost 12/12/2026 (linha apelativa) · 006 Caraguatatuba 1967 × São Sebastião 2023 · 3 thumbs, 3 padrões, 3 heróis:
 // r2 (crivo r1): A só troca o texto; B tira ⚠ e pergunta; C troca foto e texto.
+// r3 (crivo r2): A mantido; B vira foto real da cidade sob a serra + "135 MIL EMBAIXO"; C mesma foto, "DESCOLOU" numa linha embaixo à esquerda.
 // A documento-evidencia: Sentinel-2 25/02/2023 (São Sebastião), elipse + seta vermelhas, "DEZENAS DE UMA VEZ"
-// B mapa-lugar: still do nosso mapa (planície de Caraguatatuba cercada de encostas > 40%), seta + pino, "ERA FAZENDA"
-// C cena-acao: solo laranja arrancado na beira da estrada, Ubatuba (Defesa Civil de Ubatuba/Gov. SP, CC BY 2.0, 19/02/2023), seta, "SEM CHÃO"
+// B (r3) cena-lugar: Caraguatatuba vista do alto da serra (Commons CC BY-SA 3.0, 2007), seta do texto para a cidade, "135 MIL EMBAIXO"
+// C cena-acao: solo laranja arrancado na beira da estrada, Ubatuba (Defesa Civil de Ubatuba/Gov. SP, CC BY 2.0, 19/02/2023), seta, "DESCOLOU" (r3)
 // Texto no código, sem IA. Bases em public/repost/ (cópia de ../repost-2026-12-12/base/).
 import React, { useState } from 'react';
 import { AbsoluteFill, Img, staticFile, delayRender, continueRender } from 'remotion';
@@ -52,34 +53,37 @@ export const ThumbRepost = ({ v }) => {
       <Etiqueta txt="SÃO SEBASTIÃO (SP) · FEV 2023" style={{ left: 40, bottom: 34 }} />
     </AbsoluteFill>
   );
+  // B (r3): foto real de Caraguatatuba vista do alto da serra (basiliovideo/Panoramio, Commons, CC BY-SA 3.0, 15/05/2007),
+  // 2816×2112 → 1920×1440, faixa y 170–1250: mar no alto (texto), cidade no meio, encosta da serra na frente
   if (v === 'B') return (
-    <AbsoluteFill style={{ background: '#000' }}>
-      <Img src={staticFile('repost/B-mapa-caraguatatuba.jpg')} style={{ position: 'absolute', width: 1920, height: 1080, filter: 'saturate(1.25) contrast(1.08)' }} />
-      <AbsoluteFill style={{ background: 'linear-gradient(135deg, rgba(10,14,30,0.82) 0%, rgba(10,14,30,0.45) 28%, rgba(10,14,30,0) 46%)' }} />
+    <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
+      <Img src={staticFile('repost/B-caraguatatuba-vista-da-serra-2007.jpg')} style={{ position: 'absolute', left: 0, top: -170, width: 1920, height: 1440, filter: 'saturate(1.6) contrast(1.38) brightness(0.95)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(10,14,30,0.92) 0%, rgba(10,14,30,0.7) 22%, rgba(10,14,30,0) 36%)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(0deg, rgba(5,15,8,0.55) 0%, rgba(5,15,8,0) 22%)' }} />
       <svg width={1920} height={1080} style={{ position: 'absolute', left: 0, top: 0 }}>
-        <path d="M 520 600 C 600 740, 780 740, 900 690" fill="none" stroke="#fff" strokeWidth={36} strokeLinecap="round" />
-        <path d="M 520 600 C 600 740, 780 740, 900 690" fill="none" stroke={COR.vermelho} strokeWidth={22} strokeLinecap="round" />
-        <polygon points="955,672 880,640 890,730" fill={COR.vermelho} stroke="#fff" strokeWidth={8} strokeLinejoin="round" />
-        <circle cx={957} cy={669} r={34} fill={COR.vermelho} stroke="#fff" strokeWidth={10} />
+        <path d="M 1640 250 C 1660 360, 1560 440, 1420 470" fill="none" stroke="#fff" strokeWidth={36} strokeLinecap="round" />
+        <path d="M 1640 250 C 1660 360, 1560 440, 1420 470" fill="none" stroke={COR.vermelho} strokeWidth={22} strokeLinecap="round" />
+        <polygon points="1340,482 1430,430 1435,520" fill={COR.vermelho} stroke="#fff" strokeWidth={8} strokeLinejoin="round" />
       </svg>
-      <Etiqueta txt="CARAGUATATUBA (SP)" style={{ left: 640, top: 432, width: 1010, whiteSpace: 'nowrap', textAlign: 'right', fontSize: 58, padding: '14px 24px', background: 'rgba(14,20,38,0.97)', border: '4px solid #fff' }} />
-      <div style={{ position: 'absolute', left: 50, top: 10, fontFamily: 'Anton', fontSize: 270, lineHeight: 0.98, color: COR.branco, textShadow: sombra, ...traco(16) }}>ERA</div>
-      <div style={{ position: 'absolute', left: 50, top: 268, fontFamily: 'Anton', fontSize: 270, lineHeight: 0.98, color: COR.amarelo, textShadow: sombra, ...traco(16) }}>FAZENDA</div>
+      <div style={{ position: 'absolute', left: 0, width: 1920, top: 4, textAlign: 'center', fontFamily: 'Anton', fontSize: 236, lineHeight: 1, whiteSpace: 'nowrap', textShadow: sombra, ...traco(16) }}>
+        <span style={{ color: COR.branco }}>135 MIL </span><span style={{ color: COR.amarelo }}>EMBAIXO</span>
+      </div>
+      <Etiqueta txt="CARAGUATATUBA (SP) · VISTA DA SERRA · 2007" style={{ left: 40, bottom: 34 }} />
     </AbsoluteFill>
   );
-  // C: foto 3840×2880 recortada em 16:9 (faixa y 360–2520), escala 0,5
+  // C (r3): foto 3840×2880 recortada em 16:9 (faixa y 360–2520), escala 0,5; 1 palavra numa linha EMBAIXO à esquerda, etiqueta no alto
+  // (r3: fora do alto-esquerda da 004-B r2 e do alto-direita da 004-B r3 "NEM METADE DA CHUVA")
   return (
     <AbsoluteFill style={{ background: '#000', overflow: 'hidden' }}>
       <Img src={staticFile('repost/C-ubatuba-estrada.jpg')} style={{ position: 'absolute', left: 0, top: -180, width: 1920, height: 1440, filter: 'saturate(1.2) contrast(1.06)' }} />
-      <AbsoluteFill style={{ background: 'linear-gradient(120deg, rgba(8,14,10,0.78) 0%, rgba(8,14,10,0.35) 28%, rgba(0,0,0,0) 45%)' }} />
+      <AbsoluteFill style={{ background: 'linear-gradient(0deg, rgba(10,14,30,0.88) 0%, rgba(10,14,30,0.55) 18%, rgba(10,14,30,0) 36%)' }} />
       <svg width={1920} height={1080} style={{ position: 'absolute', left: 0, top: 0 }}>
-        <path d="M 900 330 C 1150 300, 1330 400, 1400 540" fill="none" stroke="#fff" strokeWidth={36} strokeLinecap="round" />
-        <path d="M 900 330 C 1150 300, 1330 400, 1400 540" fill="none" stroke={COR.vermelho} strokeWidth={22} strokeLinecap="round" />
-        <polygon points="1430,610 1360,540 1450,515" fill={COR.vermelho} stroke="#fff" strokeWidth={8} strokeLinejoin="round" />
+        <path d="M 1060 880 C 1300 880, 1430 780, 1440 640" fill="none" stroke="#fff" strokeWidth={36} strokeLinecap="round" />
+        <path d="M 1060 880 C 1300 880, 1430 780, 1440 640" fill="none" stroke={COR.vermelho} strokeWidth={22} strokeLinecap="round" />
+        <polygon points="1450,560 1395,645 1490,650" fill={COR.vermelho} stroke="#fff" strokeWidth={8} strokeLinejoin="round" />
       </svg>
-      <div style={{ position: 'absolute', left: 50, top: 0, fontFamily: 'Anton', fontSize: 290, lineHeight: 0.98, color: COR.branco, textShadow: sombra, ...traco(16) }}>SEM</div>
-      <div style={{ position: 'absolute', left: 50, top: 280, fontFamily: 'Anton', fontSize: 290, lineHeight: 0.98, color: COR.amarelo, textShadow: sombra, ...traco(16) }}>CHÃO</div>
-      <Etiqueta txt="UBATUBA (SP) · 19 FEV 2023" style={{ left: 40, bottom: 34 }} />
+      <div style={{ position: 'absolute', left: 46, bottom: 4, fontFamily: 'Anton', fontSize: 260, lineHeight: 1, color: COR.amarelo, textShadow: sombra, ...traco(16) }}>DESCOLOU</div>
+      <Etiqueta txt="UBATUBA (SP) · 19 FEV 2023" style={{ left: 40, top: 34 }} />
     </AbsoluteFill>
   );
 };

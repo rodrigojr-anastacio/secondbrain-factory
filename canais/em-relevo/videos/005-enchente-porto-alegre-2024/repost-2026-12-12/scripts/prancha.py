@@ -22,7 +22,7 @@ grade(conc, 4, 320, 180).save(f'{P}/busca/mosaico-tema.jpg', quality=88)
 ordem = conc[:4] + [nossas[0]] + conc[4:5] + [nossas[1]] + conc[5:6] + [nossas[2]] + conc[6:11]
 g = grade(ordem, 7, 168, 94, 10, (15, 15, 15))
 titulos = {'A': 'PORTO ALEGRE Afundou com uma Chuva Que Caiu Longe Dali',
-           'B': 'PORTO ALEGRE Debaixo d\'Água: Passou o RECORDE de 1941',
+           'B': 'PORTO ALEGRE Superou 1941: O Que Aconteceu Com o Guaíba?',
            'C': 'PORTO ALEGRE Vive Numa ARMADILHA de Água (e Ela Continua Lá)'}
 W = 3 * 900 + 4 * 30
 S = Image.new('RGB', (W, 30 + 506 + 120 + g.height + 120), 'white'); d = ImageDraw.Draw(S)

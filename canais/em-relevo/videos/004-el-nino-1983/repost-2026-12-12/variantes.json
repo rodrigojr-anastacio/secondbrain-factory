@@ -14,18 +14,20 @@
       "arquivo": "thumb-A.jpg",
       "base": "limites estaduais IBGE, mapa feito em código (Python/PIL), sem IA",
       "status_r2": "MANTIDO",
-      "composicao_remotion": "RepostA"
+      "composicao_remotion": "RepostA",
+      "status_r3": "MANTIDO"
     },
     "B": {
       "titulo": "Um rio chegou a 10 METROS no Sul enquanto o sertão secava",
       "caracteres": 57,
       "gatilho": "número chocante (MANUAL §2 #2, pt 1,97×)",
       "padrao_thumb": "cena-acao",
-      "texto_thumb": "SEM ÁGUA NENHUMA",
+      "texto_thumb": "NEM METADE / DA CHUVA",
       "arquivo": "thumb-B.jpg",
       "base": "Marina P P Lima / Wikimedia Commons, CC BY-SA 4.0 (Sert%C3%A3o_%C3%A1rido.JPG), mostrada no vídeo em 4:17; rótulo na thumb: SERTÃO (NE) · ESTIAGEM · 2013",
       "status_r2": "título MANTIDO, thumb REESCRITA",
-      "composicao_remotion": "RepostB2"
+      "composicao_remotion": "RepostB3",
+      "status_r3": "título e foto MANTIDOS; texto da thumb REESCRITO (NEM METADE / DA CHUVA, pago 0:28–0:32), bloco no alto à direita, etiqueta embaixo à direita"
     },
     "C": {
       "titulo": "1983, o ano em que o sertão passou FOME e o Sul AFUNDOU",
@@ -36,8 +38,9 @@
       "arquivo": "thumb-C.jpg",
       "base": "hidrograma da cota diária do rio Iguaçu em União da Vitória, out/1982–set/1983 (ANA HidroWeb 65310000), desenhado em código; normal 2,5 m (Defesa Civil); pico 10,42 m em 18/07/1983",
       "composicao_remotion": "RepostC3",
-      "status_r2": "REESCRITO (título e thumb)"
+      "status_r2": "REESCRITO (título e thumb)",
+      "status_r3": "MANTIDO"
     }
   },
-  "rodada": 2
+  "rodada": 3
 }

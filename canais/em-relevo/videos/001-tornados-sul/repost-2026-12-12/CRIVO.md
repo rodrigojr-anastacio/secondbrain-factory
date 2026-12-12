@@ -1,63 +1,52 @@
-# Crivo em-relevo/001-tornados-sul (REPOST) · rodada 1 · 12/12/2026
-Conferido: videos.list (18 ids: bcLEB33i_zE, yFS5GCrApNc, 9TAVaaZRkSM, E1pA1qgl6kI, N9U-HFY5XRE, A5HDIMb6e7Q, TVy9lrcW00U, 7Xd4WM80Lj4, 7GE2xL75W7Q, 2QKUupSi4Bg, TfTiDfsKK04, avrrP_c5cW8, UmQIpPj5i4Y, xpBOF8FXXHM, UJLGy0ifttg, x_xE2HyxQE0, iiXXJfwb5Nk, GAqJernzbyM: views e datas batem com a PROPOSTA, diferença < 0,1%); medianas recalculadas de `busca/canal_*.json` (Por Dentro do Mato 15 mil, oBRANOX 1,05 mil com 10 vídeos, Rogerdautry 17 mil, uboppres 25,5 mil, Além do Mapa 1,4 mil, Mundo Entrópico 39,5 mil, Maringá Histórica 1,75 mil: batem; Professor Vulcano 21 mil e g1 32 mil vêm da mineração, aceitas); `out/legendas-v2.srt` (versão publicada) lida nos trechos citados; PRANCHA.jpg (168 px entre 11 concorrentes), mosaico-tema; vizinhas: repost 002/004/005/006 de hoje + `entrega/thumb-*` 003–011; MANUAL apelativo 12/12; RUBRICA.
+# Crivo em-relevo/001-tornados-sul · REPOST 12/12/2026 · rodada 2 · 12/12/2026
+Conferido: videos.list (18 ids: bcLEB33i_zE, yFS5GCrApNc, 9TAVaaZRkSM, E1pA1qgl6kI, N9U-HFY5XRE, A5HDIMb6e7Q, TVy9lrcW00U, 7Xd4WM80Lj4, 7GE2xL75W7Q, 2QKUupSi4Bg, TfTiDfsKK04, avrrP_c5cW8, UmQIpPj5i4Y, xpBOF8FXXHM, UJLGy0ifttg, x_xE2HyxQE0, iiXXJfwb5Nk, GAqJernzbyM; views batem com a PROPOSTA, diferença < 0,2%) · medianas recalculadas dos `busca/canal_*.json` (Por Dentro do Mato 15 mil, oBRANOX 1,05 mil com 10 vídeos, Rogerdautry 17 mil, Além do Mapa 1,4 mil, Mundo Entrópico 39,5 mil, Maringá Histórica 1,75 mil: batem) e do `miner-em-relevo-2026-12-11` (Vulcano 21 mil) · `busca/mosaico-tema.jpg` + `PRANCHA.jpg` (168 px) + thumbs das refs (`busca/refs/`) · legenda publicada `out/legendas-v2.srt` (timestamps conferidos um a um) · bíblia `README.md`, `titulo.md`, `thumb.md` · MANUAL apelativo, RUBRICA · vizinhas: `entrega/thumb-*` 008–011 e as 12 thumbs de repost do dia (002/004/005/006, versões 11:53–13:36) · COORDENACAO-R2/R3.
+Rodada 2: os 3 pares têm thumb [REESCRITO] → os 3 avaliados inteiros.
 
-## Par A: REPROVADO — "Tornado de 250 km/h em MARINGÁ: onde o PRÓXIMO pode cair?" + Thumb A (padrão `cena-acao`)
-Ficha RUBRICA · portões: políticas ok · bíblia ok (desvio apelativo permitido) · promessa ok no texto, **falha na foto** · refs ok
-T1 9 — Maringá + 250 km/h, concreto | T2 7 — "onde o próximo" é lacuna específica; a resposta honesta ("ninguém prevê onde", arco de regiões) existe | T3 7 (57 car.) | T4 8 — ninguém do tema usa "o próximo" + cidade, sem "corredor" | T5 8 — número extremo
-H1 7 — "nuvem escura sobre cidade, pergunta" | H2 8 — "SUA CIDADE?" lê a 168 px | H3 7 — ameaça pendente sobre prédios | H4 7 — a de texto mais forte na grade, mas fica entre várias fotos de tempestade | P1 8 — título dá o caso, thumb transfere a ameaça ao espectador
-Total 76/100 → passaria na nota, reprova no portão da foto.
-0 Assunto em < 1 s: ok — "Tornado… MARINGÁ" nas 5 primeiras palavras.
+## Par A: APROVADO — "Tornado de 250 km/h em MARINGÁ: onde o PRÓXIMO pode cair?" + Thumb A (padrão `cena-acao`)
+0 Assunto em < 1 s: ok — "Tornado" é a 1ª palavra e "MARINGÁ" em caixa alta; a thumb mostra tempestade sobre cidade.
+0b Nome pouco conhecido: n/a (Maringá é cidade conhecida no público do tema; o caso tem 504 mil na TV).
+1 Evidência: título ok — ameaça ao espectador no tema: bcLEB33i_zE 141.272 (9,4×), yFS5GCrApNc 30.701 (29×, canal de 10 vídeos: frágil), 9TAVaaZRkSM 59.504 (3,5×). Thumb ok — N9U-HFY5XRE 516.474 (151,7×, na bíblia; 02/11/2025 = 405 d, no limite), yFS5GCrApNc (funil escuro + texto, 29×).
+2 Promessa: ok — "250 km/h em Maringá" pago em 0:00–0:06 (e 1:01–1:30, 8:20 "até 253 km/h"); "onde o próximo" armado em 0:41 ("Qual o risco de voltar a acontecer?") e pago em 7:43–8:02 (arco das regiões expostas + norte do PR/Campos Gerais + "ninguém consegue prever onde cai o próximo… dá para prever os dias de risco"). Resposta honesta e não um ponto no mapa, mas responde. "SUA CIDADE?" pago em 8:58–9:08 (F3/F4 sobre "uma Chapecó, uma Maringá") e 9:15–9:52 (o que fazer). Foto de Piracicaba com rótulo "PIRACICABA (SP) · JAN 2025": não se passa por Maringá.
+3 Par como peça só: ok — o título dá o caso e pergunta "onde"; a thumb devolve a pergunta para o espectador ("a sua"). Sem palavra repetida.
+4 Celular: ok — 1 foco (base escura sobre o prédio, elipse), 2 palavras gigantes, amarelo no céu claro; a 168 px lê "SUA CIDADE?" e é a única foto de rua com prédio da grade (as outras são funil no campo, TV ou rosto). Rótulo some a 168 px (aceitável: o título dá o caso).
+5 Diferenciação: título — ninguém do tema usa "o próximo" + cidade; sem "corredor" · thumb — sem funil, sem rosto, sem TV.
+6 Regras: 57 caracteres; sem morte e sinônimos; sem vítima/dano; crédito CC BY 4.0 na descrição; rótulo LUGAR · DATA conforme a bíblia.
+7 Faz sentido: sim. Quem viu os vídeos de TV do mosaico (funil, câmera de segurança) ganha aqui uma pergunta sobre si mesmo com número e lugar concretos; é o único par que oferece "e eu?".
+Ficha RUBRICA · portões ok · T1 9 (250 km/h + Maringá) | T2 8 (onde o próximo, não sim/não) | T3 7 (57) | T4 8 | T5 8 · H1 8 ("nuvem escura sobre prédio, pergunta") | H2 8 (lê a 168) | H3 7 (ameaça pendente, sem a causa visível) | H4 7 (destaca-se; mesma família de receita da 005-A) | P1 8 · **78/100**
+Pararia o polegar a 168 px entre 11? Sim (amarelo + pergunta pessoal entre telas de TV). O vídeo paga? Sim.
+Atenção (não reprova): a receita "foto em tela cheia + elipse vermelha + 2 linhas branco/amarelo embaixo à direita + rótulo" é a mesma da 005-A "AEROPORTO SUBMERSO"; a COORDENACAO-R3 a reserva só para 001-A e 005-A, e o item 8 passa (herói e tipo de texto diferentes: nuvem × avião, pergunta × afirmação). Evitar publicar as duas na mesma semana.
+
+## Par B: APROVADO — "O Brasil bateu RECORDE de tornados. Culpa de quem?" + Thumb B (padrão `numero-estatistica`)
+0 Assunto em < 1 s: ok — "tornados" nas 6 primeiras palavras; na thumb a grade de funis + "92" (a 168 px os funis viram textura; o título identifica).
 0b Nome pouco conhecido: n/a.
-1 Evidência: título ok (bcLEB33i_zE 141.272, 9,4×; yFS5GCrApNc 30.699, 29× frágil; 9TAVaaZRkSM 59.504, 3,5×) · thumb ok (N9U-HFY5XRE 516.474; A5HDIMb6e7Q 643.029, 20×).
-2 Promessa: **falha (foto)** — o texto é pago: 250 km/h e Maringá em 0:00–0:06 e 1:10–1:30; "onde o próximo" em 0:41 (pergunta) e 7:43–8:07 (arco + "ninguém consegue prever onde cai o próximo… mas dá para prever os dias de risco"); "SUA CIDADE?" em 8:58–9:08 e 9:30. Mas a foto é Piracicaba (SP), jan/2025, uma cidade específica com prédio reconhecível, e o título do par diz "em MARINGÁ": lido junto, o par apresenta a foto como Maringá. O público que mais busca o tema é de Maringá/Sul e vê na hora que não é a cidade dele → regra do repost: foto que se passa por outro lugar sem rótulo = reprova.
-3 Par como peça só: ok — caso no título, ameaça na thumb, sem repetir ideia.
-4 Celular: ok — 2 palavras grandes, contraste, 1 foco (a elipse marca a base da nuvem, coerente com "nuvem baixa e escura girando", 9:30).
-5 Diferenciação: título ok · thumb ok no tema (sem funil de campo nem rosto).
-6 Regras: ok (57 car.; sem palavra proibida; sem vítima/dano).
-7 Faz sentido (o par): sim, pararia o polegar — o caso real mais famoso + "e a sua?" é o melhor gatilho do lote; só não pode enganar o morador de Maringá.
-Pararia o polegar a 168 px? Sim. O vídeo paga? Sim no texto; a foto precisa de rótulo.
-Correção pedida (só a thumb, mínima): rótulo honesto pequeno no padrão do canal (caixa escura no canto inferior, como "SÃO SEBASTIÃO (SP) · FEV 2023" das vizinhas): "PIRACICABA (SP) · JAN 2025" — ou trocar por foto CC real de Maringá 02/11 com o mesmo enquadramento. Manter texto, elipse e título.
-Risco de vizinha (não conta nesta rodada, pelo aviso do orquestrador): a 002-C de hoje ("CADÊ MANAUS?") é a mesma composição — foto de skyline + elipse vermelha no céu + pergunta de 2 palavras amarelo/branco. Se a 002-C não for refeita, as duas viram vizinhas repetidas; conferir na r2.
-
-## Par B: REPROVADO — "O Brasil bateu RECORDE de tornados. Culpa de quem?" + Thumb B (padrão `numero-estatistica`)
-Ficha RUBRICA · portões: políticas ok · bíblia ok · promessa ok · refs ok
-T1 6 — "recorde de tornados" é concreto, mas é manchete de TV (sem lugar, sem número no título) | T2 7 — "culpa de quem?" abre lacuna de culpa (não é sim/não) | T3 10 (50 car.) | T4 7 — recorde já é manchete no tema (TV Cultura), a acusação diferencia | T5 7 — recorde
-H1 8 — "92 tornados em grade branca" | H2 8 — "92" lê; a grade vira textura de listras a 168 px | **H3 5** — infográfico frio: ícones navy pequenos em fundo branco, nenhum perigo, nenhum desfecho pendente; é a thumb "limpinha" que a linha apelativa manda abandonar | H4 8 — a única clara da grade, salta | P1 7 — o "92" dá o tamanho do recorde, mas ecoa a ideia do título (recorde = número)
-Total 73/100, H3 < 6 → REPROVADO.
-0 Assunto em < 1 s: ok pelo título ("RECORDE de tornados", palavras 4–6); a thumb sozinha a 168 px não diz que é tornado (os ícones somem).
-0b: n/a.
-1 Evidência: título ok (A5HDIMb6e7Q 643.029, 20×, pergunta de culpa; 7Xd4WM80Lj4 414.573, 19,7×, estaca extrema; TVy9lrcW00U 42.467, 1,5×) · thumb ok (7GE2xL75W7Q 932.099, 44×; 2QKUupSi4Bg 798.043, 38×; TfTiDfsKK04 56.516, 3,3×).
-2 Promessa: ok, no limite — "como nunca antes?" (0:33) e "Por que isso está acontecendo?" (0:39) armam no 1º minuto; recorde 92 em 3:49 (36%); culpa: câmeras/relatos 3:56–4:15, Amazônia+Andes 4:36–6:19, El Niño 6:22–6:58, aquecimento/IPCC 7:00–7:11, fecho 10:10 ("estamos vendo cada um deles"). Resposta honesta, sem culpado único: pago.
-3 Par como peça só: ok com ressalva (thumb repete a ideia "recorde" em número).
-4 Celular: legível, mas sem emoção (ver H3).
-5 Diferenciação: título ok · thumb ok (grade de ícones nunca usada no canal).
-6 Regras: ok (50 car.).
-7 Faz sentido (o par): talvez — entre funis reais, TV e rostos assustados, o branco chama o olho, mas não dá medo nem urgência; o polegar para e segue.
-Pararia o polegar a 168 px? Talvez (só pelo contraste). O vídeo paga? Sim.
-Correção pedida (thumb; manter o conceito número + "EM 1 ANO", reservado ao 001-B): pôr tensão na imagem sem virar a 002-B — p.ex. os 92 funis escalando de navy para vermelho até o último em alerta, ou fundo escuro de tempestade com os funis em branco e o "92" estourando, ou meia foto real de funil (CC) + a contagem; 1 marcador vermelho no último ícone. Título pode ficar; se mexer, colocar o "Brasil/Sul" + número antes da pergunta (T1).
+1 Evidência: título ok — pergunta de culpa no nicho: A5HDIMb6e7Q 643.029 (20×); estaca extrema no tema: 7Xd4WM80Lj4 414.630 (19,7×); TVy9lrcW00U 42.467 (1,5×); pergunta que acusa (MANUAL §2: Geobrasil 59–64×). Thumb ok — grade de ícones de tornado: 7GE2xL75W7Q 932.165 (44×) e 2QKUupSi4Bg 798.189 (38×) (conferido nas thumbs: catálogo em grade, não contagem, mas mesmo recurso visual); número gigante no tema: TfTiDfsKK04 56.516 (3,3×).
+2 Promessa: ok, com ressalva — o 92 só é dito em 3:49 (36%), mas a promessa central (recorde/"como nunca antes" + "por quê") é armada em 0:26–0:39 ("7 tornados confirmados em 6 dias… como nunca antes? Por que isso está acontecendo?") e sustentada em 3:47–7:11 (câmera no bolso + plataforma desde 2018 + relatos ×10, "não há consenso" 4:15; El Niño 6:22–6:58; aquecimento global 7:00–7:11) e no fecho 10:00–10:12. "Culpa de quem?" tem resposta com 3 suspeitos e veredito honesto.
+3 Par como peça só: ok — o título acusa e diz "recorde"; a thumb dá o tamanho (92, em 1 ano), que não está no título.
+4 Celular: ok — "92" amarelo enorme + faixa vermelha "EM 1 ANO" lê a 168 px; única da grade sem foto/mapa/rosto. Fundo escuro, mas não é mapa e tem contraste próprio.
+5 Diferenciação: título — o recorde no tema é manchete de TV ("pode bater recorde"); acusação é nossa · thumb — nenhuma do tema nem do canal tem grade de contagem; 010-C ("2× DIAS QUENTES?") é número sobre foto clara, outra composição; 004-C ("4 VEZES O NORMAL") é gráfico de linha.
+6 Regras: 50 caracteres; sem morte e sinônimos; número em só 1 das 3 thumbs (bíblia). Fundo escuro em vez de "foto ou fundo claro" (tabela de padrões do `thumb.md`): desvio aceitável — a regra visa o mapa escuro que some; aqui o herói é um número brilhante e a grade em degradê, legível a 168 px na PRANCHA.
+7 Faz sentido: sim. Entre telas de funil e repórter, um "92" gritado com escalada para o vermelho e uma acusação no título é a única promessa de explicação do recorde.
+Ficha RUBRICA · portões ok · T1 7 | T2 7 (culpa de quem: lacuna clara) | T3 10 (50) | T4 7 | T5 8 (recorde) · H1 7 ("92 tornados escalando para vermelho") | H2 8 | H3 6 (perigo crescente pelo degradê, estático) | H4 8 | P1 8 · **76/100**
+Pararia o polegar a 168 px? Sim, pelo número (é a única tipográfica da grade). O vídeo paga? Sim (armado em 0:26–0:39, pago de 3:47 a 7:11).
 
 ## Par C: REPROVADO — "Por que a Amazônia e os Andes fabricam TORNADOS no Sul?" + Thumb C (padrão `mapa-lugar`)
-Ficha RUBRICA · portões: políticas ok · bíblia ok · promessa ok · refs ok
-T1 9 — dois culpados concretos e improváveis | T2 8 — paradoxo concreto (floresta + cordilheira → tornado no Sul) | T3 7 (55 car.) | T4 8 — sem colisão; os "por que o Sul tem tornados" do tema são rótulo | T5 7 — contraste de escala/distância
-H1 7 — "Sul em satélite, sete X" | H2 7 — X e texto leem; os 5 X do oeste viram um borrão | **H3 5** — marcas estáticas sobre mapa, sem ameaça pendente | **H4 5** — na grade cai entre "ALGUÉM ESTÁ PREPARADO?" (Sul em mapa com vermelho) e "NINGUÉM ESPERAVA POR ISSO" (mapa + seta): mais um mapa do Sul marcado, o olho não pega primeiro | P1 7 — título dá a causa distante, thumb dá o efeito; mas a thumb não mostra nem Amazônia nem Andes, o paradoxo do título fica sem imagem
-Total 70/100, H3 e H4 < 6 → REPROVADO.
-0 Assunto em < 1 s: ok — PR/SC/RS + "TORNADOS" no título.
-0b: n/a.
-1 Evidência: título ok (avrrP_c5cW8 2.104.558, 42×; UmQIpPj5i4Y 1.030.258, 20,5×; xpBOF8FXXHM 1.269.020) — nicho amplo declarado · thumb ok (x_xE2HyxQE0 91.926, 66×; iiXXJfwb5Nk 180.419, 4,6×).
-2 Promessa: ok — pergunta em 0:39; pagamento 4:36–5:02 (Amazônia → jato → Andes → "rio invisível"), 5:05–6:19 (frente fria, cisalhamento, 4 ingredientes), 10:00. "Fabricam" exagera o tom (2 de 4 ingredientes), aceitável na linha apelativa. Pagamento central só aos 44%; o "UMA SEMANA" da thumb cobre o começo (0:26, 0:53–3:07), então o par vende o vídeo todo.
-3 Par como peça só: ok.
-4 Celular: legível; destaque fraco no mosaico (ver H4).
-5 Diferenciação: título ok · thumb: mesma gramática de Além do Mapa/Mundo Entrópico; o satélite natural não basta a 168 px.
-6 Regras: ok (55 car.). É o padrão dominante da grade do canal (satélite + 2 palavras); aceitável por ser só 1 de 3.
-7 Faz sentido (o par): talvez — o título é forte, a thumb é a mais genérica das três e se perde entre os mapas dos concorrentes.
-Pararia o polegar a 168 px? Não com esta thumb. O vídeo paga? Sim.
-Correção pedida (só a thumb): mostrar o paradoxo do título — América do Sul em satélite com uma seta/faixa laranja-vermelha grossa saindo da Amazônia, colando nos Andes e descendo até o Sul, onde explodem os X (o "rio invisível", 5:02); texto curto que acusa a origem, p.ex. "DA AMAZÔNIA?" (evitar "VEIO DA SERRA", que é da 006-C, e "UMA NOITE", da 006). Assim deixa de ser "mapa do Sul marcado" e casa com o título.
+0 Assunto em < 1 s: falha leve — "TORNADOS" é a 8ª palavra e a thumb não tem nada de tornado (os 7 X a 168 px são pontos vermelhos); quem bate o olho vê "mapa da América do Sul com seta". Aceitável só porque o título é curto; somado ao item 3, pesa.
+0b Nome pouco conhecido: n/a.
+1 Evidência: título ok — "Por que [paradoxo concreto]?": avrrP_c5cW8 2.104.558 (42×), UmQIpPj5i4Y 1.030.258 (20,5×), xpBOF8FXXHM 1.269.289 (15,4×), UJLGy0ifttg 733.676. Thumb ok no número — x_xE2HyxQE0 91.926 (66×), iiXXJfwb5Nk 180.419 (4,6×); mas ver item 5.
+2 Promessa: ok — armada em 0:39 ("Por que isso está acontecendo?"), paga em 4:36–5:02 (Amazônia → jato de baixos níveis → parede dos Andes → Sul, "rio invisível de umidade"), 6:11–6:19 (os 4 ingredientes) e 10:00–10:04. "Fabricam" simplifica (2 de 4 ingredientes), dentro do tom permitido.
+3 Par como peça só: **falha** — o título **afirma** que a Amazônia e os Andes fabricam os tornados; a thumb **pergunta** "DA AMAZÔNIA?" e ainda escreve "AMAZÔNIA" e "ANDES" como rótulos. É a mesma palavra e a mesma ideia do título, só que em forma de pergunta já respondida por ele (a bíblia, lições do 008: "texto que repete a ideia do título é reprovado mesmo trocando a palavra"; aqui nem troca). Thumb e título não somam: dizem a mesma coisa duas vezes.
+4 Celular: ok na leitura (texto e seta grandes a 168 px), fraco no foco: seta + 7 X + 2 rótulos + contornos.
+5 Diferenciação: thumb **falha** — na grade do tema (PRANCHA), a vizinha imediata é o Além do Mapa "NINGUÉM ESPERAVA POR ISSO" (x_xE2HyxQE0, 66×): **continente em satélite + seta grossa curva cravando no Sul**. A nossa troca o Sul vermelho e o funil por X vermelhos e a seta branca por laranja, mas a 168 px lê como a mesma peça, mais apagada (verde/marrom contra o vermelho saturado dela). A bíblia lista essa composição em "Não fazer" ("continente de satélite + Sul vermelho + funil, composição do Além do Mapa"). A PROPOSTA diz que "os do tema mostram só o Sul": falso para o Além do Mapa, que mostra o continente com os Andes. Título ok.
+6 Regras: 55 caracteres; sem morte e sinônimos; satélite NASA domínio público; vizinhas de repost do dia ok (COORDENACAO-R3 aceita 001-C e 005-C como os 2 satélites com marca vermelha).
+7 Faz sentido: talvez → não. Quem viu o Além do Mapa ao lado tem a versão mais forte da mesma imagem; e o texto da thumb não acrescenta nada ao título.
+Ficha RUBRICA · portões: bíblia em dúvida ("Não fazer" quase literal) · T1 8 | T2 8 | T3 7 (55) | T4 8 | T5 7 · H1 6 ("seta da Amazônia ao Sul") | H2 7 | H3 5 (mapa didático, sem tensão) | H4 5 (lembra o Além do Mapa, vizinho) | P1 3 (repete "AMAZÔNIA" e a ideia do título) · **64/100** → reprova (P1 < 7, H3/H4 < 6).
+Pararia o polegar a 168 px? Menos que o Além do Mapa ao lado. O vídeo paga? Sim.
+Correção pedida (só a thumb C; título mantém): (1) **texto que acrescente**, não que repita: o título já nomeia os dois culpados, a thumb dá a imagem do mecanismo, ex. "RIO NO CÉU" / "RIO INVISÍVEL" (pago 5:02) ou outra de 1–2 palavras sem "Amazônia/Andes"; tirar os rótulos AMAZÔNIA/ANDES ou reduzir a 1 rótulo pequeno de lugar. (2) **sair da "seta curva cravando no Sul"** do Além do Mapa: herói = a **faixa de umidade larga e brilhante** (rio translúcido ciano→laranja) colada à parede dos Andes, em recorte mais fechado/oblíquo (Bolívia–Paraguai, Andes nevados grandes no quadro), com o Sul só como destino contornado em branco na borda; sem X miúdos. Continua satélite NASA (permitido pela COORDENACAO-R3) e tem de seguir distinta de 005-C e 006-B; número fica fora (já está no B).
 
-## Diferenciação entre as 3 thumbs: ok — A "foto de tempestade sobre cidade" / B "grade de funis, número gigante" / C "satélite do Sul com X". Três elementos dominantes e três tipos de texto distintos; A e B fogem do padrão dominante do canal (satélite/mapa + 2 palavras). `variantes.json` existe e bate com a PROPOSTA. Nenhuma repete vizinha, exceto o risco A × 002-C apontado no Par A. Gatilhos dos títulos: 3 diferentes (perigo+número / recorde+culpa / por que+paradoxo), nenhum soft.
+## Diferenciação entre as 3 thumbs: ok — A "foto de nuvem escura sobre prédio" / B "grade de funis com número 92" / C "continente em satélite com seta". Padrões declarados distintos (`cena-acao`, `numero-estatistica`, `mapa-lugar`), heróis e tipos de texto distintos; `variantes.json` existe e bate com a PROPOSTA; A e B fogem do padrão dominante do canal (satélite + palavra amarela embaixo à direita: 008-A, 009-A, 011-A, 005-C do dia); nenhuma repete vizinha pelo critério do item 8 (001-A × 005-A: mesma receita, herói e texto diferentes, ver Par A). "SUA CIDADE?" só no 001-A e "número + EM 1 ANO" só no 001-B, como manda a coordenação.
 
-## Obrigações para o roteiro: suficientes — é repost (vídeo fixo); a tabela de timestamps da PROPOSTA §4 confere com a `legendas-v2.srt`.
+## Obrigações para o roteiro: suficientes (repost: vídeo não muda) — a §4 da PROPOSTA mapeia cada promessa a timestamps reais da `legendas-v2.srt`, conferidos; o B é o mais tardio (92 em 3:49), coberto pelo gancho de 0:26–0:39.
 
-## Veredito: REPROVADO (0 de 3) — rodada 1 de 3
-- Par A: só a thumb — rótulo honesto "PIRACICABA (SP) · JAN 2025" (ou foto CC real de Maringá); título e texto ficam. Na r2, conferir se a 002-C ("CADÊ MANAUS?", skyline + elipse + pergunta) foi refeita, senão é vizinha repetida.
-- Par B: thumb sem tensão (H3 5): manter "92 / EM 1 ANO" e pôr perigo na imagem (funis escalando para vermelho, fundo de tempestade ou foto real de funil + marcador vermelho).
-- Par C: thumb genérica entre os mapas do tema (H3 5, H4 5): trocar por América do Sul com a seta Amazônia → Andes → Sul e os X no fim, texto tipo "DA AMAZÔNIA?".
+## Veredito: REPROVADO (2 de 3) — rodada 2 de 3
+- Par A: aprovado (78/100). Par B: aprovado (76/100).
+- Par C: refazer só a thumb C. O texto "DA AMAZÔNIA?" e os rótulos repetem palavra e ideia do título (P1 3); e "continente em satélite + seta curva cravando no Sul" lê, a 168 px, como o Além do Mapa vizinho na grade (66×; está no "Não fazer" da bíblia). Trocar por texto que acrescente (ex.: "RIO NO CÉU", pago em 5:02) e por um herói próprio: a faixa de umidade larga colada aos Andes, em recorte fechado, sem a seta no Sul e sem X miúdos. Título C mantém.

@@ -11,16 +11,18 @@
    "texto_thumb": "AEROPORTO SUBMERSO",
    "arquivo": "thumb-A.jpg",
    "base": "Ricardo Stuckert/PR, Wikimedia Commons, CC BY-SA 2.0",
-   "status_r2": "REESCRITO (só o texto da thumb)"
+   "status_r2": "REESCRITO (só o texto da thumb)",
+   "status_r3": "MANTIDO"
   },
   "B": {
-   "titulo": "PORTO ALEGRE Debaixo d'Água: Passou o RECORDE de 1941",
-   "gatilho": "estaca extrema/recorde (#12) + número na thumb (#2)",
+   "titulo": "PORTO ALEGRE Superou 1941: O Que Aconteceu Com o Guaíba?",
+   "gatilho": "\"O que aconteceu com…\" (#7, pt 2,99×) + recorde (#12) no título; número na thumb (#2)",
    "padrao_thumb": "numero-estatistica",
    "texto_thumb": "GUAÍBA 5,35 m",
    "arquivo": "thumb-B.jpg",
    "base": "Gustavo Garbino/PMPA, Wikimedia Commons, licença Attribution (Mercado Público, 05/05/2024)",
-   "status_r2": "REESCRITO (par inteiro)"
+   "status_r2": "REESCRITO (par inteiro)",
+   "status_r3": "REESCRITO (só o título; thumb: rótulo 1941 da régua trocado pela cota de inundação 3 m)"
   },
   "C": {
    "titulo": "PORTO ALEGRE Vive Numa ARMADILHA de Água (e Ela Continua Lá)",
@@ -29,8 +31,9 @@
    "texto_thumb": "DESCEU TUDO",
    "arquivo": "thumb-C.jpg",
    "base": "NASA GPM IMERG (GES DISC) + NASA Blue Marble NG via GIBS, domínio público; limites IBGE",
-   "status_r2": "MANTIDO"
+   "status_r2": "MANTIDO",
+   "status_r3": "MANTIDO"
   }
  },
- "rodada": 2
+ "rodada": 3
 }

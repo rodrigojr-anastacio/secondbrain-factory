@@ -72,7 +72,7 @@ export const ThumbRepost = ({ v }) => {
       <Txt x={50} y={800} size={250} cor={C.branco}>TUDO</Txt>
     </AbsoluteFill>
   );
-  // B (r2): Mercado Público ilhado (05/05/2024) + régua do Guaíba: 1941 = 4,76 m × 2024 = 5,35 m (cais Mauá).
+  // B (r3): Mercado Público ilhado (05/05/2024) + régua do Guaíba: cota de inundação 3,00 m × 2024 = 5,35 m (cais Mauá). Sem 1941 (fica no título).
   const y0 = 985, mpx = 148; // 0 m na régua e px por metro
   const Y = (m) => y0 - m * mpx;
   return (
@@ -88,12 +88,12 @@ export const ThumbRepost = ({ v }) => {
           </g>
         ))}
         <rect x={1666} y={Y(5.35)} width={80} height={y0 - Y(5.35)} fill={C.ciano} opacity={0.55} />
-        <line x1={1560} y1={Y(4.76)} x2={1800} y2={Y(4.76)} stroke={C.branco} strokeWidth={10} strokeDasharray="22 14" />
+        <line x1={1560} y1={Y(3)} x2={1800} y2={Y(3)} stroke={C.branco} strokeWidth={10} strokeDasharray="22 14" />
         <line x1={1530} y1={Y(5.35)} x2={1820} y2={Y(5.35)} stroke={C.contorno} strokeWidth={26} />
         <line x1={1530} y1={Y(5.35)} x2={1820} y2={Y(5.35)} stroke={C.vermelho} strokeWidth={16} />
       </svg>
       <Chip x={1290} y={Y(5.35) - 38} size={40} bg={C.vermelho}>2024</Chip>
-      <Chip x={1330} y={Y(4.76) - 6} size={34} bg={C.branco} cor={C.contorno}>1941</Chip>
+      <Chip x={1150} y={Y(3) - 6} size={32} bg={C.branco} cor={C.contorno}>COTA DE INUNDAÇÃO</Chip>
       <Txt x={56} y={30} size={150} cor={C.branco}>GUAÍBA</Txt>
       <Txt x={48} y={168} size={330}>5,35 m</Txt>
       <Chip x={40} y={1000} size={30}>MERCADO PÚBLICO · PORTO ALEGRE · 5 MAI 2024</Chip>

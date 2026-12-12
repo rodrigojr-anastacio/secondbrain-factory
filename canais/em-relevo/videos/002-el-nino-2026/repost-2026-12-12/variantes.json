@@ -1,10 +1,38 @@
 {
  "video": "em-relevo/002-el-nino-2026",
- "rodada": 2,
+ "rodada": 3,
  "youtube_videos_id": 17,
  "youtube_id_antigo": "FeSLzHvlkbo",
  "data": "2026-12-12",
- "A": {"titulo": "O Pacífico SUFOCOU Manaus e ENCHARCOU Santa Catarina. E agora?", "status_r2": "titulo MANTIDO, thumb REESCRITA", "gatilho": "verbo físico forte + lugar reconhecível + lacuna do agora (escalada)", "padrao_titulo": "agente + verbo físico + 2 lugares + 'E agora?'", "padrao_thumb": "cena-acao", "texto_thumb": "NÃO ACABOU", "base_thumb": "foto real queimada noturna, Apuí (AM), 10/08/2020, Bruno Kelly/Amazônia Real, CC BY 2.0, rótulo 'APUÍ (AM) · AGO 2020'", "arquivo": "thumb-A.jpg", "recomendado": true},
- "B": {"titulo": "Por que um vento a 10 mil km daqui ALAGA Santa Catarina?", "status_r2": "REESCRITO (par inteiro)", "gatilho": "#9 'por que' com paradoxo concreto (distância × efeito) + #10 perigo", "padrao_titulo": "por que + causa distante + verbo físico + lugar", "padrao_thumb": "mapa-lugar", "texto_thumb": "ENGOLIU O SUL", "base_thumb": "NASA MODIS Terra true color 04/11/2026 (GIBS, domínio público) + UFs IBGE, SC em vermelho", "arquivo": "thumb-B.jpg"},
- "C": {"titulo": "O Super El Niño chega ao PICO no seu verão. Onde ele vai bater?", "status_r2": "REESCRITO (par inteiro; título sugerido pelo crivo r1)", "gatilho": "#10 ameaça com prazo ao espectador ('seu verão') + lacuna de lugar", "padrao_titulo": "ameaça com prazo + pergunta de lugar", "padrao_thumb": "documento-evidencia", "texto_thumb": "VISTA DO ESPAÇO", "base_thumb": "NASA MODIS Terra true color 09/10/2026 (GIBS, domínio público), mira em Manaus, carimbo '9 OUT 2026 · NASA MODIS'", "arquivo": "thumb-C.jpg"}
+ "A": {
+  "titulo": "O Pacífico SUFOCOU Manaus e ENCHARCOU Santa Catarina. E agora?",
+  "gatilho": "verbo físico forte + lugar reconhecível + lacuna do agora (escalada)",
+  "padrao_titulo": "agente + verbo físico + 2 lugares + 'E agora?'",
+  "padrao_thumb": "cena-acao",
+  "texto_thumb": "NÃO ACABOU",
+  "base_thumb": "foto real queimada noturna, Apuí (AM), 10/08/2020, Bruno Kelly/Amazônia Real, CC BY 2.0, rótulo 'APUÍ (AM) · AGO 2020'",
+  "arquivo": "thumb-A.jpg",
+  "recomendado": true,
+  "status_r3": "APROVADO no crivo r2 (75/100): título e thumb MANTIDOS"
+ },
+ "B": {
+  "titulo": "Por que um vento a 10 mil km daqui ALAGA Santa Catarina?",
+  "gatilho": "#9 'por que' com paradoxo concreto (distância × efeito) + #10 perigo",
+  "padrao_titulo": "por que + causa distante + verbo físico + lugar",
+  "padrao_thumb": "documento-evidencia",
+  "texto_thumb": "MEIO METRO DE ÁGUA",
+  "base_thumb": "vetor (sem foto): pluviômetro com régua em cm e água até 58,2 cm = 581,6 mm em Dionísio Cerqueira (SC), out/2026, INMET (nota de 09/11/2026); fundo claro, marcador vermelho",
+  "arquivo": "thumb-B.jpg",
+  "status_r3": "título MANTIDO, thumb REESCRITA"
+ },
+ "C": {
+  "titulo": "O Super El Niño chega ao PICO no seu verão. Onde ele vai bater?",
+  "gatilho": "#10 ameaça com prazo ao espectador ('seu verão') + lacuna de lugar",
+  "padrao_titulo": "ameaça com prazo + pergunta de lugar",
+  "padrao_thumb": "conflito-xvy",
+  "texto_thumb": "DE NOVO",
+  "base_thumb": "fotos reais frente a frente com corte em raio: enchente em Rio do Sul (SC), 10/10/2023 (Parzeus, CC BY-SA 4.0) × açude seco em Santa Quitéria (CE), 06/02/2016 (Porto Neto, CC BY-SA 4.0); rótulos 'RIO DO SUL (SC) · OUT 2023' e 'SANTA QUITÉRIA (CE) · FEV 2016'",
+  "arquivo": "thumb-C.jpg",
+  "status_r3": "título MANTIDO, thumb REESCRITA"
+ }
 }

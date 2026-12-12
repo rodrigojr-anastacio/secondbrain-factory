@@ -1,10 +1,21 @@
-# 002 Super El Niño 2026 · reembalagem para REPOST (12/12/2026) · RODADA 2
+# 002 Super El Niño 2026 · reembalagem para REPOST (12/12/2026) · RODADA 3 (última)
 
 Vídeo: `youtube.videos.id = 17`, `FeSLzHvlkbo`, publicado em 12/11/2026, 12:10. O arquivo **não muda**: o antigo fica não listado e o mesmo vídeo sobe de novo com os 3 pares abaixo no "Testar e comparar".
-Rodada 2 depois do crivo r1 (0 de 3, `crivo-r1.md`) e da `COORDENACAO-R2.md` do dia. Versão anterior: `PROPOSTA-r1.md`; thumbs, prancha, variantes e youtube-repost da r1 em `historico/r1/`.
+Rodada 3 depois do crivo r2 (1 de 3: A aprovado, 75/100; `crivo-r2.md`) e das `COORDENACAO-R2.md` + `COORDENACAO-R3.md` do dia. Versões anteriores: `PROPOSTA-r1.md`, `PROPOSTA-r2.md`; thumbs, prancha, variantes, youtube-repost e JSX de cada rodada em `historico/r1/` e `historico/r2/`.
 Legenda: **[O]** observado · **[I]** inferência · **Hipótese**. "×med" = views ÷ mediana do canal (últimos ~60 vídeos via yt-dlp/WARP em 12/12/2026: `busca/medianas.json` da r1 e `busca/r2/canal-*.json` da r2). Views e datas conferidas com `videos.list` em 12/12 (`busca/videos-list.txt` e `busca/r2/videos-list-r2.txt`). Linha apelativa: `pesquisa/apelativo-2026-12-12/MANUAL.md`.
 
-## 0. O que mudou da r1 para a r2
+## 0. O que mudou da r2 para a r3
+| | r2 | r3 | por quê (crivo r2 + COORDENACAO-R3) |
+|---|---|---|---|
+| A par | "O Pacífico SUFOCOU Manaus e ENCHARCOU Santa Catarina. E agora?" + queimada real "NÃO ACABOU" | **[MANTIDO]** (título e thumb) | aprovado (75/100) |
+| B título | "Por que um vento a 10 mil km daqui ALAGA Santa Catarina?" | **[MANTIDO]** | crivo: título bom (T1 8, T2 8) |
+| B thumb | satélite do Sul + SC contornada + "ENGOLIU O SUL" (`mapa-lugar`) | **[REESCRITA]** `documento-evidencia` em vetor, **fundo claro**: pluviômetro com régua em cm e a água até 58,2 cm = **581,6 mm** (INMET, Dionísio Cerqueira, out/2026), marcador vermelho + "**MEIO METRO / DE ÁGUA**" | sai do satélite (005-C/001-C) e da foto em tela cheia (A); 1 herói só; texto de choque que não repete "vento", "10 mil km" nem "alaga"; nada da lista da coordenação |
+| C título | "O Super El Niño chega ao PICO no seu verão. Onde ele vai bater?" | **[MANTIDO]** | crivo: melhor gatilho de prazo dos três |
+| C thumb | satélite de Manaus + mira + "VISTA DO ESPAÇO" (`documento-evidencia`) | **[REESCRITA]** `conflito-xvy`: 2 fotos reais frente a frente com corte em raio vermelho, **enchente em Rio do Sul (SC) · OUT 2023** × **açude seco em Santa Quitéria (CE) · FEV 2016**, "**DE NOVO**" no alto | sem rótulo soft (texto de ameaça que se repete); sem mira em Manaus: mostra 2 regiões que o vídeo aponta como risco do verão (Sul 5:46–6:14 e 8:06–8:43; semiárido 7:06–7:29); ameaça visível a 168 px (casa com água no telhado × canoa no chão rachado); fora do satélite |
+
+Resultado: **0 de 3 em satélite**; 3 padrões visuais diferentes: A `cena-acao` (1 foto noturna, texto embaixo à direita), B `documento-evidencia` (vetor claro, sem foto, texto à esquerda em 3 linhas), C `conflito-xvy` (2 fotos divididas, texto centralizado no alto). Heróis: fogo (AM) / coluna de chuva (SC) / água × seca (SC × CE).
+
+## 0b. (histórico) O que mudou da r1 para a r2
 | | r1 (reprovado) | r2 | por quê |
 |---|---|---|---|
 | A título | "O Pacífico SUFOCOU Manaus e ENCHARCOU Santa Catarina. E agora?" | **[MANTIDO]** | aprovado no resto pelo crivo (72/100, só H4 derrubou) |
@@ -38,43 +49,50 @@ Leitura [I]: o vídeo segura quem entra (o melhor do canal); o CTR dobrou com a 
 - **Vizinhas conferidas na r2:** as 12 thumbs de repost do dia (001, 004, 005, 006, versão r1 em disco às 13:30) e as entregas 003–011 (`~/cache/tmp/repost-relevo/002/r2/vizinhas-*.jpg`). Nenhuma das 3 novas usa "SUA CIDADE?"/"MORA AQUI?", ⚠, "ATÉ O/AS…", "N EM 1 X", Brasil inteiro colorido, satélite dividido antes×depois nem céu escuro + elipse. A mais próxima é a 009-C (satélite de fogo em Roraima, "RORAIMA · FEV 2024"): a C nova é outro lugar (Manaus), outra cena (véu de fumaça sobre os rios, sem fogo), mira em vez de foco aceso e texto embaixo em vez de nome no alto.
 
 ## 3. Os 3 pares
-### A · recomendado como A (thumbnail principal)
+### A · recomendado como A (thumbnail principal) · [MANTIDO]
 **Título [MANTIDO]:** `O Pacífico SUFOCOU Manaus e ENCHARCOU Santa Catarina. E agora?` (62 car.)
 - Gatilho: **verbo físico forte + lugar reconhecível** (mineração: PARTINDO, ENGOLIU, DESCEU) + lacuna do agora; agente que agride (MANUAL §2 "escalada").
 - Refs (agente + verbo físico sobre o Brasil): [GIlODBvMMKE](https://youtu.be/GIlODBvMMKE) 2,84 mi, 24/11/2026, 30,9× · [XVwzTtk88jY](https://youtu.be/XVwzTtk88jY) 241 mil, 04/12/2026, 10,5× · [pXvTcDrh8oQ](https://youtu.be/pXvTcDrh8oQ) 863 mil, 4,9× · [GnEXgEaYz1M](https://youtu.be/GnEXgEaYz1M) 151 mil, 5,4×. (Conferido pelo crivo r1.)
 
-**Thumb A [REESCRITA]** · padrão `cena-acao`: **queimada real na floresta, à noite**, chamas laranja entre os troncos; "**NÃO**" (branco) / "**ACABOU**" (amarelo `#FFD23F`), Anton com contorno `#0E1426`, embaixo à direita sobre o chão escuro; rótulo honesto grande no alto "**APUÍ (AM) · AGO 2020**". Sem ⚠, sem elipse, sem mapa.
+**Thumb A [MANTIDA na r3; reescrita na r2, aprovada no crivo r2]** · padrão `cena-acao`: **queimada real na floresta, à noite**, chamas laranja entre os troncos; "**NÃO**" (branco) / "**ACABOU**" (amarelo `#FFD23F`), Anton com contorno `#0E1426`, embaixo à direita sobre o chão escuro; rótulo honesto grande no alto "**APUÍ (AM) · AGO 2020**". Sem ⚠, sem elipse, sem mapa.
 - Refs (cena real de catástrofe em close + 2–3 palavras de ameaça que continua): Fatos Desconhecidos [QJR4bu6BYHY](https://youtu.be/QJR4bu6BYHY) 7,2× (cena de enchente + "EL NIÑO VEM AÍ...") · Fatos Desconhecidos [rFFpenliSPM](https://youtu.be/rFFpenliSPM) 748 mil, 27/05/2026, 4,7× (cidade na poeira laranja + "CIDADES CONDENADAS") · Fatos Desconhecidos [F771_WpwCEw](https://youtu.be/F771_WpwCEw) 3,6× (floresta em foto + "NÃO TEM COMO!"). Ideia de "não acabou": Fatos [6Wtb6MMWRZc](https://youtu.be/6Wtb6MMWRZc) 258 mil, 1,6× ("ainda NÃO CHEGOU") e Sou curioso?! [CCRYhINqJ3A](https://youtu.be/CCRYhINqJ3A) 1,5× (frágeis, só como tema).
 - Diferença: os concorrentes usam cena de IA; a nossa é foto real com rótulo de lugar e ano. Herói (fogo na floresta) não aparece nas outras duas.
 - Base: "Desmatamento e Queimdas 2020 (50223711703)", Bruno Kelly/Amazônia Real, 10/08/2020, **CC BY 2.0** (Commons; licença conferida pelo FlickreviewR no upload, `pesquisa/FOTOS.md`), recorte 16:9, contraste/cor ajustados. **Honestidade:** a foto é de 2020 e diz isso na thumb; o texto não afirma lugar nem data, afirma que o perigo continua (pago abaixo). É da mesma série da foto que o vídeo mostra em 6:41 ("APUÍ (AM) · BRIGADISTAS · AGO/2020").
 - Casamento: título = o que já aconteceu (Manaus, SC) + "E agora?"; thumb = a resposta-emoção: **não acabou** (fogo de dezembro a abril em Roraima, pico no verão). Uma pergunta só, nenhuma palavra repetida.
 
-### B
-**Título [REESCRITO]:** `Por que um vento a 10 mil km daqui ALAGA Santa Catarina?` (56 car.)
+### B · título [MANTIDO], thumb [REESCRITA]
+**Título [REESCRITO na r2]:** `Por que um vento a 10 mil km daqui ALAGA Santa Catarina?` (56 car.)
 - Gatilho: **#9 "por que" com paradoxo concreto** (pt 1,38×: causa minúscula e distante × efeito enorme e perto) + #10 perigo (verbo físico ALAGA + estado reconhecível). Não é pergunta de aula: acusa um culpado improvável (um vento) e nomeia o lugar.
 - Refs ("por que" + paradoxo concreto/verbo físico, ≤ 400 d): JeanGrafia [GnEXgEaYz1M](https://youtu.be/GnEXgEaYz1M) 151 mil, 22/05/2026, 5,4× ("por que o Norte vai SECAR e o Sul vai AFOGAR") · Fatos Desconhecidos [F771_WpwCEw](https://youtu.be/F771_WpwCEw) 567 mil, 26/10/2026, 3,6× ("Por que é impossível explorar a Amazônia…") · Canal Top10 [NF4Hk5Caxog](https://youtu.be/NF4Hk5Caxog) 444,5 mil, 30/07/2026, 2,7× · PIPA [UJLGy0ifttg](https://youtu.be/UJLGy0ifttg) 24,5× (por que + lugar; nicho amplo de geografia).
 - Diferença: ninguém no tema usa a distância (10 mil km) nem o vento como culpado; evita "Norte × Sul" abstrato (8 clones < 1 mil views, §2) e o "partir/dividir" do 004.
 - Tempo verbal: presente de mecanismo ("alaga"), não notícia datada; a thumb é que põe a data (04/11/2026).
 
-**Thumb B [REESCRITA]** · padrão `mapa-lugar` (satélite real do lugar, claro): **o Sul do Brasil engolido por um sistema de tempestades** (massa branca cobrindo RS e SC, verde só nas bordas), divisas das UFs finas, **SC contornada em vermelho** com selo "SC", carimbo "**SUL DO BRASIL · 4 NOV 2026 · NASA**"; "**ENGOLIU** O SUL" (amarelo + branco) numa linha embaixo.
-- Refs (lugar visto de cima com contorno/destaque + 2–3 palavras): PIPA [UJLGy0ifttg](https://youtu.be/UJLGy0ifttg) 24,5× (satélite + contorno em brilho do Cáspio) · 100% Atômico [vXAT5va1NXI](https://youtu.be/vXAT5va1NXI) 557 mil, 07/11/2026, 56× (mapa do Brasil com regiões destacadas) · Chão do Nordeste [Kvj7-dthfPI](https://youtu.be/Kvj7-dthfPI) 5,9× (frágil; região destacada vista do espaço + "O NORDESTE VAI SECAR?"). Verbo físico: mineração (ENGOLIU, DESCEU, PARTINDO; GIlODBvMMKE 30,9×).
-- Diferença: única thumb branca/clara na grade do tema (vermelho/laranja dominante, `busca/grade-B-168.jpg`); não é o Brasil inteiro, não é split, não é mapa escuro; nenhuma vizinha usa satélite de tempestade.
-- Base: NASA MODIS Terra Corrected Reflectance True Color, 04/11/2026 (GIBS, domínio público; `dl/sat/sul/sul-2026-11-04-MODIS_Terra.png`, a mesma cena que o vídeo mostra em 8:42–8:49) + malha de UFs do IBGE. Script `~/cache/tmp/repost-relevo/002/scripts/bases_r2.py`.
-- Casamento: título = mecanismo (por que um vento distante alaga SC); thumb = a prova do tamanho, com data de 2026. Um elo só (Sul/SC), sem número.
+**Título B [MANTIDO na r3].**
 
-### C
-**Título [REESCRITO]:** `O Super El Niño chega ao PICO no seu verão. Onde ele vai bater?` (63 car.; redação sugerida pelo crivo r1)
+**Thumb B [REESCRITA na r3]** · padrão `documento-evidencia` (dado real como prova, em vetor): fundo papel claro com grade fina; à direita, um **pluviômetro** grande com régua 0–70 cm e a água azul até **58,2 cm**, linha vermelha no nível + selo vermelho "**581,6 mm**"; carimbo no alto "**DIONÍSIO CERQUEIRA (SC) · OUT 2026 · INMET**"; à esquerda, em 3 linhas Anton, "**MEIO / METRO**" (azul-marinho) "**DE ÁGUA**" (azul). Sem foto, sem mapa, sem satélite.
+- Dado: INMET, nota de 09/11/2026 sobre outubro de 2026: **581,6 mm** em Dionísio Cerqueira (SC) (`pesquisa/CHECAGEM.md` 4a, conferido na primária). 581,6 mm de chuva = 58,16 cm de lâmina d'água: o desenho é a escala exata (13,3 px por cm), não ilustração livre. O texto é a frase do próprio vídeo (0:19: "Mais de meio metro de água em um mês").
+- Refs (dado/documento real como herói + 2–3 palavras de choque): Investidor Sardinha [0VYUw2UIUow](https://youtu.be/0VYUw2UIUow) 1,21 mi, 13/11/2026, 1,7× (mapa de dado + seta vermelha cravada) · 100% Atômico [vXAT5va1NXI](https://youtu.be/vXAT5va1NXI) 557 mil, 56× (infográfico do Brasil com marcadores de alerta) · Canal Top10 [NF4Hk5Caxog](https://youtu.be/NF4Hk5Caxog) 444,5 mil, 2,7× (por que + gráfico/termômetro). Escala humana de chuva ("meio metro de água") não aparece em nenhum concorrente do tema (`busca/mosaico-tema.jpg`).
+- Diferença: na grade do tema (`busca/grade-B-168.jpg`) é a **única thumb clara** entre 11 vermelhas/escuras, e a única sem globo, mapa ou rosto. Contra as vizinhas do dia: 004-C é gráfico de linha em fundo azul-escuro com "4 VEZES O NORMAL" (outro tipo de gráfico, outra cor, outro texto); 005-B é foto aérea de Porto Alegre com régua pequena ao lado e número "5,35 m" (lá a foto é o herói e a régua é detalhe; aqui não há foto, o copo é o herói e o texto não é número); 004-A é o único outro fundo claro, mas é mapa do Brasil.
+- Casamento: título = o mecanismo (por que um vento distante alaga SC); thumb = a prova medida do "alaga", em escala humana. Um elo só (SC), nenhuma palavra repetida.
+- Base: nenhuma (vetor no Remotion, `RepostB` em `remotion/src/ThumbRepost.jsx`).
+
+### C · título [MANTIDO], thumb [REESCRITA]
+**Título [REESCRITO na r2]:** `O Super El Niño chega ao PICO no seu verão. Onde ele vai bater?` (63 car.; redação sugerida pelo crivo r1)
 - Gatilho: **#10 ameaça com prazo** + 2ª pessoa amarrada à ameaça ("seu verão") + lacuna de lugar ("onde vai bater?", paga de 5:25 a 8:58).
 - Refs (ameaça com prazo / o que ele vai fazer com um lugar): 100% Atômico [mrBF_CdWhhw](https://youtu.be/mrBF_CdWhhw) 114 mil, 28/09/2026, 11,4× ("PICO TRÁS GRANDE ALERTA") · Anderson Machado [mZLE8DlRv8s](https://youtu.be/mZLE8DlRv8s) 204 mil, 05/05/2026, 9,3× · Thiago Ferreira [5udy5uxMvqM](https://youtu.be/5udy5uxMvqM) 63 mil, 18/07/2026, 10,7× (você + região + El Niño) · Chão do Nordeste [Kvj7-dthfPI](https://youtu.be/Kvj7-dthfPI) 5,9× ("o que o El Niño pode fazer com o Nordeste", frágil).
 - Atualidade: o pico no verão continua verdadeiro em 12/12 (NOAA/CPC 10/12: pico "nos próximos 1–2 meses"). Não promete recorde.
 
-**Thumb C [REESCRITA]** · padrão `documento-evidencia` (imagem de satélite como prova datada): **Manaus sob o véu de fumaça, vista pelo satélite em 09/10/2026** (rios Negro e Solimões visíveis por baixo da névoa cinza), **mira vermelha** cravada em Manaus com selo "MANAUS", carimbo "**9 OUT 2026 · NASA MODIS**"; "VISTA DO **ESPAÇO**" (branco + amarelo) centralizado embaixo.
-- Refs (satélite/mapa real com marcador apontando o lugar): PIPA [UJLGy0ifttg](https://youtu.be/UJLGy0ifttg) 24,5× (satélite + contorno-marcador) · Investidor Sardinha [0VYUw2UIUow](https://youtu.be/0VYUw2UIUow) 1,21 mi, 13/11/2026, 1,7× (mapa de calor do Brasil + seta vermelha cravada) · 100% Atômico [vXAT5va1NXI](https://youtu.be/vXAT5va1NXI) 56× (mapa + marcadores de alerta). "Visto do espaço" como gancho: UOL [j8ccNMKq04k](https://youtu.be/j8ccNMKq04k) 22,6 mil (só tema, sem mediana).
-- Diferença: concorrentes de Manaus usam cena de IA ou rosto com máscara (hieLLROK_TM 0,94×, PBatDpJp1_M 1,14×); a nossa é o dado real de 2026. Contra a 001-A: sem céu/cidade escura, sem elipse, texto centralizado. Contra a 009-C: ver §2.
-- Base: NASA MODIS Terra Corrected Reflectance True Color, 09/10/2026 (GIBS, domínio público; `dl/sat/manaus/manaus-2026-10-09-MODIS_Terra-zoom.png`, a mesma cena que o vídeo abre em 0:02 com a legenda "MANAUS · 09/10/2026 · VISTA DO ESPAÇO"), recorte e contraste realçado.
-- Casamento: título = ameaça que vem e pergunta onde; thumb = onde ele já bateu, com data. O título não fala de Manaus nem de fumaça; a thumb não fala de pico.
+**Título C [MANTIDO na r3].**
 
-**3 tratamentos diferentes:** A foto noturna laranja + texto à direita; B satélite branco com divisas e SC em vermelho + texto numa linha embaixo; C satélite verde-cinza com mira + carimbo. Heróis: fogo na floresta (AM) / tempestade no Sul / Manaus na fumaça (nenhum repetido). Só 1 com cara de mapa (B), e claro, não escuro.
+**Thumb C [REESCRITA na r3]** · padrão `conflito-xvy` (dois lados frente a frente): à esquerda, **enchente real em Rio do Sul (SC)** (casa com a água no telhado, rua tomada pelo Itajaí-Açu); à direita, **açude seco real em Santa Quitéria (CE)** (canoa encalhada no chão rachado); corte em **raio vermelho** no meio; rótulos honestos embaixo "**RIO DO SUL (SC) · OUT 2023**" e "**SANTA QUITÉRIA (CE) · FEV 2016**"; "**DE** (branco) **NOVO** (amarelo)" centralizado no alto, sobre o céu.
+- Gatilho: ameaça que **se repete** (perigo + prazo implícito: vai acontecer de novo), 2 palavras; sem "PICO", sem "verão", fora da família "O PIOR…" e diferente do "NÃO ACABOU" da A (lá: o que está em curso; aqui: o que volta).
+- Por que esses dois lugares: são as duas regiões que o vídeo aponta como risco do verão, nenhuma é Manaus: **Sul** ("onde o El Niño mais pesa", 8:06; "chuva acima da média no Sul", 6:09; Taquari "voltou a inundar", 8:09) e **semiárido do Nordeste** ("a seca já avança", 7:06; "para o verão, menos chuva e mais calor no semiárido", 7:24). A foto do Ceará é de fev/2016, do El Niño 2015-16: o "DE NOVO" é literal. A de SC é de out/2023 (El Niño 2023-24). Nenhum texto afirma que a foto é de 2026.
+- Refs (conflito/contraste lado a lado + 2 palavras): o "COROA × TURBANTE" do Rodrigo (conflito cara a cara, raio no meio); JeanGrafia [GnEXgEaYz1M](https://youtu.be/GnEXgEaYz1M) 151 mil, 5,4× ("o Norte vai SECAR e o Sul vai AFOGAR": seca × enchente na mesma peça) · CanalSingularidade [GIlODBvMMKE](https://youtu.be/GIlODBvMMKE) 2,84 mi, 30,9× (Brasil dividido em dois). Na grade do tema ninguém usa duas fotos reais divididas.
+- Diferença contra as vizinhas do dia: 004-A também opõe seca × cheia, mas em **mapa do Brasil** com 2 verbos (SECOU/ALAGOU); aqui são 2 fotos reais de lugares nomeados, sem mapa, com 1 texto só no alto. 004-B (sertão + "NEM METADE DA CHUVA") é uma foto só em tela cheia; aqui o chão seco é meia tela e o herói é o contraste. Ninguém no dia usa tela dividida em fotos (o satélite dividido antes×depois é outra coisa e não está em nenhuma).
+- Casamento: título = "onde ele vai bater?"; thumb = "nos lugares de sempre, de novo" sem dizer a resposta inteira (qual região é a sua fica para o vídeo, 5:25–8:58). Não sugere Manaus.
+- Bases: `remotion/public/repost/c-agua.jpg` e `c-seca.jpg` (script `~/cache/tmp/repost-relevo/002/scripts/bases_r3.py`: recorte + contraste/cor leves). Licença das duas: **CC BY-SA 4.0**: crédito com link na descrição; a miniatura derivada segue CC BY-SA 4.0 (dito na descrição).
+
+**3 tratamentos diferentes (r3):** A foto noturna laranja + texto embaixo à direita; B vetor claro (papel) com pluviômetro azul + texto em 3 linhas à esquerda; C duas fotos divididas por raio vermelho + texto centralizado no alto. Heróis: fogo na floresta (AM) / coluna de chuva medida (SC) / enchente × seca (SC × CE). **Nenhuma em satélite.**
 
 ## 4. Onde o vídeo paga cada promessa (`out/legendas.srt`)
 | promessa | timestamps |
@@ -85,17 +103,20 @@ Leitura [I]: o vídeo segura quem entra (o melhor do canal); o CTR dobrou com a 
 | Thumb A "NÃO ACABOU" (queimada, AM) | 6:30–6:36 (focos no Amazonas em setembro quase 4× os do ano anterior: 3.726 × 942); 6:55–7:05 ("o ponto crítico agora é o norte da Amazônia… em Roraima, o pior período de fogo costuma ir de dezembro a abril"); 9:35 ("o perigo não termina junto com o pico"); 10:06; foto da mesma série na tela em 6:41 |
 | B "um vento a 10 mil km daqui" | 0:55–1:01 ("Começa a mais de 10 mil quilômetros daqui, no meio do oceano"); 1:07–1:15 (os alísios); 11:48 ("Um vento que enfraqueceu no meio do Pacífico") |
 | B "ALAGA Santa Catarina" / "Por que" | 0:13–0:22 (581 mm em SC); 5:46–5:57 (jato subtropical segura as tempestades no Sul: mais chuva); 8:06–8:43 (Sul: Taquari voltou a inundar, chuva recorde, temporais em mais de 260 municípios do RS e SC, solo encharcado e rios cheios) |
-| Thumb B "ENGOLIU O SUL" + 4 NOV 2026 | 8:19–8:33 (1ª semana de novembro: 7 tornados, temporais em 260+ municípios do RS e SC); 8:42–8:49 (a mesma imagem de satélite na tela: "SUL DO BRASIL · 04/11/2026 · TEMPESTADES") |
+| Thumb B "MEIO METRO DE ÁGUA" + 581,6 mm, Dionísio Cerqueira, out/2026 | 0:13–0:17 ("em Dionísio Cerqueira, Santa Catarina, chovem 581 milímetros"); 0:19 ("Mais de meio metro de água em um mês", frase literal) |
 | C "chega ao PICO no seu verão" | 0:40 ("neste verão"); 3:41 ("dois ou três meses antes do pico"); 10:06–10:09; 11:56 |
 | C "Onde ele vai bater?" | 0:48 ("O que muda na minha região?"); 5:25–6:16 (previsão oficial por região); 6:19–8:58 (Norte, Nordeste, Centro-Oeste/Sudeste, Sul); 11:04–11:40 ("Depende de onde você mora") |
-| Thumb C "VISTA DO ESPAÇO" (Manaus, 9 OUT 2026) | 0:00–0:12 (a mesma cena do MODIS na tela desde 0:02, legenda "MANAUS · 09/10/2026 · VISTA DO ESPAÇO") |
+| Thumb C "DE NOVO" (enchente SC × seca CE) | 5:58–6:14 (previsão oficial: chuva acima da média no Sul, abaixo no Norte e Nordeste); 7:06–7:29 (Nordeste: "a seca já avança", semiárido com menos chuva no verão); 8:06–8:16 (Sul, "onde o El Niño mais pesa"; Taquari "voltou a inundar"); 8:38–8:43 (solo encharcado e rios cheios) |
 
-Todos os títulos e thumbs têm pagamento no 1º minuto (0:00–1:01), menos o "ENGOLIU O SUL", que tem a cena datada em 8:19–8:49 (o 1º minuto paga só a chuva de SC, 0:13).
+Títulos, Thumb A e Thumb B pagam no 1º minuto (0:00–1:01; a B literalmente em 0:19). A Thumb C paga a partir de 5:58 (a resposta "onde" é a seção regional; o 1º minuto já mostra a dupla "Fumaça no Norte. Água demais no Sul", 0:28).
+
+**Correção na descrição e no comentário fixado (r3):** 4:34 ("entre 70 e 83% de chance de ele se tornar o mais forte desde 1950") e 11:53 ("Pode virar o maior desde 1950") ficaram desatualizados pelo boletim NOAA/CPC de 10/12/2026 (chance de recorde ~1 em 4). Texto da correção em `youtube-repost.txt` (descrição, bloco "CORREÇÃO", e comentário fixado sugerido). 5:03 também citado. Nenhum título/thumb promete recorde.
 
 ## 5. Custo
-**US$ 0.** Bases por código (PIL + Remotion), NASA GIBS (cenas já baixadas para o vídeo), IBGE e foto CC BY 2.0. Sem IA de imagem. R2: 3 buscas yt-dlp + 4 listas de canal via WARP; 1 chamada `videos.list` (15 ids); 0 `search.list`.
+**US$ 0** (r3 também: vetor + 2 fotos CC BY-SA já baixadas). Bases por código (PIL + Remotion), NASA GIBS (cenas já baixadas para o vídeo), IBGE e foto CC BY 2.0. Sem IA de imagem. R2: 3 buscas yt-dlp + 4 listas de canal via WARP; 1 chamada `videos.list` (15 ids); 0 `search.list`.
 
 ## Notas técnicas
+- **r3:** `RepostB` (vetor, sem base) e `RepostC` (bases `c-agua.jpg`/`c-seca.jpg`) reescritos em `remotion/src/ThumbRepost.jsx`; `RepostA` intacto (thumb-A.jpg da r2 não foi re-renderizada). JSX da r2 em `historico/r2/ThumbRepost-r2.jsx`. Vizinhas conferidas às 13:50 (as 15 thumbs de repost do dia, inclusive 004-B, 005-B, 006-B/C novas: `~/cache/tmp/repost-relevo/002/r3/vizinhas2.jpg`).
 - Composições `RepostA/B/C` em `remotion/src/ThumbRepost.jsx` (r2; a r1 está em `historico/r1/ThumbRepost-r1.jsx`) + `remotion/src/index-repost.jsx`; bases novas em `remotion/public/repost/` (`a-fogo.jpg`, `b-sul.jpg`, `c-manaus-sat.jpg`; script `~/cache/tmp/repost-relevo/002/scripts/bases_r2.py`). Render `npx remotion still … --gl=swangle` com `flock`, reduzido a 1280×720 em PIL (sem EXIF; `grep -a` de c2pa/openai/gemini/etc. = 0; exiftool não instalado).
 - `PRANCHA.jpg` e as grades `busca/grade-*-168/320.jpg` refeitas com as thumbs r2 (mosaico do tema igual ao da r1: 11 concorrentes).
 - O vídeo publicado **não existe mais em `out/`** (só `legendas.srt` e thumbs antigas) e a pasta "Em Relevo" do Drive veio vazia no `rclone lsf` da r1: para o repost, baixar o original pelo YouTube Studio (FeSLzHvlkbo → Baixar) antes de deixar o antigo não listado.
