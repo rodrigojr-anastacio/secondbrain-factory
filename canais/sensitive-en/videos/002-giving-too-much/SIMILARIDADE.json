@@ -1,0 +1,207 @@
+{
+ "pasta": "../canais/sensitive-en/videos/002-giving-too-much",
+ "roteiro": "../canais/sensitive-en/videos/002-giving-too-much/blocos.json",
+ "idioma": "en",
+ "blocos": 90,
+ "nota": 1.3,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [],
+ "referencias": [
+  {
+   "cobertura": 0.022222222222222223,
+   "ordem": 0.0,
+   "ngramas": 0.0007524454477050414,
+   "sim_media": 0.12716318429516338,
+   "gemeos": 2,
+   "blocos": 90,
+   "posicoes": [
+    [
+     53,
+     70
+    ],
+    [
+     54,
+     0
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 53,
+     "cos": 0.31,
+     "nosso": "So why is stage three the dangerous one? Because it's the first stage that feels good.",
+     "ref": "builds on the previous. Each one requires that you abandon another comfortable illusion about who you're supposed to be. Stage one, the cessation of absorption. The first stage is simple."
+    },
+    {
+     "bloco": 54,
+     "cos": 0.31,
+     "nosso": "It looks like the boundaries everyone told you to have. But a boundary is something you choose. Static is something that happened to you.",
+     "ref": "told that psychological healing transforms you into something gentle, something open, something that radiates unconditional acceptance toward everyone who crosses your path."
+    }
+   ],
+   "ref": "../canais/sensitive-en/videos/002-giving-too-much/ref/manada-mR-svVBD18M.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3076,
+   "nota": 1.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.011111111111111112,
+   "ordem": 0.0,
+   "ngramas": 0.002257336343115124,
+   "sim_media": 0.15507502686796923,
+   "gemeos": 1,
+   "blocos": 90,
+   "posicoes": [
+    [
+     80,
+     209
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 80,
+     "cos": 0.33,
+     "nosso": "One. The ten-minute yes. Don't say yes in the first ten minutes. \"Let me check, and I'll get back to you.\" A yes that survives ten minutes is a real one.",
+     "ref": "seconds or 10 minutes or whatever or did I just want the guilt to stop? Because it's usually the guilt. Those are two different things. If something actually changed,"
+    }
+   ],
+   "ref": "../canais/sensitive-en/videos/002-giving-too-much/ref/manada-evhEnF2tT7g.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 4190,
+   "nota": 0.8,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.011111111111111112,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.13983817385509006,
+   "gemeos": 1,
+   "blocos": 90,
+   "posicoes": [
+    [
+     60,
+     53
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 60,
+     "cos": 0.32,
+     "nosso": "And the loneliness here is a special kind. You're not alone because nobody calls. You're alone because you're there, and you're not.",
+     "ref": "longer investing in connections that were always built on your effort alone. Number eight, you choose. Loneliness over fake connection. Most people fear being alone,"
+    }
+   ],
+   "ref": "../canais/sensitive-en/videos/002-giving-too-much/ref/manada-H6yKzrVOfJE.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 1614,
+   "nota": 0.6,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.11010826673170006,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/002-giving-too-much/ref/manada-2AZ5tfa-aK0.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 984,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.1323368368457238,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/002-giving-too-much/ref/manada-7keppA8XRas.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3161,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.13561649223202188,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/002-giving-too-much/ref/manada-JJqHqWvA-8k.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3763,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.147168937760049,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/002-giving-too-much/ref/manada-Kf6_R5yzRNw.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3626,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.1544113148412809,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/002-giving-too-much/ref/manada-e4KO8PmmxFw.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 5227,
+   "nota": 0.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.12251682714154434,
+   "gemeos": 0,
+   "blocos": 90,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "../canais/sensitive-en/videos/002-giving-too-much/ref/manada-wDAQGAiviXI.txt",
+   "idioma_ref": "en",
+   "traduzido": false,
+   "palavras_ref": 3287,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
