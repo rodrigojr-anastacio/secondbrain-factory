@@ -41,4 +41,41 @@ const C = () => (
   </AbsoluteFill>
 );
 
-export const Thumbnail = ({ variante = 'A' }) => (variante === 'B' ? <B /> : variante === 'C' ? <C /> : <A />);
+// REPOST 12/12/2026 (repost-2026-12-12/PROPOSTA.md): RA rosto-emocao (agente de smoking + Union Jack, "MI6" cor papel),
+// RB conflito-xvy (mãos passam o envelope sobre Union Jack | Stars and Stripes, "MI6" carimbado no envelope),
+// RC antes-depois (a mesma mesa 1909 vazia × 1941 coberta de papéis forjados; aba datilografada "MI6" + etiquetas 1909/1941).
+const rimg = (n, st = {}) => <Img src={staticFile(`img/repost-${n}.jpg`)} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', ...st }} />;
+
+const RA = () => (
+  <AbsoluteFill style={{ background: '#1d232b' }}>
+    {rimg('rA')}
+    <div style={{ position: 'absolute', right: 0, top: 0, width: 700, height: 720, background: 'linear-gradient(90deg, rgba(20,26,33,0) 0%, rgba(20,26,33,.72) 38%, rgba(20,26,33,.82) 100%)' }} />
+    <div style={{ position: 'absolute', right: 60, top: 150, fontFamily: DISPLAY, fontSize: 400, lineHeight: 0.9, color: PAPEL, letterSpacing: 8,
+      textShadow: '10px 12px 0 rgba(0,0,0,.6)' }}>MI6</div>
+    <Aba />
+  </AbsoluteFill>
+);
+
+const RB = () => (
+  <AbsoluteFill style={{ background: '#2a2f36' }}>
+    {rimg('rB')}
+    <div style={{ position: 'absolute', left: RB_X, top: RB_Y, transform: 'rotate(-8deg)', border: `10px solid ${ROJO}`, borderRadius: 10, padding: '6px 34px 0',
+      fontFamily: DISPLAY, fontSize: 190, lineHeight: 1, color: ROJO, letterSpacing: 10, opacity: 0.93, mixBlendMode: 'multiply' }}>MI6</div>
+  </AbsoluteFill>
+);
+const RB_X = 470, RB_Y = 260;
+
+const RC = () => (
+  <AbsoluteFill style={{ background: '#1d1712' }}>
+    <div style={{ position: 'absolute', left: 0, top: 0, width: 640, height: 720, overflow: 'hidden' }}>{rimg('rC1', { width: 1280, left: -320 })}</div>
+    <div style={{ position: 'absolute', left: 640, top: 0, width: 640, height: 720, overflow: 'hidden' }}>{rimg('rC2', { width: 1280, left: -320 })}</div>
+    <div style={{ position: 'absolute', left: 634, top: 0, width: 12, height: 720, background: TINTA }} />
+    <div style={{ position: 'absolute', left: 440, top: 0, width: 400, background: PASTA, padding: '18px 0 10px', borderRadius: '0 0 18px 18px', textAlign: 'center',
+      fontFamily: TYPE, fontSize: 150, lineHeight: 1, color: TINTA, letterSpacing: 6, boxShadow: '6px 8px 0 rgba(0,0,0,.5)' }}>MI6</div>
+    <div style={{ position: 'absolute', left: 40, bottom: 34, background: PAPEL, padding: '6px 22px 2px', fontFamily: TYPE, fontSize: 84, color: TINTA, transform: 'rotate(-3deg)', boxShadow: '5px 6px 0 rgba(0,0,0,.5)' }}>1909</div>
+    <div style={{ position: 'absolute', right: 40, bottom: 34, background: PAPEL, padding: '6px 22px 2px', fontFamily: TYPE, fontSize: 84, color: TINTA, transform: 'rotate(3deg)', boxShadow: '5px 6px 0 rgba(0,0,0,.5)' }}>1941</div>
+  </AbsoluteFill>
+);
+
+const VAR = { A: () => <A />, B: () => <B />, C: () => <C />, RA: () => <RA />, RB: () => <RB />, RC: () => <RC /> };
+export const Thumbnail = ({ variante = 'A' }) => (VAR[variante] || VAR.A)();

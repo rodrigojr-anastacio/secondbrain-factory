@@ -40,4 +40,34 @@ const C = () => (
   </AbsoluteFill>
 );
 
-export const Thumbnail = ({ variante = 'A' }) => (variante === 'B' ? <B /> : variante === 'C' ? <C /> : <A />);
+
+// REPOST 12/12/2026 (repost-2026-12-12/PROPOSTA.md): RA rosto-emocao (cavaleiro templário em meio corpo, noite, cerco abaixo;
+// "TEMPLARIOS" cor papel + sello SITIADOS + aba), RB mapa-lugar (Península Ibérica em tinta sobre papel, cruzes templárias nos
+// castelos do vídeo; "TEMPLARIOS" datilografado preto), RC conflito-xvy (coroa sobre listras de Aragão × elmo templário, espada entre
+// eles, parede clara; "TEMPLARIOS" Bebas preto sobre a parede, sem sello).
+const RA = () => (
+  <AbsoluteFill style={{ background: '#2E3A46' }}>
+    <Img src={staticFile('img/repost-A.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
+    <div style={{ position: 'absolute', right: 34, top: 0, background: PASTA, padding: '14px 28px 12px', borderRadius: '0 0 14px 14px',
+      fontFamily: TYPE, fontSize: 30, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 011</div>
+    <div style={{ position: 'absolute', right: 40, top: 100, width: 600, textAlign: 'center', fontFamily: DISPLAY, fontSize: 150, lineHeight: 0.95,
+      color: PAPEL, letterSpacing: 3, whiteSpace: 'nowrap', textShadow: '0 7px 0 rgba(0,0,0,.6)' }}>TEMPLARIOS</div>
+    {SELLO('SITIADOS', 104, { rot: -6, pos: { right: 130, top: 285 } })}
+  </AbsoluteFill>
+);
+const RB = () => (
+  <AbsoluteFill style={{ background: PAPEL }}>
+    <Img src={staticFile('img/repost-B.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
+    <div style={{ position: 'absolute', left: 34, bottom: 18, fontFamily: TYPE, fontSize: 150, lineHeight: 1, color: TINTA, letterSpacing: 2,
+      whiteSpace: 'nowrap', textShadow: '0 0 18px rgba(233,223,201,1), 0 0 8px rgba(233,223,201,1)' }}>TEMPLARIOS</div>
+  </AbsoluteFill>
+);
+const RC = () => (
+  <AbsoluteFill style={{ background: '#9aa0a4' }}>
+    <Img src={staticFile('img/repost-C.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
+    <div style={{ position: 'absolute', left: 0, right: 0, top: 6, textAlign: 'center', fontFamily: DISPLAY, fontSize: 210, lineHeight: 1,
+      color: TINTA, letterSpacing: 5, whiteSpace: 'nowrap', textShadow: '0 5px 0 rgba(233,223,201,.55)' }}>TEMPLARIOS</div>
+  </AbsoluteFill>
+);
+const MAPA = { A, B, C, RA, RB, RC };
+export const Thumbnail = ({ variante = 'A' }) => { const V = MAPA[variante] || A; return <V />; };
