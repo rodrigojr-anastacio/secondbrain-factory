@@ -1,0 +1,225 @@
+{
+ "pasta": "canais/lotr-fr/videos/003-gandalf",
+ "roteiro": "canais/lotr-fr/videos/003-gandalf/blocos.json",
+ "idioma": "fr",
+ "blocos": 126,
+ "nota": 3.7,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [
+  10,
+  11,
+  78
+ ],
+ "referencias": [
+  {
+   "cobertura": 0.03968253968253968,
+   "ordem": 0.6,
+   "ngramas": 0.011988424968995453,
+   "sim_media": 0.17001587866722556,
+   "gemeos": 5,
+   "blocos": 126,
+   "posicoes": [
+    [
+     10,
+     66
+    ],
+    [
+     11,
+     26
+    ],
+    [
+     14,
+     27
+    ],
+    [
+     72,
+     24
+    ],
+    [
+     117,
+     40
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 72,
+     "cos": 0.6,
+     "nosso": "Et il en nomme une, très précise. Ils avaient tenté de garder et d'isoler les Elfes par leur propre puissance, leur gloire pleinement révélée.",
+     "ref": "fait qu'ils avaient tenté de protéger et d'isoler les Eldar par leur propre puissance et leur gloire pleinement révélée ; alors que désormais leurs émissaires"
+    },
+    {
+     "bloco": 14,
+     "cos": 0.47,
+     "nosso": "Il leur était interdit de se montrer sous des formes de majesté. Ils devaient venir sous des formes faibles et humbles, pour conseiller et pour persuader.",
+     "ref": "volonté des Hommes ou des Elfes par une démonstration ouverte de puissance, mais, venant sous des apparences faibles et humbles, ils devaient conseiller et persuader"
+    },
+    {
+     "bloco": 10,
+     "cos": 0.39,
+     "nosso": "Tolkien écrit qu'ils étaient des messagers, envoyés pour contester la puissance de Sauron, et pour unir tous ceux qui avaient la volonté de lui résister.",
+     "ref": "les Elfes qu'ils étaient des messagers envoyés par les Seigneurs de l'Ouest pour contester le pouvoir de Sauron, s'il devait se relever, et pour pousser Elfes, Hommes"
+    },
+    {
+     "bloco": 11,
+     "cos": 0.34,
+     "nosso": "Et puis vient la phrase. Il leur était interdit d'opposer à sa puissance leur propre puissance, ou de chercher à dominer les Elfes et les Hommes par la force ou par la peur.",
+     "ref": "émissaires se voyaient interdire de se révéler sous des formes majestueuses, ou de chercher à dominer la volonté des Hommes ou des Elfes par une démonstration ouverte de puissance, mais,"
+    },
+    {
+     "bloco": 117,
+     "cos": 0.32,
+     "nosso": "Le Troisième Anneau. Narya le Grand. Et sa pierre était rouge comme le feu.",
+     "ref": "son anneau de pouvoir, Narya, l'anneau de feu. Comme indiqué dans le passage précédent, les Istari viennent en Terre du Milieu sous la forme de vieux hommes, et ils"
+    }
+   ],
+   "ref": "canais/lotr-fr/videos/003-gandalf/ref/manada-I7mdWnAjL3g.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2722,
+   "nota": 3.7,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.023809523809523808,
+   "ordem": 1.0,
+   "ngramas": 0.009094667217858619,
+   "sim_media": 0.1726495695843867,
+   "gemeos": 3,
+   "blocos": 126,
+   "posicoes": [
+    [
+     10,
+     35
+    ],
+    [
+     11,
+     37
+    ],
+    [
+     78,
+     120
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 10,
+     "cos": 0.48,
+     "nosso": "Tolkien écrit qu'ils étaient des messagers, envoyés pour contester la puissance de Sauron, et pour unir tous ceux qui avaient la volonté de lui résister.",
+     "ref": "Istari, Tolkien explique qu'ils ont été envoyés pour contester l'influence de Sauron et unir ceux qui souhaitent lui résister. Mais ils ne doivent pas"
+    },
+    {
+     "bloco": 11,
+     "cos": 0.45,
+     "nosso": "Et puis vient la phrase. Il leur était interdit d'opposer à sa puissance leur propre puissance, ou de chercher à dominer les Elfes et les Hommes par la force ou par la peur.",
+     "ref": "pas chercher à vaincre Sauron en lui opposant simplement une puissance équivalente. Et surtout, ils ne doivent pas dominer les Elfes ou les Hommes par la force"
+    },
+    {
+     "bloco": 78,
+     "cos": 0.31,
+     "nosso": "Un anneau. Et en le lui donnant, il lui dit à quoi il servira : avec lui, peut-être, tu raviveras les cœurs, pour la vaillance d'autrefois, dans un monde qui se refroidit. Gandalf ne le montrera à personne. Pendant plus de deux mille ans.",
+     "ref": "pense que Gandalf devra accomplir un travail immense et que cet anneau pourra l'aider à raviver les cœurs dans un monde qui se refroidit. Et attention, Tolkien"
+    }
+   ],
+   "ref": "canais/lotr-fr/videos/003-gandalf/ref/manada-_uSTsJwzmeE.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 2255,
+   "nota": 2.6,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.007936507936507936,
+   "ordem": 0.0,
+   "ngramas": 0.007441091360066143,
+   "sim_media": 0.15021765596824832,
+   "gemeos": 1,
+   "blocos": 126,
+   "posicoes": [
+    [
+     78,
+     48
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 78,
+     "cos": 0.38,
+     "nosso": "Un anneau. Et en le lui donnant, il lui dit à quoi il servira : avec lui, peut-être, tu raviveras les cœurs, pour la vaillance d'autrefois, dans un monde qui se refroidit. Gandalf ne le montrera à personne. Pendant plus de deux mille ans.",
+     "ref": "l'Anneau de feu, et avec lui tu pourras ranimer les cœurs dans un monde qui se refroidit. » J'aime l'expression « ranimer les cœurs dans un monde qui se refroidit"
+    }
+   ],
+   "ref": "canais/lotr-fr/videos/003-gandalf/ref/manada-Wp0H4rzD48s.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2391,
+   "nota": 1.0,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.007936507936507936,
+   "ordem": 0.0,
+   "ngramas": 0.005374121537825548,
+   "sim_media": 0.1552757204321761,
+   "gemeos": 1,
+   "blocos": 126,
+   "posicoes": [
+    [
+     68,
+     65
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 68,
+     "cos": 0.3,
+     "nosso": "Et même après, quand la Dernière Alliance des Elfes et des Hommes assiège Barad-dûr et abat Sauron, la force gagne encore. Gil-galad et Elendil tombent. Et Isildur coupe l'Anneau de la main de Sauron… et le garde pour lui.",
+     "ref": "dès la Guerre de la Dernière Alliance, un peu plus de 100 ans plus tard. Après sa seconde « mort » corporelle, infligée par Gil-galad et Elendil, il reviendrait 1000"
+    }
+   ],
+   "ref": "canais/lotr-fr/videos/003-gandalf/ref/manada-CtiwIH3EKVI.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2288,
+   "nota": 0.9,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.00413393964448119,
+   "sim_media": 0.16065850964852932,
+   "gemeos": 0,
+   "blocos": 126,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/lotr-fr/videos/003-gandalf/ref/manada-T0PeU0QXdwI.txt",
+   "idioma_ref": "pt",
+   "traduzido": true,
+   "palavras_ref": 2123,
+   "nota": 0.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.0,
+   "sim_media": 0.05286022699523578,
+   "gemeos": 0,
+   "blocos": 126,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "canais/lotr-fr/videos/003-gandalf/ref/manada-kSlpedkCsWU.txt",
+   "idioma_ref": "en",
+   "traduzido": true,
+   "palavras_ref": 2183,
+   "nota": 0.0,
+   "veredito": "ok"
+  }
+ ]
+}
