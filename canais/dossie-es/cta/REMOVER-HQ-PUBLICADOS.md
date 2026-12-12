@@ -4,6 +4,8 @@ CTA da HQ pausado pelo Rodrigo em 12/12/2026 (`cta/PAUSADO-2026-12-12`). Em cada
 
 Ids do KGB e do MI6 (ausentes em `youtube.videos`) vêm de `pesquisa/miner-dossie-es-2026-12-11/nossos-videos.csv`. Base: `publicados-cta.md` (vídeos 1–13, colados à mão) + `entrega/pacote/youtube.txt` dos vídeos 18–24 (gerados com o ATIVO; **conferir no Studio** se a linha foi mesmo colada). Os 6 do repost (001, 002, 003, 010, 011, 012) vão subir de novo sem a linha (`repost-2026-12-12/youtube-repost.txt`); o antigo fica não listado: limpar também, para não haver link de venda em vídeo não listado.
 
+> **Decisão do Rodrigo (12/12/2026):** nos vídeos **18 a 24** (CTA da HQ dentro do vídeo) **mantém** a linha na descrição e o comentário com o link. **Não limpar esses 7.** Limpar só os vídeos 1–13.
+
 | # | vídeo | link | descrição | comentário | bloco no vídeo |
 |---|---|---|---|---|---|
 | 1 | Cómo la CIA Quiso Controlar América Latina | https://youtu.be/Qs-TusYCr-o | sim | sim | não (antes do encaixe) |
