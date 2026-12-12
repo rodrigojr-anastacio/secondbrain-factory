@@ -21,3 +21,11 @@ Fonte: RELATORIO §8 (thumb) e `pesquisa/novo-canal-2026-11-28-produtos-vs-golpe
 
 ## Lição da pesquisa de 08/12/2026 (`pesquisa/come-again-palavras-chave-2026-12-08/RELATORIO.md`)
 - Com o título dos clones saturado, a thumb tem de mostrar **a categoria estreita em menos de 1 s** (o presente de Natal, a garrafa, o escorregador) e **a palavra** do problema ("naughty list.", "2024?", "too hot."), sem repetir o título. Still life + 1 palavra segue o padrão mais forte dos modelos (Steve "poison." 6,3 mi; ToyAutopsy "burned." 2,1 mi). Grade de produtos rotulados funcionou no outlier "Most Controversial Candy Ever Made!" (1,1 mi, 20,9×). Hipótese até o CTR por par do 003+.
+
+## Hipótese 12/12/2026 (repost dos 001–003, linha apelativa do Rodrigo)
+Fonte: `pesquisa/apelativo-2026-12-12/MANUAL.md` §3 + mosaico dos concorrentes de 12/12 (`videos/00X/repost-2026-12-12/refs/mosaico-refs.jpg`) + crivo r1/r2. Sem CTR ainda.
+- O nicho que entrega usa **rosto em choque** (criança de época, foto) + produto + 1–3 palavras gigantes ("BANNED", "ILLEGAL NOW"). Para nós: **personagem de anúncio de gibi anos 50** em pânico (ilustração, não foto; criança só assustada, nunca em perigo: desvio declarado da regra "sem rosto de criança", ordem apelativa de 12/12) ou adulto ilustrado.
+- 3 padrões por vídeo: `personagem-emocao` (gibi), `grade-produtos` com etiqueta-choque embaixo de cada item ("LEAD", "REAL COIN", "WHISKEY", "STILL SOLD"; molde Controversy Explained 1,1 mi) e `cena`/`split` com **carimbo, círculo, seta ou X vermelho** apontando o detalhe (cama elástica "STILL LEGAL", ponta laranja, lata de tinta).
+- Texto 1–3 palavras que **não repete** o título: "REAL URANIUM", "HOUSE PAINT", "196 SICK", "RIOT.", "WE PLAYED WITH THIS?!".
+- Linha vermelha que pegou no crivo: objeto que **aponta para a pessoa** (pistola de brinquedo mirando o menino) = reprovado; arma de brinquedo só de lado e marcada "TOY". Coruja robô genérica que lembra marca viva = risco aceito só se o vídeo falar do produto.
+- Bases pelo Codex (US$ 0) com `videos/001-80s-toys/repost-2026-12-12/visual-thumb.yaml` (estilo no prompt) e texto no Remotion (`repost-2026-12-12/src/Thumbnail.jsx`).

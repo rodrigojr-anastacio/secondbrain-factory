@@ -1,0 +1,9 @@
+{"bg":"B1.jpg","filter":"saturate(1.2) contrast(1.05)","overlays":[
+ {"type":"label","t":"lead","x":40,"y":300,"w":340,"size":58,"box":"#E63946","color":"#fff","rot":-3},
+ {"type":"label","t":"real coin","x":465,"y":300,"w":340,"size":58,"box":"#E63946","color":"#fff","rot":2},
+ {"type":"label","t":"whiskey","x":890,"y":300,"w":340,"size":58,"box":"#E63946","color":"#fff","rot":-2},
+ {"type":"label","t":"banned 1953","x":40,"y":632,"w":340,"size":54,"box":"#15121C","color":"#FFD23F","rot":2},
+ {"type":"label","t":"196 sick","x":465,"y":632,"w":340,"size":54,"box":"#15121C","color":"#FFD23F","rot":-2},
+ {"type":"label","t":"still sold","x":890,"y":632,"w":340,"size":58,"box":"#FFD23F","color":"#15121C","rot":3},
+ {"type":"circle","x":1062,"y":520,"rx":180,"ry":108,"bw":14}
+]}

@@ -1,0 +1,12 @@
+# Mosaico a 168 px (posições)
+- 1: uVYtlsvecP4.jpg
+- 2: vToFAj7hErM.jpg
+- 3: Ry8HZt61nx4.jpg
+- 4: thumb-C.jpg
+- 5: thumb-A.jpg
+- 6: 0A2JvRb9Ex4.jpg
+- 7: thumb-B.jpg
+- 8: Co9CY8QJ-EA.jpg
+- 9: STlfs00FkxQ.jpg
+- 10: 7PvRMnvc8uU.jpg
+- 11: SSHLeB16X-M.jpg

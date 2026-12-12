@@ -1,0 +1,5 @@
+{"bg":"A1.jpg","overlays":[
+ {"type":"dim","bg":"linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 45%)"},
+ {"type":"text","t":"HOUSE PAINT","x":40,"y":18,"w":1200,"size":170,"color":"#FFD23F","sw":11},
+ {"type":"arrow","x1":560,"y1":330,"x2":400,"y2":400,"th":30,"head":80}
+]}

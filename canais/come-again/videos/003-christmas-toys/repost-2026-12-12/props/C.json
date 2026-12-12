@@ -1,0 +1,6 @@
+{"bg":"C1.jpg","overlays":[
+ {"type":"dim","bg":"linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 35%)"},
+ {"type":"text","t":"RIOT.","x":40,"y":0,"w":600,"size":240,"color":"#FFFFFF","sw":12},
+ {"type":"arrow","x1":480,"y1":150,"x2":640,"y2":190,"th":28,"head":70},
+ {"type":"label","t":"christmas 1983","x":20,"y":640,"w":440,"size":54,"rot":-3}
+]}
