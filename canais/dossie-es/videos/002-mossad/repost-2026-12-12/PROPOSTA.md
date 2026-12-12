@@ -73,3 +73,26 @@ Ressalva honesta: o **C** é o que o vídeo paga mais cedo (piloto aos 4 s), e o
 
 ## 7. Custo
 Codex: 4 bases (RA1, RB1, RC1 descartada, RC2), US$ 0 (`financas.consumo` com custo 0, `ref_id` 8). Gemini: não usado. Cota do YouTube Data API: ~32 unidades (`videos.list`/`channels.list`/`playlistItems`), `search.list` 0.
+
+## Rodada 2: correções do crivo (12/12/2026)
+Crivo r1 (`CRIVO.md`): AJUSTAR nos 3 pares e A do teste = o par dos óculos. Tudo aplicado; **as letras mudaram** (as seções 4–5 acima são da rodada 1 e ficam como histórico; vale esta tabela).
+
+| final | era | título | padrão do título | thumb (padrão) | o que mudou |
+|---|---|---|---|---|---|
+| **A** | C | MOSSAD: un ciego, un piloto y un técnico (40) | SIGLA: aposto com lacuna | óculos do ciego sobre a pasta da menorá (`objeto-simbolo`) | "ARGENTINA" saiu do sello vermelho solto na ardósia e virou **carimbo de tinta na própria pasta** (gasto, em multiply, girado −9°); base nova do Codex (RC3) com **uma haste torta**, como quem acabou de largar os óculos (H3); menorá menor no canto da pasta; "MOSSAD" sozinho na ardósia |
+| **B** | A | MOSSAD: del nazi escondido en Argentina a Múnich 1972 (53) | SIGLA: del X al Y (forma nossa, venceu o Gestapo C 57,8%) | Eichmann em close de noite (`rosto-emocao`) | título sem "\| Documental" e sem "Eichmann" (esqueleto do ARCHIVO CLASIFICADO fora); a tira datilografada saiu: base nova (RA2) com ele **segurando a cédula aberta**, e "RICARDO KLEMENT" escrito na página em tinta azul (texto diegético, letra ~10% da altura); "MOSSAD" subiu para o céu |
+| **C** | B | Cómo el Mossad ganó y perdió en Argentina, Damasco y Noruega (60) | Cómo + org + verbo + alvo triplo | Eli Cohen no morse, Damasco (`cena-acao`) | título mantido; base nova (RB2): **close** (cabeça e ombro ~60% da altura, suor na testa), **manipulador do morse grande em 1º plano**, sem retrato, vaso nem rádio; janela maior e mais clara com cúpulas e 2 minaretes legíveis; "MOSSAD" preto no céu, menor para caber entre os batentes |
+
+Três tratamentos de texto distintos no lote, como o crivo pediu: carimbo na pasta (A) / nome escrito no documento na mão (B) / preto no céu (C). Conferido a 1280 e a 168 px (`PRANCHA.jpg`): nas 3, "MOSSAD" lê a 168; "ARGENTINA" e "RICARDO KLEMENT" leem a 168 com esforço e a 320 sem esforço.
+
+**Onde o vídeo paga (timestamps da `out/legendas.srt`):**
+- A: piloto 0:04–0:11 ("Un piloto de la fuerza aérea iraquí despega en un MiG veintiuno"); ciego 1:30 ("Lo descubre un ciego"), 1:44 ("Está casi ciego"), 2:22 ("no le cree a un ciego"); técnico 11:01–11:08 ("otros persiguen a un técnico israelí que quiere contar un secreto"); tese 13:31–13:34 ("un ciego, un piloto, un técnico"). Carimbo ARGENTINA: Lothar Hermann na Argentina, 1:39–2:04.
+- B: "nazi" 1:46–1:51 ("presume de que su padre fue oficial nazi"); "escondido en Argentina" 1:59–2:04 ("vive en Argentina con otro nombre: Ricardo Klement"); captura 2:34–3:36; Múnich 7:13–7:17 ("en Múnich, descubre que no lo es"), capítulo 7:17–8:24 e consequência até 9:15. O nome no documento = 2:03–2:04.
+- C (inalterado): Argentina 1:30–3:36; Damasco 5:22, 5:29–5:35, 5:56, 6:13–6:16; Noruega 8:19–8:23, Lillehammer até 9:15.
+
+**Descrição (`youtube-repost.txt`):** "Rise and Kill First" saiu; a fonte ficou "Ronen Bergman, historia de las operaciones encubiertas de Israel (2018; edición en español, 2019)". 1º parágrafo reescrito para a promessa do novo A (ciego, piloto iraquí no MiG-21 aos 0:04, técnico israelí aos 11:01); resto igual, capítulos idênticos. Grep de kill/matar/asesin/muerte/ejecución no arquivo = 0.
+
+**Arquivos atualizados:** `thumb-A/B/C.jpg` (1280×720; 151, 191 e 178 KB; grep c2pa/openai/gemini/google/jumbf/trainedAlgorithmic = 0), `PRANCHA.jpg`, `mosaico-168.jpg` + legenda (posições embaralhadas: nossas nos nº 1, 6 e 9), `youtube-repost.txt`, `variantes.json`, `thumb-cenas-r2.json` (prompts RA2/RB2/RC3), `bases/RA2|RB2|RC3.jpg`, `render/final-A|B|C.png`. Composição: `../src/ThumbnailRepost.jsx` (as funções internas mantêm o nome da base: A() = Eichmann, B() = Damasco, C() = óculos) e `../src/repost-index.jsx` (composições `ThumbRepostFinalA/B/C` com o mapa letra final → base). Bases de `../public/img/repost/A|B|C.jpg` trocadas pelas da rodada 2 (as da rodada 1 seguem em `bases/RA1|RB1|RC2.jpg`).
+
+**Custo da rodada 2:** 3 imagens Codex (US$ 0; cota 5 h em 10%). Gemini: não usado.
+**Riscos que ficam:** pares B e C pagam o assunto da thumb só aos 1:30 e 5:22 (o vídeo abre no MiG); a cédula na mão é ilustração (o vídeo diz o nome falso, não mostra documento). 3 rostos famosos em close no lote de reposts (Eichmann, Escobar, Castro) se subirem na mesma semana: como B, o Eichmann não é a principal.

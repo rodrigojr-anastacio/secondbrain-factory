@@ -1,6 +1,9 @@
 import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
 import { TYPE, DISPLAY, PAPEL, ROJO, TINTA, PASTA } from './Video.jsx';
+import { loadFont as loadCourier } from '@remotion/google-fonts/CourierPrime';
+const courier = loadCourier('normal', { weights: ['700'], subsets: ['latin'] });
+const TYPE_GROSSA = `${courier.fontFamily}, 'Courier New', monospace`;
 
 // 011 Los Templarios. 3 conceitos DIFERENTES (EMBALAGEM.md, crivo r3):
 // A (objeto-simbolo): coroa de criança sobre o manto templário dobrado (base ampliada), fundo ardósia, "TEMPLARIOS" em cor papel + sello HUÉRFANO + aba Nº 011.
@@ -45,9 +48,13 @@ const C = () => (
 // "TEMPLARIOS" cor papel + sello SITIADOS + aba), RB mapa-lugar (Península Ibérica em tinta sobre papel, cruzes templárias nos
 // castelos do vídeo; "TEMPLARIOS" datilografado preto), RC conflito-xvy (coroa sobre listras de Aragão × elmo templário, espada entre
 // eles, parede clara; "TEMPLARIOS" Bebas preto sobre a parede, sem sello).
+// RODADA 2 (12/12/2026, correções do crivo r1 em repost-2026-12-12/CRIVO.md):
+// RA: mesma base/rosto/textos, mas o cerco lê a 168 px (anel de fogueiras na faixa inferior direita; base Codex A2 + brilho em código).
+// RB: mapa em fundo escuro (mapa.py), cruz grande em Monzón num anel de fogueiras; TEMPLARIOS datilografado GROSSO (Courier Prime 700) cor papel.
+// RC: refeita como o gesto de desarmar (mão do rei com as barras de Aragão recebe a espada do templário, de dia); TEMPLARIOS Bebas preto no alto.
 const RA = () => (
   <AbsoluteFill style={{ background: '#2E3A46' }}>
-    <Img src={staticFile('img/repost-A.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
+    <Img src={staticFile('img/repost-A2.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
     <div style={{ position: 'absolute', right: 34, top: 0, background: PASTA, padding: '14px 28px 12px', borderRadius: '0 0 14px 14px',
       fontFamily: TYPE, fontSize: 30, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 011</div>
     <div style={{ position: 'absolute', right: 40, top: 100, width: 600, textAlign: 'center', fontFamily: DISPLAY, fontSize: 150, lineHeight: 0.95,
@@ -56,17 +63,18 @@ const RA = () => (
   </AbsoluteFill>
 );
 const RB = () => (
-  <AbsoluteFill style={{ background: PAPEL }}>
-    <Img src={staticFile('img/repost-B.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
-    <div style={{ position: 'absolute', left: 34, bottom: 18, fontFamily: TYPE, fontSize: 150, lineHeight: 1, color: TINTA, letterSpacing: 2,
-      whiteSpace: 'nowrap', textShadow: '0 0 18px rgba(233,223,201,1), 0 0 8px rgba(233,223,201,1)' }}>TEMPLARIOS</div>
+  <AbsoluteFill style={{ background: '#1C222A' }}>
+    <Img src={staticFile('img/repost-B2.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
+    <div style={{ position: 'absolute', left: 0, right: 0, bottom: 12, textAlign: 'center', fontFamily: TYPE_GROSSA, fontWeight: 700, fontSize: 140,
+      lineHeight: 1, color: PAPEL, letterSpacing: 2, whiteSpace: 'nowrap', WebkitTextStroke: `3px ${PAPEL}`,
+      textShadow: '0 6px 0 rgba(0,0,0,.75), 0 0 24px rgba(0,0,0,.8)' }}>TEMPLARIOS</div>
   </AbsoluteFill>
 );
 const RC = () => (
-  <AbsoluteFill style={{ background: '#9aa0a4' }}>
-    <Img src={staticFile('img/repost-C.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
-    <div style={{ position: 'absolute', left: 0, right: 0, top: 6, textAlign: 'center', fontFamily: DISPLAY, fontSize: 210, lineHeight: 1,
-      color: TINTA, letterSpacing: 5, whiteSpace: 'nowrap', textShadow: '0 5px 0 rgba(233,223,201,.55)' }}>TEMPLARIOS</div>
+  <AbsoluteFill style={{ background: '#c9c2b4' }}>
+    <Img src={staticFile('img/repost-C2.jpg')} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover' }} />
+    <div style={{ position: 'absolute', left: 0, right: 90, top: 4, textAlign: 'center', fontFamily: DISPLAY, fontSize: 200, lineHeight: 1,
+      color: TINTA, letterSpacing: 5, whiteSpace: 'nowrap', textShadow: '0 5px 0 rgba(233,223,201,.6)' }}>TEMPLARIOS</div>
   </AbsoluteFill>
 );
 const MAPA = { A, B, C, RA, RB, RC };

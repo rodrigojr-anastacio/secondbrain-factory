@@ -2,12 +2,17 @@ import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
 import { loadFont as loadElite } from '@remotion/google-fonts/SpecialElite';
 import { loadFont as loadBebas } from '@remotion/google-fonts/BebasNeue';
+import { loadFont as loadMarker } from '@remotion/google-fonts/PermanentMarker';
 
-// Repost 12/12/2026 (repost-2026-12-12/PROPOSTA.md): 3 thumbs, 3 padrões visuais e 3 tratamentos de texto.
-// A emblema (selo da CIA, letras cor papel sobre ardósia) · B objeto (microfone, controle da reembalagem 14/11:
-// CIA preto + sello vermelho FALSA) · C rosto famoso (Fidel Castro, CIA preto sobre céu claro + tira datilografada).
+// Repost 12/12/2026, rodada 2 (correções do crivo r1, repost-2026-12-12/CRIVO.md): 3 thumbs, 3 padrões visuais, 3 tratamentos de texto.
+// A objeto-simbolo (microfone na selva = thumb de 14/11, CTR 7,34%: CIA preto + sello vermelho FALSA)
+// B emblema sobre mapa (selo da CIA carimbado em tinta azul sobre a América Central e o Caribe: CIA em tinta azul, sem lista de países)
+// C cena-acao (rebelde guatemalteco + sombra gigante de exército no muro: CIA cor papel sobre a sombra + ¿MILES? manuscrito ocre)
+// Versão r1 (selo em ardósia + GUATEMALA/CUBA·CHILE; Fidel + 8 PLANES) está no git (commit 9d04e19 ou anterior).
 const elite = loadElite('normal', { weights: ['400'], subsets: ['latin', 'latin-ext'] });
 const bebas = loadBebas('normal', { weights: ['400'], subsets: ['latin', 'latin-ext'] });
+const marker = loadMarker('normal', { weights: ['400'], subsets: ['latin'] });
+const MARKER = `${marker.fontFamily}, 'Comic Sans MS', cursive`;
 const TYPE = `${elite.fontFamily}, 'Courier New', monospace`;
 const DISPLAY = `${bebas.fontFamily}, Impact, sans-serif`;
 const PAPEL = '#E9DFC9', ROJO = '#B3261E', TINTA = '#1A1A1A', PASTA = '#C8A46A';
@@ -17,40 +22,10 @@ const Aba = () => (
     fontFamily: TYPE, fontSize: 28, color: TINTA, letterSpacing: 2, boxShadow: '4px 5px 0 rgba(0,0,0,.5)' }}>EXPEDIENTE Nº 001</div>
 );
 
-// texto curvo no anel do selo (a base veio com o anel liso, sem letras)
-const Anel = () => {
-  const cx = 350, cy = 352, r = 284;
-  return (
-    <svg width={1280} height={720} style={{ position: 'absolute', left: 0, top: 0 }}>
-      <defs>
-        <path id="top" d={`M ${cx - r} ${cy} A ${r} ${r} 0 0 1 ${cx + r} ${cy}`} />
-        <path id="bot" d={`M ${cx - 322} ${cy} A 322 322 0 0 0 ${cx + 322} ${cy}`} />
-      </defs>
-      <text fontFamily={DISPLAY} fontSize={62} fill={TINTA} letterSpacing={7}>
-        <textPath href="#top" startOffset="50%" textAnchor="middle">CENTRAL INTELLIGENCE AGENCY</textPath>
-      </text>
-      <text fontFamily={DISPLAY} fontSize={44} fill={TINTA} letterSpacing={6}>
-        <textPath href="#bot" startOffset="50%" textAnchor="middle">• UNITED STATES OF AMERICA •</textPath>
-      </text>
-    </svg>
-  );
-};
+const NAVY = '#1C2D5A', OCRE = '#E8B23A';
 
 export const ThumbRepost = ({ variante = 'A' }) => {
   if (variante === 'A') return (
-    <AbsoluteFill style={{ background: '#2E3A46' }}>
-      <Img src={staticFile('A1.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-      <Anel />
-      <div style={{ position: 'absolute', right: 30, top: 70, width: 560, textAlign: 'center' }}>
-        <div style={{ fontFamily: DISPLAY, fontSize: 360, lineHeight: 0.88, color: PAPEL, letterSpacing: 10,
-          textShadow: '0 7px 0 rgba(0,0,0,.55)' }}>CIA</div>
-        <div style={{ fontFamily: DISPLAY, fontSize: 80, lineHeight: 1.0, color: PAPEL, letterSpacing: 3, marginTop: 14,
-          textShadow: '0 5px 0 rgba(0,0,0,.55)' }}>GUATEMALA<br />CUBA · CHILE</div>
-      </div>
-      <Aba />
-    </AbsoluteFill>
-  );
-  if (variante === 'B') return (
     <AbsoluteFill style={{ background: PAPEL }}>
       <Img src={staticFile('B1.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
       <div style={{ position: 'absolute', right: 70, top: 120, width: 520, textAlign: 'center', fontFamily: DISPLAY, fontSize: 380,
@@ -60,13 +35,22 @@ export const ThumbRepost = ({ variante = 'A' }) => {
       <Aba />
     </AbsoluteFill>
   );
+  if (variante === 'B') return (
+    <AbsoluteFill style={{ background: '#9DB3C2' }}>
+      <Img src={staticFile('B2.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+      <div style={{ position: 'absolute', right: 40, top: 250, width: 560, textAlign: 'center', fontFamily: DISPLAY, fontSize: 400,
+        lineHeight: 0.9, color: NAVY, letterSpacing: 12, transform: 'rotate(-4deg)',
+        WebkitTextStroke: `4px ${NAVY}`, textShadow: `0 0 18px rgba(240,230,205,.9), 0 0 4px rgba(240,230,205,1)` }}>CIA</div>
+      <Aba />
+    </AbsoluteFill>
+  );
   return (
-    <AbsoluteFill style={{ background: '#A9BCCB' }}>
-      <Img src={staticFile('C1.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-      <div style={{ position: 'absolute', left: 50, top: 60, width: 520, textAlign: 'center', fontFamily: DISPLAY, fontSize: 380,
-        lineHeight: 0.9, color: TINTA, letterSpacing: 10 }}>CIA</div>
-      <div style={{ position: 'absolute', left: 95, top: 420, transform: 'rotate(-2deg)', background: PAPEL, border: `4px solid ${TINTA}`,
-        padding: '10px 30px 6px', fontFamily: TYPE, fontSize: 84, color: TINTA, letterSpacing: 4, boxShadow: '6px 7px 0 rgba(0,0,0,.5)' }}>8 PLANES</div>
+    <AbsoluteFill style={{ background: '#E6DCC6' }}>
+      <Img src={staticFile('C2.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+      <div style={{ position: 'absolute', right: 50, top: 150, width: 560, textAlign: 'center', fontFamily: DISPLAY, fontSize: 320,
+        lineHeight: 0.9, color: PAPEL, letterSpacing: 10, WebkitTextStroke: `5px ${TINTA}`, textShadow: '0 8px 0 rgba(0,0,0,.6)' }}>CIA</div>
+      <div style={{ position: 'absolute', right: 90, top: 440, transform: 'rotate(-7deg)', fontFamily: MARKER, fontSize: 128,
+        color: OCRE, WebkitTextStroke: `3px ${TINTA}`, textShadow: '0 6px 0 rgba(0,0,0,.65)' }}>¿MILES?</div>
       <Aba />
     </AbsoluteFill>
   );

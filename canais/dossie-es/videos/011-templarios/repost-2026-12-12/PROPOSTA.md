@@ -87,3 +87,31 @@ Grade do canal (001–025 conferida em `grade-canal` 012–025 e `embalagem/grad
 
 ## 7. Custo
 US$ 0: 2 bases pelo Codex (`img_codex.py … --sem-fallback`, 81 s, cota 5 h 1%); base B em código (`mapa.py`, Natural Earth local); textos no Remotion (`src/Thumbnail.jsx`, variantes RA/RB/RC). Gemini não usado.
+
+## Rodada 2: correções do crivo (12/12/2026)
+Crivo r1 (`CRIVO.md`): 0 de 3 (A 69, B 58, C 56). Todas as correções pedidas foram aplicadas; as seções 1–7 acima ficam como registro da rodada 1. **Valem os pares abaixo** (também em `variantes.json`, `youtube-repost.txt`, `PRANCHA.jpg` e `mosaico-168.jpg`, reembaralhado: nossas em 1 = B, 5 = C, 9 = A).
+
+| par | título r2 (car.) | thumb r2 | padrão título / thumb |
+|---|---|---|---|
+| A | **TEMPLARIOS: de Jerusalén a sus últimos castillos en España** (58) | mesma base, rosto, TEMPLARIOS, sello SITIADOS e aba; o cerco agora lê a 168: anel de ~20 fogueiras grandes no vale (faixa inferior direita, ~25% da altura) contra o vale escurecido | NOME: de A a B / `rosto-emocao` |
+| B | **Los templarios en España: el final que no fue en la hoguera** (59) | mapa em **fundo escuro** (ardósia), Península em cor papel (Portugal um tom abaixo), **uma** cruz grande em Monzón dentro de um anel de 12 fogueiras com brilho; só 2 cruzes pequenas e afastadas (Calatrava, Mallorca); TEMPLARIOS datilografado **grosso** (Courier Prime 700) cor papel embaixo | NOME en lugar: aposto / `mapa-lugar` |
+| C | **Cómo los reyes de España desarmaron a sus propios templarios** (60) | refeita como o **gesto de desarmar**, de dia, parede de pedra clara: a mão enluvada do rei (manga com as barras vermelho-amarelas de Aragão) recebe pelo punho a espada que o braço do templário (malha + manto branco com cruz vermelha) entrega na horizontal; ponta para a borda direita, nada apontado para pessoa; sem coroa, sem flor-de-lis, sem pano dobrado; TEMPLARIOS Bebas preto no alto | Cómo + agente + verbo + alvo / `conflito-xvy` |
+
+### O que mudou, item por item
+- **Título A:** "a los castillos de España" → "a sus últimos castillos en España" (destino com fim, pedido do crivo; plural, porque o vídeo diz "entre los últimos").
+- **Thumb A:** base nova pelo Codex usando a base r1 como referência (`bases/repost-A2.jpg`: mesmo cavaleiro, castelo e enquadramento; o vale virou um acampamento com fogueiras maiores) + brilho laranja em código sobre os pixels das chamas e vale escurecido 35% (`bases/repost-A2-fogo.jpg`, a que entra no Remotion). Rosto, nome, sello e aba sem mudança. A 168 px o anel de luzes lê como "exército acampado lá embaixo".
+- **Título B:** sem "| Documental" (72 → 59 car.).
+- **Thumb B:** `mapa.py` reescrito (base `bases/repost-B2.jpg`): inverte a receita 019 A/012 C (clara) para fundo escuro; cerco visível em Monzón; tiradas Barcelona, Miravet e também **Peñíscola** (a 168 px encostava no anel de Monzón); a chama opcional em Paris ficou de fora (Paris cai fora do quadro e não ficaria legível). Fonte trocada de Special Elite (fina) para Courier Prime 700 com contorno, mantendo a máquina de escrever.
+- **Título C:** "a los templarios que les servían" → "a sus propios templarios" (68 → 60 car.).
+- **Thumb C:** conceito refeito pelo Codex (`bases/repost-C2.jpg`, prompt em `thumb-cenas-r2.json`): massa dominante = as duas mãos + espada (> 40% do quadro), tratamento do texto diferente de A (cor papel + sello) e de B (datilografado claro sobre escuro). Não repete a coroa no pano da thumb antiga A.
+
+### Onde o vídeo paga as promessas novas (`out/legendas.srt`)
+- **"sus últimos castillos"** (A): 0:09–0:14 "Dentro resisten, en armas, los últimos templarios del reino"; 6:38–6:40 "se encierran en sus castillos"; 7:05–7:10 Miravet aguenta ~10 meses; 7:21–7:28 "Monzón y Chalamera, entre los últimos, se rinden"; 7:29–7:33 "Los últimos templarios en armas del reino salen como prisioneros". "de Jerusalén": 0:37–0:40, 0:46–0:50, 0:58–1:03.
+- **SITIADOS / anel de fogueiras** (A e B): 0:05–0:09 "Las tropas del rey Jaime Segundo llevan meses asediando este castillo"; 6:49 "El Asedio"; 6:53–6:57 "Las tropas de Jaime Segundo rodean la roca sobre el Cinca" (Monzón); rendição 7:10–7:12.
+- **"el final que no fue en la hoguera"** (B): 0:21–0:27 "Se rinden… un concilio en Tarragona los declara inocentes"; 8:07–8:13 Salamanca; 8:41 "Los declara inocentes"; 8:54–8:57 Molay "va a la hoguera" (o contraste, em Paris); 12:10–12:20 "En Francia, el final de los templarios fue una hoguera. En Aragón… un asedio, un juicio y un reparto de castillos".
+- **"desarmaron a sus propios templarios"** (C) e o gesto de entregar a espada: reis que se serviram deles 1:23–5:33; 5:43–5:48 Jaime II "firma una orden" (prisão); 7:10–7:12 "Se rinden el doce de diciembre"; 7:29–7:33 saem como prisioneros; 9:10–9:16 bens para a ordem nova (Montesa); fecho literal **12:25–12:28 "Los desarmaron los reyes a quienes habían servido"** (na rodada 1 eu tinha anotado 12:22; o certo é 12:25).
+
+### Riscos que sobram
+- B: as fogueiras em volta da cruz podem ser lidas como "fogo/hoguera" e não como cerco por quem não leu o título; o título diz justamente que o fim **não** foi a fogueira, então a leitura certa depende do par. O sello SITIADOS fica só no A (de propósito, para os 3 tratamentos de texto não se repetirem).
+- C: sem rosto; a tensão vem do gesto (entrega da espada) e das barras de Aragão. A 168 px leem as listras, a espada e a cruz no manto; quem não conhece as barras lê "um nobre recebe a espada de um templário", o que ainda paga o título.
+- Custo da rodada 2: US$ 0 (2 imagens Codex, 65 s + 45 s; mapa e brilho em código).

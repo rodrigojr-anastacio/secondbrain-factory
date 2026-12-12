@@ -1,5 +1,7 @@
 # Repost · dossie-es/010 Cártel de Medellín · 12/12/2026
 
+> **Rodada 2 (crivo r1 aplicado): as letras mudaram.** Final: **A = cena (ex-B)**, **B = rosto (ex-A, controle)**, **C = documento**, com títulos novos em B e C. As seções 1–3 e 5 ficam como na r1 (letras antigas); o que vale está na seção 6.
+
 Vídeo: `youtube.videos.id = 45`, no ar como `XYhZGpBGjQ0` desde 18/11/2026, 845 s (14:05). O Rodrigo deixa esse não listado e sobe **o mesmo arquivo** com título e thumb novos (3 pares A/B/C para o "Testar e comparar"). Nada no vídeo muda: toda promessa abaixo está paga com timestamp da `out/legendas.srt`.
 Arquivos desta pasta: `thumb-A/B/C.jpg` (1280×720, 128/295/186 KB, sem metadado de IA: grep = 0), `PRANCHA.jpg`, `mosaico-168.jpg` + `mosaico-168-legenda.md`, `youtube-repost.txt`, `cenas-thumbs.json` + `bases/` (Codex, US$ 0), texto composto em `../src/ThumbRepost.jsx` (entrada própria do Remotion: o `index.jsx` do vídeo não foi tocado), `evidencia/` (buscas yt-dlp, thumbs das refs, `refs-mosaico.jpg`, `grade-canal.jpg` com as 74 thumbs do canal).
 
@@ -73,7 +75,7 @@ Políticas: nenhum título com muerte/matar/asesinato/ejecución; nenhuma arma, 
 - **Par:** o título pergunta qual palavra; a thumb mostra a palavra e que ela foi proibida. Pergunta: "ele conseguiu mesmo apagar a extradição da Constituição? e depois?". A thumb não diz o fim (1997).
 
 ## 4. Qual eu poria como A (principal)
-**Par A.** É o único que junta as duas coisas que a mineração mostra que funcionam agora: o título no padrão que pegou no nicho es ("nome famoso: aposto | Documental", 1,98×) com o assunto amplo nas primeiras palavras (o mesmo que ganhou os nossos 2 testes decididos), e a thumb com o ícone em < 1 s. B e C são as explorações (cena com o momento mais estranho da história; documento com o fio do vídeo).
+~~Par A (rosto, r1).~~ Substituído na rodada 2 pelo crivo r1: o principal é o par de cena (agora **A**). Ver seção 6.
 
 ## 5. Riscos
 - **"| Documental" num vídeo de 14 min:** os do nicho têm 35–110 min. Quem chega esperando 50 min pode sair antes; a retenção aos 60 s atual (82%) é a métrica a vigiar no Studio.
@@ -83,3 +85,26 @@ Políticas: nenhum título com muerte/matar/asesinato/ejecución; nenhuma arma, 
 - **Atribuição:** o vídeo atribui atentados e sequestros "al cártel"/"los Extraditables", com Escobar como chefe (2:24, 3:51, 10:17–11:31); os títulos dizem o que ele quis/fez (encurralar o país, apagar a palavra), não que ele pessoalmente sequestrou.
 - O vencedor do teste de 18/11 nunca foi registrado: se o Rodrigo tiver o print do Studio, vale anotar antes de subir (para saber se ART. 35 ou ¿RESCATE? chegaram a rodar).
 - Custo: Codex US$ 0 (3 bases na 1ª tentativa, sem fallback). Nada subiu ao Drive nem ao YouTube.
+
+## 6. Rodada 2: correções do crivo (12/12/2026)
+Crivo r1 (`CRIVO.md`, não editado): A AJUSTAR, B APROVADO (75/100), C AJUSTAR; "qual é o A: Par B". Tudo aplicado:
+
+| | r1 | r2 (final) |
+|---|---|---|
+| **A** (principal) | rosto · "Pablo Escobar: la guerra del Cártel de Medellín contra Colombia \| Documental" | **cena-acao** (ex-B) · **"Cómo Pablo Escobar puso en jaque a Colombia para no ser extraditado"** (67 car., título igual) · thumb com "SU CÁRCEL" maior |
+| **B** (controle) | cena · "Cómo Pablo Escobar puso en jaque…" | **rosto-emocao** (ex-A, mesma thumb) · **"Pablo Escobar y la guerra contra Colombia por una sola palabra"** (62 car.; sem "\| Documental") |
+| **C** | documento · "La palabra que Pablo Escobar quiso borrar de Colombia" | **documento-evidencia** (mesma thumb) · **"La votación que Pablo Escobar esperaba para entregarse"** (54 car.) |
+
+O que mudou, item por item:
+- **Reordenação A↔B:** `bases/A.jpg` ↔ `bases/B.jpg` trocadas de nome, ids de `cenas-thumbs.json` trocados (o `bases/codex_log.jsonl` ficou com os ids da r1: lá "A" = rosto, "B" = cena), componentes `A`/`B` trocados em `../src/ThumbRepost.jsx`. `thumb-A/B/C.jpg` re-renderizadas (1280×720; 296/131/221 KB; `-map_metadata -1`; grep de metadado de IA = 0 nas 3).
+- **"SU CÁRCEL" maior (thumb A):** fonte 48 → 92 px (~1,9×; letra ~60 px = 8,3% da altura, pedido ≥ 8%). Para não cobrir o helicóptero, a tira desceu do céu para o vale (top 404, à direita), com a cidade escurecida atrás dela (gradiente radial, o "opcional" do crivo). Conferido a 1280 e a 168: lê inteira na faixa de 168 da `PRANCHA.jpg` e no mosaico (nº 5).
+- **"| Documental" cortado** (todas as refs têm 42–57 min; o vídeo tem 14).
+- **Lacuna "palabra" só no B** (saiu do C, onde a thumb respondia o título).
+- `PRANCHA.jpg`, `mosaico-168.jpg` (posições embaralhadas de novo: nossas agora nº 2 = C, 5 = A, 10 = B) + `mosaico-168-legenda.md`, e `youtube-repost.txt` (tabela A/B/C e 1º parágrafo da descrição; capítulos, fontes e tags iguais) atualizados.
+
+Onde o vídeo paga os títulos novos (`out/legendas.srt`, conferido em 12/12):
+- **B** "…la guerra contra Colombia por una sola palabra": 0:28,685–0:33,550 "Y de la guerra que le hizo a un país entero por una sola palabra: extradición." Sustentado em 9:58 ("la guerra por una palabra ya alcanza a cualquiera") e 11:38–11:44 ("La extradición, la palabra por la que el cártel hizo la guerra, quedaba prohibida…"). A thumb B (rosto + nome) não diz a palavra, então a pergunta fica aberta.
+- **C** "La votación que Pablo Escobar esperaba para entregarse": 10:47,041–10:53,751 "Pero Escobar todavía no se entrega. Espera una sola cosa. Una frase escrita en otra parte de Bogotá." · 11:06,301–11:18,231 a Constituinte vota «Se prohíbe la extradición de colombianos por nacimiento», 51–13–5 · 11:18,601–11:31,551 "Horas después, un helicóptero aterriza… De él baja Pablo Escobar. Se entrega…". A thumb diz **qual** votação; o título conta a consequência (o homem mais procurado se entrega por causa dela).
+- **A** (título igual ao da r1): pago em 0:28–0:33, 9:04 ("Quiere que nadie, nunca, pueda ser extraditado") e na cena da thumb 11:18–11:37; "SU CÁRCEL" = 11:31,921–11:37,851 "Según investigaciones posteriores, el lugar lo había escogido él. La llamaban La Catedral."
+
+Políticas conferidas de novo: nenhum título com muerte/matar/asesinato/ejecución; os 3 com Escobar nas 5 primeiras palavras; nenhuma palavra do título repetida na thumb do mesmo par (A: "SU CÁRCEL" × título sem "cárcel"; B: "ESCOBAR" = o nome, regra provisória do Testar; C: "EXTRADICIÓN/PROHIBIDA" × "votación/entregarse"). Custo da r2: US$ 0 (sem nova base). Para a r3 do crivo: conferir itens 0, 3, 6 e 8 de B e C, e o tamanho da tira no A.
