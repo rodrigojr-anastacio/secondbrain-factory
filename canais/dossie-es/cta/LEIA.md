@@ -1,5 +1,7 @@
 # CTA da HQ "Expedientes Secretos" (Dossier en Minutos) · 24/11/2026
 
+> **PAUSADO desde 12/12/2026 (decisão do Rodrigo).** O interruptor `ATIVO` virou `PAUSADO-2026-12-12` (mesmo conteúdo: o link). Sem `ATIVO`, o `encaixe.py` não encaixa o bloco, o `pacote_cta.py` não põe linha na descrição nem comentário fixado, e o `inscricao/inscricao.py roteiro` deixa de cobrar a distância de 2 min da HQ (só vale com `ATIVO`). Reposts e vídeos novos saem **sem** a linha da HQ e **sem** comentário fixado de venda (comentário fixado sem venda, com pergunta ao público, pode). O CTA de inscrição continua. Limpeza dos publicados: `REMOVER-HQ-PUBLICADOS.md`. Para religar: `git mv PAUSADO-2026-12-12 ATIVO` (só com pedido do Rodrigo).
+
 (O **CTA de inscrição** falado + botão SUSCRÍBETE, de 27/11/2026, é outra coisa: `inscricao/LEIA.md`. Ele fica a ≥ 2 min deste bloco.)
 
 Bloco genérico de **16,4 s** (v2, 24/11) que entra no meio de todo vídeo novo do Dossier quando existir o arquivo **`ATIVO`** nesta pasta (1ª linha = link da Hotmart). Definições do Rodrigo: `../produtos/hq/DEFINICOES.md`. Quem cria o `ATIVO` é o orquestrador, quando o Rodrigo mandar o link.

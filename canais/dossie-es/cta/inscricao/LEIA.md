@@ -3,7 +3,7 @@
 Decisão do Rodrigo (27/11/2026, não mude sem pedido dele). Regra na bíblia: `../../biblia/roteiro.md` (Estrutura, item 6) e `../../biblia/visual.md` (Botão SUSCRÍBETE). **Não é o CTA da HQ** (`../LEIA.md`), que continua igual.
 
 - **Frase fixa**, falada pelo narrador do canal como bloco normal do roteiro: "Si te está gustando este expediente, suscríbete. Así nos ayudas a seguir investigando y contando historias como esta." (`TEXTO` em `inscricao.py`).
-- **Lugar:** último bloco de um expediente forte, ~60% (55–70%), ≥ 2 min do CTA da HQ (~37,5%). Um só por vídeo.
+- **Lugar:** último bloco de um expediente forte, ~60% (55–70%), ≥ 2 min do CTA da HQ (~37,5%) só com a HQ ativa (pausada desde 12/12/2026: sem `cta/ATIVO`, o `inscricao.py roteiro` não cobra a distância). Um só por vídeo.
 - **Botão** "SUSCRÍBETE" animado no canto superior direito enquanto a frase toca (`BotonSuscribete.jsx`), com clique e sininho.
 
 ## O que tem aqui

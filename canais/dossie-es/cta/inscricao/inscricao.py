@@ -133,7 +133,7 @@ def cmd_roteiro(V):
         i = ids.index(bid)
         a = real(ini[bid]); z = a + dur_est(blocos[i]["texto"])
         pct = 100 * a / total_r
-        if hq_ini is None: dist = None
+        if hq_ini is None or not ativo: dist = None   # HQ pausada (12/12/2026): distância não vale
         else:
             h0 = real(hq_ini) - (hq_dur if ativo else 0); h1 = h0 + (hq_dur if ativo else 0)
             dist = a - h1 if a >= h1 else h0 - z
