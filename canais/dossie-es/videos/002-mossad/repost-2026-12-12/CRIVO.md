@@ -81,3 +81,39 @@ n/a (repost do mesmo arquivo). As promessas dos 3 pares estão pagas nos timesta
 - Par B: AJUSTAR. Thumb: recorte mais perto, menos cenário, transmissor grande. Título mantido.
 - Par C: AJUSTAR leve. "ARGENTINA" como carimbo na pasta. Pode subir como está.
 - A do teste = **Par C**.
+
+## Rodada 2
+Revisor independente (não propôs). Lido: `skills/embalagem/CRIVO.md`, `RUBRICA.md`, `biblia/titulo.md` e `thumb.md`, crivo r1 (acima), `PROPOSTA.md` §"Rodada 2", `thumb-A/B/C.jpg` a 1280, `PRANCHA.jpg`, `mosaico-168.jpg` (olhado **antes** da legenda), `variantes.json`, `youtube-repost.txt`.
+Conferido: caracteres (40 / 53 / 60); timestamps na `out/legendas.srt`: piloto 0:04, "Lo descubre un ciego" 1:30, "Está casi ciego" 1:44, "oficial nazi" 1:46–1:51, "Ricardo Klement" 2:03, Damasco 5:22/5:29/5:56/6:13, Múnich 7:13–7:19, Noruega 8:19–8:31, técnico 11:01, tese "un ciego, un piloto, un técnico" 13:31–13:34. Tudo confere. Grep kill/matar/asesin/muert/murió/ejecuc/sangre/masacre no `youtube-repost.txt` = 0. `variantes.json` bate com a tabela da r2 (A óculos / B Eichmann / C Cohen).
+
+**Mosaico-168 antes da legenda ("eu clicaria entre 11?"):** o olho foi para o 1 (Eichmann com documento: rosto grande, conhecido, papel claro na mão) e o 9 (óculos escuros sobre pasta, o quadro mais limpo da grade). O 6 (espião de fones na janela) agora lê, mas veio depois deles e do 7 (franco-atirador). Atenção: o 10 (Te lo Pinto) também é ilustrado, mas é vetor limpo com pistola e multidão; o nosso traço de tinta continua distinto. Clicaria no 1 ou no 9; o 6 talvez.
+
+### Par A: APROVADO · "MOSSAD: un ciego, un piloto y un técnico" + Thumb A (`objeto-simbolo`)
+Correções da r1: **cumpridas.** "ARGENTINA" virou carimbo de tinta na própria pasta (girado, gasto), menorá foi para o canto, haste torta (recém-largados), "MOSSAD" sozinho na ardósia. Sai da receita "objeto + sello vermelho solto na ardósia" (021 A, CIA repost B).
+0 ok ("MOSSAD" na thumb e 1ª palavra) · 1 ok (inalterado da r1) · 2 ok, o melhor pagamento do lote (piloto 0:04, ciego 1:30–2:25, técnico 11:01, tese 13:31) · 3 ok: óculos = o ciego, ARGENTINA = onde; o título nomeia os 3 sem repetir a thumb · 4 ok: óculos dominam a 168, "ARGENTINA" lê com esforço a 168 e limpo a 320 · 5 ok · 6 ok (40 car., sem palavra proibida, menorá não é insígnia extremista) · 7 sim: o quadro mais limpo da grade + título curto e estranho.
+Rubrica: T1 8 · T2 8 · T3 10 (40) · T4 7 · T5 6 (contraste gente comum × serviço gigante implícito) · H1 8 ("óculos de cego sobre pasta israelense") · H2 8 · H3 7 (sobe de 6: haste torta = objeto largado, fora do lugar) · H4 7 (sobe de 6: carimbo na pasta tira a receita da casa; 2º que o olho pegou) · P1 8 = **77/100**, nenhum < 6, T2/H1/P1 ≥ 7.
+
+### Par B: APROVADO (no limite) · "MOSSAD: del nazi escondido en Argentina a Múnich 1972" + Thumb B (`rosto-emocao`)
+Correções da r1: **cumpridas.** Sem "| Documental" e sem "Eichmann" (esqueleto do ARCHIVO CLASIFICADO fora; forma "SIGLA: del X al Y" é nossa, Gestapo C 57,8%). Tira datilografada trocada por documento aberto na mão com "RICARDO KLEMENT" na página (letra ~10% da altura) e "MOSSAD" no céu: deixa de repetir 021 C / CIA repost C.
+0 ok (rosto + "MOSSAD") · 1 título ok (forma própria testada + Der Kommandant "de A a B" na bíblia); thumb ok (r1) · 2 ok: "nazi" 1:46–1:51, "escondido en Argentina… Ricardo Klement" 1:59–2:04, Múnich 7:13–8:24 · 3 ok: o título diz o que ele era e para onde o vídeo vai; a thumb dá o nome falso e o perigo (ônibus atrás) · 4 ok: rosto ≥ 40%, "MOSSAD" ≥ 12% da altura; o nome lê a 320 · 5 ok, com nota: ViOne "El Mosad: desde Argentina hasta Irán" (~1,8×) tem esqueleto parecido no tema, mas não é clone, o destino é outro e os 2 casos são nossos; thumb lembra o conceito Dustmind (Eichmann + ônibus de noite, nº 11), mas em tinta, com o documento e sem a seta/círculo · 6 ok (53 car.); a cédula é objeto real (Klement teve documento argentino com esse nome), não cena inventada (regra MI6 da `thumb.md` respeitada) · 7 sim: foi o 1º que o olho pegou.
+Rubrica: T1 8 · T2 7 · T3 7 (53) · T4 7 (1 parecido no tema) · T5 8 (transformação explícita X→Y, Argentina → Múnich 1972) · H1 7 ("Eichmann mostra cédula falsa, noite") · H2 9 · H3 8 (olhar para trás com o farol do ônibus chegando = momento antes da captura) · H4 7 · P1 7 (a thumb ecoa o "escondido", mas acrescenta o nome) = **75/100**, nenhum < 6, T2/H1/P1 = 7.
+Nit (não bloqueia): as pautas da página cortam as letras de "RICARDO KLEMENT" (parece riscado); se refizer a composição, subir o texto 4–6 px para ficar entre as linhas.
+
+### Par C: APROVADO (no limite) · "Cómo el Mossad ganó y perdió en Argentina, Damasco y Noruega" + Thumb C (`cena-acao`)
+Correções da r1: **cumpridas.** Close (cabeça e ombro ~60% da altura, suor), manipulador do morse grande em 1º plano, sem retrato/vaso/rádio, janela maior e clara com cúpula e 2 minaretes legíveis, "MOSSAD" preto no céu. Título mantido (aprovado na r1).
+0 ok · 1 ok (r1) · 2 ok: Argentina 1:30–3:36, Damasco 5:22–6:16, Noruega 8:19–9:15 · 3 ok (thumb = medo em Damasco; título = placar em 3 lugares) · 4 ok agora: rosto e "MOSSAD" leem a 168; o manipulador vira mancha marrom a 168, mas a 320 lê · 5 ok · 6 ok (60 car.) · 7 sim, mas é o 3º das nossas no mosaico; serve como C.
+Rubrica: T1 7 · T2 7 · T3 7 (60) · T4 7 · T5 8 (contraste explícito "ganó y perdió" + 3 países; a r1 deu 7, a âncora 10 cita contraste de destinos) · H1 8 ("espião suando no morse, Damasco") · H2 8 (sobe de 6) · H3 8 · H4 7 (sobe de 6) · P1 8 = **75/100**, nenhum < 6, T2/H1/P1 ≥ 7.
+Risco que fica (não corrigível num repost): quem clica pelo par C só vê Damasco aos 5:22.
+
+### Diferenciação entre as 3 thumbs: ok
+A "óculos de cego, carimbo ARGENTINA" / B "Eichmann segura cédula, noite" / C "espião suando no morse, Damasco". Elemento dominante, composição e tratamento de texto distintos (carimbo na pasta / nome escrito no documento / preto no céu). Contra a grade: A já não repete 021 A nem CIA repost B; B já não repete 021 C nem CIA repost C. Fica o aviso do lote: se Mossad, Medellín e CIA subirem na mesma semana, são 3 rostos famosos em close; com o Eichmann como B, o Mossad sobe com objeto.
+
+### Descrição: ok
+"Rise and Kill First" saiu; grep de palavras proibidas = 0; 1º parágrafo paga a promessa do A (ciego, piloto, técnico) e cita Eichmann/Damasco/Noruega; capítulos iguais. Nit: as linhas `#` no fim do `youtube-repost.txt` dizem "1er párrafo… (Eichmann/Argentina, Damasco, Noruega)" (desatualizado) e não devem ser coladas no Studio.
+
+### Qual par vai como A
+**Par A (óculos, "MOSSAD: un ciego, un piloto y un técnico")**: 77/100, o único que paga no 1º minuto (piloto aos 0:04, onde está a retenção de 76% aos 60 s), título mais curto e única pergunta forte. Se o "Probar y comparar" aceitar só 1 título, usar o do A e testar as 3 thumbs.
+
+### Veredito: APROVADO (3 de 3 pares) · rodada 2
+- Par A: APROVADO (77). Par B: APROVADO no limite (75). Par C: APROVADO no limite (75). Correções da r1: todas cumpridas.
+- Nits opcionais: subir "RICARDO KLEMENT" para fora das pautas (Thumb B); não colar as linhas `#` do `youtube-repost.txt`.

@@ -72,3 +72,36 @@ Suficientes para A e B depois do ajuste: as âncoras estão no `.srt` (0:31 Amé
 - Par B: AJUSTAR. Só o título: "CIA: de una radio en Guatemala a los planes contra Castro".
 - Par C: REPROVADO na thumb (Castro pago só aos 6:36, repete a 021 C, template do Archive). Manter o título; thumb nova = homem + sombra gigante de exército, "CIA" + "¿MILES?".
 - Par que vai como A: **B corrigido.**
+
+## Rodada 2 (12/12/2026) · revisor novo
+Conferido: `mosaico-168.jpg` olhado **antes** da legenda; `PRANCHA.jpg` e `thumb-A/B/C.jpg` em tamanho cheio; `PROPOSTA.md` §8; `youtube-repost.txt`; `out/legendas.srt` (grep de cada âncora); bíblia `titulo.md`/`thumb.md`; `skills/embalagem/CRIVO.md`; `RUBRICA.md`; `conhecimento/politicas-youtube.md`. Caracteres: A 57 · B 50 · C 62.
+
+### Mosaico às cegas ("eu clicaria entre 11 no celular?")
+- O olho pegou primeiro a 2 (Allende em close) e a 4 (caveira); **entre as nossas, a 8 (microfone em papel claro, 1 foco) foi a primeira**, e é a única thumb clara e limpa da grade. A 10 (rebelde + sombra) aparece em seguida pelo "¿MILES?" amarelo, que lê a 168 px; é a única cena com gente e sombra da grade. A 1 (selo no mapa) é a mais fraca das 3: paleta azul/bege lavada, e o selo aparece em 2–3 concorrentes (9, 11 e pequeno na 3).
+- Clicaria: 8 sim; 10 sim; 1 talvez (mas não por defeito, e sim por ser o braço "ícone").
+
+### Par A: APROVADO · "CIA: de una radio en Guatemala a los planes contra Castro" + microfone "FALSA" (`objeto-simbolo`)
+- Correção da r1 **cumprida**: saiu "las armas que nunca aparecieron"; entrou o polo Castro (6:36 "Quieren derrocar a Fidel Castro", 7:06 "La CIA no se rinde con Castro", 7:11–7:19 "al menos ocho planes", 9:08 "Los planes contra Castro"; ~70 s). Rádio paga em 0:04–0:28 e fechada em 10:55/11:32. Thumb sem mudança (CTR 7,34% medido); "FALSA" paga em 0:22–0:28.
+- 0 ok (CIA na thumb e na 1ª palavra) · 2 ok · 3 ok (o microfone ecoa a rádio, o "FALSA" e o "Castro" acrescentam) · 4 ok (1 objeto, 2 palavras) · 5 ok (mesmo esqueleto "SIGLA: de A a B" do clone RrfD, mas polos concretos e de outra era; estrutura provada pela nossa Gestapo C) · 6 ok (sem palavra proibida; sem arma/sangue) · 7 sim.
+- Rubrica: T1 8 · T2 7 · T3 7 · T4 7 · T5 7 · H1 9 · H2 8 · H3 7 · H4 8 · P1 7 = **75** ✓.
+- Pendência (não bloqueia): a bíblia `thumb.md` ("O que NÃO funciona": "'CIA' + 'FALSA' vira 'CIA FALSA'") contradiz o CTR medido desta thumb; o orquestrador deve atualizar.
+
+### Par B: APROVADO (com ressalva) · "CIA: la agencia que quiso controlar América Latina" + selo carimbado no mapa (`emblema`/`mapa-lugar`)
+- Correções da r1 **cumpridas**: " | Documental" saiu; a lista "GUATEMALA / CUBA · CHILE" saiu (texto = só "CIA"); o selo ganhou o gesto pedido (carimbado em tinta sobre a América Central e o Caribe, Guatemala sob o carimbo, Cuba e Antilhas legíveis). Não é a receita da 019 A (o dominante é o carimbo, sem país pintado, texto em tinta azul).
+- 0 ok · 2 ok (0:31–0:35; ~4 min 40 s de América Latina; "quiso" segura) · 3 ok (a thumb põe o "controlar" como carimbo sobre o território; ecoa a ideia "América Latina", sem repetir palavra além da sigla) · 4 ok com ressalva: lê a 168 (selo ≥ 40%, "CIA" grande), mas o contraste azul-marinho sobre azul claro é médio e a paleta lavada perde para as vizinhas · 5 ok (selo existe em concorrentes, só fotográfico/colagem; o nosso é carimbo em tinta, 1 foco) · 6 ok · 7 talvez: é o braço mais fraco, mas tem função no teste (ícone × objeto × cena) e não tem defeito concreto.
+- Rubrica: T1 6 · T2 7 · T3 10 · T4 7 · T5 7 · H1 8 · H2 7 · H3 6 · H4 6 · P1 7 = **71** (abaixo de 75; a rubrica ainda é proposta, fora do portão do `CRIVO.md`). Não reprovo: a r1 pediu exatamente isto e foi entregue; o resto é gosto. Se quiser subir H2/H4 sem nova rodada: escurecer o mar um tom (mais contraste para o "CIA" azul).
+
+### Par C: APROVADO · "Cómo la CIA aprendió a tumbar gobiernos sin declarar la guerra" + rebelde e sombra de exército "¿MILES?" (`cena-acao`)
+- Correção da r1 **cumprida**: saíram Fidel, "8 PLANES" e o céu azul chapado. A thumb nova paga no hook: 0:22–0:26 ("Los miles de rebeldes eran menos de quinientos"), 3:56 ("pequeño ejército de exiliados"), 4:05–4:11 ("ejército imparable"). Ícone da Guatemala na imagem (bandeira no peito com o brasão, braçadeira azul-branca, igreja colonial e vulcão). Fuzis só na sombra e na vertical; mãos vazias; sem sangue; furo na camisa apagado (conferi em tamanho cheio).
+- 0 ok · 2 ok (título pago em 0:19–0:28, 2:33–2:41, 3:37–4:12) · 3 ok, o melhor par dos 3: o título diz o quê (derrubar sem guerra), a thumb diz como (um blefe que parece exército) · 4 ok (1 figura grande + massa de sombra; "CIA" com contorno e "¿MILES?" leem a 168) · 5 ok (nada parecido no mosaico; não repete 014 C/016 B/017 C/021 C: figura de frente, meio corpo, dominante é a sombra, texto manuscrito ocre) · 6 ok · 7 sim.
+- Rubrica: T1 7 · T2 8 · T3 7 · T4 7 · T5 7 · H1 7 · H2 7 · H3 7 · H4 8 · P1 8 = **73** (abaixo de 75 por pouco, nenhum critério < 6; mesma observação da B).
+
+### Diferenciação entre as 3 thumbs: ok
+- A "microfone na selva, sello FALSA" · B "selo carimbado sobre mapa caribenho" · C "rebelde sorri, sombra de exército". Elemento dominante, composição e tratamento do texto (preto + sello vermelho / tinta azul / cor papel com contorno + manuscrito ocre) distintos. Os 3 pares vendem a mesma promessa (CIA × América Latina, começando pela Guatemala).
+
+### Correção obrigatória fora dos pares (antes do upload)
+- `youtube-repost.txt`, FUENTES: **"Alleged Assassination Plots Involving Foreign Leaders"** tem "Assassination", que a política (`politicas-youtube.md` item 3: descrição sem assassinated/murder e equivalentes) veta na descrição. Passou na r1. Trocar por: `Senado de EE. UU., Comité Church: informe sobre los planes contra líderes extranjeros (1975) y "Covert Action in Chile 1963–1973" (1975).` O resto da descrição está ok (o 1º parágrafo bate com 0:04–0:28 e 7:11; "siete años después" 1954→1961 confere).
+
+### Veredito r2: APROVADO (3 de 3 pares) · rodada 2 de 3
+- Todas as correções da r1 cumpridas. Pendências não bloqueantes: trocar o título do Church na descrição (acima) e atualizar a bíblia sobre "CIA + FALSA".
+- **Par que vai como A: o A (microfone "FALSA" + "CIA: de una radio en Guatemala a los planes contra Castro")**: única thumb com CTR medido e a primeira das nossas no mosaico às cegas. Se o teste perder um braço cedo, a B é a candidata a sair.

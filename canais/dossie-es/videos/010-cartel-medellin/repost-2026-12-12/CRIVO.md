@@ -62,3 +62,33 @@ São 3 elementos dominantes e 3 tratamentos de texto diferentes. 2 das 3 (A rost
 - **Qual é o A: Par B.** É o par mais forte (75, o único que passa na rubrica como está), o que eu clicaria no mosaico, e cumpre a regra provisória do Testar (ESCOBAR grande + nome no começo do título). O par de rosto vira o controle (B/C no teste).
 - **Cortar:** o "\| Documental" (todas as refs têm 42–57 min; o vídeo tem 14, e as 2 refs principais são o mesmo documentário reenviado), a pergunta "la palabra" no Par C (a thumb responde), e a menção na PROPOSTA a "Par A = principal".
 - Depois das trocas, nova rodada só para conferir os itens 0, 3, 6 e 8 dos pares A e C (as thumbs não mudam).
+
+## Rodada 2 (12/12/2026, revisor novo)
+Letras novas (aviso no topo da PROPOSTA.md): **A = cena (ex-B)**, **B = rosto (ex-A, controle)**, **C = documento**. Conferido: `mosaico-168.jpg` **antes** da legenda, `thumb-A.jpg` a 1280, `PRANCHA.jpg` (1280 e 168), `youtube-repost.txt` (tabela, descrição, tags, comentário), `mosaico-168-legenda.md` e `out/legendas.srt` (0:25–0:34, 9:58–10:03, 10:47–11:44). Grep muerte/matar/asesin/ejecu no pacote = 0.
+
+**Mosaico às cegas:** as nossas são a nº 2, 5 e 10 (aba EXPEDIENTE). A nº 5 (cena) segue a que eu clicaria, e agora "SU CÁRCEL" lê inteira a 168 (antes ficava no limite). A nº 2 (documento) é a que mais salta. A nº 10 (rosto) ainda é "mais um Escobar", só que em tinta e fria: vale como controle, como já tinha sido aceito na r1.
+
+### Par A: APROVADO — "Cómo Pablo Escobar puso en jaque a Colombia para no ser extraditado" + Thumb A (`cena-acao`)
+- Título igual ao da r1 (já aprovado). Arte: "SU CÁRCEL" foi de 48 para 92 px (letra ≈ 8% da altura) e desceu para o vale, com a cidade escurecida atrás. **Correção cumprida.** Não cobre o helicóptero nem o rosto. 1 foco (Escobar) + 1 apoio (helicóptero).
+- Itens 0/3/6/8: ok. "ESCOBAR" e o nome no começo do título; o par segue sem palavra repetida ("SU CÁRCEL" × título sem "cárcel"); 67 car.; sem arma nem guarda. Promessa: 0:28–0:33, 9:04, cena 11:18–11:37 ("el lugar lo había escogido él" 11:31).
+- Rubrica: T1 8 · T2 7 · T3 7 · T4 7 · T5 8 · H1 7 · H2 7 · H3 8 (+1 pela tira legível) · H4 8 · P1 9 → **76/100**.
+
+### Par B: APROVADO (controle) — "Pablo Escobar y la guerra contra Colombia por una sola palabra" + Thumb B (`rosto-emocao`)
+- **Correção cumprida:** é o título pedido na r1, sem "| Documental" (62 car.). Pago literalmente em 0:28,685–0:33,550 ("la guerra que le hizo a un país entero por una sola palabra: extradición"), sustentado em 9:58 e 11:38–11:44.
+- Item 3: a thumb (rosto + "ESCOBAR") não entrega a palavra, então a lacuna fica aberta. Item 6: sem palavra proibida. Item 8: promessa com timestamp. Só ele pergunta "qual palavra" (a lacuna saiu do C).
+- Rubrica: T1 7 · T2 7 · T3 7 · T4 6 · T5 7 · H1 9 · H2 8 · H3 6 · H4 4 · P1 6 → **67/100**. Pela rubrica estrita, ainda fica abaixo (H4). Mantenho o que a r1 decidiu: entra como **controle** pela bíblia (thumb.md 23/11, o ícone prevalece; regra provisória do Testar, 04/12). Nada novo para reprovar.
+
+### Par C: APROVADO — "La votación que Pablo Escobar esperaba para entregarse" + Thumb C (`documento-evidencia`)
+- **Correção cumprida:** é o título sugerido na r1 (54 car.). Pago em 10:47–10:53 ("Pero Escobar todavía no se entrega. Espera una sola cosa"), 11:06–11:18 (a votação 51–13–5) e 11:18–11:31 ("Horas después… De él baja Pablo Escobar. Se entrega"). Fato fiel ao vídeo (mesmo dia, 19/06/1991).
+- Item 3: agora o par funciona. A thumb diz **qual** votação ("EXTRADICIÓN / PROHIBIDA") e o título conta a consequência estranha (o homem mais procurado se entrega por ela). Pergunta aberta: "por que se entregar por causa de uma votação?". Nenhuma palavra do título se repete na thumb. Item 0: a bandeira mostra a Colômbia em < 1 s e o nome vem na 4ª–5ª palavra. Item 6: ok.
+- Rubrica: T1 8 · T2 8 · T3 8 · T4 7 · T5 7 · H1 9 · H2 9 · H3 7 · H4 8 · P1 8 → **79/100**.
+
+### Diferenciação e pacote
+- As 3 thumbs seguem diferentes (cena diurna / rosto noturno / documento sem pessoa), e os 3 títulos usam padrões diferentes (Cómo… / Nombre + guerra + lacuna / La [cosa] que…).
+- `youtube-repost.txt`: a tabela A/B/C bate com os arquivos e com a PRANCHA. A descrição promete só o que o vídeo paga (votação → entrega, La Catedral, fuga, 1997).
+- Nit (não bloqueia): as seções 3–5 da PROPOSTA.md seguem com as letras da r1. O aviso no topo cobre isso, mas quem for subir deve usar só a seção 6, o `youtube-repost.txt` e os nomes de arquivo.
+
+### Veredito r2: APROVADO (3 de 3)
+- **A (principal) = Par A, cena-acao** (76): é o mais forte, a que eu clicaria no mosaico, e cumpre a regra provisória do Testar.
+- B (controle, 67, aceito pela bíblia) e C (79) vão para o teste.
+- Todas as correções da r1 foram cumpridas. Não precisa de r3.

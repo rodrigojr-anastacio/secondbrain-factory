@@ -2,14 +2,18 @@ import React from 'react';
 import { AbsoluteFill, Img, staticFile } from 'remotion';
 import { loadFont as loadElite } from '@remotion/google-fonts/SpecialElite';
 import { loadFont as loadBebas } from '@remotion/google-fonts/BebasNeue';
+import { loadFont as loadStencil } from '@remotion/google-fonts/AllertaStencil';
 
 // Repost 12/12/2026 (repost-2026-12-12/PROPOSTA.md): 3 pares A/B/C, 3 padrões visuais e 3 tratamentos de texto.
 // A rosto-emocao: J. Edgar Hoover em close à direita + "FBI" gigante cor papel sobre ardósia (1 palavra, sem sello).
 // B objeto-simbolo: maleta aberta cheia de pastas (o roubo de Media, hook 0:15) + "FBI" preto numa pasta parda (etiqueta de arquivo).
-// C cena-acao: agente filmando atrás do espelho falso (Nova York, 1941; exp. 5, 3:53) + "FBI" preto direto no vidro claro.
-// Bases (Codex) em public/img/repost/{A,B,C}.jpg = repost-2026-12-12/base/T{A,B,C}.jpg.
+// C cena-acao: agente filmando atrás do espelho falso (Nova York, 1941; exp. 5, 3:53) + "FBI" em estêncil cor papel na parede escura do lado do agente (abaixo do espelho),
+//   do lado de quem filma (r2, crivo 12/12: na r1 o "FBI" estava na parede da sala vigiada e lia "alguém filmando o FBI").
+// Bases (Codex) em public/img/repost/{A,B,C}.jpg = repost-2026-12-12/base/T{A,B}.jpg e TC2.jpg (r2; TC.jpg = r1).
 const elite = loadElite();
 const bebas = loadBebas();
+const stencil = loadStencil();
+const STENCIL = `${stencil.fontFamily}, Impact, sans-serif`;
 const TYPE = `${elite.fontFamily}, 'Courier New', monospace`;
 const DISPLAY = `${bebas.fontFamily}, Impact, sans-serif`;
 const PAPEL = '#E9DFC9', TINTA = '#1A1A1A', PASTA = '#C8A46A';
@@ -47,10 +51,12 @@ const B = () => (
 const C = () => (
   <AbsoluteFill style={{ background: '#b9c8cb' }}>
     {base('C')}
-    <div style={{ position: 'absolute', left: 600, width: 440, top: 42, textAlign: 'center', fontFamily: DISPLAY, fontSize: 200, lineHeight: 0.9,
-      color: TINTA, letterSpacing: 10 }}>FBI</div>
+    {/* r2: estêncil na parede escura do lado do agente, abaixo do espelho (base TC2: 1 homem só na sala vigiada, sem rótulo). */}
+    <div style={{ position: 'absolute', left: CX, top: CY, width: CW, textAlign: 'center', fontFamily: STENCIL, fontSize: CF, lineHeight: 0.9,
+      color: PAPEL, letterSpacing: 4, opacity: 0.93, textShadow: '3px 3px 0 rgba(0,0,0,.55)' }}>FBI</div>
     <Aba />
   </AbsoluteFill>
 );
+const CX = 660, CY = 535, CW = 480, CF = 190;
 
 export const ThumbRepost = ({ variante = 'A' }) => (variante === 'B' ? <B /> : variante === 'C' ? <C /> : <A />);

@@ -77,3 +77,41 @@ Suficientes: toda promessa dos 3 pares (inclusive as correções sugeridas) est�
 - Par B: AJUSTAR — tirar "| Documental"; mapa em fundo escuro, cerco em Monzón, cruzes espaçadas (sai da receita 019 A, ganha tensão).
 - Par C: REPROVADO na thumb (flor-de-lis = França, repete a coroa no pano da antiga A, sem tensão) e AJUSTAR no título (60 car.) — refazer a thumb como o gesto de desarmar (mão aragonesa × mão templária, espada entregue).
 - Par principal ao subir: A.
+
+## Rodada 2 · 12/12/2026
+Revisor independente (não propôs nem fez a r1). Lido: `skills/embalagem/CRIVO.md`, `RUBRICA.md`, bíblia `titulo.md`/`thumb.md`, crivo r1 acima, PROPOSTA §"Rodada 2", `thumb-A/B/C.jpg` em 1280, `PRANCHA.jpg`, `mosaico-168.jpg` (olhado **antes** da legenda), `variantes.json`, `youtube-repost.txt`, `out/legendas.srt` (grep de cada promessa) e `EMBALAGEM.md` original do 011 (colisões registradas em 17/11).
+
+### Teste central (mosaico-168 antes da legenda)
+- Ordem do olho: nº 7 (cartoon) → **nº 1** (único mapa, fundo escuro, brilho laranja) → **nº 5** (único claro com gesto de mãos) → nº 9 só depois, mas separado de 3/10 pelo anel de fogueiras e pelo sello vermelho. Reconheci 1 e 5 como "não são da manada" na hora; 9 como "cavaleiro, mas cercado".
+- Eu clicaria? 9 (A): sim, o SITIADOS agora tem prova visual. 1 (B): sim, a cruz em chamas/cercada sobre a Espanha intriga. 5 (C): talvez, o gesto lê "entrega da espada" e pede o porquê.
+
+### Par A: APROVADO — "TEMPLARIOS: de Jerusalén a sus últimos castillos en España" (58) + Thumb A (`rosto-emocao`)
+Portões: políticas ok (espada de ponta para baixo, mãos no punho, sem sangue) · bíblia ok (pôster de expediente; nome grande na thumb e no início do título, regra 04/12) · promessa ok (0:05–0:14 "asediando… los últimos templarios del reino"; 7:21–7:33 "Monzón y Chalamera, entre los últimos, se rinden"; Jerusalém 0:37–1:03) · refs ok.
+Correções r1: **cumpridas** — título com destino/fim ("sus últimos castillos", plural como o vídeo); anel de ~20 fogueiras + tendas na faixa inferior direita, legível a 168 (PRANCHA e mosaico nº 9); rosto, nome, sello e aba intactos.
+T1 7 · T2 7 ("últimos" abre "como chegaram ao fim?") · T3 7 (58) · T4 8 (NOME: de A a B sem colisão nas 161) · T5 7 (ascensão→cerco) · H1 8 ("cavaleiro templário cercado à noite") · H2 8 · H3 8 (desfecho pendente visível: cerco lá embaixo, rosto tenso) · H4 7 (ícone da manada, mas paleta fria + fogo + sello o separam) · P1 8 = **75/100** → aprova (nenhum < 6; T2/H1/P1 ≥ 7). No limite: não mexer mais.
+
+### Par B: AJUSTAR (só o título) — "Los templarios en España: el final que no fue en la hoguera" (59) + Thumb B (`mapa-lugar`)
+Thumb B: **aprovada, correções r1 cumpridas** — fundo ardósia (inverte 019 A/012 C), Península cor papel, uma cruz grande em Monzón (posição geográfica conferida: interior de Huesca) dentro de anel de 12 fogueiras, só Calatrava e Mallorca afastadas, TEMPLARIOS datilografado grosso legível a 168. É a 2ª no olho do mosaico.
+Título B: "| Documental" cortado (cumprido), mas **problema concreto que a r1 não pegou: colisão com o clone de maior tração do recorte.** CÓDIGO `BcoBMD2AQZI` "Templarios en España: qué ocurrió tras la caída" com thumb **"NO LOS QUEMARON"** (99,6×, `EMBALAGEM.md` l. 20). O nosso B repete o prefixo ("Los templarios en España:") **e** a ideia do texto da thumb deles ("não foi na fogueira" = "não os queimaram"). O `EMBALAGEM.md` do próprio 011 (l. 25) e a bíblia `titulo.md` (l. 107) já proíbem "no los quemaron" como aposto gasto do nicho, e a bíblia manda conferir também o texto das thumbs dos clones (lição do 015 GRU). Paráfrase do ângulo do clone = T4 cai.
+T1 7 · T2 8 · T3 7 · **T4 4** · T5 7 · H1 8 · H2 8 · H3 7 · H4 8 · P1 7 = 71/100 → reprova (T4 < 6, total < 75).
+**Correção pedida:** trocar só o aposto, mantendo "Los templarios en España:" (é a demanda medida) e **sem hoguera/quemar/fuego/París** (a versão "el final que no fue en París" da PROPOSTA §6 é a mesma ideia e também cai). Sugestões, todas pagas na `legendas.srt` e ≤ 60 car.:
+- "Los templarios en España: el rey que los cercó en Monzón" (55; 0:05–0:09, 6:53–6:57 "Las tropas de Jaime Segundo rodean la roca…") — par com a thumb: a thumb mostra o cerco em Monzón, o título diz quem cercou → "por que o rei?"; ou
+- "Los templarios en España: un asedio, un juicio y un reparto" (58; fecho literal 12:16–12:20; 3 itens, T3 7).
+Com o aposto novo, o anel de fogo da thumb passa a ler só como cerco (o risco declarado na PROPOSTA r2 some). Atualizar `variantes.json` e `youtube-repost.txt`. Reconferir só o título.
+
+### Par C: APROVADO — "Cómo los reyes de España desarmaron a sus propios templarios" (60) + Thumb C (`conflito-xvy`)
+Portões: políticas ok (espada horizontal entregue pelo punho, ponta para a borda, ninguém ameaçado, sem sangue; "desarmaron" não é palavra proibida) · bíblia ok · promessa ok (reis servidos 1:23–5:33; Jaime II "firma una orden" 5:43; rendição 7:10; prisioneiros 7:29; fecho literal 12:25–12:28 "Los desarmaron los reyes a quienes habían servido") · refs ok (adaptação declarada: mãos no lugar de rostos).
+Correções r1: **cumpridas** — título 68 → 60 com "propios"; thumb refeita como o gesto (manga com barras de Aragão recebe a espada do braço de malha + manto com cruz), sem flor-de-lis, sem coroa no pano, massa mãos+espada > 40%, texto preto direto (tratamento ≠ A e B). Não repete nenhuma thumb antiga do 011.
+T1 8 · T2 8 (paradoxo "propios" → por quê?) · T3 7 (60) · T4 8 · T5 8 (regra quebrada: o rei contra os seus) · H1 8 ("rei recebe a espada do templário") · H2 8 · H3 7 (momento da rendição; sem rosto) · H4 8 (único claro e sem cavaleiro no mosaico) · P1 7 (a thumb ecoa "desarmar") = **77/100** → aprova.
+
+### Diferenciação entre as 3 (r2)
+A noite/personagem/sello · B mapa escuro/cerco/datilografado · C dia/gesto/Bebas preto: dominante, composição, fundo e tratamento de texto distintos; B e C fora do padrão do tema e do canal. ok.
+
+### Qual par vai como A (principal ao subir)
+**Par A** (aprovado, nome na 1ª palavra, estrutura do vencedor Gestapo C, menor risco de leitura errada). C é o desafiante mais forte da rodada (77); B entra depois do ajuste do aposto.
+
+## Veredito: REPROVADO (2 de 3) — rodada 2 de 3
+- Par A: APROVADO (75).
+- Par B: AJUSTAR — só o aposto do título (colisão com CÓDIGO "NO LOS QUEMARON"); thumb B aprovada como está.
+- Par C: APROVADO (77).
+- Principal ao subir: A. Na r3, reconferir só o título B; se cair, o vídeo segue com A e C (regra de 07/12).
