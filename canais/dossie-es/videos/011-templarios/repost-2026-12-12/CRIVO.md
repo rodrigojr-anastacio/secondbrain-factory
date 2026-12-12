@@ -115,3 +115,18 @@ A noite/personagem/sello · B mapa escuro/cerco/datilografado · C dia/gesto/Beb
 - Par B: AJUSTAR — só o aposto do título (colisão com CÓDIGO "NO LOS QUEMARON"); thumb B aprovada como está.
 - Par C: APROVADO (77).
 - Principal ao subir: A. Na r3, reconferir só o título B; se cair, o vídeo segue com A e C (regra de 07/12).
+
+## Rodada 3 (título B) · 12/12/2026
+Revisor independente (não propôs). Escopo: só o título B; A, C e a thumb B aprovados na r2 e não reabertos. Lido: `skills/embalagem/CRIVO.md` (regra da r3), `RUBRICA.md`, bíblia `titulo.md` (l. 95: aposto com fato pago cedo; l. 107: recorte "Templarios en España"), r1/r2 acima, PROPOSTA §"Rodada 3: título B", `thumb-B.jpg`/`PRANCHA.jpg` (título novo já embaixo da B), `variantes.json` e `youtube-repost.txt` (atualizados, batem).
+Título: **"Los templarios en España: un asedio, un juicio y un reparto"** (59 car.).
+
+**Portões:** políticas ok · bíblia ok (nome no início; sem hoguera/quemar/fuego/París; sem "NO LOS QUEMARON") · promessa ok, conferida na `out/legendas.srt`: asedio 0:05–0:09 ("llevan meses asediando este castillo"); juicio 0:22–0:27 (Tarragona "los declara inocentes"), 8:07, 8:41; reparto 9:01–9:04 ("dos reyes de la Península no quieren perderlos"); frase literal do fecho 12:16–12:20 "un asedio, un juicio y un reparto de castillos" · colisão: `ytsearch20:templarios en España` via WARP (12/12): a tríade não aparece; o prefixo "Los templarios en España" está em 6 dos 20 (série Inmortal Imperio Español 1/2/4/5, Imperios y Misterios scxPjNurQkw 97 mil, Grandes Relatos g2yfzIg6KA0). A colisão da r2 (CÓDIGO "NO LOS QUEMARON") foi resolvida.
+
+**Problema:** ao tirar a fogueira, saiu junto o contraste que dava a lacuna. "Un asedio, un juicio y un reparto" é o resumo do vídeo em 3 substantivos abstratos com artigo indefinido: lê como sumário de capítulo, não como pergunta. Quem não conhece o final francês não tem tensão nenhuma ("que assédio? que reparto?" é curiosidade genérica); quem conhece só a infere. "Reparto" sem "de castillos" ainda fica ambíguo (em es também é "elenco"/"entrega"). Na thumb, o anel de fogo em Monzón ecoa o 1º item ("asedio"): completa pouco, repete a ideia.
+T1 6 (3 concretos, mas abstratos e esperados) · T2 6 (lacuna genérica, sem tensão nomeada) · T3 7 (59) · T4 6 (prefixo do recorte em 6/20; tríade nova) · T5 6 (sequência sem contraste nem virada explícita) · H1 8 · H2 8 · H3 7 · H4 8 (r2) · P1 7 (a thumb ecoa "asedio") = **69/100** → reprova (total < 75, T2 < 7).
+Nota para a fábrica (não muda o veredito): a alternativa da r2 "Los templarios en España: el rey que los cercó en Monzón" tinha agente + lugar + regra quebrada (o rei contra a ordem que o criou) e casava com a thumb (thumb = onde, título = quem). O receio de "repetir C" vale para A/B testarem ângulos diferentes, mas trocou um título com pergunta por um sumário. Lição: aposto em lista de 3 só funciona se um item for estranho ou contrastar (Gulag "plan, oro y mano de obra presa"); 3 substantivos genéricos = catálogo. **Hipótese.**
+
+## Veredito final: rodada 3 de 3 — título B REPROVADO
+- **Par B sai do teste.** Subir só **A e C** no "Testar e comparar" (regra da r3: ≥ 2 pares aprovados segue com eles). Thumb B fica guardada (aprovada na r2) para um repost futuro com outro título.
+- Principal ao subir: **A** (75); desafiante: **C** (77).
+- Atualizar `variantes.json` (B: reprovado r3, fora do teste) e `youtube-repost.txt` (tirar a linha B da tabela).

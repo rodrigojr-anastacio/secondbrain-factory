@@ -140,3 +140,97 @@ O vídeo é fixo. A promessa única ("os casos que fizeram o FBI: o que caçou, 
 ## Veredito: rodada 1 · A APROVADO · B REPROVADO · C AJUSTAR
 - B: trocar o título (sugestão "FBI: lo que ocho ladrones encontraron en sus archivos") e unificar com a PRANCHA. Thumb B pode ficar.
 - C: mover o "FBI" para o lado de quem filma. Opcional: título de 55 car. com "Luther King".
+
+## Rodada 2 · 12/12/2026
+Revisor independente (não propôs). Conferido nesta rodada:
+- **Mosaico antes da legenda:** `mosaico-168.jpg` (reembaralhado) lido antes de `mosaico-168-legenda.md`. Identifiquei as nossas como 2, 5 e 11, e a legenda confirma.
+  - O olho pega primeiro a **2** (Hoover + "FBI", o rosto mais limpo, mas há outros 2 Hoovers no mosaico: nº 9 foto e nº 10 cartoon) e a **5** (único objeto sem gente, marrom quente num mar de rostos).
+  - A 11 é a única cena e agora lê "FBI" do lado de quem filma.
+- **PRANCHA = PROPOSTA §8 = `youtube-repost.txt`:** os 3 títulos batem. A divergência do título B na r1 sumiu.
+- **Caracteres:** A 39 · B 53 · C 55.
+- **Políticas:** grep muert-/matar/mató/asesin-/ejecu-/tortur-/sangre no `youtube-repost.txt` = 0. Thumb C sem arma, sem sangue, sem insígnia.
+- **Timestamps conferidos na `out/legendas.srt`:**
+  - **B:**
+    - "ocho personas fuerzan la cerradura" 0:10,9
+    - maletas 0:15,7
+    - "Las Maletas" 8:19,6
+    - "Los ocho de Media son pacifistas" 8:20,4
+    - "Cuatro de cada diez… vigilancia política" 8:34
+    - memorando "agente detrás de cada buzón" ~8:55
+    - "COINTELPRO" 9:04,3
+    - fecho "alguien abriera los suyos" 12:59,9–13:03,2
+  - **C:**
+    - "Detrás de un espejo, el FBI los filma" 4:14,7
+    - "Martin Luther King" 7:30,2
+    - Nobel 7:35
+    - "cazar espías soviéticos" 11:39
+  - Tudo confere com a PROPOSTA §8.
+  - O vídeo descreve o que os oito **encontraram** ao ler os papéis (8:20–9:07), então o verbo do título B é pago literalmente.
+
+### Correções da r1: cumpridas
+| pedido r1 | feito? |
+|---|---|
+| B: trocar o título por um que pergunte pelo conteúdo, com agente concreto | sim: "FBI: lo que ocho ladrones encontraron en sus archivos" (a sugestão do crivo) |
+| B: unificar PRANCHA × PROPOSTA | sim |
+| C: tirar o "FBI" da parede da sala vigiada e pôr do lado de quem filma | sim: estêncil cor papel na parede escura abaixo do espelho, do lado do agente; a sala vigiada ficou sem rótulo |
+| C (opcional): título de 55 car. com "Luther King" | sim |
+| C (opcional): simplificar a sala | sim: 1 homem + envelope (antes eram 3 figuras + mesa cheia) |
+| Descrição | 1º parágrafo paga o B ("ocho ladrones… en maletas"). "dos décadas después" corrige a cronologia (1941 × 1964). |
+
+### Par A: APROVADO (inalterado) · 77/100
+Mesma ficha da r1:
+- T1 8 · T2 7 · T3 10 · T4 7 · T5 7
+- H1 9 · H2 9 · H3 7 · H4 6
+- P1 7
+
+Nada novo contra ele. A recomendação não bloqueante da r1 continua: escalonar com o 010 B e o 002 A.
+
+### Par B: AJUSTAR (só o texto do título, sem imagem nova) · 74/100 como está → 77 com o ajuste
+- **Portões:**
+  - políticas ok
+  - bíblia ok (objeto do caso, 1 palavra)
+  - promessa ok: o setup vem no hook (0:10–0:31) e a resposta aos 8:20–9:07
+  - refs: o padrão da thumb está medido. O padrão do título é **Hipótese** declarada:
+    - nenhuma ref de "lo que X encontró" medida no nicho;
+    - a estrutura funciona em es fora dele (ex.: Dakla "Challenger: Lo Que Encontraron Dentro de la Cabina"; Gary Explora "Lo que Mel Gibson descubrió…", 371 mil, no CSV do garimpo);
+    - o canal já usou "MKULTRA: lo que la CIA vino a buscar…" (016 T3).
+- **Notas:**
+  - T1 8: "ocho ladrones" é um agente concreto e estranho, porque roubaram o FBI.
+  - T2 8: a lacuna é específica ("o que havia nos papéis?") e não tem resposta sim/não.
+  - **T3 7**: 53 car., exatamente a mediana dos flops do dossiê na rubrica.
+  - T4 6: estrutura provada fora do nicho e sem colisão no tema.
+  - T5 7: inversão "ladrões roubam o FBI".
+  - H1 8 · H2 8.
+  - H3 7: objeto fora do lugar, maleta lotada no escuro, facho de lanterna, papéis no chão.
+  - H4 7: única thumb só com objeto no mosaico. Lembra a colagem de arquivos da nº 3 e a maleta da 021 A, mas a nossa é aberta e sem sello.
+  - P1 8: a thumb mostra o recipiente e o título pergunta pelo conteúdo. A sigla repete, a ideia não (mesmo critério do A na r1).
+- **Total: 74/100**, 1 ponto abaixo do corte (≥ 75). Nenhum critério < 6, e T2/H1/P1 ≥ 7.
+- **Problema concreto:** só o comprimento. Com ≤ 50 car., T3 vai a 10 e o total a **77**.
+- **Correção pedida:** **"FBI: lo que ocho ladrones hallaron en sus archivos"** (50 car.).
+  - "hallaron" é espanhol corrente e mantém "ocho" por extenso.
+  - Evite "8 ladrones" com algarismo, que lembra o T2 já testado em 14/11 ("Cómo 8 Desconocidos…").
+  - Atualizar PROPOSTA, PRANCHA e `youtube-repost.txt`. A thumb B não muda.
+  - Com isso aplicado, o par fica **APROVADO sem nova rodada de crivo**: é troca de 1 palavra, conferida aqui.
+- Continua o risco de retenção apontado na r1: a resposta só vem aos 8:20. Se o B ganhar no clique e perder aos 60 s, trocar pelo A.
+
+### Par C: APROVADO · 76/100
+- **Portões:** políticas ok · bíblia ok · promessa ok (4:14 e 7:17–8:10) · refs ok (conferidas na r1).
+- **Item 3, que falhava na r1, está resolvido:** o "FBI" fica na parede escura do lado do agente e a sala clara não tem rótulo. A 168 px lê-se "o FBI filma alguém", e o título completa com "…e depois espionou King".
+- **Notas:**
+  - T1 8 · T2 8 · T3 7 (55 car.) · T4 7 · T5 8
+  - H1 7: agente filmando + 1 homem com envelope (1 foco + 1 apoio; a caixa verde é cenário)
+  - H2 7: "FBI" e a silhueta do agente com a câmera leem a 168; o homem do outro lado fica pequeno
+  - H3 8: o homem é filmado sem saber, momento antes das prisões
+  - H4 8: única cena de ação no mosaico e no canal
+  - P1 8
+- **Ressalva menor, não bloqueia:** a caixa verde no canto inferior esquerdo ocupa ~20% da área sem função. Se houver refação por outro motivo, recortar para o agente crescer. Não é motivo de nova rodada.
+
+### Qual vai como A
+**Par A (Hoover + "FBI: de John Dillinger al topo de Moscú")**, como na r1:
+- o título mais curto (39);
+- o primeiro que o olho pega no mosaico;
+- o padrão da nossa única vitória medida ("de A a B", Gestapo 57,8%).
+
+Se o Studio aceitar só 1 título: A + as 3 thumbs.
+
+### Veredito: rodada 2 · A APROVADO · B AJUSTAR (título de 53 → 50 car., sem nova rodada) · C APROVADO

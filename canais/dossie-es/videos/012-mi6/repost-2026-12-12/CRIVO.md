@@ -92,3 +92,84 @@ A = "envelope lacrado entre duas bandeiras"; B = "mesa vazia × mesa forjada"; C
 - Par B: AJUSTAR. Thumb: contraste claro × escuro, divisória nítida, mapa dominante, cortar objetos. O título é o melhor dos três.
 - Par C: REPROVADO. Título promete Bond sem pagamento → "Cómo espiaba de verdad el MI6: censores, falsificadores y un topo". Thumb sem smoking, agente anos 40 com passaporte (3:37).
 - Rodada 2 com revisor novo, avaliando os 3 pares refeitos.
+
+## Rodada 2
+Revisor novo (não propôs, não fez a r1). Conferido: `PROPOSTA.md` § "Rodada 2", `thumb-A/B/C.jpg` a 1280, `mosaico-168.jpg` (olhado **antes** de `mosaico-168-legenda.md`), `youtube-repost.txt`, `skills/embalagem/CRIVO.md`, `RUBRICA.md`, bíblia `titulo.md`/`thumb.md`, promessas na `out/legendas.srt`. Caracteres medidos com `len()`: A **52**, B **65**, C **65** (a proposta diz 51 e 64; nit sem efeito). Atenção às letras: o A da r2 é o B da r1; o B da r2 é o A da r1; o C foi reescrito.
+
+**Mosaico a 168 px, antes da legenda.** O olho parou em: 3 ("ESTÁ MINTIENDO", vermelho), 11 ("THERE IS NO MI6"), 4 ("007"), **7** (carimbo "MI6" vermelho enorme), **5** ("MI6" cor papel gigante), **2** (a única thumb clara do mosaico: metade branca × metade escura com o mapa). Eram as nossas: 2 = A, 5 = C, 7 = B. Na r1 nenhuma das três se destacava. Agora as três se leem como "MI6" num relance, e duas (7 e 2) têm composição que ninguém mais usa no mosaico.
+
+### Par A: APROVADO · "MI6: de una oficina vacía al mapa falso de Roosevelt" + Thumb A (`antes-depois`)
+- Correções da r1: **cumpridas.**
+  - Esquerda clara e fria, mesa vazia só com o diário aberto, Union Jack pequena emoldurada.
+  - Direita escura, cone de luz sobre o mapa envelhecido e manchado (~85% da metade).
+  - Máquina de escrever, tinteiros e carimbos cortados. Divisória cor papel nítida. Aba "MI6" mantida.
+  - A 168 px o claro × escuro lê e a América do Sul se reconhece.
+- 0 Assunto: ok. "MI6" é a 1ª palavra do título e está na aba central da thumb.
+- 2 Promessa: ok, conferida na srt.
+  - Oficina vazia: "no vio a nadie y no había nada que hacer" (0:48–0:54) e "nace casi con una página en blanco" (1:11–1:16).
+  - Mapa falso: "Según los historiadores, lo era" (0:22–0:25), "se fabrica en dos días, envejecido y manchado" (6:41–6:46), "nunca existió" (srt l. 572).
+  - O título não afirma que Roosevelt foi enganado: correto.
+- 3/P1: a thumb desenha os dois polos sem texto repetido. Fica a pergunta "como uma sala vazia chegou a um mapa que foi parar no presidente?". O título acrescenta o "falso" e o Roosevelt, que a thumb não diz.
+- 5 Diferenciação: ok. Claro × escuro não existe no mosaico. Na grade do canal, o único antes-depois é o 020 B (cabide).
+  - Ressalva: o mapa forjado já foi a C do upload ("14 → 5"). Aqui ele é a metade de uma transformação, não o mapa sozinho com número.
+- 6 Regras: ok. 52 caracteres, nada proibido, sem arma ou sangue. O personagem real (Roosevelt) não aparece em cena inventada.
+- 7 Faz sentido: sim. É a única thumb clara num mosaico escuro e com rostos, e o título é concreto e curto.
+- Rubrica: T1 8 · T2 8 · T3 8 · T4 7 · T5 8 · H1 8 ("sala clara vazia × mapa no escuro") · H2 8 · H3 6 (contraste forte, mas estático) · H4 7 · P1 7 (a sigla repete, como na vencedora Gestapo) → **75/100**. Passa: nenhum critério < 6; T2, H1 e P1 ≥ 7.
+
+### Par B: APROVADO · "MI6: el servicio secreto británico que movió el mundo con papeles" + Thumb B (`documento-evidencia`)
+- Correções da r1: **cumpridas.**
+  - Envelope **aberto**, lacre partido e o mapa da América do Sul saindo, como apoio.
+  - Stars and Stripes reduzida a uma faixa escura na borda direita (≤ 10%); a Union Jack domina.
+  - Carimbo "MI6" com ~28% da altura, diegético no envelope (era ~13%).
+  - O título foi mantido, como a r1 permitiu.
+- 0/0b: ok. "MI6" vem com o explicador "servicio secreto británico" nas 5 primeiras palavras, e a Union Jack está na thumb.
+- 2 Promessa: ok.
+  - "Y de los papeles con que movió el mundo" (0:31–0:34) e "el mapa salió de una oficina británica en Nueva York" (0:25–0:28).
+  - O mapa saindo do envelope é o caso pago no hook.
+- 3/P1: agora completa. O título diz "papeles", e a thumb mostra **qual** papel (o mapa) e que o envelope foi violado.
+- 4 Celular: o carimbo vermelho sobre creme, com borda, é a sigla mais forte do mosaico (n.º 7).
+- 5 Diferenciação: ok. Ninguém no tema usa objeto ou documento. Difere da A: fundo de bandeira visto de cima, carimbo vermelho, mapa como apoio. Na A, o mapa domina sob o cone de luz e há tela dividida.
+- 6 Regras: ok. 65 caracteres, nada proibido.
+- 7 Faz sentido: sim, como variante. O título é o mais genérico dos três, mas a thumb agora carrega o par.
+- Rubrica: T1 6 ("papeles" é genérico) · T2 7 · T3 7 · T4 8 · T5 7 · H1 7 · H2 9 · H3 7 (lacre partido, papel escapando) · H4 7 · P1 7 → **72/100**.
+  - Fica 3 pontos abaixo da referência de 75. Mas nenhum critério está < 6, T2, H1 e P1 estão ≥ 7, e todos os portões passam.
+  - O que puxa a nota para baixo é o título que a r1 mandou manter. Isso não é um defeito concreto novo, e a rubrica ainda não é portão formal (RUBRICA.md, l. 3).
+  - Opcional, sem bloquear: "papeles" → "papeles falsos" só se couber em ≤ 70 caracteres; hoje daria 71.
+
+### Par C: APROVADO (controle) · "Cómo espiaba de verdad el MI6: censores, falsificadores y un topo" + Thumb C (`rosto-emocao`)
+- Correções da r1: **cumpridas.**
+  - Título sem Bond, exatamente o pedido.
+  - Tag "agencia de james bond" removida; grep em `youtube-repost.txt`: zero "bond".
+  - Thumb sem smoking e sem gravata-borboleta: terno trespassado anos 40, chapéu **na mão**, metade do rosto na sombra, passaporte britânico aberto junto ao rosto.
+  - Sem 007, sem arma.
+- 2 Promessa: ok, cada objeto pago na srt.
+  - Censores: "cerca de mil censores británicos abren las cartas" (4:28–4:36).
+  - Falsificadores: Estación M (6:24–6:35), "El mapa se fabrica en dos días" (6:41) e "mientras el MI6 fabrica papeles" (8:28).
+  - Topo: "La inteligencia soviética lo reclutó" (9:00–9:05), seguido de "dirigió la sección del MI6…".
+  - Passaporte: "oficial de control de pasaportes… la cobertura clásica del MI6" (3:37–3:44). A cena da thumb é coerente com o vídeo.
+- 3/P1: o título lista métodos e a thumb mostra a cobertura (o passaporte), então se completam. A sigla repete.
+- 4 Celular: o "MI6" cor papel gigante é o mais legível das três; tem 1 foco (o agente) e 1 apoio (o passaporte).
+- 5/8 Diferenciação: no limite.
+  - Personagem + sigla gigante é o código do Archive (n.º 9), do Cronofolio (n.º 8) e dos pôsteres 001–008 do canal.
+  - Aceito porque é declarado como **controle** (o item 8 permite) e porque o passaporte e o traje o separam da thumb no ar (smoking + prédio do SIS).
+- 6 Regras: ok. 65 caracteres, nada proibido.
+- 7 Faz sentido: sim, como controle medido contra as duas explorações. É o par que mais se parece com o mosaico, então espere que ele ganhe só se a sigla grande valer mais que a novidade.
+- Rubrica: T1 8 · T2 7 · T3 6 (65 caracteres e 3 itens, mas de uma palavra cada) · T4 6 ("Cómo…" perdeu no Gestapo) · T5 6 · H1 7 · H2 9 · H3 7 · H4 6 · P1 7 → **69/100**.
+  - Abaixo da referência de 75, sem critério < 6 e com os mínimos cumpridos. Como controle, não há defeito concreto que justifique reprovar.
+  - Opcional: cortar "censores," ("Cómo espiaba de verdad el MI6: falsificadores y un topo", 55 caracteres) sobe o T3 para 7–8.
+
+### Diferenciação entre as 3 thumbs: ok
+A "sala clara vazia × mapa escuro"; B "envelope aberto, carimbo MI6 vermelho"; C "oficial de terno com passaporte". Os elementos dominantes, as composições e os textos são distintos (aba datilografada, carimbo diegético, letras cor papel). O mapa aparece em A e B, mas como dominante numa e como apoio na outra, que é o que a r1 exigiu. No mosaico, as três não se confundem.
+
+### Descrição e tags: ok
+- Sem muerte, matar, asesinato ou Bond.
+- O telegrama Zimmermann foi separado e atribuído à Sala 40 ("no el MI6"), como diz o vídeo (1:22–2:23).
+- "Treinta y dos años después" (1909 → 1941) confere.
+
+### Qual vai como A
+O **Par A** ("MI6: de una oficina vacía al mapa falso de Roosevelt" + antes-depois). Tem a maior nota (75), o título mais curto e concreto com os dois polos pagos no 1º minuto, e é a única thumb clara do mosaico. Se o Studio aceitar só um título, use o A e teste as 3 thumbs.
+
+### Veredito r2: APROVADO (3 de 3)
+- A: APROVADO, 75. Vai como principal.
+- B: APROVADO, 72. Todas as correções da r1 cumpridas. Ajuste opcional no título, sem bloquear.
+- C: APROVADO como controle, 69. Sem Bond, passaporte pago em 3:37. Corte opcional de "censores,".

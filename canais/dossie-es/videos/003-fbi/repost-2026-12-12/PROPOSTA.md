@@ -32,7 +32,7 @@ Busca yt-dlp via WARP, 8 termos × 30 ("historia del FBI", "FBI documental", "FB
 | par | título (car.) | padrão do título | padrão da thumb | elemento dominante | texto da thumb |
 |---|---|---|---|---|---|
 | **A** | FBI: de John Dillinger al topo de Moscú (39) | SIGLA: de A a B | `rosto-emocao` | rosto de J. Edgar Hoover em close, à direita | "FBI" gigante **cor papel sobre ardósia** |
-| **B** | FBI: lo que ocho ladrones encontraron en sus archivos (53) · *r2* | SIGLA: lo que [agente concreto] encontró en [lugar] | `objeto-simbolo` | maleta de couro aberta, lotada de pastas, no escuro | "FBI" **preto numa pasta parda** (etiqueta de arquivo) |
+| **B** | FBI: lo que ocho ladrones hallaron en sus archivos (50) · *r3* | SIGLA: lo que [agente concreto] encontró en [lugar] | `objeto-simbolo` | maleta de couro aberta, lotada de pastas, no escuro | "FBI" **preto numa pasta parda** (etiqueta de arquivo) |
 | **C** | Cómo el FBI pasó de cazar espías a espiar a Luther King (55) · *r2* | Cómo + SIGLA + pasó de A a B | `cena-acao` | agente de chapéu filmando atrás do espelho falso; do outro lado, 1 homem com um envelope de papéis (base nova TC2) | "FBI" **em estêncil cor papel na parede escura do lado do agente**, abaixo do espelho |
 
 Em 5 palavras: A "Hoover encara, FBI enorme"; B "maleta de pastas, pasta FBI"; C "agente filma atrás do espelho". (Tabela já com os títulos e a thumb C da rodada 2.) Elemento dominante, composição e tratamento de texto distintos entre si; 1 palavra de texto em cada (a aba "EXPEDIENTE Nº 003" é a assinatura). Contra a grade do canal (001–025 + reposts de 12/12): nenhuma tem rosto de Hoover nem espelho; a maleta existe na 021 A (fechada, com etiquetas de viagem e sello vermelho "APÁTRIDA"): a nossa é **aberta, lotada de pastas, sem etiqueta e sem sello vermelho** (texto numa pasta parda). Nome do tema grande na thumb e no início do título nas 3 (regra provisória dos A/B de 04/12; "FBI" é a 3ª palavra no C).
@@ -104,7 +104,13 @@ Crivo r1 (`CRIVO.md`): A aprovado · B reprovado · C ajustar. Tudo o que foi pe
 | par | título | thumb |
 |---|---|---|
 | A | FBI: de John Dillinger al topo de Moscú | Hoover em close + "FBI" cor papel (inalterada) |
-| B | FBI: lo que ocho ladrones encontraron en sus archivos | maleta aberta de pastas + pasta parda "FBI" (inalterada) |
+| B | FBI: lo que ocho ladrones hallaron en sus archivos | maleta aberta de pastas + pasta parda "FBI" (inalterada) |
 | C | Cómo el FBI pasó de cazar espías a espiar a Luther King | agente filma atrás do espelho, 1 homem com envelope; "FBI" em estêncil do lado do agente (nova) |
 
 **Custo da r2:** Codex 1 imagem (TC2), US$ 0. Gemini não usado.
+
+## 9. Rodada 3: título B (12/12/2026)
+Crivo r2: A e C aprovados; B AJUSTAR só pelo comprimento (53 car., T3 7, total 74/100). Aplicada a troca pedida, que aprova o par sem nova rodada:
+- **Título B final:** **"FBI: lo que ocho ladrones hallaron en sus archivos"** (50 car.; T3 → 10, total 77). "Ocho" segue por extenso (evita lembrar o "Cómo 8 Desconocidos…" de 14/11). Thumb B inalterada.
+- Atualizados `youtube-repost.txt`, a tabela da seção 4 e a de "Pares finais" (seção 8) e a **PRANCHA.jpg** (mesmo layout; grep c2pa/openai/gemini/google/jumbf/trainedAlgorithmic = 0). O `mosaico-168` não muda (só imagens; a legenda guarda o título da r2).
+- Status: **A, B e C aprovados**. Custo da r3: US$ 0.

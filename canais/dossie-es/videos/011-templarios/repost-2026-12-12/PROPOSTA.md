@@ -115,3 +115,21 @@ Crivo r1 (`CRIVO.md`): 0 de 3 (A 69, B 58, C 56). Todas as correções pedidas f
 - B: as fogueiras em volta da cruz podem ser lidas como "fogo/hoguera" e não como cerco por quem não leu o título; o título diz justamente que o fim **não** foi a fogueira, então a leitura certa depende do par. O sello SITIADOS fica só no A (de propósito, para os 3 tratamentos de texto não se repetirem).
 - C: sem rosto; a tensão vem do gesto (entrega da espada) e das barras de Aragão. A 168 px leem as listras, a espada e a cruz no manto; quem não conhece as barras lê "um nobre recebe a espada de um templário", o que ainda paga o título.
 - Custo da rodada 2: US$ 0 (2 imagens Codex, 65 s + 45 s; mapa e brilho em código).
+
+## Rodada 3: título B (12/12/2026)
+O crivo r2 aprovou A (75) e C (77) e a thumb B; pediu trocar só o aposto do título B ("el final que no fue en la hoguera" parafraseia a thumb "NO LOS QUEMARON" do CÓDIGO `BcoBMD2AQZI` e o aposto gasto proibido em `EMBALAGEM.md` l. 25 / bíblia `titulo.md` l. 107).
+
+| par | título novo | car. | padrão |
+|---|---|---|---|
+| B | **Los templarios en España: un asedio, un juicio y un reparto** | 59 | NOME en lugar: aposto (lista de 3) |
+
+**Por que esta e não "el rey que los cercó en Monzón":** as duas são pagas e factuais (Jaime II sitiou Monzón: SCRIPT N002/N039, SOURCES "8. El Asedio" — Monzón e Chalamera caem em maio de 1309, TU Dresden). Mas "el rey que los cercó" repete a ideia do título C ("los reyes… desarmaron a sus propios templarios": rei contra os templários) e o "Testar e comparar" perderia um ângulo distinto. A lista de 3 é o resumo literal do vídeo, tem formato diferente de A ("de A a B") e de C ("Cómo…"), não tem hoguera/quemar/fuego/París e casa com a thumb B (o anel de fogueiras passa a ler como "asedio", 1º item do título).
+
+**Onde o vídeo paga (`out/legendas.srt`):**
+- "un asedio": 0:05–0:09 "Las tropas del rey Jaime Segundo llevan meses asediando este castillo"; 6:49 "El Asedio"; 6:53–6:57 "Las tropas de Jaime Segundo rodean la roca sobre el Cinca"; 7:05–7:12 Miravet, rendição.
+- "un juicio": 0:22–0:27 "un concilio en Tarragona los declara inocentes"; 8:07–8:14 Salamanca; 8:32–8:42 "el concilio de Tarragona juzga a los templarios de la Corona de Aragón. Los declara inocentes".
+- "un reparto": 8:59–9:04 "Quedan sus castillos. Y dos reyes de la Península no quieren perderlos"; 9:10–9:28 Montesa recebe os bens em Valência, em Aragão e Catalunha passam aos hospitalarios; 11:48–11:53 Monzón com os hospitalarios.
+- Frase literal do fecho: **12:16–12:20 "un asedio, un juicio y un reparto de castillos"**.
+
+**Colisão:** a tríade não aparece no `EMBALAGEM.md` nem na busca de 12/12 (`dados/busca-yt-dlp-2026-12-12.json`: zero "reparto"; o único "juicio" é "El juicio y la caída de los Caballeros Templarios: documental completo…", outra estrutura e sem "en España"); o prefixo "Los templarios en España:" é mantido por ser a demanda medida (o crivo r2 pediu manter).
+**Atualizados:** `variantes.json` (B, rodada 3), `youtube-repost.txt` (tabela e cabeçalho), `PRANCHA.jpg` (título embaixo da thumb B). Thumbs, mosaico e descrição sem mudança. Custo da rodada 3: US$ 0.

@@ -1,35 +1,37 @@
 [
- {
-  "letra": "A",
-  "titulo": "TEMPLARIOS: de Jerusalén a sus últimos castillos en España",
-  "padrao_titulo": "NOME: de A a B",
-  "padrao_thumb": "rosto-emocao",
-  "thumb_conceito": "cavaleiro templário em meio corpo à esquerda, noite, ameias; anel de fogueiras do cerco legível na faixa inferior direita; TEMPLARIOS cor papel + sello SITIADOS + aba Nº 011",
-  "thumb_texto": "TEMPLARIOS SITIADOS",
-  "thumb_arquivo": "repost-2026-12-12/thumb-A.jpg",
-  "origem": "repost-2026-12-12",
-  "rodada": 2
- },
- {
-  "letra": "B",
-  "titulo": "Los templarios en España: el final que no fue en la hoguera",
-  "padrao_titulo": "NOME en lugar: aposto",
-  "padrao_thumb": "mapa-lugar",
-  "thumb_conceito": "Península Ibérica cor papel sobre fundo escuro; uma cruz templária grande em Monzón dentro de um anel de fogueiras (o cerco), cruzes pequenas e afastadas em Calatrava e Mallorca; TEMPLARIOS datilografado grosso (Courier Prime 700) cor papel embaixo",
-  "thumb_texto": "TEMPLARIOS",
-  "thumb_arquivo": "repost-2026-12-12/thumb-B.jpg",
-  "origem": "repost-2026-12-12",
-  "rodada": 2
- },
- {
-  "letra": "C",
-  "titulo": "Cómo los reyes de España desarmaron a sus propios templarios",
-  "padrao_titulo": "Cómo + agente + verbo concreto + alvo",
-  "padrao_thumb": "conflito-xvy",
-  "thumb_conceito": "gesto de desarmar, de dia, parede de pedra clara: mão enluvada do rei (manga com as barras vermelho-amarelas de Aragão) recebe pelo punho a espada que o braço do templário (malha + manto branco com cruz vermelha) entrega na horizontal, ponta para a borda, nada apontado para pessoa; TEMPLARIOS Bebas preto no alto",
-  "thumb_texto": "TEMPLARIOS",
-  "thumb_arquivo": "repost-2026-12-12/thumb-C.jpg",
-  "origem": "repost-2026-12-12",
-  "rodada": 2
- }
+  {
+    "letra": "A",
+    "titulo": "TEMPLARIOS: de Jerusalén a sus últimos castillos en España",
+    "padrao_titulo": "NOME: de A a B",
+    "padrao_thumb": "rosto-emocao",
+    "thumb_conceito": "cavaleiro templário em meio corpo à esquerda, noite, ameias; anel de fogueiras do cerco legível na faixa inferior direita; TEMPLARIOS cor papel + sello SITIADOS + aba Nº 011",
+    "thumb_texto": "TEMPLARIOS SITIADOS",
+    "thumb_arquivo": "repost-2026-12-12/thumb-A.jpg",
+    "origem": "repost-2026-12-12",
+    "rodada": 2
+  },
+  {
+    "letra": "B",
+    "titulo": "Los templarios en España: un asedio, un juicio y un reparto",
+    "padrao_titulo": "NOME en lugar: aposto",
+    "padrao_thumb": "mapa-lugar",
+    "thumb_conceito": "Península Ibérica cor papel sobre fundo escuro; uma cruz templária grande em Monzón dentro de um anel de fogueiras (o cerco), cruzes pequenas e afastadas em Calatrava e Mallorca; TEMPLARIOS datilografado grosso (Courier Prime 700) cor papel embaixo",
+    "thumb_texto": "TEMPLARIOS",
+    "thumb_arquivo": "repost-2026-12-12/thumb-B.jpg",
+    "origem": "repost-2026-12-12",
+    "rodada": 3,
+    "status": "cortado_crivo_r3",
+    "nota": "crivo r3 (12/12/2026): título sem tensão; subir só A e C"
+  },
+  {
+    "letra": "C",
+    "titulo": "Cómo los reyes de España desarmaron a sus propios templarios",
+    "padrao_titulo": "Cómo + agente + verbo concreto + alvo",
+    "padrao_thumb": "conflito-xvy",
+    "thumb_conceito": "gesto de desarmar, de dia, parede de pedra clara: mão enluvada do rei (manga com as barras vermelho-amarelas de Aragão) recebe pelo punho a espada que o braço do templário (malha + manto branco com cruz vermelha) entrega na horizontal, ponta para a borda, nada apontado para pessoa; TEMPLARIOS Bebas preto no alto",
+    "thumb_texto": "TEMPLARIOS",
+    "thumb_arquivo": "repost-2026-12-12/thumb-C.jpg",
+    "origem": "repost-2026-12-12",
+    "rodada": 2
+  }
 ]
