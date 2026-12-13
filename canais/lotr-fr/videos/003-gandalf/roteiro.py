@@ -46,7 +46,7 @@ LOOPS = {
 # (id, capítulo, ideia, texto). Um bloco = um arquivo de áudio (voz Fish « Clyde », drama-3, modo bloco).
 BLOCOS = [
     # 0 · HOOK (promessa até ~0:15)
-    ("N001", "0", True, "Gandalf. Le plus grand des cinq mages, selon le plus ancien des Elfes. Envoyé faible. Exprès. Avec un ordre : ne jamais opposer sa puissance à celle de Sauron."),
+    ("N001", "0", True, "Gandalf. Le plus grand des cinq mages, selon le vieux seigneur des Havres. Envoyé faible. Exprès. Avec un ordre : ne jamais opposer sa puissance à celle de Sauron."),
     ("N002", "0", False, "Trois fois, la force a vaincu le Mal. Et trois fois, le monde s'est brisé."),
     ("N003", "0", False, "La dernière fois, c'était une île entière, Númenor, l'Atlantide de Tolkien, avalée par la mer avec ses rois et ses tours blanches."),
     ("N004", "0", False, "Cet ordre, ce sont les Valar qui l'ont donné, ceux que Tolkien appelle parfois les dieux. Et dans un texte que presque personne ne lit, ils disent pourquoi."),
@@ -64,7 +64,7 @@ BLOCOS = [
     ("N015", "1", False, "Et dans une lettre de mille neuf cent cinquante-quatre, Tolkien résume leur rôle. Former, conseiller, réveiller le cœur de ceux que Sauron menace, pour qu'ils résistent avec leurs propres forces. Pas faire le travail à leur place."),
     ("N016", "1", True, "Imaginez. Vous êtes un esprit plus ancien que le Soleil. Et on vous dit : tu iras là-bas en vieillard, avec un bâton, et tu n'auras pas le droit de gagner à leur place."),
     ("N017", "1", False, "Gandalf, qui s'appelait alors Olórin, arrive en dernier. Le texte dit qu'il semblait le moindre de tous : plus petit que les autres, plus vieux d'allure, gris de cheveux, gris de manteau, appuyé sur un bâton."),
-    ("N018", "1", False, "Lui-même, plus tard, appellera Saroumane le plus grand de son ordre. Le plus grand… caché dans le moindre. Ce n'est pas un accident de l'histoire. C'est le plan."),
+    ("N018", "1", False, "Lui-même, plus tard, appellera Saroumane le plus grand de son ordre. Mais le seigneur des Havres a vu plus loin : le plus grand… caché dans le moindre. Ce n'est pas un accident de l'histoire. C'est le plan."),
     ("N019", "1", True, "Alors la vraie question n'est pas : pourquoi Gandalf se retient-il ? La vraie question, c'est : pourquoi les Valar, qui ont toute la puissance du monde, ont-ils décidé que leurs envoyés n'auraient pas le droit de s'en servir ?"),
     ("N020", "1", False, "Parce qu'avant Gandalf, ils ont essayé l'autre méthode. La leur. Celle de la puissance révélée, de l'armée des dieux qui descend sur le monde."),
     ("N021", "1", False, "Et voici notre lecture, donnée comme telle : chaque fois que la force a gagné, quelque chose s'est cassé."),
@@ -148,7 +148,7 @@ BLOCOS = [
     ("N097", "6", False, "Des années plus tôt, Gandalf avait dit au Conseil une phrase qu'on croirait écrite pour cette année-là. L'aide viendra souvent des mains des faibles, quand les Sages vacillent."),
     ("N098", "6", False, "Ce n'est pas de la modestie. C'est une méthode. Et ce n'est pas facile. Car des décennies plus tard, la force va venir se poser, littéralement, dans la main de Gandalf."),
     # 7 · LE PIÈGE DE LA PITIÉ
-    ("N099", "7", True, "Un matin, dans la Comté, après un petit-déjeuner tardif. Gandalf vient de fermer les rideaux et les volets du bureau de Frodon pour lui raconter l'histoire de l'Anneau. Et Frodon le lui tend. Vous êtes sage, vous êtes puissant. Prenez-le."),
+    ("N099", "7", True, "Un matin, dans la Comté, après un petit-déjeuner tardif. Gandalf ferme les rideaux et les volets du bureau de Frodon pour lui raconter l'histoire de l'Anneau. Et Frodon le lui tend. Vous êtes sage, vous êtes puissant. Prenez-le."),
     ("N100", "7", False, "Et Gandalf bondit. Ne me tentez pas ! Car je ne veux pas devenir semblable au Seigneur des Ténèbres lui-même. Et pourtant, le chemin de l'Anneau vers mon cœur passe par la pitié. La pitié pour la faiblesse, et le désir d'avoir la force de faire le bien. Puis il va à la fenêtre, rouvre les volets, et le soleil revient dans la pièce."),
     ("N101", "7", True, "Lisez bien ces mots. La pitié pour la faiblesse. Le désir d'avoir la force de faire le bien."),
     ("N102", "7", False, "C'est exactement la phrase des Valar devant les Elfes, à l'aube du monde. Ils avaient peur pour eux, ils les aimaient, ils voulaient les protéger. Pour leur bien. Et Gandalf reconnaît en lui la même pente."),

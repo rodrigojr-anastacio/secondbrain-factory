@@ -43,3 +43,37 @@ Criadas em 04/12/2026 (vídeo Radagast); citações em inglês conferidas palavr
 **Faltando = BLOQUEIO:** se o `lore_check.py prompts` listar entidade "sem ficha", crie a ficha aqui (mesmo formato, fonte séria, sem citação inventada) antes de gerar a imagem.
 | [carcharoth](carcharoth.md) | criatura | lobo gigantesco no limiar de Angband; nunca mostrar a mordida/ferimento |
 | [silmarils](silmarils.md) | objeto | brilho estelar branco-dourado próprio (luz das Árvores); não gema colorida de joalheria |
+
+**Adicionadas em 12/12/2026 (vídeo 003 Gandalf; citações conferidas nas cópias locais dos livros):**
+
+| Ficha | Tipo | Ponto que mais pega |
+|---|---|---|
+| [anduin](anduin.md) | lugar | Cidade grande ou ponte monumental no trecho de Mirkwood/Campos de Lis; rio estreito de montanha. |
+| [anneau-unique](anneau-unique.md) | objeto | Pedra preciosa no anel; inscrição brilhando fora do fogo; corrente de filme como assinatura obrigatória. |
+| [ar-pharazon](ar-pharazon.md) | personagem | Batalha entre Ar-Pharazôn e Sauron (não houve); Sauron acorrentado arrastado à força (ele "assentiu"). |
+| [bag-end](bag-end.md) | lugar | Noite com lareira forte como única luz na cena do Anel (era de manhã, sala escurecida pelas venezianas). |
+| [barad-dur](barad-dur.md) | lugar | Torre fina e única com o Olho entre dois chifres (desenho do filme). |
+| [beleriand](beleriand.md) | lugar | Cidades realistas reconhecíveis; corpos/afogados. |
+| [champs-aux-iris](champs-aux-iris.md) | lugar | Saruman cavando pessoalmente com pá; cidade ou ponte no local. |
+| [conseil-blanc](conseil-blanc.md) | grupo | Só humanos/anões no conselho; Saruman de "muitas cores" (isso é em 3018); Gandalf de branco (antes de Moria). |
+| [cuivienen](cuivienen.md) | lugar | Sol ou lua; cidades, coroas, armaduras élficas elaboradas; orelhas pontudas exageradas estilo jogo. |
+| [dard](dard.md) | objeto | Espada longa de homem; brilho azul sem orcs perto; desenho de filme copiado. |
+| [denethor](denethor.md) | personagem | Rosto/feição do ator dos filmes; Denethor comendo de modo grotesco (cena do filme). |
+| [derniere-alliance](derniere-alliance.md) | grupo | Sangue, mão decepada em destaque; Isildur como elfo; espada inteira na mão dele (está quebrada). |
+| [dol-guldur](dol-guldur.md) | lugar | Ruína élfica clara e elegante com escadarias curvas (desenho do filme Hobbit); castelo gótico europeu real. |
+| [earendil](earendil.md) | personagem | Navio escuro/pirata; Silmaril colorido (é branco-dourado, luz própria); rosto em close. |
+| [elfes](elfes.md) | povo | Elfos baixinhos de Natal, fadas com asas, orelhas enormes estilo jogo. |
+| [galadriel](galadriel.md) | personagem | Galadriel "sombria" verde-azulada (cena do filme) como aparência fixa; rosto de atriz. |
+| [guerre-colere](guerre-colere.md) | grupo | Sangue, corpos em destaque. |
+| [minas-tirith](minas-tirith.md) | lugar | Mont-Saint-Michel ou qualquer cidade real; cidade em planície sem montanha atrás; sem o esporão. |
+| [monts-brumeux](monts-brumeux.md) | lugar | Vulcões; túneis iluminados como salões de anões polidos na cena de Bilbo. |
+| [nienna](nienna.md) | personagem | Rosto em close; coroa de rainha, aparência de deusa grega; lágrimas de sangue. |
+| [numenor](numenor.md) | lugar | Templo grego/romano no topo do Meneltarma (o cume não tem construção). |
+| [palantir](palantir.md) | objeto | Olho de Sauron nítido com pupila de gato dentro da pedra (imagem do filme) como destaque; bola de cristal azul de cartomante. |
+| [sauron](sauron.md) | personagem | Olho gigante flamejante pousado no topo da torre entre dois chifres (desenho do filme), Sauron de armadura com elmo de espinhos (filme) como forma da… |
+| [tol-morwen](tol-morwen.md) | lugar | Castelo, farol ou cidade na ilha; texto legível na pedra (texto só no código). |
+| [tulkas](tulkas.md) | personagem | Espada, machado, martelo ou lança; cavalo; armadura de placas pesada; rosto em close. |
+| [ulmo](ulmo.md) | personagem | Netuno/Poseidon com tridente e coroa grega; homem-peixe; rosto em close. |
+| [umbar](umbar.md) | lugar | Batalha em Umbar na vinda de Ar-Pharazôn (não houve combate). |
+| [utumno](utumno.md) | lugar | Sol ou lua no céu (é antes deles). |
+| [valar](valar.md) | grupo | Panteão grego/romano (templo de colunas, Zeus com raio); rostos visíveis; Ilúvatar como velho barbado. |

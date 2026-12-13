@@ -1,0 +1,81 @@
+{
+ "cenas": "canais/lotr-fr/videos/003-gandalf/cenas.json",
+ "canal": "lotr-fr",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.061,
+ "contagem": {
+  "passa": 2,
+  "corrigir": 0,
+  "bloqueio": 1,
+  "erro": 0
+ },
+ "sem_ficha": [
+  "Meneltarma"
+ ],
+ "fichas_recomendadas": [
+  "tumbas dos reis de Númenor"
+ ],
+ "resultado": [
+  {
+   "entidades": [
+    "ar-pharazon",
+    "numenor",
+    "sauron",
+    "umbar"
+   ],
+   "sem_ficha": [],
+   "nota": 8,
+   "veredito": "passa",
+   "falta_obrigatorio": [],
+   "induz_proibido": [],
+   "comentario": "O prompt cumpre as fichas: Ar-Pharazôn dourado e majestoso em pavilhão e trono no morro, tendas azuis, douradas e brancas como campo de flores, terras vazias, Sauron sozinho, de costas, de aparência nobre e sem batalha, e a frota com estandartes dourados e negros (ficha de Númenor) no grande porto natural de Umbar. Não há batalha, corsários, rosto nem elementos de filme. Um pequeno reforço de 'baía natural' e de silêncio é opcional, mas não necessário.",
+   "prompt_corrigido": "On a bare hill in an empty land beside the great natural haven of Umbar, seen from far away, Ar-Pharazôn the Golden, a tall and majestic human king, seated upon a throne in a pavilion at the summit, small against the sky, golden regalia catching the light; climbing the slope alone toward him, without any army, a tall hooded figure of noble and fair bearing in dark robes, seen from behind and tiny (Sauron coming to surrender); the tents of his host ranged all around the hill in blue, gold and white like a field of tall flowers; a fleet of ships with golden and black banners in the harbour below; soft late light over the plain; no close-up of any face, figures small and distant; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+   "id": "I067",
+   "prompt": "On a bare hill in an empty land beside the great natural haven of Umbar, seen from far away, Ar-Pharazôn the Golden, a tall and majestic human king, seated upon a throne in a pavilion at the summit, small against the sky, golden regalia catching the light; climbing the slope alone toward him, without any army, a tall hooded figure of noble and fair bearing in dark robes, seen from behind and tiny (Sauron coming to surrender); the tents of his host ranged all around the hill in blue, gold and white like a field of tall flowers; a fleet of ships with golden and black banners in the harbour below; soft late light over the plain; no close-up of any face, figures small and distant; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+  },
+  {
+   "entidades": [
+    "numenor",
+    "taniquetil",
+    "valar"
+   ],
+   "sem_ficha": [
+    "Meneltarma",
+    "tumbas dos reis de Númenor (fundo)"
+   ],
+   "nota": 6,
+   "veredito": "bloqueio",
+   "falta_obrigatorio": [
+    "Númenor vista de longe deve mostrar o contorno de estrela de cinco pontas da ilha (ficha numenor)",
+    "a ilha deve ter cidades de pedra com torres e grandes navios (ficha numenor)",
+    "o abismo no mar engolindo a frota, que a narração nomeia (ficha numenor)",
+    "a onda deve vir do mar, com a montanha como pilar isolado no centro da ilha"
+   ],
+   "induz_proibido": [
+    "'seen from far away' com uma onda subindo pelas encostas é contraditório: a ilha vista de longe não mostra uma onda escalando a montanha, e o gerador tende a fazer uma ilha redonda genérica (proibido na ficha numenor)",
+    "'island' sem descrição de forma tende a ilha redonda genérica",
+    "risco de gerar corpos ou afogados em destaque ao descrever o naufrágio, se não forem excluídos"
+   ],
+   "comentario": "A ficha numenor dá a descrição certa do Meneltarma (alto, íngreme, isolado, cume aberto, sem templo) e da onda 'green and cold and plumed with foam', e o prompt acerta nisso. Falta, porém, o que a ficha exige da Queda: o abismo que engole a frota e as cidades de pedra com torres, e a cena precisa de um enquadramento coerente (vista elevada e distante, ilha em estrela, sem afogados). 'Meneltarma' e 'tombs of the kings' são entidades sem ficha própria; os dados foram tirados da ficha numenor e da minha memória do Akallabêth. Como a ficha numenor cobre a montanha, não há bloqueio.",
+   "prompt_corrigido": "The doom of Númenor, seen from a high distant vantage over the Great Sea: a five-pointed star-shaped island with white stone towered cities and harbours along its coasts, and at its centre the Meneltarma, a single tall steep isolated mountain with a bare, open, unroofed summit and no building at all, with low stone tombs of kings at its foot. A colossal wave, green and cold and plumed with white foam, rises from the sea and sweeps in over the island and climbs the slopes of the mountain. Out at sea a great chasm has opened, a vast whirling hollow in the waters, drawing down a fleet of tall ships with golden and black banners, tiny and distant, with no bodies or drowning people visible. Dark storm sky of heavy black clouds with a single break of cold light; no close-up of any face; romantic 19th-century oil painting in the style of Thomas Cole and Bierstadt, dramatic light, no text, no letters, no frame, no blood, no film or actor likeness",
+   "id": "I079",
+   "prompt": "The Meneltarma, the tombs of the kings at its feet, a lone tall steep mountain with a bare open summit and no building, at the centre of an island, as a huge wave, green and cold and plumed with foam, climbs its slopes under a dark storm sky, seen from far away; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+  },
+  {
+   "entidades": [
+    "dard",
+    "hobbits",
+    "monts-brumeux"
+   ],
+   "sem_ficha": [],
+   "nota": 8,
+   "veredito": "passa",
+   "falta_obrigatorio": [],
+   "induz_proibido": [],
+   "comentario": "O prompt cumpre a ficha hobbits (pequeno, pés descalços e peludos, sem barba, roupa verde e amarela, de costas) e a ficha monts-brumeux (rocha bruta, escuridão quase total, sem túnel polido). Sting é descrita como lâmina élfica pequena, sem brilho azul, o que é correto porque não há orcs por perto. Pelo livro (The Hobbit, cap. 4–5), Bilbo estava de fato sem luz nos túneis, e o casaco verde e o colete amarelo são razoáveis, embora o livro não os cravasse nessa cena. Ajuste leve: mencionar que a lâmina é polida e curta, do tamanho de um punhal para um homem.",
+   "prompt_corrigido": "Bilbo Baggins, a small hobbit about three feet tall with curly brown hair and large bare feet covered in curly brown hair, no beard, in a green coat and yellow waistcoat, seen from behind, lost in the pitch darkness of a rough unworked stone tunnel deep under the Misty Mountains, groping along the cold wall with one hand, a short polished elvish blade the size of a dagger in the other, its steel dull and not glowing blue, no light ahead, only the faintest gleam on the wet rock; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+   "id": "I100",
+   "prompt": "Bilbo Baggins, a small hobbit about three feet tall with curly brown hair and large bare feet covered in curly brown hair, in a green coat and yellow waistcoat, seen from behind, lost in the pitch darkness of a rough stone tunnel deep under the Misty Mountains, groping along the cold wall with one hand, a small elvish blade in the other, no light ahead, only the faintest gleam on the wet rock; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+  }
+ ]
+}

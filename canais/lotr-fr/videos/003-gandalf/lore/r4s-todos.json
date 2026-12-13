@@ -1,0 +1,1225 @@
+{
+ "I003": {
+  "entidades": [
+   "barad-dur",
+   "gandalf",
+   "hobbits",
+   "orodruin",
+   "sauron"
+  ],
+  "sem_ficha": [
+   "Mordor (planícies de cinza e cristas escuras) (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Orodruin: cume envolto em fumaça e nuvem (\"reeking head swathed in cloud\"), base de cinza, rios de lava nos flancos ou fogo reduzido, \"smouldering\"",
+   "Barad-dûr: envolta em sombra/nuvens, num esporão das Ered Lithui",
+   "Gandalf: sobrancelhas espessas saindo além da aba, não visíveis de costas, aceitável; ajustar o cajado e a barba sem cravar detalhes de filme"
+  ],
+  "induz_proibido": [
+   "Olho \"lidless\" de chama vermelha flutuando acima da torre entre nuvens é aceitável, mas \"high above it\" com \"great\" pode virar o olho gigante pousado no topo, desenho do filme; precisa ser apenas um clarão vermelho em fenda de nuvem, sem formato de pupila entre chifres",
+   "Coerência com o cânone: Gandalf Cinzento nunca esteve diante de Mordor com Barad-dûr e o Orodruin visíveis juntos; no livro, Barad-dûr fica longe, num contraforte ao norte do Orodruin. A composição deve separá-los, com o monte em primeiro plano e a torre mais distante e ao fundo",
+   "\"Cone of Orodruin smoking faintly\" sugere um pico limpo; o livro pede o topo coberto de fumaça e nuvem"
+  ],
+  "comentario": "O prompt acerta no figurino do Gandalf Cinzento (chapéu azul, capa cinza, cachecol prateado, botas), nos pináculos e na \"coroa de ferro\" de Barad-dûr e na presença sem rosto do Olho. Faltam a descrição visível do Orodruin (cone largo sobre cinza, cume em nuvem, fogo adormecido) e a relação de distância entre o monte e a torre, além do risco de o Olho virar o do filme. Corrigi com base na ficha e na memória do livro, que diz que a vista de Mordor a partir de um lugar elevado fica a oeste, nas Emyn Muil ou na Ithilien.",
+  "prompt_corrigido": "Romantic 19th-century oil painting, dramatic chiaroscuro. Gandalf the Grey, a small old man seen from behind and from a distance, standing on a bare hilltop beyond the borders of Mordor, face not visible: tall pointed blue hat with a wide brim, long grey cloak, silver scarf, long white beard just visible at the side of his neck, immense black boots, leaning on a plain wooden staff. He looks across a vast plain of ash-grey ruin and dark jagged ridges under a smouldering red-brown sky. In the middle distance rises the huge broad cone of Orodruin, its feet founded in ashen ruin, its summit swathed in heavy reeking smoke and cloud, only a dull smouldering glow and thin threads of molten rock in the cracks of its flanks, like a sleeping beast. Far beyond to the north, small on the horizon and dark against the clouds, stands Barad-dûr: an immense black iron fortress of many towers and battlements on a spur of the mountains, its topmost tower crowned with cruel pinnacles like an iron crown, wrapped in shadow and cloud. Above it, only a narrow piercing flicker of red flame stabbing out of the dark clouds, a distant glowing presence, not a giant eyeball resting on the tower, no horns, no body, no figure, no face. No close-up of any face, no text, no letters, no frame, no blood, no film or actor likeness.",
+  "id": "I003",
+  "prompt": "Gandalf the Grey, a small old man seen from behind, standing on a bare hilltop, his tall pointed blue hat with a wide brim clearly visible, long grey cloak, silver scarf, long white beard visible at the side, immense black boots, leaning on a wooden staff, face not visible; he faces a far horizon of ash-grey plains and dark ridges of Mordor under a red-smouldering sky, with the cone of Orodruin smoking faintly in the distance; far away on the horizon Barad-dûr, an immense black fortress of many towers and battlements, its topmost tower crowned with cruel pinnacles like an iron crown, and high above it, among dark clouds, a great lidless Eye of red flame, seen only as a distant glowing presence, no body, no figure, no face; romantic 19th-century oil painting, dramatic chiaroscuro light, no close-up of any face, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I004": {
+  "entidades": [
+   "elfes",
+   "guerre-colere",
+   "gwaihir",
+   "thangorodrim",
+   "valar"
+  ],
+  "sem_ficha": [
+   "Vanyar (fundo)",
+   "Ancalagon (fundo)",
+   "Vingilot (fundo)",
+   "Eönwë (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Ancalagon, dragão alado negro gigantesco caindo sobre os picos, que se partem",
+   "navio luminoso de Eärendil (Vingilot) no céu, com as águias ao redor",
+   "céu escurecido sobre o norte, 'dark and foul'",
+   "planície devastada (Ard-galen/Anfauglith) diante de Thangorodrim",
+   "picos de cinza e escória, descritos como negros, com fumaça densa nos topos",
+   "Maiar/Valar apenas como luz, sem forma de figura"
+  ],
+  "induz_proibido": [
+   "'radiant faceless figures of light among them' misturados à hoste pode virar Valar em armaduras com forma humana; a ficha pede Maiar/Valar só como luz",
+   "'tall elves in pale armour' sem Vanyar nem Noldor e sem sinal de escala pequena; risco de elfos genéricos de fantasia",
+   "águias sem contexto podem sair coloridas ou em escala errada; a ficha pede tons de águia-real e águias com Eärendil e Thorondor, não como figuras isoladas"
+  ],
+  "comentario": "O prompt acerta nos estandartes brancos, nos três picos negros fumegantes, na batalha em escala de paisagem e nos rostos ocultos (fichas guerre-colere e thangorodrim). Faltam o elemento-chave da ficha, Ancalagon caindo e partindo os picos, e o navio luminoso de Eärendil. Falta também descrever a planície devastada, e as águias precisam de aparência natural. A narração é abstrata ('trois fois... le monde s'est brisé'), então a cena da Guerra da Cólera é uma escolha válida. Ancalagon e Vingilot vêm da ficha guerre-colere e do livro (Silmarillion cap. 24); não há ficha própria, mas ambos pertencem a fichas existentes, então ficam só como fundo.",
+  "prompt_corrigido": "The War of Wrath, the end of the First Age, painted at the scale of a vast landscape: in the foreground a distant, tiny, far-off host of tall slender Elves of the Vanyar and Noldor in pale silver armour marches in ranks beneath countless white banners across a ruined, ash-grey devastated plain, seen only as small figures from behind, faces never visible; above and among them shine a few pillars and veils of pure radiant white-gold light, the Valar and Maiar as light only, with no bodies and no faces. In the north rise the three immense black peaks of Thangorodrim, made of ash and slag, with thick dark smoke pouring from their summits into a dark, foul, stormy sky; a colossal winged black dragon, Ancalagon, is falling from the sky onto the peaks, which crack and break apart in his ruin. High in the sky a small ship of shining white flame (Vingilot) glows with Eärendil, and around it wheel great eagles of natural golden-brown plumage like real golden eagles, enormous, with two wings only. Battle is only suggested at the scale of the landscape, with smoke, firelight and storm clouds. No close-up of any face; romantic 19th-century oil painting in the manner of Bierstadt and Thomas Cole, dramatic light, no text, no letters, no frame, no blood, no corpses, no film or actor likeness",
+  "id": "I004",
+  "prompt": "The host of the Valar in the War of Wrath: far away, a vast army of tall elves in pale armour marching under white banners toward the three immense black smoking peaks of Thangorodrim in the north, radiant faceless figures of light among them, great eagles in the dark sky, battle only suggested at the scale of a landscape; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I006": {
+  "entidades": [
+   "numenor"
+  ],
+  "sem_ficha": [
+   "Meneltarma (fundo)",
+   "Armenelos (fundo)"
+  ],
+  "nota": 8,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "A cena segue a ficha de Númenor: onda verde coroada de espuma, cidade portuária de torres de pedra e o Meneltarma como montanha isolada, íngreme, de cume aberto e sem templo, sem pessoas e sem corpos na água. Meneltarma e Armenelos estão descritos dentro da ficha de Númenor, então não precisam de ficha própria. Pontos fracos menores: a vista não mostra a ilha em forma de estrela, o que é aceitável numa vista de longe, e o abismo e as nuvens-águia são de outro momento da Queda.",
+  "prompt_corrigido": "A mountainous green wave crowned with foam rising over a harbour city of tall pale stone towers with golden roofs and gardens, behind it the Meneltarma, a lone tall steep mountain with a bare open summit and no temple, dark storm sky, seen from far away, no people visible; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I006",
+  "prompt": "A mountainous green wave crowned with foam rising over a harbour city of tall pale stone towers with golden roofs and gardens, behind it the Meneltarma, a lone tall steep mountain with a bare open summit and no temple, dark storm sky, seen from far away, no people visible; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I008": {
+  "entidades": [
+   "valar",
+   "valinor"
+  ],
+  "sem_ficha": [
+   "Valmar (fundo)",
+   "Ezellohar (fundo)",
+   "Pelóri (fundo)",
+   "Telperion e Laurelin (as Duas Árvores) (fundo)"
+  ],
+  "nota": 8,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "O prompt segue as fichas: os Valar são silhuetas de luz sem rosto, num círculo de tronos ao ar livre (Máhanaxar) junto aos portões dourados de Valmar. Valmar tem cúpulas de prata e sinos, há planície de trigo dourado, o monte verde Ezellohar diante do portão oeste, as Pelóri com gelo e a luz das Duas Árvores, sem Sol e sem templo grego. Valmar, Ezellohar, Pelóri e as Árvores não têm ficha própria, mas estão descritas dentro da ficha de valinor, e o prompt as descreve. Ponto menor, de memória do livro: as Pelóri ficam atrás da cidade, a leste, e o ponto de vista a partir da planície é coerente.",
+  "prompt_corrigido": "The Valar, vast majestic figures made of light, faceless and featureless, luminous silhouettes of radiance without any visible face, seated in a great ring of thrones of council in the open air, the Máhanaxar, near the golden gates of Valmar, a city of silver domes and many bells on a wide fertile plain of golden wheat fields and gardens; in front of the western gate a green grassy mound, Ezellohar; behind them the immense sheer mountain wall of the Pelóri, its peaks crowned with white ice and snow; soft silver and golden light of the Two Trees, Telperion silver and Laurelin gold, glowing over the plain; seen from far away; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I008",
+  "prompt": "The Valar, vast majestic figures made of light, faceless and featureless, luminous silhouettes of radiance without any visible face, seated in a great ring of thrones of council in the open air, the Máhanaxar, near the golden gates of Valmar, a city of silver domes and many bells on a wide fertile plain of golden wheat fields and gardens; in front of the western gate a green grassy mound, Ezellohar; behind them the immense sheer mountain wall of the Pelóri, its peaks crowned with white ice and snow; soft silver and golden light of the Two Trees, Telperion silver and Laurelin gold, glowing over the plain; seen from far away; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I010": {
+  "entidades": [
+   "gandalf"
+  ],
+  "sem_ficha": [],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "cajado/figurino identificável como Gandalf Cinzento: manga da capa cinza longa e cachecol prateado estão presentes, mas a cena não indica que é o Cinzento (sem o chapéu azul de aba, a identidade fica só pelo cachecol)",
+   "cachecol prateado descrito apenas como 'silver scarf' sem a barba branca por cima, aceitável pois só a mão aparece"
+  ],
+  "induz_proibido": [
+   "'long grey woollen cloak' e 'plain wooden staff' são compatíveis com o livro; risco leve de o gerador criar cajado retorcido de filme ou mão com anel (Narya não deve aparecer)"
+  ],
+  "comentario": "O enquadramento só na mão e na manga respeita a regra de rosto e é compatível com a ficha: capa cinza longa e cachecol prateado. Falta garantir que a mão não traga anel vermelho em destaque (Narya era mantido em segredo) e que o cajado seja simples, não o retorcido do filme. Também convém indicar a ponta da barba branca e a aba do chapéu azul para fixar a identidade.",
+  "prompt_corrigido": "An old man's hand and forearm emerging from the wide sleeve of a long grey woollen cloak, fingers closed into a loose fist resting on the knob of a plain, straight, smooth wooden staff with no twisted roots or carvings; a silver scarf hangs beside it with the tip of a long white beard lying over it, and the edge of a tall pointed blue hat brim just visible at the top of the frame; the hand is bare of rings and jewellery, nothing visible in the hand, weathered skin; warm firelight, only the hand, sleeve, scarf and beard tip visible; no face, no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I010",
+  "prompt": "An old man's hand in a long grey woollen cloak sleeve closed into a loose fist resting on the knob of a plain wooden staff, the end of a silver scarf hanging beside it, nothing visible in the hand, warm firelight, only the hand and sleeve visible; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I014": {
+  "entidades": [
+   "istari",
+   "mithlond"
+  ],
+  "sem_ficha": [
+   "Gandalf (arribada como o último dos Istari, sob forma de ancião cinzento) (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Gandalf já tem ficha (gandalf), mas o prompt não o nomeia; o velho de capa cinza deve ser descrito com as marcas da ficha istari: o menor e mais velho na aparência, cabelo cinzento, veste cinza, apoiado num cajado",
+   "Círdan, que viu as chegadas dos Istari, não aparece no cais; a ficha cirdan existe e ele pode ser mostrado ao longe como figura alta e velha de barba longa",
+   "Chegada pelo mar vinda do Oeste: o navio deve vir do mar aberto para dentro do firth, com os Portos Cinzentos descritos (cais de pedra cinzenta, casas baixas, grey ships ancorados)",
+   "Narya só é dada depois por Círdan; não deve aparecer na mão do viajante na chegada"
+  ],
+  "induz_proibido": [
+   "A narração diz 'um navio dos Istari' no plural, mas o plano mostra só um passageiro: é fiel (chegadas separadas), mas o prompt deve deixar claro que é uma única chegada, sem sugerir os cinco juntos. Já está com 'no other passengers', o que está certo",
+   "Luz de 'pale autumn light': a ficha de Mithlond fala de outono para a partida; a chegada de c. TA 1000 não tem estação no texto, então é livre e não é erro",
+   "O prompt diz 'grey ship with grey sails': compatível com 'grey ships' élficos; evitar proa em cisne (Alqualondë)"
+  ],
+  "comentario": "O prompt acerta no firth cinzento, na paleta, no crepúsculo, na chegada de um só viajante e no ancião cinzento de cajado (ficha istari: Gandalf 'grey-haired and grey-clad, and leaning on a staff'). Faltam descrever o porto como porto élfico de pedra baixa com outros grey ships, a menor estatura do viajante e a presença de Círdan no cais, que viu os desembarques; o texto 'elven harbour' sozinho pode virar cidade mediterrânea.",
+  "prompt_corrigido": "A single grey elven ship with pale grey sails and a plain curved prow (no swan-head), gliding in from the open western sea up a long narrow firth toward a grey stone quay of the Grey Havens at dusk; the firth is enclosed by steep grey-green hills and distant bluish mountains, with low houses and storehouses of grey stone along the shore and a few other grey ships moored, no white marble city, no colonnades, no towers; pale autumn light, silver mist on the water; on the foredeck stands one lone old wanderer, shorter than a tall man, in a long plain grey cloak and grey hood with a grey-haired head, leaning on a wooden staff, seen from behind and small in the frame, with no other passengers aboard and no ring visible; on the quay far ahead a very tall old elf with a long grey beard in a dark grey robe stands waiting, tiny and in silhouette; no close-up of any face; romantic 19th-century oil painting in the manner of Claude Lorrain and Thomas Cole, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I014",
+  "prompt": "A single grey ship with grey sails gliding toward a grey stone quay of an elven harbour, the Grey Havens, at the head of a long narrow firth enclosed by grey hills and distant mountains at dusk, pale autumn light, mist on the water; one lone old wanderer in a long grey cloak stands alone at the prow, leaning on a wooden staff, seen from behind and small in the frame, with no other passengers aboard; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I129": {
+  "entidades": [
+   "anneau-unique",
+   "galadriel",
+   "gandalf",
+   "hobbits"
+  ],
+  "sem_ficha": [],
+  "nota": 8,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "O prompt descreve tudo o que a ficha de Galadriel exige: muito alta, toda de branco, cabelo de ouro profundo, bacia de prata larga e rasa em pedestal baixo como árvore ramificada, jarro de prata, vale verde, noite e mallorns de tronco cinza-prata com folhas douradas. O hobbit tem pés grandes e descalços, cabelo castanho encaracolado e sem barba, e o Anel é um aro de ouro liso sem pedra, conforme a ficha do Anel. Gandalf, citado na narração, não aparece na cena. Cena fiel ao Espelho (FotR II.7), em que Frodo oferece o Anel e ela recusa. Obs. de memória do livro: Frodo é o hobbit, o que bate.",
+  "prompt_corrigido": "Galadriel, very tall, clad wholly in flowing white, hair of deep gold, seen from behind beside a wide and shallow silver basin on a low pedestal carved like a branching tree, a silver ewer beside it, in a deep green hollow at night under tall mallorn trees with smooth silver-grey trunks and golden leaves catching cold moonlight, a small hobbit with bare large feet and curly brown hair, seen from behind, holding out toward her a small plain gold ring without any stone on his open palm; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I129",
+  "prompt": "Galadriel, very tall, clad wholly in flowing white, hair of deep gold, seen from behind beside a wide and shallow silver basin on a low pedestal carved like a branching tree, a silver ewer beside it, in a deep green hollow at night under tall mallorn trees with smooth silver-grey trunks and golden leaves catching cold moonlight, a small hobbit with bare large feet and curly brown hair, seen from behind, holding out toward her a small plain gold ring without any stone on his open palm; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I015": {
+  "entidades": [
+   "elfes",
+   "gandalf",
+   "istari",
+   "sauron"
+  ],
+  "sem_ficha": [],
+  "nota": 5,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Gandalf: sobrancelhas espessas saindo além da aba do chapéu (não visíveis de costas, mas devem constar ou o rosto ficar oculto pela aba)",
+   "Gandalf: aparência de homem velho mais baixo que os Elfos (a ficha pede que seja o menor e de aparência mais velha)",
+   "Cena fiel ao cânone: Gandalf cinzento só chega aos Portos Cinzentos (Círdan), não a uma cidade de Homens"
+  ],
+  "induz_proibido": [
+   "Cenário 'town of Men' contradiz a narração e o cânone: os Istari chegaram por mar, do Oeste, nos Portos Cinzentos, e Círdan (Elfo, com barba) os recebeu; não houve Elfos sem barba ouvindo Gandalf numa cidade de Homens",
+   "Elfos 'with no beard': Círdan, a figura canônica da chegada, tem barba (exceção prevista na ficha de elfes)",
+   "Gandalf deve estar sozinho em sua chegada (ficha istari): a cena de mensageiros contra Sauron envolve a chegada separada, não uma reunião genérica",
+   "Narya não pode aparecer em destaque antes do fim; o prompt não mostra, mas Círdan não deve exibir anel vermelho brilhante"
+  ],
+  "comentario": "O figurino de Gandalf está correto conforme a ficha (chapéu azul, capa cinza, cachecol prateado, barba branca, botas enormes), assim como os Elfos altos e sem idade. Porém o cenário 'town of Men' contradiz a ficha istari: a narração fala dos mensageiros enviados contra Sauron, e a chegada foi por mar nos Portos Cinzentos, diante de Círdan (barbado). A correção move a cena para o cais dos Portos Cinzentos, com Gandalf baixo e velho, de costas, e Círdan barbado entre Elfos altos.",
+  "prompt_corrigido": "Gandalf seen from behind, a small old figure, clearly shorter than the Elves around him, with a tall pointed blue hat with a wide brim pulled low so that his bushy eyebrows and face stay hidden in shadow, long grey cloak, silver scarf, long white beard visible at the side, immense black boots, leaning on a wooden staff, face not visible; he has just come ashore alone at the quay of the Grey Havens, a harbour of pale stone and white-timbered houses at the head of a long firth, with grey sea behind and low green hills; before him a few tall, slender Elves with no sign of age, grave and beautiful, in simple long robes, seen from behind or in profile, faces turned away or far, among them one old bearded Elf-lord in a long grey-blue cloak (Círdan the Shipwright) speaking with him; a single tall-masted white ship in the distance on the water; no ring displayed, no glowing jewels; calm evening light, golden and grey, figures small in the composition relative to the sea and sky; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I015",
+  "prompt": "Gandalf seen from behind, a small old figure with a tall pointed blue hat with a wide brim clearly visible, long grey cloak, silver scarf, long white beard visible at the side, immense black boots, leaning on a wooden staff, face not visible; standing on a stone-paved open space in a town of Men in Middle-earth, listening to a few tall, slender Elves with no beards and no sign of age, grave and beautiful, seen from behind or in profile, faces turned away or far; evening light, figures small in the composition relative to the landscape; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I018": {
+  "entidades": [
+   "gandalf",
+   "istari",
+   "mithlond"
+  ],
+  "sem_ficha": [],
+  "nota": 8,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "Gandalf Cinzento está fiel à ficha: chapéu azul pontudo, capa cinza, cachecol prateado, barba branca, botas pretas, cajado e corpo mortal e cansado (UT, Istari). Mithlond bate com a ficha: firth estreito entre montanhas, crepúsculo de outono, casas baixas de pedra cinzenta, grey ships e paleta prateada. Chegada solitária por mar é compatível com 'landings' e 'different times'. Falta só a sobrancelha espessa, mas isso não bloqueia. O prompt não crava elementos de filme e respeita o estilo do canal.",
+  "prompt_corrigido": "On a grey pebble shore of the Grey Havens at dusk, in the light of an autumn evening, a small grey boat drawn up on the stones, an old man in a long grey cloak stepping out of it into the shallow waves, the cloak soaked and clinging, a tall pointed blue hat with a wide brim, a silver scarf, a long white beard, and heavy black boots, leaning on a plain wooden staff, a tired ordinary mortal body, seen from behind and in profile, no close-up of any face; behind him a long narrow firth between grey mountains, low grey stone houses and grey ships at anchor on a grey sea, far away; romantic 19th-century oil painting, muted silver and grey palette, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I018",
+  "prompt": "On a grey pebble shore of the Grey Havens at dusk, in the light of an autumn evening, a small grey boat drawn up on the stones, an old man in a long grey cloak stepping out of it into the shallow waves, the cloak soaked and clinging, a tall pointed blue hat with a wide brim, a silver scarf, a long white beard, and heavy black boots, leaning on a plain wooden staff, a tired ordinary mortal body, seen from behind and in profile, no close-up of any face; behind him a long narrow firth between grey mountains, low grey stone houses and grey ships at anchor on a grey sea, far away; romantic 19th-century oil painting, muted silver and grey palette, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I022": {
+  "entidades": [
+   "gandalf",
+   "valinor"
+  ],
+  "sem_ficha": [
+   "Telperion e Laurelin (as Duas Árvores) (fundo)",
+   "Valmar (fundo)",
+   "Pelóri (fundo)",
+   "Ezellohar (fundo)"
+  ],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Valmar: cúpulas de prata, sinos e portões de ouro na planície; o prompt só dá \"gates gleaming gold and silver\"",
+   "Monte verde Ezellohar diante do portão oeste de Valmar: o prompt diz só \"green rise\", sem ligar ao portão",
+   "Campos dourados de trigo/jardins de Yavanna: a planície é só \"fertile\"",
+   "Pelóri descritas como muralha altíssima, com coroas de gelo branco"
+  ],
+  "induz_proibido": [
+   "Pelóri \"to the east\": Valmar fica na planície a oeste das Pelóri, e a muralha corre entre a planície e o mar a leste, então a posição precisa de ajuste",
+   "Ausência de luz de Maia: Olórin como \"radiant silver-white light\" é invenção livre, mas não pode lembrar o Gandalf Branco, que só existe depois de Moria; sem risco se mantido sem feições"
+  ],
+  "comentario": "A cena está bem no tempo (Anos das Árvores, sem Sol nem Lua) e evita o Gandalf velho, coerente com a narração. Mas a ficha de Valinor pede Valmar com cúpulas de prata e sinos, Ezellohar diante do portão oeste e a muralha das Pelóri; as Pelóri estão no lado errado. Telperion/Laurelin estão descritas na ficha de Valinor, e Olórin como Maia não tem ficha própria além de Gandalf (uso a memória do livro: os Maiar são espíritos sem forma fixa).",
+  "prompt_corrigido": "A towering Maia spirit shown only as a figure of radiant silver-white light without visible face or features, standing on Ezellohar, a green mound before the western gate of the city of Valmar, above the fertile plains of Valinor in the Years of the Trees; behind him the silver-leaved Tree Telperion, with dark green leaves shining silver beneath, glows silver, and the Tree Laurelin, with clusters of yellow flame-like flowers, glows gold, their light mingling over the land; Valmar of many bells stands on the plain with golden gates and silver domes gleaming in the mingled lights; golden fields of tall wheat and green pastures spread around it; far to the east, beyond the plain, a towering wall of the Pelori mountains, sheer and immense, crowned with white ice, rises against a starry sky; no Sun and no Moon in the sky; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I022",
+  "prompt": "A towering Maia spirit shown only as a figure of radiant silver-white light without visible face or features, standing on a green rise above the fertile plains of Valinor in the Years of the Trees; beyond him the silver-leaved Tree Telperion glows silver and the golden-flowered Tree Laurelin glows gold, their light mingling over the land; distant white-capped mountains of the Pelori wall to the east, the gates of Valmar gleaming gold and silver far off; starry sky, no Sun and no Moon in the sky; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I026": {
+  "entidades": [
+   "cirdan",
+   "saroumane"
+  ],
+  "sem_ficha": [],
+  "nota": 5,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Narração fala de Saroumane como 'o maior de sua ordem' (ordem dos Istari); cena não situa nada que remeta à chegada/ordem: sem ficha de contexto, mas o visual do prompt deveria ser coerente com a época",
+   "Cabelo e barba brancos com mechas negras perto dos lábios e das orelhas (já presente, mas a figura de costas não mostra; precisa ser legível de perfil)",
+   "Vestes que cintilam e mudam de cor (3018) OU, se for a chegada (TA ~1000), cabelo negro e túnica branca; o prompt mistura ambas as épocas",
+   "Alto porte, anel no dedo (3018)"
+  ],
+  "induz_proibido": [
+   "Túnica branca lisa com barba longa toda branca (figurino do filme) em época indefinida: a ficha só admite branco antes da traição, e então com cabelo negro na chegada ou velho de cabelo branco como 'o Branco'; 'long white hair and beard' sem época induz ao visual do filme",
+   "Cena sem cajado ou época definida: risco de cajado de garras do filme"
+  ],
+  "comentario": "A ficha de Saruman diz que o 'Saruman the White' pleno é velho de cabelo e barba brancos com mechas negras, mas que na chegada (TA ~1000, tema da narração sobre Círdan e a ordem) ele tem 'raven hair' e veste branco com porte nobre. A narração fala do início da missão dos Istari, então o prompt deve mostrar o Saruman recém-chegado, de cabelo negro, de branco, em vez do ancião de barba branca do filme. Corrigi para isso, de costas e pequeno.",
+  "prompt_corrigido": "Saruman at the time of his arrival in Middle-earth, a tall figure of noble bearing with raven-black hair falling to his shoulders, clad in a plain white robe and cloak, standing alone on a high rocky ledge at dusk and looking out over a wide darkening valley, small figure seen from behind or in distant profile; he holds a simple wooden staff; no close-up of any face; romantic 19th-century oil painting in the manner of Bierstadt and Thomas Cole, warm last light on the horizon, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I026",
+  "prompt": "Saruman the White, a tall old wizard in white robes, long white hair and beard with a few black strands, standing alone on a high rocky ledge at dusk looking out over a wide valley, small figure seen from behind; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I029": {
+  "entidades": [
+   "elfes",
+   "gandalf",
+   "guerre-colere",
+   "thangorodrim",
+   "valar",
+   "valinor"
+  ],
+  "sem_ficha": [
+   "Vanyar (fundo)",
+   "Noldor (fundo)",
+   "Ard-galen / Anfauglith (fundo)"
+  ],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Thangorodrim: planície devastada (Ard-galen/Anfauglith) à frente dos picos e rochedo/precipício na face",
+   "Thangorodrim: céu escurecido, 'dark and foul upon the northern sky', e a fumaça deve ser densa e escura",
+   "Valar/Maiar: luz sem rosto; o prompt os mistura aos elfos sem diferenciá-los como silhuetas de luz majestosas",
+   "Guerra da Cólera: estandartes brancos descritos, mas o texto não indica a presença de Ancalagon, das águias nem do navio luminoso de Eärendil (esses são do clímax; livres nesta cena de marcha)"
+  ],
+  "induz_proibido": [
+   "'cold light of distant stars' e 'heavy sky' sugerem noite estrelada: a marcha do Silmarillion não descreve a hora; o céu deve ser escurecido pela fumaça de Thangorodrim, não um céu alpino limpo",
+   "Picos 'made of ash and slag' estão certos, mas sem a planície devastada o gerador tende a pôr terra verde ou neve nas montanhas",
+   "Risco de 'three immense peaks' virarem vulcão cônico ou cume nevado: precisa dizer negros, sem neve, sem lava, sem torre no topo"
+  ],
+  "comentario": "O prompt acerta nos estandartes brancos, Vanyar e Noldor em armaduras, figuras pequenas e de costas, formas de luz sem rosto e os três picos de cinza e escória com fumaça (fichas guerre-colere, elfes e thangorodrim). Falta a planície devastada à frente, o rochedo na face e o céu escurecido pela fumaça, e convém descrever a luz dos Valar como silhuetas majestosas sem rosto, para evitar neve nos picos e vulcão cônico. A ficha diz que a marcha 'little is said in any tale', então o resto da paisagem é livre.",
+  "prompt_corrigido": "The host of the Valar marching north to war across a wide, barren, ash-grey plain (the devastated plain before Angband), under a sky darkened by smoke: a long column of the elves of Valinor, the Vanyar and the Noldor, tall and slender, grave, beardless, in white and silver armour, seen small and from far away, many of them walking with their backs to the viewer, under great white banners rippling in the wind; among them a few towering radiant silhouettes of pure white light, majestic and without any visible form, faceless, glowing, the Maiar and Valar as light only; in the far distance the three immense black peaks of Thangorodrim, artificial mountains made of ash and slag, jagged and sheer, with a bare precipice on the face of the nearest peak, no snow, no lava, no tower or castle on top, thick dark foul smoke pouring from their summits and spreading across the northern sky; a sense of an army of gods descending on the world; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I029",
+  "prompt": "The host of the Valar marching to war across a wide northern land under the cold light of distant stars: a long column of elves of Valinor, the Vanyar and the Noldor, tall and grave, in white and silver armour, seen small and from far away, many of them walking with their backs to the viewer, under great white banners rippling in the wind; among them radiant shapes of pure light without any visible form, faceless, glowing white; in the distance the three immense black peaks of Thangorodrim, made of ash and slag, smoke pouring from their tops under a heavy sky; a sense of an army of gods descending on the world; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I035": {
+  "entidades": [
+   "aule",
+   "tulkas"
+  ],
+  "sem_ficha": [],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "aule: a narração contrasta Tulkas com Aulë (\"Pas Aulë\"), mas Aulë não aparece nem é sugerido; falta uma figura de Vala ferreiro ligada à forja, que não se alegra",
+   "tulkas: roupas e cenário não descritos (livre), mas falta ancorar o contexto do cap. 2 (Aulë e os Anões)"
+  ],
+  "induz_proibido": [
+   "Tulkas aparece sozinho, rindo, em luz dourada, sem a contraparte de Aulë; a cena não ilustra o contraste da narração (Aulë humilde/arrependido, Tulkas alegre)"
+  ],
+  "comentario": "A ficha de Tulkas está bem respeitada: cabelo e barba dourados, pele ruddy, a pé, sem arma, de costas e sem rosto. Mas a narração diz \"Tulkas s'en réjouit. Pas Aulë\", e o prompt mostra só Tulkas. Falta Aulë, ao menos como figura sóbria e pensativa junto à forja, sem aparência de Tulkas e sem armadura. Corrigi para uma composição dupla, com Tulkas de costas rindo ao fundo e Aulë em primeiro plano, de costas ou perfil, sério.",
+  "prompt_corrigido": "Two great figures of the Valar in a vast hall of the Blessed Realm, romantic 19th-century oil painting. In the golden-lit background, Tulkas the Valiant, a huge strong figure on foot with golden hair and golden beard and ruddy skin, unarmed, laughing with his head thrown back, seen from behind, faceless, no horse, no weapon. In the shadowed foreground beside a great anvil and a forge with glowing embers, Aulë the Smith, a broad solemn craftsman-Vala in a rolled-sleeve work apron, bareheaded, no helmet, no armor, seen in profile or from behind with bowed head, grave and troubled, hands resting on a smith's hammer lowered at his side; stone and metal tools around him. Warm gold light against the dark forge. Both are tall majestic figures, not dwarves and not tree-like. No close-up of any face; no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I035",
+  "prompt": "Tulkas the Valiant, a huge strong figure on foot with golden hair and golden beard and ruddy skin, unarmed, laughing with his head thrown back, seen from behind against golden light, faceless, no horse, no weapon; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I130": {
+  "entidades": [
+   "galadriel",
+   "hobbits"
+  ],
+  "sem_ficha": [
+   "mallorn (árvores de Lothlórien) (fundo)"
+  ],
+  "nota": 9,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "O prompt segue a ficha de galadriel: bacia de prata larga e rasa, pedestal baixo esculpido como árvore ramificada, jarro de prata, vale verde fundo com longa escadaria, noite, mulher muito alta vestida toda de branco com cabelo de ouro profundo, de costas, e mallorns de casca prateada com folhas douradas. Não há Frodo nem Sam na imagem, então a ficha hobbits não se aplica, e nada induz ao proibido (sem sombria verde-azulada, sem rosto, sem pedestal alto). Os mallorns estão descritos na ficha de galadriel, então não precisam de ficha própria. A cena fica um pouco abstrata em relação à narração (que só anuncia o próximo episódio), mas é coerente com o tema.",
+  "prompt_corrigido": "A wide and shallow silver basin on a low pedestal carved like a branching tree, a silver ewer beside it, at the bottom of a deep green hollow reached by a long flight of stone steps, under a starry night sky; a very tall woman seen from behind, clad entirely in white, her long hair of deep gold, standing before the basin with her back to the viewer; silver-barked mallorn trees with golden leaves around, the still water shining like starlight; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I130",
+  "prompt": "A wide and shallow silver basin on a low pedestal carved like a branching tree, a silver ewer beside it, at the bottom of a deep green hollow reached by a long flight of stone steps, under a starry night sky; a very tall woman seen from behind, clad entirely in white, her long hair of deep gold, standing before the basin with her back to the viewer; silver-barked mallorn trees with golden leaves around, the still water shining like starlight; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I036": {
+  "entidades": [
+   "aule",
+   "utumno"
+  ],
+  "sem_ficha": [],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Aulë precisa ser descrito como Vala, figura grande e solene, ligada à forja (martelo, bigorna, metal, pedra); o prompt só traz 'broad figure' de avental, que pode virar ferreiro humano ou anão",
+   "Ligação visível com a guerra de Utumno ausente: luzes como grandes fogos no norte ou terra tremendo, luz só de estrelas",
+   "Atitude humilde e aflita (cabeça baixa, mãos pousadas no martelo) com o martelo e a bigorna visíveis"
+  ],
+  "induz_proibido": [
+   "'Great forge hall under the mountains' ecoa o salão dos Anões em Middle-earth, sem os Anões; é um risco de confusão e a ficha pede salão subterrâneo só na cena dos Anões. Na cena do martelo/Utumno, melhor situar a forja em Valinor, nas mansões de Aulë, sem sugerir os Anões.",
+   "Sem indicação de luz de estrelas: o gerador pode pôr sol ou céu diurno por uma abertura",
+   "Forja 'glowing' sem contexto pode parecer fábrica ou ferreiro genérico"
+  ],
+  "comentario": "Segundo a ficha de Aulë, ele deve ser um Vala grande, solene, ligado a forja, martelo e metal, humilde e aflito, nunca agressivo; o prompt acerta no avental, na cabeça baixa e na ausência de rosto. Falta a ligação visível com Utumno (a ficha pede luzes como grandes fogos no norte e terra tremendo, sob luz só de estrelas) e a grandeza de Vala. Nenhuma ficha cobre a cena exata (Aulë se aflige antes da guerra); a aflição é interpretação da narração, não texto do livro.",
+  "prompt_corrigido": "Romantic 19th-century oil painting: Aulë the Smith, a Vala of towering, solemn stature, a massive broad-shouldered figure in a dark leather work apron with rolled-up sleeves, no helmet, no armor, no weapons, seen from behind and slightly in profile, standing still with his head bowed and both hands resting on the haft of a great smith's hammer, beside a huge anvil. He stands in a vast vaulted stone forge hall of the Blessed Realm, the forge glowing a low amber-red, with scattered tools, ingots and embers on the floor. Through a tall open arch in the far wall, the night sky holds only cold stars, with no sun and no moon, and far in the north on the horizon a faint red glow as of mighty fires, while the dust in the hall and the stone seem to tremble faintly. Mood of grave sorrow and gentleness, never menace. Small figure scale, face never visible, no close-up of any face, generic anonymous figure with no resemblance to any actor or film character. No dwarves, no trees, no text, no letters, no frame, no blood, no battle.",
+  "id": "I036",
+  "prompt": "Aulë the Smith, a powerful broad figure in a dark leather apron seen from behind, standing still with his head bowed in a great forge hall under the mountains, the forge glowing; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I037": {
+  "entidades": [
+   "cuivienen",
+   "elfes",
+   "utumno"
+  ],
+  "sem_ficha": [],
+  "nota": 8,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "O prompt segue a ficha de Cuiviénen: lago escuro sob céu só de estrelas, sem sol nem lua, Elfos altos e esguios de vestes simples, pequenos e de costas. Segue também a ficha de Utumno: luzes como grandes fogos no norte, sob montanhas escuras, e terra e águas tremendo, tal como no Silmarillion cap. 3. Utumno aparece só como fortaleza escondida e distante, sem torres góticas, o que é fiel. Uma pequena melhoria possível é reforçar que a fortaleza é subterrânea, mas o prompt já a mantém oculta sob as montanhas.",
+  "prompt_corrigido": "Under a sky of stars only, with no sun and no moon, a dark mere of Cuiviénen at night, tall and slender Elves in simple pale garments, seen small and from behind, standing on the shore and looking north in fear; far on the northern horizon, beneath dark mountains, great flashes of light like huge fires glow from a hidden stronghold; the lake water trembles in ripples and the ground shakes; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I037",
+  "prompt": "Under a sky of stars only, with no sun and no moon, a dark mere of Cuiviénen at night, tall and slender Elves in simple pale garments, seen small and from behind, standing on the shore and looking north in fear; far on the northern horizon, beneath dark mountains, great flashes of light like huge fires glow from a hidden stronghold; the lake water trembles in ripples and the ground shakes; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I039": {
+  "entidades": [
+   "aule",
+   "morgoth",
+   "utumno",
+   "valar"
+  ],
+  "sem_ficha": [
+   "Angainor (corrente) (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Silmarils na coroa não se aplica (Utumno é anterior aos Silmarils); mas falta sugerir os Valar de forma majestosa e luminosa, não 'sem forma'",
+   "Melkor de Utumno: a ficha de Morgoth manda sugerir mãos negras queimadas só depois dos Silmarils, portanto não exigir",
+   "Sugestão de que o cativeiro é conduzido pelos Valar (Tulkas lutou e Aulë forjou a corrente)",
+   "Terra abalada/luzes como fogos no norte não aparecem como sinal da guerra"
+  ],
+  "induz_proibido": [
+   "Armadura negra, escudo e coroa de ferro vêm da Primeira Era, no duelo com Fingolfin (cap. 18), não da queda de Utumno; é anacronismo de detalhe, embora a ficha permita sugerir a silhueta",
+   "'tall shapeless figures of pale light' pode virar fantasmas; a ficha dos Valar pede luz/silhueta majestosa, com forma"
+  ],
+  "comentario": "Cenário certo: estrelas apenas, fortaleza subterrânea, portões quebrados, salões destelhados, Melkor acorrentado com Angainor e rosto oculto, tudo conforme a ficha de Utumno. Falta dar presença majestosa aos Valar (silhuetas de luz com forma, não amorfas) e sinais de guerra. Também convém suavizar o equipamento de Morgoth da Primeira Era, mantendo só a silhueta imensa e a coroa de ferro, que a ficha permite como sugestão.",
+  "prompt_corrigido": "Under starlight only, no sun and no moon in the sky, the broken gates and unroofed halls of an immense underground fortress carved deep beneath dark northern mountains, colossal pillars and shattered vaults of black stone open to the stars, dust hanging in the cold air, a faint red glow as of great fires on the northern horizon and fallen rubble as if the earth had shaken; far away, a colossal dark silhouette like a tower, utterly faceless, a vast iron crown on its head, bound in heavy glowing chains (the Angainor) and led captive by tall majestic figures of pale radiant light with noble silhouettes of robed and armoured Powers, faces unseen, among them a mighty broad-shouldered wrestler-like figure leading the chain; no close-up of any face; no horns, no bat wings, no flaming eye; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no corpses, no film or actor likeness",
+  "id": "I039",
+  "prompt": "Under starlight only, no sun and no moon in the sky, the broken gates and unroofed halls of an immense underground fortress carved deep beneath dark northern mountains, colossal pillars and shattered vaults of black stone, dust hanging in the cold air; far away, a giant dark shape like a tower in black armour, a great black shield at its side and a heavy iron crown on its head, utterly faceless, seen only as a silhouette, bound in a huge chain (the Angainor) that is led away by tall shapeless figures of pale light, no human form; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I044": {
+  "entidades": [
+   "cuivienen",
+   "elfes",
+   "valar"
+  ],
+  "sem_ficha": [],
+  "nota": 8,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "A cena segue a ficha de Cuiviénen e The Silmarillion cap. 3: lago escuro sob estrelas, sem sol nem lua, Elfos simples, altos e esguios, vistos de costas, e Valar como formas luminosas sem rosto indo à guerra. Ao norte, a ficha cita luzes como de grandes fogos durante a Batalha dos Poderes, o que combina com a marcha rumo ao norte. Não há nada proibido, então o prompt fica como está.",
+  "prompt_corrigido": "Under starlight, tall and slender elves in simple unadorned garments hiding among grey rocks at the shore of a dark still lake (Cuiviénen, the Water of Awakening), seen from behind, faces turned away, watching in fear as a column of majestic luminous forms without visible faces, tall and robed in light, march northward across the sky and the distant plain toward war; the stars above the lake, cool silver and deep blue palette, no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I044",
+  "prompt": "Under starlight, tall and slender elves in simple unadorned garments hiding among grey rocks at the shore of a dark still lake (Cuiviénen, the Water of Awakening), seen from behind, faces turned away, watching in fear as a column of majestic luminous forms without visible faces, tall and robed in light, march northward across the sky and the distant plain toward war; the stars above the lake, cool silver and deep blue palette, no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I046": {
+  "entidades": [
+   "angband",
+   "morgoth",
+   "silmarils",
+   "thangorodrim"
+  ],
+  "sem_ficha": [
+   "Ered Engrin (Montanhas de Ferro) (fundo)",
+   "Ard-galen (fundo)",
+   "Orcs (fundo)"
+  ],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Angband: grande portão/entrada num túnel sob as montanhas, na base, guardado por orcs, com escuridão, fogo e ferro (a narração nomeia Angband e o prompt não mostra o portão)",
+   "Thangorodrim: rochedo/precipício na face dos picos",
+   "Thangorodrim: céu escurecido descrito como 'dark and foul' (o prompt tem céu escurecido, mas sem a fumaça se espalhando pelo céu do norte)"
+  ],
+  "induz_proibido": [
+   "O 'dark iron-grey mountain wall of the Ered Engrin' pode ser lido como cadeia natural cinza-clara. Convém deixá-la escura, e os picos de Thangorodrim têm de ser destacados dela, como contrafortes que se projetam"
+  ],
+  "comentario": "Os três picos negros de cinza e escória com fumaça densa, a planície devastada de Ard-galen e as negativas (sem lava, sem castelo, sem torre) seguem as fichas de Thangorodrim e Angband. Falta mostrar a entrada de Angband (grande portão num túnel sob os picos, com orcs ao redor), que a narração nomeia, e o rochedo na face. Morgoth e os Silmarils são só citados na narração e não aparecem, o que está de acordo com a regra do canal. Ered Engrin e Ard-galen estão descritas nas fichas de Angband e Thangorodrim. Os orcs são apenas fundo.",
+  "prompt_corrigido": "The three immense jagged black peaks of Thangorodrim, piled from ash, slag and black volcanic refuse, towering and desolate, thick dark foul smoke pouring from their summits and drifting across the northern sky; the peaks stand as great spurs thrust out from a dark, bare, soot-black wall of the Iron Mountains (Ered Engrin) with no snow and no green; a sheer dark precipice of rock on the face of the peaks; at the base of the mountains, a vast iron-black gateway opening into a tunnel beneath the mountain, lit only by a dull red glow of fire from within, with tiny hunched orc figures gathered at its threshold, seen from afar; in the foreground a desolate, blighted plain of grey ash and scorched refuse (Ard-galen) stretches toward the mountains under a darkened, smoke-stained sky; no lava flow, no castle, no tower, no ornate gate, no close-up of any face; romantic 19th-century oil painting, dramatic low light, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I046",
+  "prompt": "The three immense jagged black peaks of Thangorodrim, built of ash and slag and black volcanic refuse, their summits wreathed in thick dark smoke, rising above a dark iron-grey mountain wall of the Ered Engrin in the far north; in the foreground a desolate, blighted plain of grey ash and scorched refuse (Ard-galen) stretches toward the mountains under a darkened northern sky; tiny hunched figures of orcs only at the foot of the rock, seen from afar; no lava flow, no castle, no tower, no close-up of any face; romantic 19th-century oil painting, dramatic low light, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I049": {
+  "entidades": [
+   "earendil",
+   "guerre-colere",
+   "silmarils",
+   "valar"
+  ],
+  "sem_ficha": [],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Silmaril descrito como pequena joia de luz estelar branca-dourada (o prompt já diz isso, mas sem ligar à luz própria)",
+   "Guerra da Cólera: hoste com estandartes brancos (Vanyar e Noldor) sugerida em escala de paisagem",
+   "águias (Thorondor e as grandes aves do céu) em torno de Vingilot, quando a narração fala da Guerra da Cólera",
+   "Valar/hoste do Oeste só como luz"
+  ],
+  "induz_proibido": [
+   "mar \"escuro\" sem contraponto pode sugerir navio escuro; Vingilot deve ficar claramente branco e luminoso",
+   "\"Eärendil the Mariner ... seen from far behind\" não mostra a chegada a Valinor para implorar aos Valar, que é o momento narrado"
+  ],
+  "comentario": "A ficha de Eärendil está bem coberta: casco branco, remos dourados, velas como lua prateada e Silmaril preso à testa com luz branco-dourada, sem rosto em close. Mas a narração junta a travessia, o pedido aos Valar e a marcha da hoste na Guerra da Cólera, e o prompt mostra só um navio sozinho no mar escuro, sem a hoste de estandartes brancos nem nenhuma luz dos Valar. Dá para consertar mantendo Eärendil como centro e sugerindo a hoste do Oeste ao fundo, como luz.",
+  "prompt_corrigido": "Eärendil the Mariner, a small distant figure standing at the prow of Vingilot, seen from far behind, no face visible; the ship has white timbers, golden oars and sails like the silver moon; a single small Silmaril bound upon his brow shines with its own white-gold starlike light, casting a glow across the ship and the dark western sea. Far ahead on the western horizon, the shore of the Blessed Realm glows with majestic radiant light, and a host of white banners with tiny silvery-armoured Elven warriors gathers on the shore as a vast landscape-scale presence, with the Valar suggested only as towering faceless columns of light behind them. A few great eagles circle in the sky near the ship. Romantic 19th-century oil painting in the manner of Thomas Cole and Claude Lorrain, dramatic light, no close-up of any face, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I049",
+  "prompt": "Eärendil the Mariner at the prow of Vingilot, his white-timbered ship with golden oars and sails like the silver moon, the Silmaril bound upon his brow shining with white-gold light like a star, sailing a dark western sea, seen from far behind; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I051": {
+  "entidades": [
+   "earendil",
+   "guerre-colere",
+   "gwaihir",
+   "thangorodrim",
+   "thorondor",
+   "valar"
+  ],
+  "sem_ficha": [
+   "Ancalagon the Black",
+   "Vingilot (o navio como objeto) (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "bloqueio",
+  "falta_obrigatorio": [
+   "Thangorodrim: rochedo/precipício na face e planície devastada (Ard-galen/Anfauglith) à frente; o prompt só diz 'devastated plain'",
+   "Eärendil: navio branco de remos dourados e velas como lua prateada, com o Silmaril preso à testa brilhando branco; o prompt só diz 'white flame'",
+   "Guerra da Cólera: hoste com estandartes brancos, Vanyar e Noldor como figuras em armadura élfica, não só luz; os Maiar/Valar ficam só como luz",
+   "Thorondor: escala de 30 braças e garras poderosas; o prompt dá só 'vast wings'",
+   "Ancalagon: não há ficha própria; o prompt precisa descrevê-lo como dragão alado negro gigantesco, sem estilo de jogo moderno",
+   "Águias: aparência natural de águia-real, sem luminosidade nem cores fantasiosas"
+  ],
+  "induz_proibido": [
+   "'Gwaihir' (Terceira Era) vem na detecção, mas a cena é da Primeira Era; 'great eagles' deve ser a hoste de Thorondor, sem Gwaihir",
+   "'ship shining with pure white flame' pode gerar navio luminoso fantasioso ou sem remos dourados e velas prateadas; a ficha pede navio branco com Silmaril na testa",
+   "Os picos 'breaking in his ruin' sem descrição da forma podem virar vulcão cônico ou montanha natural; a ficha exige três picos de escória, sem lava em quantidade",
+   "Os Valar com 'white banners' como luz e silhueta correm o risco de virar exército humano anônimo, sem Vanyar e Noldor"
+  ],
+  "comentario": "O prompt acerta no essencial: três picos negros com fumaça, Ancalagon negro caindo, Thorondor e as águias, Vingilot no céu e a hoste de estandartes brancos ao longe, tudo sem rosto, sangue ou texto. Faltam detalhes visíveis obrigatórios das fichas (rochedo na face de Thangorodrim, planície devastada, navio branco de remos dourados com o Silmaril, hoste élfica) e a escala das águias. Ancalagon não tem ficha, mas é central e está descrito na ficha guerre-colere, então não bloqueia; usei a memória do livro (cap. 24) só para o resto.",
+  "prompt_corrigido": "A storm-dark northern sky above the three black, towering peaks of Thangorodrim, artificial mountains piled from ash and slag, with a sheer cliff face on the central peak and dense dark smoke pouring from all three summits; below stretches a barren, scorched, devastated plain of grey ash, with no vegetation and no lava flows. A gigantic black winged dragon, Ancalagon the Black, with a long serpentine body, vast leathery black wings and no bright colours, falls from the clouds onto the peaks, which are cracking and collapsing beneath his weight. High above, Thorondor, King of Eagles, a natural golden-brown eagle of colossal size with wings spanning thirty fathoms, soars with a host of great brown eagles of realistic plumage, no glow, no saddle. Far off in the sky, a graceful white ship with golden oars and sails like the silver moon, Vingilot, bears a small mariner at its prow with a single white-gold Silmaril bound upon his brow, shining with pure white light, seen only as a distant silhouette. On the far horizon, the host of the West in elven armour marches beneath white banners, with Vanyar and Noldor as tiny silhouettes and the Valar suggested only as radiant light, no visible faces; landscape-scale battle, no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no corpses, no film or actor likeness",
+  "id": "I051",
+  "prompt": "A storm-dark sky above three black smoking peaks of Thangorodrim, their rock piled as ash and slag, dark smoke pouring from their tops over a devastated plain; a gigantic black winged dragon, Ancalagon the Black, falls from the clouds toward the peaks, which are breaking in his ruin; Thorondor, King of Eagles, with his vast brown and gold wings, and great eagles fly high above; far off, a ship shining with pure white flame, Vingilot, bears Eärendil across the sky; the host of the Valar with white banners in the distance, seen as light and silhouette only; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I052": {
+  "entidades": [
+   "earendil",
+   "elfes",
+   "guerre-colere",
+   "gwaihir",
+   "thangorodrim",
+   "valar"
+  ],
+  "sem_ficha": [
+   "Ancalagon the Black",
+   "Vingilot (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "bloqueio",
+  "falta_obrigatorio": [
+   "Ancalagon não tem ficha e é o sujeito central da cena: a ficha guerre-colere só o resume (dragão alado negro gigantesco caindo sobre os picos)",
+   "Thangorodrim: rochedo/precipício na face e planície devastada (Ard-galen/Anfauglith) à frente; o prompt só diz 'darkened northern plain'",
+   "Eärendil: navio branco de remos dourados e velas como lua prateada, com o Silmaril preso à testa (o prompt dá só 'white ship' e 'bright flame')",
+   "Gwaihir: águias de aparência natural, gigantescas, em tons de águia-real, sem cores fantasiosas; o prompt só diz 'great eagles'",
+   "Elfos: figuras altas e esguias, sem barba, em escala pequena; o prompt dá só 'silver armour'"
+  ],
+  "induz_proibido": [
+   "'a fiery glow beneath' pode virar lava vermelha escorrendo ou cenário de vulcão, o que a ficha de Thangorodrim restringe",
+   "'bright flame' no céu pode sair como fogo ou fênix, em vez do Silmaril branco-dourado de Eärendil",
+   "Sem descrição de plumagem, as águias podem sair brancas ou douradas de fênix"
+  ],
+  "comentario": "O prompt acerta no essencial: três picos de cinza e escória com fumaça, hoste de estandartes brancos (Vanyar e Noldor) em escala de paisagem, e águias e navio de Eärendil no céu. Mas a entidade central, Ancalagon, não tem ficha, e por isso o veredito é bloqueio. Além disso, faltam descrições visíveis de Vingilot, do Silmaril e das águias, e o brilho de fogo é ambíguo. Na ficha guerre-colere, o dragão negro caindo sobre os picos cobre o visual, mas não substitui uma ficha própria. Em ordem de fidelidade ao livro, também falta o 'Eärendil slew Ancalagon', que é o contexto do evento.",
+  "prompt_corrigido": "Vast panoramic scene at the end of the First Age: the three immense black peaks of Thangorodrim, towers of ash and slag with a sheer cliff face and dense dark foul smoke pouring from their summits, are breaking and collapsing under the falling body of Ancalagon the Black, a gigantic winged black dragon with a long serpentine body and great black wings, plunging from the sky; rock and smoke cascade down from the shattered summits, with only a dull ember glow deep in the broken pits, no rivers of lava and no snow; across the scorched, darkened, devastated plain before the mountains a host marches under white banners, tall slender Vanyar and Noldor in silver armour, seen very small at the scale of the landscape, no beards, no faces visible; above, great eagles with natural golden-brown and dark brown plumage, enormous but realistically eagle-shaped, wheel through the sky, and among them sails the white ship Vingilot with golden oars, white timbers and sails like the silver moon, a tiny figure at the prow with a single white-gold Silmaril bound on his brow shining with a steady pure white light; the northern sky heavy with dark smoke; no close-up of any face; romantic 19th-century oil painting in the manner of Thomas Cole and John Martin, dramatic light, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I052",
+  "prompt": "Three immense black peaks of Thangorodrim, threefold towers of ash and slag, breaking and collapsing under the falling body of a gigantic winged black dragon, Ancalagon the Black, rock and dark smoke pouring down from the broken summits, a fiery glow beneath; across the darkened northern plain a host marching under white banners, Vanyar and Noldor in silver armour seen small at the scale of a landscape; above, great eagles wheeling and the shining white ship of Eärendil with its bright flame in the sky; dark foul smoke over the northern sky; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I053": {
+  "entidades": [
+   "guerre-colere",
+   "morgoth"
+  ],
+  "sem_ficha": [
+   "Porta da Noite (Door of Night)",
+   "Muralhas do Mundo (Walls of the World) (fundo)",
+   "Vazio Atemporal (Timeless Void) (fundo)"
+  ],
+  "nota": 7,
+  "veredito": "bloqueio",
+  "falta_obrigatorio": [
+   "Silmarils incrustados na coroa de ferro (ficha morgoth: coroa de ferro com Silmarils)",
+   "Contexto da Guerra da Cólera: luz da hoste de Valinor/estandartes brancos ao fundo, sugerida como luz (ficha guerre-colere)",
+   "Descrição visual da Porta da Noite como portal escuro nas muralhas do mundo (livre, mas precisa ser concreta)"
+  ],
+  "induz_proibido": [
+   "Risco de rosto: 'utterly faceless' pode gerar um vazio estranho; melhor manter o rosto oculto por sombra/elmo/distância",
+   "'faint white light behind' é vago: pode virar portal de filme ou céu de luz sem relação com o canône; a luz deve vir de Arda, não do Vazio",
+   "Possível leitura de Morgoth derrotado como figura humana comum se a escala não for imensa; reforçar a escala colossal 'like a tower'"
+  ],
+  "comentario": "Acerta nos elementos da ficha de Morgoth (figura como torre, armadura negra, coroa de ferro, mãos queimadas, escudo vasto, sem rosto) e no Vazio atemporal da Guerra da Cólera. Falta a coroa com Silmarils, que a ficha pede, e nada indica que a cena segue a vitória da hoste de Valinor; 'faceless' é arriscado. A Porta da Noite não tem descrição no livro, então a descrição é livre, mas precisa ser concreta.",
+  "prompt_corrigido": "Beyond the edge of the world, seen from very far away: an immense dark figure standing like a tower, clad in black armour, wearing a great crown of iron set with three small glowing jewels, his hands burned black, a vast sable shield at his side casting a shadow like a stormcloud, his face hidden in deep shadow beneath the crown, thrust backwards through a colossal dark doorway in a towering black wall that marks the edge of the world, into a starless, utterly black void. The figure is tiny in the frame against the immensity of the wall and the void. Behind and far below, a faint pale-white glow of the victorious host of the West shines through the doorway, suggesting the white banners and light of the Valar's army. Dark horned or winged devil shapes absent, no spiked film armour, no fiery eye. No close-up of any face; romantic 19th-century oil painting in the manner of Thomas Cole and Bierstadt, dramatic light, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I053",
+  "prompt": "Beyond the edge of the world, a giant dark figure like a tower in black armour with an iron crown, utterly faceless, seen from very far away, his hands burned black, a vast black shield at his side, is thrust out through a vast dark door in the walls of the world into a starless black void, tiny in the frame, faint white light behind; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I054": {
+  "entidades": [
+   "beleriand",
+   "earendil",
+   "ered-luin",
+   "guerre-colere",
+   "thangorodrim",
+   "thorondor"
+  ],
+  "sem_ficha": [
+   "Great Sea (Belegaer) (fundo)",
+   "Ancalagon, o Negro (fundo)",
+   "Rio Lhûn / golfo de Lhûn (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Ancalagon deve ser negro, alado, gigantesco, caindo sobre os picos de Thangorodrim, que se partem; o prompt só diz 'shattered black silhouette' e 'broken peaks' sem os três picos negros de cinza e escória com fumaça (ficha thangorodrim)",
+   "Eärendil e Vingilot: navio branco de remos dourados e velas como lua prateada, com o Silmaril brilhando branco; o prompt só dá 'faint shining ship-light'",
+   "Águias: Thorondor e as grandes aves do céu devem ser águias naturais de plumagem marrom/dourada e escala enorme; o prompt pede 'white-flamed birds', que induz penas luminosas",
+   "Golfo do mar entrando pelo vão ao sul das Ered Luin: descrito, mas falta a terra verde aos pés da cadeia e a fenda mostrada como golfo (ficha ered-luin)"
+  ],
+  "induz_proibido": [
+   "'great white-flamed birds': a ficha de Thorondor proíbe penas luminosas e cores fantasiosas; a chama branca é de Eärendil, não das águias",
+   "'snow on their peaks' nas Ered Luin é livre pela ficha, mas não deve virar cadeia branca; manter o azulado",
+   "Ered Luin 'split apart at its southern end' com um golfo: coerente com o texto, mas o céu escuro e o dragão ao norte sobre os picos quebrados sugerem Thangorodrim sem a descrição obrigatória, que pode virar montanha comum"
+  ],
+  "comentario": "A cena acerta o essencial da ficha beleriand: o mar invadindo, as Ered Luin rachadas com um golfo e a Beleriand verde (faias, carvalhos, rios) afundando, sem corpos. Falha ao descrever Eärendil, Ancalagon e os picos de Thangorodrim, e ao pôr águias 'de chama branca', que a ficha de Thorondor proíbe; a chama branca pertence a Eärendil.",
+  "prompt_corrigido": "Seen from high above, the Great Sea pouring inland through a great gap broken in the long, tall, blue-hazed chain of the Ered Luin mountains, a few snow-touched peaks, the chain split apart towards its southern end and a wide gulf of sea flowing in between the two halves; at the foot of the mountains green forested plains and rolling hills of Beleriand, beech and oak woods and winding rivers, sinking beneath the waves in tumbling white foam, new coastlines forming; in the dark storm-lit sky above, a white ship with golden oars and sails like the silver moon, shining with a pure white-gold flame from a single jewel bound at the prow, and around it several enormous natural golden-brown eagles with vast wings, ordinary eagle plumage, no glowing feathers; far off to the north, a colossal black winged dragon, a single four-limbed-free wyrm silhouette with great black bat-like wings, falling onto three towering black peaks of ash and slag that crack and break apart under it, dark smoke rising from their tops; no close-up of any face, no figures in foreground, no blood, no bodies; romantic 19th-century oil painting, dramatic light, no text, no letters, no frame, no film or actor likeness",
+  "id": "I054",
+  "prompt": "Seen from high above, the Great Sea pouring inland through a great gap broken in the long, tall, blue-hazed chain of the Ered Luin mountains, snow on their peaks, the chain split apart at its southern end; green forested plains and rolling hills of Beleriand, beech and oak woods and rivers, sinking beneath the waves in tumbling white foam; in the dark sky above, a few great white-flamed birds and a faint shining ship-light, and far off the shattered black silhouette of a towering winged dragon falling onto broken peaks; no close-up of any face, no figures in foreground, no blood, no bodies; romantic 19th-century oil painting, dramatic light, no text, no letters, no frame, no film or actor likeness"
+ },
+ "I055": {
+  "entidades": [
+   "beleriand",
+   "beren",
+   "luthien",
+   "tol-morwen"
+  ],
+  "sem_ficha": [],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Tol Morwen: ilhota sozinha no mar com a grande pedra cinza de pé no alto do monte, costa distante (a narração a nomeia; o prompt não a mostra)",
+   "Lindon: faixa costeira entre as montanhas azuis e o mar (a narração a nomeia)"
+  ],
+  "induz_proibido": [],
+  "comentario": "A floresta submersa de faias e carvalhos é coerente com a ficha de Beleriand (Doriath era floresta de faias/carvalhos, aparência livre) e não induz nada proibido. Mas a narração fala de Tol Morwen e do Lindon, e o prompt mostra só o fundo do mar: falta a ilhota com a pedra cinza, que a ficha exige como obrigatório. Beren e Lúthien são só citados no texto, não aparecem na cena, então não precisam ser descritos. Corrijo para uma composição que una a floresta afogada, a ilhota de Tol Morwen na superfície e a costa distante do Lindon.",
+  "prompt_corrigido": "Romantic 19th-century oil painting, a split view of the drowned land of Beleriand: below the waterline, huge ancient beech and oak trunks and gnarled roots stand on the sea floor under clear green water, shafts of light falling from the surface; above, on the open grey-blue sea, a lone small rocky islet with a grassy burial mound crowned by a single tall rough-hewn grey standing stone, no building, no lighthouse, no castle, no carved letters visible; far away on the horizon a thin strip of coast backed by faint blue mountains (Lindon and the Ered Luin); dramatic soft light, no figures, no close-up of any face, no text, no letters, no frame, no blood, no bodies, no film or actor likeness",
+  "id": "I055",
+  "prompt": "The drowned forest of Doriath: huge ancient beech and oak trunks and roots standing on the sea floor under clear green water, light rays coming down from the surface; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I063": {
+  "entidades": [
+   "ar-pharazon",
+   "gandalf",
+   "numenor",
+   "sauron"
+  ],
+  "sem_ficha": [
+   "Armenelos (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Ar-Pharazôn: nenhuma insígnia de ouro descrita além de roupa e coroa genéricas, sem a majestade do Sceptre of the Sea-Kings",
+   "Númenor: nenhum traço visível da ilha (Meneltarma ao fundo, cidade de pedra com torres, mar, grandes navios)",
+   "Armenelos: só nomeada, sem descrição (cidade no monte junto ao Meneltarma, fairest of cities)"
+  ],
+  "induz_proibido": [
+   "O 'vast pale marble hall' é um interior genérico de fantasia, sem nenhum traço de Númenor (Meneltarma, torres, mar)",
+   "A narração cita Gandalf, mas ele não aparece na cena; o prompt acerta ao não incluí-lo. Sauron também não deve aparecer, pois ainda não chegou a Númenor"
+  ],
+  "comentario": "A ficha de Ar-Pharazôn pede rei majestoso com insígnias de ouro, e o prompt acerta: rosto oculto, sem close, tom de ira. Porém o cenário é uma sala de mármore genérica; a ficha de Númenor exige traços reconhecíveis (Meneltarma, cidade de torres de pedra, mar) e Armenelos não tem descrição. Corrigi mantendo o salão, mas aberto para a vista do Meneltarma e do mar, e acrescentando o cetro. Sem Sauron em cena: a notícia de que ele se proclama rei dos Homens chega ao rei, sem presença dele.",
+  "prompt_corrigido": "Ar-Pharazôn the Golden, last King of Númenor, a tall, majestic man in heavy golden robes with a golden crown and a sceptre of the Sea-Kings, seen small from behind or from the far end of the hall, face not visible, seated on a high golden throne, his posture rigid and tense with anger; a vast hall of pale stone in Armenelos, the fairest of the Númenórean cities, with tall columns and wide open arches at the far side that reveal a steep, isolated mountain with a bare, open summit and no temple (the Meneltarma) rising in the distance, and beyond it the sea with great tall-masted ships in a harbour; a few small courtiers bowing in the shadows, a messenger kneeling before the throne; dramatic golden light slanting through the arches; no close-up of any face; romantic 19th-century oil painting in the style of Thomas Cole and Claude Lorrain, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I063",
+  "prompt": "Ar-Pharazôn the Golden, last King of Númenor, a tall proud man in golden robes and a golden crown, seen from behind or far away, face not visible, seated on a high throne at the end of a vast pale marble hall in Armenelos, seen from the far end of the hall, his posture tense with anger; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I065": {
+  "entidades": [
+   "ar-pharazon",
+   "numenor",
+   "sauron"
+  ],
+  "sem_ficha": [
+   "Umbar (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Ar-Pharazôn não aparece como figura: falta o rei majestoso com insígnias de ouro (de longe, sem rosto), por exemplo na proa do navio capitânia",
+   "Os navios de Númenor não são descritos de forma visual (grandes navios com altos mastros, velas como nuvem pesada, estandartes dourados e negros)",
+   "A costa escura da Terra-média precisa ser descrita; o livro situa o desembarque em Umbar, num grande porto e baía"
+  ],
+  "induz_proibido": [
+   "'Dark coast' dá um tom de invasão e batalha, mas o livro diz que Sauron não ofereceu batalha. O prompt deve mostrar só a frota chegando, sem combate nem exército inimigo",
+   "Sem a descrição, os navios podem virar galeões de piratas ou navios vikings genéricos, e a armada pode parecer de filme"
+  ],
+  "comentario": "A ficha de Númenor traz 'masts were as a forest upon the mountains, and their sails like a brooding cloud; and their banners were golden and black', e o prompt aproveita só mastros e estandartes. Faltam as velas em nuvem, o rei dourado de longe e uma costa mais concreta. Sauron não precisa aparecer: a narração fala dele, mas a cena é só a frota, e o livro diz que ele veio sem batalha. Para o desembarque em Umbar (Akallabêth, de memória, já que não há ficha), o prompt deve evitar qualquer combate.",
+  "prompt_corrigido": "A vast fleet of the Númenórean king Ar-Pharazôn sailing east across a wide grey-green sea toward the dark, low coast of Middle-earth at Umbar, a great bay and headland on the horizon under heavy storm light. Hundreds of tall, stately ships with high curved prows, their masts crowded together like a forest upon the mountains, their broad sails heavy and dark like a brooding cloud, and long banners of gold and black streaming in the wind. On the high stern of the foremost flagship, a tiny distant figure of a tall majestic king in golden regalia and crown, seen from behind, face not visible. Golden light breaking through the clouds on the ships; no battle, no enemy army, no fighting. No close-up of any face; romantic 19th-century oil painting in the manner of Turner and Thomas Cole, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I065",
+  "prompt": "A vast fleet of Ar-Pharazôn, tall Númenórean ships whose masts look like a forest, banners golden and black, crossing the sea eastward toward a dark coast of Middle-earth, hundreds of ships to the horizon; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I067": {
+  "entidades": [
+   "ar-pharazon",
+   "numenor"
+  ],
+  "sem_ficha": [
+   "Umbar"
+  ],
+  "nota": 7,
+  "veredito": "bloqueio",
+  "falta_obrigatorio": [
+   "Umbar (lugar da cena) não tem ficha no índice; o prompt só diz 'a distant haven' sem descrever o porto",
+   "Ar-Pharazôn precisa ser descrito com insígnias de ouro e o pavilhão/trono bem visíveis (feito em parte)"
+  ],
+  "induz_proibido": [],
+  "comentario": "Segundo a ficha de Ar-Pharazôn, o prompt acerta no pavilhão e trono no morro, nas tendas azuis, douradas e brancas como campo de flores e nas bandeiras douradas e negras, sem batalha nem close. Porém a cena se passa em Umbar, que é central e não tem ficha, e a ficha de Númenor não cobre Umbar. Corrigi o prompt para ficar fiel ao que o livro diz (morro no meio da terra, porto com a frota), mas o veredito é bloqueio até existir ficha de Umbar.",
+  "prompt_corrigido": "On a bare, lonely hill rising in the midst of a wide empty coastal land, seen from far away, Ar-Pharazôn the Golden, a tall and majestic human king of the Númenóreans, sits upon a throne inside an open pavilion at the summit, small against the sky, golden crown and golden regalia catching the light; the tents of his vast host are ranged all around the hill in blue, gold and white, like a field of tall flowers; far below, in a natural haven on the shore, a great fleet of tall-masted ships with golden and black banners, their masts like a forest and their sails like a brooding cloud; no enemy host, no battle, a calm and silent plain; soft late golden light; no close-up of any face, figures small and distant; romantic 19th-century oil painting in the manner of Thomas Cole and Claude Lorrain, no text, no letters, no frame, no blood, no film or actor likeness, no horned fantasy armor",
+  "id": "I067",
+  "prompt": "On a bare hill in an empty land beside a distant haven, seen from far away, Ar-Pharazôn the Golden, a tall and majestic human king, seated upon a throne in a pavilion at the summit, small against the sky, golden regalia catching the light; the tents of his host ranged all around the hill in blue, gold and white like a field of tall flowers; a fleet of ships with golden and black banners in the harbour below; soft late light over the plain; no close-up of any face, figures small and distant; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I070": {
+  "entidades": [
+   "ar-pharazon",
+   "morgoth",
+   "numenor",
+   "sauron"
+  ],
+  "sem_ficha": [
+   "Umbar (fundo)"
+  ],
+  "nota": 8,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "O prompt segue as fichas de Ar-Pharazôn e Sauron: Sauron sozinho, desarmado, nobre, encapuzado e sem rosto, humilhando-se sem batalha; Ar-Pharazôn dourado diante do pavilhão e do trono no alto do morro, com tendas azuis, douradas e brancas como um campo de flores. Não há duelo, correntes nem armadura de espinhos. Umbar, o local da cena segundo o Akallabêth, não tem ficha, mas aparece só como cenário não nomeado (central=false). Morgoth veio da detecção por nome, mas não aparece na cena.",
+  "prompt_corrigido": "Seen from far behind the host of Númenor, Sauron in the Second Age, a tall figure of noble and fair bearing in rich dark robes with the hood up, no face visible, seen small and far away, alone and unarmed, not a monster, no spiked armour, no horns, approaching on foot to humble himself before Ar-Pharazôn the Golden, last King of Númenor, a tall proud man in golden robes and a golden crown, seen from behind or far away, face not visible, seated on a throne before his pavilion at the top of a hill, tents of blue, gold and white spread around the hill like a field of tall flowers; the Númenórean host in the distance, no battle, no chains, no duel; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I070",
+  "prompt": "Seen from far behind the host of Númenor, Sauron in the Second Age, a tall figure of noble and fair bearing in rich dark robes with the hood up, no face visible, seen small and far away, alone and unarmed, not a monster, no spiked armour, no horns, approaching on foot to humble himself before Ar-Pharazôn the Golden, last King of Númenor, a tall proud man in golden robes and a golden crown, seen from behind or far away, face not visible, seated on a throne before his pavilion at the top of a hill, tents of blue, gold and white spread around the hill like a field of tall flowers; the Númenórean host in the distance, no battle, no chains, no duel; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I071": {
+  "entidades": [
+   "ar-pharazon",
+   "numenor",
+   "sauron"
+  ],
+  "sem_ficha": [],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Ar-Pharazôn: a ficha pede insígnias de ouro e majestade, o que está descrito, mas a ilha de Númenor aparece só como contorno de estrela sem cidades de pedra com torres nem portos visíveis",
+   "Númenor: o Meneltarma precisa ser descrito como montanha alta e íngreme com cume aberto, sem construção",
+   "Sauron: a nobreza está descrita, mas é preciso deixar claro que ele vai de bom grado na aparência, sem correntes"
+  ],
+  "induz_proibido": [
+   "Nuvem em forma de águia sobre Númenor: no livro a nuvem-águia aparece só na frota que ruma a Aman, depois que Sauron já corrompeu o rei, e não nesta cena do refém; é anacronismo",
+   "Ar-Pharazôn de pé no convés com Sauron atrás e Númenor no horizonte: o texto diz que ele leva Sauron a Númenor, então o navio deve voltar a leste para a ilha, e não navegar rumo ao oeste",
+   "'walking as one constrained' pode ser lido como prisioneiro conduzido à força; a ficha pede que ele assinta (Akallabêth: 'assented as one constrained, yet in his secret thought received it gladly')"
+  ],
+  "comentario": "A ficha de Ar-Pharazôn e a de Sauron pedem rei dourado majestoso e Sauron nobre, encapuzado, sem rosto e sem armadura de espinhos, e o prompt cumpre isso. Os erros são a nuvem-águia, que pertence ao episódio da frota contra Aman, e o rumo ao oeste, quando o refém é levado de Umbar para Númenor. Faltam ainda o Meneltarma com cume aberto e as cidades de pedra com torres de Númenor.",
+  "prompt_corrigido": "Romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness. Foreground: Ar-Pharazôn the Golden, a tall human king of great stature and majesty in rich robes with gold insignia and a golden crown, seen small from behind or in distant profile, standing on the deck of a great Númenórean ship with golden and black banners, flanked by guards in shining mail without horns. A little behind him, Sauron, a tall noble figure in dark robes with the hood up, no face visible, seen small and far away, not a monster and without spiked armour, no chains, walking calmly and obediently beside the guards as one who yields, with a hidden stillness. The ship sails across a grey-green sea toward the east, returning home; on the horizon rises the island of Númenor, a five-pointed star-shaped landmass with a single tall, steep, isolated mountain at its centre with an open bare summit and no temple or building on top, and white stone harbour towns with slender towers along the coast. Calm clear evening sky, soft golden light on the sails, no eagle-shaped cloud. No close-up of any face.",
+  "id": "I071",
+  "prompt": "Romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness. Foreground: Ar-Pharazôn the Golden, a tall human king of great stature and majesty in rich robes with gold insignia and a golden crown, standing on the deck of a great Númenórean ship with golden and black banners, flanked by guards in shining mail. Behind him, a figure of Sauron, tall and noble in dark robes with the hood up, no face visible, seen small and far away, not a monster and without spiked armour, walking as one constrained. Ship sailing across a grey-green sea toward the west, the island of Númenor visible on the horizon as a star-shaped outline, with a tall isolated mountain at its centre, under a cloud shaped like an eagle. No close-up of any face."
+ },
+ "I072": {
+  "entidades": [
+   "numenor",
+   "sauron"
+  ],
+  "sem_ficha": [
+   "Meneltarma (fundo)",
+   "Rómenna (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Númenor: a montanha central deve ser descrita como o Meneltarma, alta, íngreme, isolada, com o cume aberto, plano e sem nenhuma construção",
+   "Númenor: cidade portuária de pedra com torres e grandes navios, descrita de forma concreta (o prompt só diz 'a few distant towers')",
+   "Frota real de Ar-Pharazôn com mastros como floresta e bandeiras douradas e negras (a ficha cita isso para a frota final; aqui é opcional, mas ajuda a identificar)"
+  ],
+  "induz_proibido": [
+   "'White-walled harbour city' pode derivar para cidade mediterrânea real (Veneza, Mont-Saint-Michel) ou Atlântida clássica; é preciso ancorar em pedra, torres e grandes navios",
+   "'Lone tall steep mountain' sem dizer que o cume é aberto e sem templo pode gerar um templo grego/romano no topo",
+   "'Calm water ... green coast' sugere uma cena de Sauron sozinho no cais, de modo que ele parece livre. O livro diz que ele veio como cativo/refém humilhado a Ar-Pharazôn; a cena precisa de seu status e contexto (chegada humilde, sem batalha)"
+  ],
+  "comentario": "Sauron está certo (figura nobre, encapuzada, de costas, pequena, sem rosto, sem armadura), em linha com a ficha. Já Númenor está vaga: falta descrever o Meneltarma com o cume aberto e sem templo, e as cidades de pedra com torres e grandes navios. Também convém situar Sauron como alguém que fingiu se render (Akallabêth), e não como visitante livre.",
+  "prompt_corrigido": "Sauron in the Second Age, a tall figure of noble and fair bearing in dark flowing robes with the hood raised, no face visible, seen small and far away from behind, not monstrous, not armoured, standing with bowed, humble posture on a stone quay of a Númenórean harbour city at dusk, a few Númenórean guards in dark cloaks standing at a respectful distance behind him; before him calm water and the green coast of the star-shaped island of Númenor, with a lone, very tall, steep-sided mountain rising isolated in the centre of the island on the horizon, its summit bare, flat and open, with no temple, no columns and no building of any kind on top; the harbour city built of pale grey stone with tall slender towers and quays, a great royal fleet at anchor with tall masts like a forest and golden and black banners and heavy sails furled, soft golden light of sunset; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness, no Greek or Roman temple, no real-world city",
+  "id": "I072",
+  "prompt": "Sauron in the Second Age, a tall figure of noble and fair bearing in dark flowing robes with the hood raised, no face visible, seen small and far away and not monstrous, not armoured, standing on a stone quay of a white-walled harbour city of Númenor at dusk, seen from behind, looking across calm water toward the green coast of Númenor with a lone tall steep mountain rising on the horizon; a few distant towers and a royal fleet at anchor, soft golden light of sunset; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I077": {
+  "entidades": [
+   "manwe",
+   "taniquetil",
+   "valar"
+  ],
+  "sem_ficha": [
+   "Ilúvatar (luz vinda de além das estrelas) (fundo)"
+  ],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Olhos de fogo azul de Manwë (a figura está de costas, então basta uma pista sutil ou um brilho azulado)",
+   "Montanha identificada como Taniquetil: cordilheira enorme (Pelóri) à beira do mar, pico branco de neve eterna",
+   "Salões de Ilmarin acima da neve, se o cume aparecer de perto",
+   "Águias descritas como mensageiras (grandes aves de asas fortes, em voo ao redor do cume)",
+   "Vento e nuvens abaixo do cume"
+  ],
+  "induz_proibido": [
+   "'King of the Valar' e 'majestic tall figure' sem descrição de serenidade podem puxar o arquétipo de Zeus; é preciso afirmar a postura serena e pacífica",
+   "'highest mountain' genérica: sem a ficha de Taniquetil descrita, vira um pico isolado ou o Olimpo",
+   "Cena 'alone' contradiz parcialmente as águias ao redor; o texto pede águias, então 'alone' deve valer só para os outros Valar, que depõem o governo, sem ninguém ao lado dele",
+   "A narração diz que os Valar depõem o governo, mas o prompt só mostra Manwë, o que está certo; o prompt não deve mostrar os outros Valar em armas nem em trono"
+  ],
+  "comentario": "O prompt acerta no azul, no cetro de safira, nas águias, na ausência de raio, na luz de Ilúvatar sem figura e na ausência de rostos (fichas manwe e valar). Falta ancorar o cenário como Taniquetil (cordilheira à beira-mar, neve eterna, Ilmarin) e dar serenidade pacífica ao gesto; o 'highest mountain' genérico arrisca virar um Olimpo ou um cume qualquer.",
+  "prompt_corrigido": "Manwë, Lord of the Breath of Arda, a tall serene king seen small and far away from behind, wearing long flowing sapphire-blue robes and holding a sceptre of sapphire, standing alone on the snowy summit of Taniquetil, the highest peak of a vast range of white mountains (the Pelóri) rising at the edge of the sea, high above the clouds in everlasting snow; a few great eagles and hawks wheel in the thin wind around the pinnacle as his messengers; far below, the sea and drifting clouds lit by cold starlight; behind him, only a hint of pale airy halls of white stone above the snow; he lifts his open hands in a calm, peaceful gesture of petition toward a single shaft of pure white light descending from beyond the stars (no figure in the light, no god shape); no lightning bolt, no thunder, no Greek temple, not Zeus, no armour, no helmet, no sword, no golden crown, no stormy or wrathful sky; no close-up of any face; romantic 19th-century oil painting in the manner of Bierstadt and Thomas Cole, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I077",
+  "prompt": "Manwë, King of the Valar, a majestic tall figure in sapphire-blue robes holding a sapphire sceptre, eagles around him, seen far away from behind (no lightning bolt, not Zeus), standing alone on the snowy summit of the highest mountain above the clouds, lifting his hands toward a single shaft of pure white light coming down from beyond the stars (no figure in the light); no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I079": {
+  "entidades": [
+   "numenor",
+   "taniquetil",
+   "valar"
+  ],
+  "sem_ficha": [
+   "Meneltarma"
+  ],
+  "nota": 6,
+  "veredito": "bloqueio",
+  "falta_obrigatorio": [
+   "Contorno de estrela de cinco pontas da ilha, não visível ou sugerido no prompt",
+   "Abismo aberto no mar que engole a frota (grandes navios de velas douradas e negras), citado na narração mas ausente do prompt",
+   "Cidades de pedra com torres e tumbas dos Reis ao pé da montanha, também citadas na narração",
+   "Montanha descrita como alta, íngreme e isolada, mas sem cume aberto de santuário (pedra nua) com ênfase visual suficiente"
+  ],
+  "induz_proibido": [
+   "'a lone tall steep mountain ... at the centre of an island' vista 'from far away' sem outras referências pode virar ilha redonda genérica ou Atlântida clássica",
+   "Taniquetil e valar foram detectados pelo nome, mas a cena não os mostra: Taniquetil não aparece e os Valar só são citados no contexto (Ilúvatar muda a forma do mundo). Ilúvatar nunca deve ser figurado, e o prompt não o figura (correto)"
+  ],
+  "comentario": "A ficha numenor pede a onda 'green and cold and plumed with foam' subindo o Meneltarma, que o prompt traz, e o cume aberto sem edifício também está certo. Faltam o abismo no mar engolindo a frota de velas douradas e negras e as torres e tumbas ao pé da montanha, de que a narração fala. A ficha taniquetil e a ficha valar não se aplicam à cena. Meneltarma não tem ficha própria no índice, mas está descrita dentro da ficha numenor, então listei em sem_ficha com central=true sem bloquear, pois o essencial visível está coberto pela ficha de Númenor.",
+  "prompt_corrigido": "Romantic 19th-century oil painting, seen from a great distance and from a low sea-level viewpoint: the island of Númenor sinking under a dark, churning storm sky. At the centre rises the Meneltarma, a single tall, steep, isolated mountain of bare grey rock with a flat, open, bare summit and absolutely no building, temple, columns or roof on top. A huge wave, green and cold and plumed with white foam, climbs the mountain's slopes, swallowing the green island, its stone cities with slender towers and the pale tombs of the Kings at the mountain's foot. In the foreground sea a vast whirlpool-like chasm has opened, and a great fleet of tall ships with golden and black sails and masts like a forest is being dragged down into it, tiny and far away. Heavy dark clouds, a faint eagle-shaped cloud with spread wings in the sky. Tiny distant figures only, no faces, no drowned bodies in focus. No Greek or Roman temple, no concentric rings of Atlantis, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I079",
+  "prompt": "The Meneltarma, a lone tall steep mountain with a bare open summit and no building, at the centre of an island, as a huge wave, green and cold and plumed with foam, climbs its slopes under a dark storm sky, seen from far away; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I081": {
+  "entidades": [
+   "barad-dur",
+   "derniere-alliance",
+   "elfes",
+   "orodruin",
+   "sauron"
+  ],
+  "sem_ficha": [],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Hoste de elfos e homens com armaduras e estandartes descrita visualmente (elfos altos e esguios, sem barba, pequenos na cena)",
+   "Barad-dûr e o hoste estão fora de lugar: o prompt põe a torre 'além da planície' e a hoste 'abaixo', mas a ficha pede a hoste diante da torre negra",
+   "Orodruin: falta o fogo fraco 'smouldering' e a estrada em espiral ou a porta escura do Sammath Naur na encosta",
+   "Isildur como Dúnadan alto com o fragmento do punho de Narsil (aqui só 'hilt-shard of a broken sword' sem lâmina quebrada visível)"
+  ],
+  "induz_proibido": [
+   "Geografia incoerente com o livro: Barad-dûr fica longe, num contraforte ao norte, e o prompt a mostra imediatamente 'além da planície' como se fosse visível na mesma vista, com a hoste 'abaixo' na planície, o que sugere hoste junto ao Orodruin",
+   "Narração da cena diz que Isildur corta o Anel da mão de Sauron, mas a cena mostra Isildur em pé já com o Anel, o que é aceitável, porém nada indica que Sauron caiu; sem a sombra/ausência de Sauron a cena fica ambígua",
+   "Risco de 'colossal black fortress' sem torre única fina: o prompt está correto, mas 'wrapped in shadow' sem descrever o Olho pode induzir o Olho do filme se o gerador improvisar, então convém proibi-lo explicitamente"
+  ],
+  "comentario": "O prompt acerta no Orodruin (cone cinza largo com fumaça), no Anel liso, no fragmento do punho e na torre com pináculos cruéis e coroa de ferro, tudo conforme as fichas. Falta descrever o hoste de elfos e homens (ficha derniere-alliance), situar o Orodruin como a ficha pede (fogo adormecido, estrada) e vetar o Olho entre chifres e a armadura de espinhos do filme.",
+  "prompt_corrigido": "Isildur, a tall Dúnadan man in dark armour seen from behind, standing on a lower ashen slope of Orodruin, the fire-mountain: a tall broad ash-grey cone rising from a vast grey plain of ashes, its summit swathed in smoke and cloud, its fires dimmed and smouldering, a faint red glow in cracks on its flanks, a winding road climbing the cone toward a dark door high on its side; in his right hand he holds the jagged hilt-shard of a broken sword with only a short stump of blade, in his left hand a small plain smooth gold ring with no markings or stones, glinting; far away across the grey ash-plain to the north, a colossal black fortress of many towers and cruel pinnacles, crowned by an iron crown on its tallest tower, wrapped in heavy shadow and dark clouds, no giant eye perched on it and no horned frame; in the middle distance on the plain, a small host of tall slender beardless Elves and Men in bright armour with many banners, tiny and far from the viewer, no battle, no duel; no close-up of any face, faces generic and turned away; romantic 19th-century oil painting in the manner of Thomas Cole and Bierstadt, dramatic light, no text, no letters, no frame, no blood, no severed hand, no film or actor likeness",
+  "id": "I081",
+  "prompt": "Isildur, a tall man in dark armour seen from behind on a slope of Orodruin, the fire-mountain, its tall broad ash-grey cone rising over a grey plain of ashes, its summit wrapped in smoke and cloud; in his right hand the hilt-shard of a broken sword, in his left a small plain gold ring with no markings or stones; far beyond across the grey ash-plain, a colossal black fortress of many towers and cruel pinnacles crowned by an iron crown on its tallest tower, wrapped in shadow and clouds; on the plain below, a distant host of Elves and Men with banners; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I084": {
+  "entidades": [
+   "cirdan",
+   "istari",
+   "mithlond",
+   "valar"
+  ],
+  "sem_ficha": [],
+  "nota": 5,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Cores distintivas dos cinco (branco, castanho-terra, dois azul-mar, cinza), com o cinzento como o menor e mais velho, com cajado",
+   "Chegada em momentos diferentes e Saruman sozinho e primeiro (a cena mostra os cinco ao mesmo tempo)",
+   "Destino: costa ocidental com os Portos Cinzentos (Mithlond) e Círdan, que viu os desembarques; o mar aberto sem terra é proibido",
+   "Forma de homens idosos, com corpos reais"
+  ],
+  "induz_proibido": [
+   "Cinco navios cinzentos navegando juntos no mesmo quadro contradiz 'landings', 'different times' e 'came alone'",
+   "Todos os viajantes iguais e sem cor própria, sem distinguir Saruman de cabelo negro, Radagast, os Azuis e Gandalf",
+   "Mar aberto sem terra à vista é proibido para a chegada aos Portos",
+   "Navios todos cinzentos e viajantes de cor indistinta sugerem uniformidade, não as vestes branca, marrom, azul-mar e cinza"
+  ],
+  "comentario": "A ficha dos Istari exige chegadas separadas, com Saruman primeiro e sozinho, e as cores das vestes. O prompt junta os cinco no mesmo mar e na mesma hora, sem cores e sem costa. A narração diz 'chegam separados', então o quadro deve mostrar uma única chegada, a de Saruman, e sugerir as demais pela ideia de solidão. Mithlond tem ficha e dá a costa de destino, e Círdan é testemunha (não é central).",
+  "prompt_corrigido": "A lone small grey elven ship gliding up the long narrow grey firth of the Gulf of Lhûn toward the Grey Havens at dawn, low blue-grey hills on both shores, a modest elven harbour of low grey stone houses and quays far ahead, pale silver and grey palette, calm water and soft misty light; on the deck a single small old man seen from behind, in a white robe with black raven hair, standing alone, no other ships and no other travellers in the scene; a tall grey-bearded elf stands far off on the quay watching, tiny; the sea behind stretches empty to the west where the only other trace is a faint line of light on the horizon; romantic 19th-century oil painting, no close-up of any face, no text, no letters, no frame, no blood, no film or actor likeness, no lightning or crowns or displays of power",
+  "id": "I084",
+  "prompt": "The five wizards coming from the West: five small grey ships sailing east across a wide calm sea at dawn, far apart from one another at different distances, each alone, each with one small cloaked old traveller; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I085": {
+  "entidades": [
+   "cirdan",
+   "elfes",
+   "gandalf",
+   "istari",
+   "mithlond"
+  ],
+  "sem_ficha": [],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Gandalf: sobrancelhas espessas, cachecol prateado, barba branca longa, capa cinza, botas pretas (só há chapéu azul, cajado e capa)",
+   "Gandalf: aparência a menor e mais velha, menos alto que Círdan (a escala está implícita mas não explícita)",
+   "Istari: chegada por mar, do Oeste, em navio, a pé no cais, sem os outros magos juntos",
+   "Círdan: olhos brilhantes como estrelas (não visíveis por estar de costas; descrever o brilho no olhar é impossível, aceitável de perfil)",
+   "Mithlond: montanhas ao redor, luz de outono, grey ships (já presentes); falta o navio que trouxe Gandalf"
+  ],
+  "induz_proibido": [
+   "Narração fala de 'les mages' desembarcando juntos, mas a cena deve mostrar apenas Gandalf chegando sozinho (chegadas separadas)",
+   "Círdan com 'grey robes' sem diferenciar do conjunto cinza; risco de visual padrão de elfo",
+   "Luz 'silver morning' e paisagem toda cinza: aceitável, mas sem indicar a chegada pelo mar"
+  ],
+  "comentario": "O prompt acerta Círdan (muito alto, velho, barba longa, de costas) e o porto cinza em firth cercado de colinas, além do chapéu azul de Gandalf. Falta descrever Gandalf completo conforme a ficha (cachecol prateado, barba branca, sobrancelhas, botas), mostrá-lo recém-desembarcado por mar, sozinho e menor que Círdan, para respeitar as chegadas separadas dos Istari.",
+  "prompt_corrigido": "Romantic 19th-century oil painting: at the head of a long narrow grey firth enclosed by grey hills, a grey stone quay of the Grey Havens in pale silver morning light, low grey stone houses and several slender grey elven ships at anchor. In the foreground stands Círdan the Shipwright, a very tall, very old Elf lord in long grey robes with a long silver beard, seen from behind in far profile, face not visible, looking down at a single small figure who has just landed alone from a small ship drawn up at the quay steps: Gandalf the Grey, an aged, noticeably shorter old man in a long grey cloak, a silver scarf, a long white beard falling over his chest, bushy eyebrows jutting beyond the brim of a tall pointed blue hat, huge black boots, leaning on a plain wooden staff. No other wizards present, only the two of them on the quay. Calm, solemn mood, soft mist on the water, no displays of power; no close-up of any face; no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I085",
+  "prompt": "Círdan the Shipwright, a very tall and very old Elf lord in grey robes with a long silver beard, seen from behind or in far profile, face not visible, standing very tall at the end of the Grey Havens: a grey stone quay at the head of a long narrow firth enclosed by grey hills, grey ships, pale grey-silver light, gazing at Gandalf on his arrival, a small aged grey-cloaked old man with a tall pointed blue hat and a staff before him, silver morning light; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I086": {
+  "entidades": [
+   "cirdan",
+   "elfes",
+   "gandalf",
+   "mithlond",
+   "narya"
+  ],
+  "sem_ficha": [],
+  "nota": 8,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "A cena da entrega de c. TA 1000 está fiel às fichas. Círdan é alto, velho e barbado (ficha cirdan). Gandalf aparece como o Cinzento, com chapéu azul pontudo, capa cinza e cajado, e não de branco. Mithlond tem firth estreito, colinas cinzentas, navios cinzentos e luz prateada. Narya não aparece, com a mão fechada, o que respeita a ficha narya e a nota N080/N121. Como Círdan era alto e Gandalf mais baixo e velho, as proporções também batem. Falta apenas explicitar a barba branca de Gandalf e os olhos brilhantes de Círdan, mas o prompt pede perfil e rostos ocultos, então isso é opcional.",
+  "prompt_corrigido": "On the Grey Havens: a grey stone quay at the head of a long narrow firth enclosed by grey hills, grey ships, pale grey-silver light, Círdan the Shipwright, a very tall and very old Elf lord in grey robes with a long silver beard, seen from behind or in far profile, face not visible holds out his closed hand to a small aged grey-cloaked figure with a tall pointed blue hat and a staff, nothing visible in the hand, both seen in far profile; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I086",
+  "prompt": "On the Grey Havens: a grey stone quay at the head of a long narrow firth enclosed by grey hills, grey ships, pale grey-silver light, Círdan the Shipwright, a very tall and very old Elf lord in grey robes with a long silver beard, seen from behind or in far profile, face not visible holds out his closed hand to a small aged grey-cloaked figure with a tall pointed blue hat and a staff, nothing visible in the hand, both seen in far profile; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I087": {
+  "entidades": [
+   "cirdan",
+   "gandalf",
+   "narya"
+  ],
+  "sem_ficha": [],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Mãos identificáveis de Círdan (alto, velho, barbado) e de Gandalf cinzento, sem rosto, com Narya com pedra vermelha 'red as fire'",
+   "Cenário dos Portos Cinzentos, com o mar e o navio branco, para situar a entrega (c. TA 1000)"
+  ],
+  "induz_proibido": [
+   "Luz quente saindo entre os dedos sugere um anel brilhando/poder ativo; a ficha de Narya proíbe anel brilhando ou raios de fogo, e o poder dele é só reacender corações e dar força contra o cansaço",
+   "Nada descreve a pedra vermelha; o objeto fica oculto e sem identidade, e o gerador pode inventar um anel de ouro liso que lembra o Um Anel",
+   "'Duas mãos em mangas cinza, uma velha e outra mais velha' não distingue Círdan de Gandalf e não ancora a cena nos Portos"
+  ],
+  "comentario": "A ideia de uma entrega discreta de mãos, sem rostos, serve ao estilo do canal e à fidelidade (Narya é dado em segredo a Gandalf cinzento nos Portos). Mas o prompt só sugere uma luz mágica e não mostra a pedra vermelha obrigatória nem os Portos, e o brilho quente contraria a ficha, que diz que Narya não brilha nem solta fogo. Corrijo para um anel de pedra vermelha pousando na mão de Gandalf, sem brilho.",
+  "prompt_corrigido": "Romantic 19th-century oil painting, dusk at the Grey Havens: in the foreground, the long-fingered hand of a very tall, old Elf with a long grey beard (seen only from the shoulder down, in a grey-silver robe, face out of frame) places a slender ring into the weathered hand of an old man in a long grey cloak with a silver scarf and a white beard (seen from behind and from the side, tall pointed blue hat with a broad brim, face hidden by the hat brim, leaning on a staff). The ring has a plain band and a single deep red ruby, red as fire, as a small ordinary jewel with no glow and no flames, no rays of light from it. Behind them, soft out-of-focus: a quiet grey harbour with pale stone quays at the head of a long gulf, calm sea, a white ship moored, misty evening sky. No close-up of any face, no film or actor likeness, no text, no letters, no frame, no blood",
+  "id": "I087",
+  "prompt": "Two hands in grey sleeves, one old and one older, meeting as one closes over a small hidden object, a faint warm light escaping between the fingers, nothing visible inside; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I088": {
+  "entidades": [
+   "gandalf",
+   "istari",
+   "mithlond",
+   "narya"
+  ],
+  "sem_ficha": [],
+  "nota": 5,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Gandalf de branco, de pé ao lado de um grande cavalo cinzento (Scadufax), com Narya de pedra vermelha visível na mão (cena da partida, 3021)",
+   "navio branco atracado no cais",
+   "Círdan alto, velho, de barba longa, recebendo no cais",
+   "porto à beira de um firth longo e estreito com montanhas ao redor",
+   "luz de crepúsculo de outono, tom melancólico"
+  ],
+  "induz_proibido": [
+   "Gandalf cinzento (chapéu azul, capa cinza) deixando os Portos Cinzentos: a ficha proíbe o Gandalf cinzento depois de Moria; na partida de 3021 ele é o Branco",
+   "'um punho fechado, sem anel visível' contradiz o livro: nos Portos Gray ele usa Narya abertamente, com a pedra vermelha à vista",
+   "amanhecer cinza e baixo: a partida é ao crepúsculo de outono; o céu da ficha é de fim de tarde",
+   "a imagem mostra Gandalf subindo a estrada rumo às colinas, e não embarcando: no livro ele parte pelo mar no navio branco"
+  ],
+  "comentario": "O figurino do Gandalf cinzento está fiel à ficha do Hobbit, mas a cena é a partida dos Portos em 3021, onde a ficha de Mithlond exige Gandalf de branco, de pé ao lado de Scadufax, com Narya vermelho visível e o navio branco. O prompt original também tem a hora errada (amanhecer) e esconde o anel, o que contradiz RotK VI cap. 9. A narração fala do anel e de nunca usá-lo para dominar, então o anel visível reforça o sentido; usei o momento da partida, em que ele o usa abertamente.",
+  "prompt_corrigido": "Gandalf the White, a small old man seen from behind and in profile, long gleaming white robe, hair white as snow, long white beard, leaning on a plain wooden staff, face not visible, standing on foot beside a great grey horse on a pale grey stone quay of the Grey Havens, one hand raised slightly at his side with a gold ring set with a large ruby red as fire clearly visible on it; beside him a very tall old Elf lord with a long grey beard, robed in grey, bright starlike eyes, seen small and in profile; a single white ship moored at the quay, a few grey-sailed elven ships at anchor in the long narrow grey firth, low grey mountains and hills enclosing the water; low grey light of an autumn twilight, melancholy, silvery grey palette; no ancient marble city, no white towers inside the harbour, low grey stone houses only; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I088",
+  "prompt": "Gandalf the Grey, a small old man seen from behind and in profile, his tall pointed blue hat with a wide brim clearly visible, long grey cloak, silver scarf, long white beard visible at the side, immense black boots, leaning on a plain wooden staff, face not visible, walking away from the Grey Havens along a pale grey stone quay with grey-sailed ships at anchor, then up a winding road into green hills under a low grey dawn sky, one hand closed at his side with no ring visible; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I090": {
+  "entidades": [
+   "dol-guldur",
+   "mirkwood",
+   "sauron"
+  ],
+  "sem_ficha": [],
+  "nota": 8,
+  "veredito": "passa",
+  "falta_obrigatorio": [],
+  "induz_proibido": [],
+  "comentario": "O prompt cumpre a ficha de Mirkwood (troncos enormes e retorcidos, hera, líquen, teias grossas, esquilos negros, trilha élfica sem teias, luz verde quase ausente, abetos escuros ao sul) e a de Dol Guldur (colina escura e nua no sul, fortaleza com covas e calabouços, nuvem negra). Sauron aparece só como presença sombria, sem rosto, como a ficha pede para a Terceira Era. Não há ruína élfica clara nem elementos do filme. A cena também concorda com a narração, que fala de colina nua e fortaleza ao sul.",
+  "prompt_corrigido": "Deep inside the southern part of a dark, oppressive forest of Mirkwood: huge gnarled black-trunked trees with ivy and lichen, thick dark cobwebs stretched between the trunks, a few black squirrels on the branches, a faint narrow elven path in the gloom that stays clear of the webs, almost no green light, dark fir trees growing ever denser toward the south; in the distance between the trunks, a bare dark rocky hill crowned by a grim fortress with low pits and dark dungeon openings at its base, a black cloud hanging above it and a faint shadowy presence over the walls, no figure, no face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I090",
+  "prompt": "Deep inside the southern part of a dark, oppressive forest of Mirkwood: huge gnarled black-trunked trees with ivy and lichen, thick dark cobwebs stretched between the trunks, a few black squirrels on the branches, a faint narrow elven path in the gloom that stays clear of the webs, almost no green light, dark fir trees growing ever denser toward the south; in the distance between the trunks, a bare dark rocky hill crowned by a grim fortress with low pits and dark dungeon openings at its base, a black cloud hanging above it and a faint shadowy presence over the walls, no figure, no face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I092": {
+  "entidades": [
+   "conseil-blanc",
+   "gandalf",
+   "mirkwood",
+   "sauron"
+  ],
+  "sem_ficha": [
+   "Dol Guldur"
+  ],
+  "nota": 6,
+  "veredito": "bloqueio",
+  "falta_obrigatorio": [
+   "Mirkwood do sul: colina pedregosa (não só 'bare dark hill'), abetos escuros e nuvem negra descritos, mas sem a atmosfera de fortaleza de feitiçaria",
+   "Gandalf: sobrancelhas espessas saindo além da aba do chapéu (só de costas, pouco visível), cajado e figura pequena já presentes",
+   "Sauron: presença como sombra/escuridão viva, com textura e sem forma definida"
+  ],
+  "induz_proibido": [
+   "'no eye, no figure, no flame' é apenas negativa, mas 'doorway of rough dark stone facing a vast darkness' pode levar a um portal genérico de filme; falta descrever que a sombra é a presença de Sauron e não uma criatura",
+   "'long white beard visible at the side' em figura vista de costas é contraditório, mas aceitável; o risco é o gerador mostrar o rosto",
+   "A narração menciona o Conselho Branco 'no ano seguinte', mas a cena é a descoberta em Dol Guldur (2850); o Conselho não aparece, o que está correto e não deve ser inserido"
+  ],
+  "comentario": "A cena de Gandalf nas masmorras de Dol Guldur (TA 2850) usa corretamente o figurino da ficha (chapéu azul, capa cinza, cachecol prateado, botas enormes) e a Terceira Era de Sauron como sombra sem olho nem figura, o que respeita a ficha. Dol Guldur não tem ficha no índice, mas é o lugar central da cena; a ficha de Mirkwood cobre a colina, os abetos e a nuvem negra, então não bloqueia, mas o prompt pode descrever melhor a fortaleza. Falta reforçar a sombra viva e evitar o rosto.",
+  "prompt_corrigido": "Romantic 19th-century oil painting, dramatic chiaroscuro: deep in the dark dungeon pits beneath a fortress of black stone on a bare, rocky, stony hill at the southern end of a gloomy Mirkwood, where dark fir trees crowd the slopes and a heavy black cloud hangs over the hilltop. Gandalf the Grey, a small old man seen only from behind, stands tiny in a rough-hewn dark stone doorway, leaning on a plain wooden staff. He wears a tall pointed blue hat with a wide brim, a long grey cloak, a silver scarf, a long white beard hanging visible at the side of his shoulder, and immense black boots; his face is hidden. Before him opens a vast darkness in which a shapeless, living shadow stirs and gathers like black smoke, the presence of the Necromancer: no eye, no figure, no flame, no armor, no horned helm. Small figure, cold green-grey light only from behind the viewer, no close-up of any face; no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I092",
+  "prompt": "Deep in the dark pits beneath a fortress on a bare dark hill in the southern part of a gloomy Mirkwood forest, with dark fir trees and a black cloud over the hill, Gandalf the Grey, a small old man seen from behind, his tall pointed blue hat with a wide brim clearly visible, long grey cloak, silver scarf, long white beard visible at the side, immense black boots, leaning on a wooden staff, face not visible, stands small in a doorway of rough dark stone facing a vast darkness where a shapeless living shadow stirs, no eye, no figure, no flame; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I095": {
+  "entidades": [
+   "anduin",
+   "champs-aux-iris",
+   "saroumane"
+  ],
+  "sem_ficha": [
+   "Mirkwood (floresta a leste, como fundo) (fundo)",
+   "Montanhas Sombrias (Misty Mountains, ao longe a oeste) (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Saruman: cabelo e barba brancos com mechas negras perto dos lábios e das orelhas (não branco puro); rosto longo, testa alta",
+   "Saruman: no livro ele vigia por meio de agentes, e a ficha diz que, se aparecer, é de longe; aqui ele está em primeiro plano 'em pé numa elevação' (aceitável só se pequeno e distante)",
+   "Anduin: floresta escura a leste e montanhas a oeste descritas em termos de Mirkwood/Misty Mountains (picos agudos)"
+  ],
+  "induz_proibido": [
+   "Robes brancos lisos e cabelo/barba longos totalmente brancos: lembram o figurino do filme (Christopher Lee), contra a ficha",
+   "Saruman destacado como figura central em vez de observador distante, em tensão com 'se aparecer, de longe'"
+  ],
+  "comentario": "O cenário está bom: pântano de juncos e íris amarelas junto ao Anduin largo, floresta escura a leste e vigias encapuzados, tudo conforme as fichas de Campos de Lis e Anduin. O problema está em Saruman: túnica branca lisa e barba toda branca são o figurino do filme, e a ficha pede mechas negras e rosto longo com testa alta; ele também deve ficar pequeno e distante, deixando os vigias como os agentes ativos. As Montanhas Sombrias a oeste foram ditas só como 'dim mountains', sem os picos agudos.",
+  "prompt_corrigido": "A wide marshland of tall reeds and clumps of yellow irises with shallow pools and winding reed channels on the eastern bank of the Anduin, a very broad, slow river that spreads like an inland sea, at dusk; far across the water on the western horizon, a long dim range of sharp-horned mountain peaks (the Misty Mountains) under a fading amber and violet sky; a few small cloaked watchers in dark hooded cloaks wading and searching among the shallow pools and reed channels; behind the marsh to the east, a dark dense forest of huge gnarled trunks, twisted branches, ivy and lichen hanging down, leaves dark and long, almost no light under the canopy; on a low rise far above the marsh, a small distant figure of Saruman seen from behind or in far profile, face not visible, a tall old man with long white hair and beard streaked with black strands near the ears, in a white hooded mantle with a faint sheen as if its colour shifted, a plain wooden staff, standing still and watching the watchers at work; no cities, no bridges; no close-up of any face; romantic 19th-century oil painting in the style of Thomas Cole and Bierstadt, dramatic dusk light, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I095",
+  "prompt": "A wide marshland of tall reeds and clumps of yellow irises on the eastern bank of a very broad river, the Anduin, at dusk, its far western shore lost in distant dim mountains; a few cloaked watchers in dark hooded cloaks searching among the shallow pools and reed channels; behind the marsh to the east, a dark dense forest of huge gnarled trunks, twisted branches, ivy and lichen hanging down, leaves dark and long, almost no light under the canopy; on a low rise above the marsh, seen from behind or in far profile with the face not visible, Saruman the White, a tall old wizard in plain white robes with long white hair and beard, standing still and watching; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I097": {
+  "entidades": [
+   "barad-dur",
+   "gandalf",
+   "sauron"
+  ],
+  "sem_ficha": [
+   "Mordor (fundo)",
+   "Ered Lithui (fundo)"
+  ],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Barad-dûr: a ficha pede a fortaleza também como colossal, com pináculos cruéis e coroa de ferro; o prompt faz isso, mas a coroa de ferro é só comparação e a cena não a mostra como forma concreta",
+   "Olho de Sauron: a ficha pede um Olho de chama vermelha acima da torre, e o prompt o põe em nuvens 'far above', sem ligação clara com a torre"
+  ],
+  "induz_proibido": [
+   "O Olho é descrito como 'great lidless eye', e 'lidless' mais 'great' tende a gerar o olho gigante pousado no topo da torre, que é o desenho do filme; falta dizer que não é um olho sólido sobre a torre nem fica entre chifres",
+   "A narração diz 'Sauron a changé d'adresse', mas o prompt sugere uma reconstrução em andamento ('being raised again, with iron scaffolds'). Andaimes de ferro são invenção do prompt. O livro não descreve a reconstrução assim, então é livre, mas pode gerar uma obra em construção artificial em vez da fortaleza já erguida e ameaçadora",
+   "A narração menciona Gandalf, mas o prompt não o mostra. Isso é aceitável, pois a cena é sobre Sauron; não induz proibido"
+  ],
+  "comentario": "A ficha de Barad-dûr pede fortaleza negra, colossal, de muitas torres, com pináculos cruéis e coroa de ferro na torre mais alta, e o prompt cobre isso. O risco está no Olho: pela ficha de Sauron, na Terceira Era ele é só presença, chama vermelha entre as nuvens, sem olho gigante pousado na torre e sem chifres. Convém descrevê-lo como um fulgor de fogo vermelho em fenda (a 'flame of red, the flicker of a piercing Eye' de RotK VI.3), sem a forma de olho sólido grande, e fechar o prompt contra a torre fina de chifres do filme.",
+  "prompt_corrigido": "Barad-dûr, an immense black fortress of iron and basalt, many towers and battlements piled on a spur of dark mountains in Mordor, vaster than any castle, its topmost tower crowned with cruel jagged pinnacles shaped like a spiked iron crown, rising blacker than the vast shadows around it under heavy ash-grey skies; the fortress stands mighty and rebuilt, with a few small iron cranes and thin smoke rising from forges and fires along the lower walls; far above and behind the tower, in the dark clouds, a faint distant stab of red flame, the flicker of a piercing Eye, a slit of glowing fire seen only as a presence in the clouds, not a large solid eyeball resting on the tower, no horns, no thin single spire, no body, no figure; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I097",
+  "prompt": "Barad-dûr, an immense black fortress of many towers and battlements on a spur of dark mountains, its topmost tower crowned with cruel pinnacles like an iron crown, rising blacker than the shadows around it under ash-grey skies, being raised again, with iron scaffolds and smoke rising from fires all around the walls; far above the fortress, in dark clouds, a great lidless eye of red fire glows as a distant presence, no horns, no body, no figure; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I100": {
+  "entidades": [
+   "hobbits"
+  ],
+  "sem_ficha": [
+   "Montanhas Sombrias (Misty Mountains) (fundo)",
+   "Bilbo Baggins"
+  ],
+  "nota": 7,
+  "veredito": "bloqueio",
+  "falta_obrigatorio": [
+   "Rosto bondoso e proporção gorducha de hobbit não indicados (só 'small'); pés peludos estão cobertos, mas a robustez não",
+   "Escuridão total dos túneis: o livro diz que Bilbo andava no escuro absoluto, sem luz visível"
+  ],
+  "induz_proibido": [
+   "'faint distant light far ahead at the end of the passage' contradiz o livro: Bilbo está perdido na escuridão total, tateando a parede, sem luz à frente até ver o brilho da Sting ou a saída; a luz no fim sugere cena de saída/filme",
+   "Casaco verde e colete amarelo: em 2941 Bilbo saiu de casa às pressas e usava roupas de viagem emprestadas dos anões (capuz e capa verde-escuro); colete amarelo e casaco verde brilhante são do Condado, aceitável como cor mas não cravar 'bright'",
+   "Falta Sting: em 2941 nos túneis Bilbo tinha a espada élfica (que brilha azul quando há orcs por perto) e, antes de Gollum, a espada ainda não brilhava; cena de 'perdido' fica fiel sem luz"
+  ],
+  "comentario": "A ficha dos hobbits é respeitada (pequeno, descalço com pelo encaracolado, sem barba, sem close). O erro é a luz distante no fim do túnel: no livro Bilbo está perdido no escuro, tateando a parede de pedra, com a espada élfica na mão e o anel ainda no bolso (ele o encontra ali). Bilbo e a ficha de Bilbo individual não existem no índice, mas ele é coberto pela ficha dos hobbits (a ficha cita só Frodo/Sam, então uso memória do livro para Bilbo).",
+  "prompt_corrigido": "Bilbo Baggins, a small hobbit about three feet tall, plump and sturdy like a child in height, with curly brown hair and a good-natured round face kept hidden, no beard, big bare feet thickly covered in curly brown hair, wearing a travel-worn dark green hooded jacket and a dull yellow waistcoat, a small pack on his back, seen from behind as a small figure in profile silhouette; he gropes alone along the damp wall of a vast pitch-dark tunnel of rough grey stone deep inside the Misty Mountains, one hand on the rock, a short elvish blade in the other hand giving off only the faintest pale glint, uneven rock ledges and puddles on the floor, the darkness around him nearly total with no light ahead, a sense of being lost; no close-up of any face; romantic 19th-century oil painting, dramatic chiaroscuro, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I100",
+  "prompt": "Bilbo Baggins, a small hobbit about three feet tall with curly brown hair, bare feet covered in curly brown hair, no beard, in a bright green coat and yellow waistcoat, a small pack on his back, seen from behind as a small figure in profile silhouette; he walks alone through a vast dark tunnel of rough grey stone carved deep inside the Misty Mountains, rock ledges along the damp floor, a faint distant light far ahead at the end of the passage; no close-up of any face; romantic 19th-century oil painting, dramatic chiaroscuro, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I102": {
+  "entidades": [
+   "bag-end",
+   "gandalf",
+   "hobbits"
+  ],
+  "sem_ficha": [],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Gandalf: barba branca longa (até a cintura) e sobrancelhas espessas além da aba, não descritas; botas pretas enormes não aparecem",
+   "Hobbit: pés grandes cobertos de pelo castanho encaracolado (o prompt diz só 'bare feet'); sem barba",
+   "Jardim lá fora: fora da sala escura, mas o prompt não indica o jardim nem a luz da manhã nas frestas, que fica só em 'thread of daylight'",
+   "Toca: o prompt não pede teto baixo e arredondado, só paredes com painéis"
+  ],
+  "induz_proibido": [
+   "A porta redonda verde no 'far end of the room' mistura o estúdio com o corredor de entrada; no livro a sala é um escritório em Bag End e a porta fica no hall, o que ainda é aceitável como fundo, mas a colocação precisa ser lógica",
+   "Gandalf 'closes the shutters' de dentro da sala: a ficha diz que as venezianas são fechadas por fora (closed the shutters outside the window) e as cortinas puxadas por dentro; o prompt já mostra venezianas fechadas por fora, mas faz Gandalf fechá-las de dentro, o que se contradiz",
+   "Nenhum chapéu cinza nem Narya aparecem; nada proibido de filme"
+  ],
+  "comentario": "O prompt acerta a manhã, a sala escura, as cortinas, o chapéu azul, a capa cinza, o cachecol prateado e a porta verde com maçaneta de latão no centro (fichas bag-end e gandalf). Falta descrever a barba branca, as sobrancelhas, as botas e os pés peludos do hobbit, e há contradição na ação: o livro diz que Gandalf fecha as venezianas por fora e puxa as cortinas por dentro. A cena correta é Gandalf puxando as cortinas, com as venezianas já fechadas, e Frodo ao lado.",
+  "prompt_corrigido": "A cosy hobbit study inside a hill on a spring morning: low rounded ceiling, panelled walls of warm honey-coloured wood, a round window whose wooden shutters have been closed from outside, so only the faintest thin threads of daylight show at the edges, while an old wizard draws heavy cream curtains across it; the room is dark and silent, with an armchair, a clay pipe and a small round table; at the far end a tube-shaped hall like a snug tunnel with panelled walls, ending in a perfectly round green door with a shiny yellow brass knob in the exact middle; in the middle distance, seen from behind or in profile, an old wizard, a head taller than the hobbit, in a tall pointed blue hat with a wide brim, a long grey cloak, a silver scarf over a long white beard hanging to his waist, bushy eyebrows jutting beyond the brim, huge black boots, leaning on a plain wooden staff; beside him a small hobbit the size of a child, plump, beardless, with curly brown hair, bare large feet covered in thick curling brown hair, in a simple green waistcoat; no close-up of any face, faces generic and turned away; romantic 19th-century oil painting, dramatic chiaroscuro, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I102",
+  "prompt": "A cosy hobbit study inside a hill by morning: panelled wooden walls of warm honey-coloured wood, a round window with its wooden shutters closed from outside and heavy cream curtains drawn, the room dark and silent, only the faintest thread of daylight at the edges of the shutters, an armchair, a pipe and a small round table; at the far end of the room a tube-shaped hall with a perfectly round green door with a shiny yellow brass knob in the exact middle; in the middle distance, seen from behind, an old wizard in a tall pointed blue hat, a long grey cloak and a silver scarf, leaning on a staff while he closes the shutters, and beside him a small hobbit with bare feet and curly brown hair; no close-up of any face; romantic 19th-century oil painting, dramatic chiaroscuro, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I109": {
+  "entidades": [
+   "bag-end",
+   "hobbits"
+  ],
+  "sem_ficha": [],
+  "nota": 7,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Porta de Bag End: o prompt a coloca num morro redondo ao lado da estrada, sem descrever janelas redondas e o aconchego de toca; a porta precisa estar de frente e visível, não atrás dos hobbits como cenário solto",
+   "Roupas em cores vivas (amarelo e verde) típicas dos hobbits do Condado, em vez de roupa indefinida",
+   "Rosto bondoso e proporção gorducha: com os rostos virados, o corpo robusto e rechonchudo precisa ser descrito"
+  ],
+  "induz_proibido": [
+   "A cena reúne Frodo e Sam saindo de Bag End no Condado, mas a narração (N104) trata da piedade e da paciência diante do fardo do Anel, ou seja, de Frodo carregando o Anel (Orodruin/viagem). Isso não contradiz o livro de forma direta, mas a mochila 'pesada' de Frodo e a paisagem outonal podem sugerir a partida de Bag End em setembro; o livro tem Frodo partindo com Sam no outono, o que é aceitável.",
+   "A porta 'em morro gramado' atrás deles sugere que Bag End fica à beira da estrada rural; no livro a toca fica em Bagshot Row/Bag End, no alto da Colina, com um jardim, o que não é proibido mas deve ser claro."
+  ],
+  "comentario": "O prompt acerta o essencial das fichas: hobbits pequenos, descalços com pelo castanho encaracolado, sem barba, rostos escondidos, e a porta redonda verde com maçaneta de latão no centro. Falta fixar a toca como Bag End (porta de frente com janelas redondas, jardim e a colina) e dar roupas verdes e amarelas, o corpo rechonchudo e a cena em tom contemplativo. A ficha dos hobbits cobre o fim da guerra, que não é o caso, então a cena fica no Condado, na partida.",
+  "prompt_corrigido": "Romantic 19th-century oil painting in the manner of Thomas Cole and Claude Lorrain: two small plump hobbits, only about three feet tall (child-height), seen from behind in three-quarter view, walking side by side down a winding green lane in the Shire away from their home. Frodo walks in front with a heavy brown pack on his back, Sam beside him carrying a small bundle. They wear simple traveller's clothes in muted yellow and green, with large bare feet covered in thick curly brown hair, no shoes, no beards, no pointed ears, faces turned away and not visible. Behind them, set into the side of a grassy round hill, a perfectly round green door like a porthole with a shiny yellow brass knob in the exact middle, flanked by small round windows, a cozy hobbit-hole with a little flower garden and a hedge in front. Soft golden autumn light, muted tones, hedgerows and rolling green fields, a quiet and thoughtful mood. No close-up of any face, no text, no letters, no frame, no blood, no film or actor likeness.",
+  "id": "I109",
+  "prompt": "Romantic 19th-century oil painting of two small hobbits, about three feet tall, seen from behind in three-quarter view, walking together down a green lane in the Shire, Frodo in front with a heavy brown pack on his back, Sam beside him with a small bundle, both with large bare feet covered in curly brown hair and no shoes, no beards, faces turned away and not visible. Behind them, set into a grassy round hill, a perfectly round green door with a shiny brass knob in the exact middle. Soft autumn light, golden and muted, hedgerows and rolling green fields, no close-up of any face, no text, no letters, no frame, no blood, no film or actor likeness."
+ },
+ "I111": {
+  "entidades": [
+   "isengard",
+   "istari",
+   "orthanc",
+   "saroumane",
+   "sauron"
+  ],
+  "sem_ficha": [],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Isengard: muralha circular de rocha negra saindo da montanha, planície em forma de tigela ao redor de Orthanc (o prompt diz só 'rocky ring' e 'plain')",
+   "Orthanc: janela com balcão de grades de ferro acima da porta",
+   "Saruman: vestes que cintilam e mudam de cor, não branco liso (ficha: 3018 'of many colours')",
+   "Orthanc: as arestas vivas devem vir com o brilho 'como molhada'"
+  ],
+  "induz_proibido": [
+   "Saruman em 'white robes that shimmer' de pé no topo: a ficha dá o branco liso só antes da traição, e a narração ('le Blanc', chefe dos Istari) fala do período anterior. Nesse período Isengard ainda era verde, mas o prompt descreve um anel rochoso numa planície árida, o que é incoerente",
+   "Isengard sem muralha circular e sem coerência de época: o 'rocky ring' é vago e pode virar um cenário genérico",
+   "Risco de torre do filme: pináculo esguio com coroa de garras, se os quatro chifres não forem bem especificados"
+  ],
+  "comentario": "Orthanc está bem descrita (quatro pilares, quatro chifres, plataforma polida, 27 degraus a leste, janelas), mas Isengard está vaga e a época do Saruman está ambígua: o branco liso contradiz o 'muitas cores' de 3018, e o livro só põe Saruman no topo para observar as estrelas. A cena deve fixar uma época: Saruman branco antes da traição, com Isengard ainda verde, ou 3018 com vestes cambiantes e planície de pilares. Corrigi para 3018, com o brilho multicolor, que combina com 'o mais sábio' e 'estudou Sauron'.",
+  "prompt_corrigido": "Orthanc, a tall tower of gleaming black stone that shines as if wet, its many faces sharply edged as if newly chiselled, made of four mighty piers of many-sided stone fused into one body, opening near the summit into four sharp spear-pointed horns, with a narrow platform of polished stone between the horns, a broad flight of twenty-seven wide black stairs climbing to a high door in the angle of two piers on the eastern side, with a small iron-railed balcony window above the door, tall deep windows like little eyes, rising from the centre of Isengard: a vast shallow bowl-shaped plain a mile across, enclosed by a great circular ring-wall of dark rock like towering cliffs that juts out from the mountainside, the plain bare of any green, with dark paved roads converging on the tower, long lines of marble, copper and iron pillars joined by heavy chains, and low stone domes of pits with faint vapour, at dusk; on the top platform between the horns, a tall old man with long face, high forehead and white hair, in a great cloak whose colour cannot be told, shimmering and shifting between white and other hues as he moves, seen small from afar and in profile or from behind, no close-up of any face, gazing at the first stars; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I111",
+  "prompt": "Orthanc, a tall tower of gleaming black stone, its many faces sharply edged as if newly chiselled, made of four mighty piers of many-sided stone fused into one body, opening near the summit into four sharp horn-like pinnacles, with a narrow platform of polished stone between the horns, a broad flight of twenty-seven stairs climbing to a high door in the angle of two piers on the eastern side, tall deep windows like little eyes, rising from a rocky ring at the centre of a plain, at dusk; on the top platform a tall old man in a long cloak of white robes that shimmer, seen small from afar and in profile or from behind, no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I112": {
+  "entidades": [
+   "istari",
+   "orthanc",
+   "palantir",
+   "saroumane",
+   "sauron"
+  ],
+  "sem_ficha": [],
+  "nota": 5,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Orthanc: pedra negra brilhante \"como molhada\", quatro pilares facetados fundidos, quatro chifres no topo; \"black tower\" sozinho viraria a torre do filme ou uma torre qualquer",
+   "Saruman: cabelo e barba brancos com mechas negras perto dos lábios e das orelhas, alto porte; a veste é só \"branca\", sem a cintilação de muitas cores",
+   "Anel no dedo (Saruman em 3018)"
+  ],
+  "induz_proibido": [
+   "Veste branca lisa e barba toda branca, como o figurino do filme (ficha saroumane, proibido)",
+   "Cena situada sem data: a narração fala de 2851 e do estudo sobre Sauron, mas o prompt crava só o branco liso, sem a cintilação de muitas cores de 3018",
+   "\"Black tower\" genérica pode induzir ao design de pináculo do filme ou a Barad-dûr (proibido na ficha orthanc)"
+  ],
+  "comentario": "Boa escolha de enquadramento (de costas, sem rosto, estúdio com livros e anéis, coerente com o estudo de Sauron), mas a ficha de Saruman pede cabelo branco com mechas negras e veste que cintila, não branco liso. \"Black tower\" não descreve Orthanc (quatro pilares de pedra negra facetada, brilhante como molhada); o estúdio dentro da torre é livre. Também falta o anel no dedo; o palantír é opcional, mas o globo de cristal escuro com coração de fogo é fiel à ficha se aparecer.",
+  "prompt_corrigido": "Saruman, a tall old wizard with a long face and high forehead, seen from behind and slightly in far profile, face hidden in shadow, standing in a high stone study inside the tower of Orthanc: a chamber of dark, smooth, polished black stone with sharp-edged faceted walls and tall deep narrow windows like little eyes, looking out toward a ring-shaped wall of stone far below. His long hair and beard are white with a few strands of black near the ears; he wears a great robe that looks white at first glance but shimmers with changing hues of many colours as he moves; a ring glints on one finger. The room is full of books, scrolls and diagrams of rings on tables, lit by warm lamplight, with a dark crystal globe with a glowing heart of fire resting on a stand in a corner. No close-up of any face; romantic 19th-century oil painting in the style of Thomas Cole and Bierstadt, dramatic chiaroscuro, no text, no letters, no frame, no blood, no film or actor likeness, no staff with a clawed head",
+  "id": "I112",
+  "prompt": "Saruman the White, a tall old wizard in white robes with long white hair and beard, seen from behind or in far profile, face not visible, seen from behind in a high stone study in a black tower, full of books, scrolls and diagrams of rings by lamplight; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I116": {
+  "entidades": [
+   "anduin",
+   "dol-guldur",
+   "mirkwood",
+   "saroumane"
+  ],
+  "sem_ficha": [
+   "Montanhas Sombrias (Misty Mountains) (fundo)"
+  ],
+  "nota": 6,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Dol Guldur: colina escura com fortaleza e covas/subterrâneos, nuvem negra sobre a colina; o prompt só dá uma silhueta vaga e escreve o nome entre parênteses",
+   "Mirkwood no sul: abetos escuros, colina pedregosa (ficha mirkwood, trecho de Dol Guldur)",
+   "Mirkwood: teias grossas entre as árvores, mas nunca atravessando a trilha"
+  ],
+  "induz_proibido": [
+   "Coerência com a narração: N112 diz que Saruman procurava o Anel perto do Anduin, e o prompt não mostra nem pode mostrar Saruman; a imagem deve apenas sugerir a proximidade entre Dol Guldur e o rio, sem figura de Saruman",
+   "O nome \"Dol Guldur\" escrito entre parênteses no prompt pode virar texto na imagem, o que contradiz a regra de nenhum texto",
+   "Dol Guldur está no sul da floresta, não na margem de frente para o rio; o ponto de vista precisa deixar claro que o rio corre ao longo da floresta e que a colina fica mais ao sul, não em outro lugar"
+  ],
+  "comentario": "O trecho do Anduin está fiel à ficha (rio muito largo, vale aberto, Mirkwood a leste, Montanhas Sombrias a oeste ao longe) e a floresta segue The Hobbit. Falta descrever Dol Guldur com o obrigatório visível (colina escura, fortaleza e covas, nuvem negra, abetos do sul) em vez de só citar o nome. Pelo texto das Cartas e dos Contos Inacabados (memória, fora da ficha), a busca do Anel por Saruman ocorre na região dos Campos de Lis, ao norte, mas a narração só pede a proximidade, então a cena fica fiel.",
+  "prompt_corrigido": "Wide open valley with the Great River Anduin flowing very broad and slow from north to south, its water immensely wide between low banks, reed beds and small islands along the shore, thin mist rising from the water at dusk, pale fading light on the surface; on the far eastern bank a dense, dark forest, a black frowning wall of gnarled and twisted huge trunks, ivy and lichen hanging from them, a few blackened leaves, deep gloom and dark green shadow under the canopy, a narrow path of dark earth at its edge; far to the south along the same eastern shore the forest turns to dark close-packed firs with a lone bare, stony, black hill rising above them, crowned by a brooding dark fortress of rough stone with a low black cloud over it and shadowed cave mouths at its foot, ominous and menacing, not elegant, no pale elven ruin, no curved stairways; on the western horizon, far away, the sharp grey peaks of the Misty Mountains under a darkening sky; no figures, no close-up of any face; romantic 19th-century oil painting, dramatic soft light, Ken Burns ready composition, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I116",
+  "prompt": "Wide open valley with the Great River Anduin flowing broad and slow from north to south, its water very wide between low banks, reed beds and small islands along the shore, mist rising from the water at dusk, pale fading light on the surface; on the far eastern bank a dense, dark forest of Mirkwood, gnarled and twisted trunks, ivy and lichen hanging from them, black leaves, deep gloom and dark green shadow under the canopy, a narrow path of dark earth at its edge; on the western horizon, far away, the sharp grey peaks of the Misty Mountains under a darkening sky; far to the south-east on the forest edge the faint silhouette of a dark hill (Dol Guldur), no figures, no close-up of any face; romantic 19th-century oil painting, dramatic soft light, Ken Burns ready composition, no text, no letters, no frame, no blood, no film or actor likeness"
+ },
+ "I123": {
+  "entidades": [
+   "cirdan",
+   "gandalf",
+   "hobbits",
+   "mithlond"
+  ],
+  "sem_ficha": [
+   "Scadufax (Gripoil) (fundo)"
+  ],
+  "nota": 8,
+  "veredito": "corrigir",
+  "falta_obrigatorio": [
+   "Círdan: olhos brilhantes como estrelas (\"keen as stars\"), aparência velha e grisalha, e que ele recebe a comitiva nos portões e a conduz ao cais",
+   "Mithlond: montanhas ao redor do firth descritas de forma visível; outros navios élficos cinzentos ancorados",
+   "Hobbits: Frodo com a mão ferida, dedo perdido, mão escondida ou sem destaque; aparência cansada pós-guerra; Sam presente (comitiva)",
+   "Gandalf: olhos penetrantes sob sobrancelhas fundas (livre, mas o prompt cobre só o geral)"
+  ],
+  "induz_proibido": [
+   "Frodo \"curly brown hair\", \"plain waistcoat and breeches\" sem marca de ferimento: a ficha exige a mão ferida (dedo perdido) após o Orodruin",
+   "Frodo caminhando \"toward him\" sozinho sem Sam e sem comitiva: no livro Frodo chega com Sam, Merry e Pippin, que o acompanham aos Portos, e Bilbo também",
+   "Narya não deve aparecer em destaque (acerto do prompt: mãos escondidas nas mangas, coerente com N120/N121); a ficha de Mithlond pede Narya visível na mão, mas a narração manda adiar para N121, então manter escondido",
+   "Gandalf \"holding a staff\" com cavalo ao lado: tudo bem, mas o texto diz de pé ao lado do cavalo, ok; risco de induzir cajado de filme, evitar torcido"
+  ],
+  "comentario": "O prompt acerta o essencial da ficha de Mithlond (firth estreito, cinza, crepúsculo de outono, navio branco, Gandalf de pé ao lado do grande cavalo cinzento) e de Gandalf (branco, cabelo de neve, mãos escondidas para não revelar Narya antes de N121). Falta descrever os olhos de Círdan e a condução da comitiva, a mão ferida de Frodo (hobbits), e incluir Sam e os companheiros que chegam juntos, além do cais com outros grey ships.",
+  "prompt_corrigido": "the Grey Havens at the twilight of autumn: a grey stone quay at the head of a long narrow firth enclosed by steep grey hills, several elven grey ships lying at anchor, pale grey-silver light, melancholy mood; a single white ship moored at the quay; Círdan, the Elven shipwright, very tall, old and grey with a long grey beard and keen star-bright eyes, in long grey robes, walks ahead leading a small company of travellers down to the quay from the havens' gates; beside a great grey horse stands Gandalf the White on foot, an old man in gleaming white robes with snow-white hair and a white cloak, leaning on a plain wooden staff, seen small and from behind, face not visible, his hands hidden in his sleeves; Frodo, a small hobbit about three feet tall with curly brown hair, bare large hairy feet, in a worn plain travelling cloak, thin and weary, his injured left hand held against his chest and hidden in his cloak, walks toward the white ship from behind, with Sam, a sturdy small hobbit, close beside him, and two more small hobbits following; all figures small in the landscape; no close-up of any face, faces generic; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness",
+  "id": "I123",
+  "prompt": "the Grey Havens: a grey stone quay at the head of a long narrow firth enclosed by grey hills, grey ships, pale grey-silver light at the twilight of autumn: a white ship at the quay; Círdan, very tall with a long grey beard, leads the way; beside a great grey horse waits Gandalf the White, an old man in gleaming white robes with snow-white hair and a white cloak, holding a staff, seen small and from behind, face not visible, his hands hidden in his sleeves; Frodo, a small hobbit about three feet tall with curly brown hair and bare hairy feet, plain waistcoat and breeches, seen from behind, walks toward him; all small; no close-up of any face; romantic 19th-century oil painting, no text, no letters, no frame, no blood, no film or actor likeness"
+ }
+}
