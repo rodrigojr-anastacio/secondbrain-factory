@@ -1,4 +1,4 @@
-"""lotr-fr/002-radagast · montagem: blocos de voz Fish → tempos reais, mix (voz + trilha com ducking), legendas.srt,
+"""lotr-fr/003-gandalf · montagem: blocos de voz Fish → tempos reais, mix (voz + trilha com ducking), legendas.srt,
 capítulos e src/timeline.json (planos do storyboard.json re-temporizados com a duração real de cada bloco).
 Rode com ~/tts/venv-kokoro/bin/python (numpy + soundfile) a partir da pasta do vídeo."""
 import json, os, re, subprocess, sys
@@ -8,12 +8,12 @@ V = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(V)
 FPS, SR = 30, 48000
 GAP, GAP_IDEIA, GAP_CAP, HEAD, TAIL = 0.35, 0.9, 1.5, 0.25, 4.5
-PPM_NOM = 155  # base de tempo com que o storyboard.json foi gerado
+PPM_NOM = 156  # base de tempo com que o storyboard.json foi gerado
 
 blocos = json.load(open('blocos.json', encoding='utf-8'))
 planos = json.load(open('storyboard.json', encoding='utf-8'))['planos']
-CAPS = {"0": "Radagast a-t-il échoué ?", "1": "La note en marge", "2": "Le pacte", "3": "Ceux qui appellent", "4": "L'appel de 3018",
-        "5": "Les deux colonnes", "6": "Ce qu'il est devenu", "7": "Après l'Anneau"}
+CAPS = {"0": "Envoyé faible", "1": "L'ordre", "2": "Première victoire", "3": "Deuxième victoire", "4": "Troisième victoire",
+        "5": "Les erreurs d'autrefois", "6": "Dol Guldur", "7": "Le piège", "8": "Celui qui a désobéi", "9": "L'intendant", "10": "Après l'Anneau"}
 
 
 def limpo(t): return re.sub(r"\[[^]]*\]", "", t).strip()

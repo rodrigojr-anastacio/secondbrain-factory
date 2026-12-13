@@ -1,0 +1,174 @@
+{
+ "pasta": "canais/lotr-fr/videos/003-gandalf/thumb-var",
+ "modelo": "claude-haiku-5-5",
+ "custo_usd": 0.0017,
+ "contagem": {
+  "passa": 2,
+  "refaz": 0,
+  "faltando": 0,
+  "erro": 0
+ },
+ "resultado": [
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Gandalf (Cinzento): chapéu azul alto e pontudo, de aba",
+     "ok": true,
+     "obs": "Chapéu azul pontudo com aba larga, visível à esquerda, na cabeça da figura de costas."
+    },
+    {
+     "item": "Gandalf: homem velho com cajado",
+     "ok": true,
+     "obs": "Cajado de madeira simples, com a ponta apoiada no chão, ao lado da figura."
+    },
+    {
+     "item": "Gandalf: capa longa cinza",
+     "ok": true,
+     "obs": "Capa longa e esfarrapada em tons de cinza claro, cobrindo o corpo até próximo ao chão."
+    },
+    {
+     "item": "Gandalf: rosto não visível (figura de costas, sem feição do ator)",
+     "ok": true,
+     "obs": "Figura vista de costas, sem rosto e sem traços de ator."
+    },
+    {
+     "item": "Gandalf: cachecol prateado, barba, sobrancelhas, botas pretas",
+     "ok": true,
+     "obs": "Não aparecem: o enquadramento de costas não permite ver barba, sobrancelhas nem botas; detalhe secundário, não reprova."
+    },
+    {
+     "item": "Sauron: Olho de chama vermelha como presença da Terceira Era",
+     "ok": true,
+     "obs": "Olho gigante de fogo, com pupila vertical em fenda, preenche a direita do céu. Forma clara e sem chifres de filme."
+    },
+    {
+     "item": "Sauron: Olho acima da torre de Barad-dûr",
+     "ok": false,
+     "obs": "Não há torre visível; o Olho flutua sobre picos rochosos. O traço que define a entidade (o Olho) está claro, então a ausência da torre é detalhe de cenário."
+    },
+    {
+     "item": "Valar: luz/silhueta majestosa sem rosto ou círculo de tronos no Máhanaxar",
+     "ok": false,
+     "obs": "A narração cita 'Valar order', mas o prompt não pede Valar e a imagem não os mostra. Não é item visível nesta cena e não reprova o quadro."
+    },
+    {
+     "item": "Proibido: chapéu cinza no Gandalf, Olho com moldura de chifres, panteão grego, rosto de ator",
+     "ok": true,
+     "obs": "Nenhum desses elementos aparece."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A figura de costas com chapéu azul pontudo, capa cinza e cajado, diante do Olho de fogo sobre os picos, atende ao traço definidor de Gandalf e de Sauron na Terceira Era. A falta da torre de Barad-dûr e de qualquer sinal dos Valar são detalhes de cena que não justificam refazer.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "thumb-A",
+   "arquivo": "canais/lotr-fr/videos/003-gandalf/thumb-var/thumb-A.jpg",
+   "entidades": [
+    "gandalf",
+    "sauron",
+    "valar"
+   ],
+   "reprovacoes": 0
+  },
+  {
+   "veredito": "passa",
+   "nota": 8,
+   "checklist": [
+    {
+     "item": "Gandalf Cinzento: homem velho com cajado",
+     "ok": true,
+     "obs": "Figura curvada apoiada em cajado de madeira no lado direito, na estrada cinzenta."
+    },
+    {
+     "item": "Gandalf Cinzento: chapéu azul alto e pontudo, de aba",
+     "ok": true,
+     "obs": "Chapéu azul de ponta alta e aba larga, bem legível contra o cinza."
+    },
+    {
+     "item": "Gandalf Cinzento: capa longa cinza",
+     "ok": true,
+     "obs": "Capa longa de tom cinza-claro caindo até o chão."
+    },
+    {
+     "item": "Gandalf Cinzento: cachecol prateado",
+     "ok": false,
+     "obs": "Não distinguível; o perfil e o capuz não deixam ver o pescoço."
+    },
+    {
+     "item": "Gandalf Cinzento: barba branca longa e sobrancelhas espessas",
+     "ok": false,
+     "obs": "Rosto oculto pelo capuz em perfil; barba e sobrancelhas não aparecem."
+    },
+    {
+     "item": "Gandalf Cinzento: botas pretas enormes",
+     "ok": false,
+     "obs": "Pés não aparecem com clareza na escala da imagem."
+    },
+    {
+     "item": "Valinor: planície fértil com colinas, árvores e jardins, sem arquitetura",
+     "ok": true,
+     "obs": "Colinas verdes, árvores e lago calmo à esquerda; nenhuma construção, como pedia o prompt."
+    },
+    {
+     "item": "Valinor: luz coerente com a época (Árvores ou Sol/Lua)",
+     "ok": true,
+     "obs": "Luz dourada difusa sem fonte celeste nítida; compatível com a luz das Árvores, sem Sol visível."
+    },
+    {
+     "item": "Olórin como ser de luz dourada, sem rosto",
+     "ok": true,
+     "obs": "Figura dourada com braços abertos preenchendo a altura, cabeça como brilho sem feições; atende ao prompt."
+    },
+    {
+     "item": "Proibido: chapéu cinza, figurino de filme, Gandalf Branco, Narya em destaque, cidade branca estilo Minas Tirith",
+     "ok": true,
+     "obs": "Chapéu azul, sem traços de filme, sem cidade e sem anel visível."
+    }
+   ],
+   "proibido_visto": [],
+   "motivo": "A imagem atende ao essencial: o Gandalf Cinzento com chapéu azul alto e pontudo, capa cinza e cajado, e a figura dourada sem rosto com braços abertos sobre uma Valinor sem arquitetura. Os detalhes de barba, sobrancelhas, cachecol e botas não aparecem na escala da cena, o que não reprova.",
+   "ajuste_prompt": "",
+   "proximo": "ok",
+   "id": "thumb-C",
+   "arquivo": "canais/lotr-fr/videos/003-gandalf/thumb-var/thumb-C.jpg",
+   "entidades": [
+    "gandalf",
+    "istari",
+    "valinor"
+   ],
+   "reprovacoes": 1
+  }
+ ],
+ "historico": {
+  "thumb-A": [
+   {
+    "rodada": 1,
+    "arquivo": "thumb-A.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A figura de costas com chapéu azul pontudo, capa cinza e cajado, diante do Olho de fogo sobre os picos, atende ao traço definidor de Gandalf e de Sauron na Terceira Era. A falta da torre de Barad-dûr e de qualquer sinal dos Valar são detalhes de cena que não justificam refazer.",
+    "quando": "2026-12-13T00:24:49"
+   }
+  ],
+  "thumb-C": [
+   {
+    "rodada": 1,
+    "arquivo": "thumb-C.jpg",
+    "veredito": "refaz",
+    "nota": 6,
+    "motivo": "A metade esquerda traz colunatas de estilo grego e uma cidade escalonada que lembra Minas Tirith, ambas proibidas pelo cânone de Valinor. O traço principal (Olórin dourado, faceless, com braços abertos) e o Gandalf cinzento de chapéu azul estão corretos.",
+    "quando": "2026-12-13T00:25:00"
+   },
+   {
+    "rodada": 2,
+    "arquivo": "thumb-C.jpg",
+    "veredito": "passa",
+    "nota": 8,
+    "motivo": "A imagem atende ao essencial: o Gandalf Cinzento com chapéu azul alto e pontudo, capa cinza e cajado, e a figura dourada sem rosto com braços abertos sobre uma Valinor sem arquitetura. Os detalhes de barba, sobrancelhas, cachecol e botas não aparecem na escala da cena, o que não reprova.",
+    "quando": "2026-12-13T00:26:07"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2030 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/lotr-fr/videos/003-gandalf/preqa",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.4036,
+ "contagem": {
+  "bloqueante": 0,
+  "alto": 10,
+  "medio": 41,
+  "baixo": 56
+ },
+ "bloqueante": false,
+ "problemas": [
+  {
+   "quadro": "Q02",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O Círdan à esquerda aparece de cabelo longo e sem barba visível, e o rosto não aparece. Pela bíblia do canal, o Círdan do livro tem barba, então vale conferir. O texto do rótulo \"ENVOYÉ FAIBLE\" repete quase literalmente a legenda.",
+   "t": 6.433333333333334,
+   "arquivo": "193.png"
+  },
+  {
+   "quadro": "Q03",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Gandalf aparece de costas com o chapéu cortado pelo topo do quadro, e o rótulo \"EXPRÈS\" fica colado na aba do chapéu, quase tocando a figura. A legibilidade do rótulo é prejudicada. Pode ser enquadramento normal, mas a sobreposição é desconfortável.",
+   "t": 10.766666666666667,
+   "arquivo": "323.png"
+  },
+  {
+   "quadro": "Q03",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O Olho flamejante no céu sobre a torre é uma imagem do filme de Jackson. O livro descreve Barad-dûr sem um olho literal visível, e a torre também segue o estilo do filme. O portão de lore pode barrar isso.",
+   "t": 10.766666666666667,
+   "arquivo": "323.png"
+  },
+  {
+   "quadro": "Q06",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Pontinhos brancos soltos pelo quadro (partículas de atmosfera), com aparência de sujeira de pixel sobre a pintura. Provavelmente é a camada de atmosfera, mas ficou esparsa e parece defeito.",
+   "t": 20.733333333333334,
+   "arquivo": "622.png"
+  },
+  {
+   "quadro": "Q07",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Águias gigantes no céu cortadas pelas bordas superiores. Provavelmente é o enquadramento. A cidade de Númenor parece uma cidade medieval murada, e não a cidade de sete níveis do livro.",
+   "t": 25.1,
+   "arquivo": "753.png"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "Cartão 'VICTOIRES PAR LA FORCE' mostra o contador '3 / 3' e os três ✓ já completos, enquanto a legenda diz 'jusqu'à la main de Gandalf' e a coluna 'LE PRIX' ainda está com '?'. Pode ser estado final intencional do HUD, mas vale conferir se o contador não começa já no valor final. Os sinais de faixa preta nas bordas são só a vinheta escura do cartão, sem problema.",
+   "t": 45.7,
+   "arquivo": "1371.png"
+  },
+  {
+   "quadro": "Q14",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O título 'L'ORDRE' fica sobre o livro aberto, no centro da cena. A legibilidade é boa, mas o texto cobre a ilustração do livro.",
+   "t": 64.36666666666666,
+   "arquivo": "1931.png"
+  },
+  {
+   "quadro": "Q15",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "Mapa: legenda de duas linhas ('Vers l'an mille de cet âge…') sobreposta a ícones de montanhas e à textura do mapa, na parte de baixo. Uma nota minúscula quase ilegível ('…originale · pas à l'échelle') fica no canto inferior direito, colidindo com as montanhas e com a legenda.",
+   "t": 72.9,
+   "arquivo": "2187.png"
+  },
+  {
+   "quadro": "Q15",
+   "categoria": "texto_cortado",
+   "severidade": "medio",
+   "descricao": "Rótulo '(A)ER' cortado pela borda esquerda do quadro. Pode ser um mapa em movimento (panorâmica), mas o texto fica incompleto.",
+   "t": 72.9,
+   "arquivo": "2187.png"
+  },
+  {
+   "quadro": "Q15",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Mapa com vinheta escura forte nos cantos direitos e mancha verde da floresta; a estética é duvidosa mas parece intencional.",
+   "t": 72.9,
+   "arquivo": "2187.png"
+  },
+  {
+   "quadro": "Q17",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Cena de mensageiros mostra figuras élficas e uma cidade com arquitetura medieval europeia, estandarte vermelho e ponte de arcos; dúvida se condiz com o portão de lore (identidade do lugar genérica). Também o título 'MESSAGERS' sobre o galho/árvore tem pouco contraste na parte esquerda.",
+   "t": 83.6,
+   "arquivo": "2508.png"
+  },
+  {
+   "quadro": "Q18",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Sinais de faixa preta nas bordas correspondem ao fundo escuro do cartão de citação com moldura dourada intencional; provável falso positivo, sem defeito real.",
+   "t": 90.4,
+   "arquivo": "2712.png"
+  },
+  {
+   "quadro": "Q21",
+   "categoria": "anacronismo",
+   "severidade": "alto",
+   "descricao": "Navios de mastros e velame do tipo veleiro dos séculos XVII–XIX no fundo do fiorde, e cidade de casas com telhados europeus; fora do estilo dos barcos élficos/Terra-média, com leve risco de anacronismo para os fãs criteriosos.",
+   "t": 113.63333333333334,
+   "arquivo": "3409.png"
+  },
+  {
+   "quadro": "Q22",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Pontos brancos (partículas/chuva) parecem flocos fixos flutuando sobre a imagem, destoando da chuva fina em listras; detalhe discreto da atmosfera.",
+   "t": 120.66666666666667,
+   "arquivo": "3620.png"
+  },
+  {
+   "quadro": "Q26",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Legenda de duas linhas sobre o cais escuro, com contraste e legibilidade um pouco fracos na linha de baixo; o título 'OLÓRIN' também é pequeno. Possível problema de estilo.",
+   "t": 165.6,
+   "arquivo": "4968.png"
+  },
+  {
+   "quadro": "Q27",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Título 'SAROUMANE' sobre a cena: o personagem é um mago de branco de costas com cajado, o que é coerente. Mas a paisagem não é identificável como Isengard ou outro lugar da lore. Dúvida de fidelidade.",
+   "t": 179.9,
+   "arquivo": "5397.png"
+  },
+  {
+   "quadro": "Q28",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Cidade de Valimar com cúpulas de estilo bizantino/islâmico e sinos nas torres, o que pode ser lido como anacronismo/arquitetura fora do livro. Dúvida entre estilo e defeito.",
+   "t": 193.73333333333332,
+   "arquivo": "5812.png"
+  },
+  {
+   "quadro": "Q31",
+   "categoria": "valor_errado",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos de faixa preta nas bordas vêm do fundo escuro intencional do cartão de tabela, que não é defeito. O contador '0 / 3' está no estado inicial correto, com as caixas vazias, e a tabela está sobreposta ao contador por proximidade em 'LE PRIX', sem encavalar de fato.",
+   "t": 219.63333333333333,
+   "arquivo": "6589.png"
+  },
+  {
+   "quadro": "Q32",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Título 'PAR OÙ ?' sobreposto à folhagem e à janela clara no canto superior esquerdo, com legibilidade reduzida contra o fundo claro.",
+   "t": 227.06666666666666,
+   "arquivo": "6812.png"
+  },
+  {
+   "quadro": "Q35",
+   "categoria": "fundo/faixa",
+   "severidade": "alto",
+   "descricao": "O mapa esquemático tem o fundo desigual. Há um bloco chapado azul-acinzentado no canto superior esquerdo, com borda reta cortando o topo, e a lateral direita escurece em degradê. Os sinais automáticos acusaram faixas uniformes nas bordas. Parece o mapa não preencher o quadro, deixando emendas visíveis.",
+   "t": 254.73333333333332,
+   "arquivo": "7642.png"
+  },
+  {
+   "quadro": "Q35",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "Os rótulos 'UTUMNO' (atrás da placa do título, no topo) e 'CUIVIÉNEN' (à direita) estão sobrepostos aos marcadores e com contorno borrado. O 'UTUMNO' fica parcialmente escondido atrás da placa 'CUIVIÉNEN · UTUMNO', o que dá texto duplicado e encavalado.",
+   "t": 254.73333333333332,
+   "arquivo": "7642.png"
+  },
+  {
+   "quadro": "Q35",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A cobertura do mapa é pobre. O mapa é muito esquemático e vazio, com um círculo e traços de montanhas soltos. Parece amador diante das pinturas do restante do vídeo. Pode ser estilo intencional de mapa, mas é dúvida.",
+   "t": 254.73333333333332,
+   "arquivo": "7642.png"
+  },
+  {
+   "quadro": "Q35",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "A nota 'Carte schématique originale · pas à l'échelle' no canto inferior direito está quase ilegível, com baixo contraste, e fica sobre as montanhas desenhadas.",
+   "t": 254.73333333333332,
+   "arquivo": "7642.png"
+  },
+  {
+   "quadro": "Q36",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Manwë aparece com o cajado de safira azul e capa azul, de costas, e os tronos dos Valar ficam em semicírculo. O portão dourado e as cúpulas lembram arquitetura bizantina ou islâmica, o que pode destoar do Valinor do livro. Dúvida de lore.",
+   "t": 259.93333333333334,
+   "arquivo": "7798.png"
+  },
+  {
+   "quadro": "Q37",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "Na animação de digitação da citação, a terceira linha 'Que' aparece recuada e com alinhamento estranho em relação às duas primeiras, que estão centralizadas. Se isso persistir após a revelação, o texto fica mal composto. Pode ser só efeito da digitação, então há dúvida.",
+   "t": 267.1666666666667,
+   "arquivo": "8015.png"
+  },
+  {
+   "quadro": "Q38",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A legenda de duas linhas termina com 'Pas / Aulë.' e quebra a frase deixando uma palavra isolada na segunda linha. Fica sobre a grama e a pedra, com legibilidade razoável.",
+   "t": 273.5,
+   "arquivo": "8205.png"
+  },
+  {
+   "quadro": "Q42",
+   "categoria": "fundo/faixa",
+   "severidade": "alto",
+   "descricao": "Faixa lisa e escura na borda direita (cerca de 6% do quadro, RGB 26,22,10) e na borda inferior do mapa. Parece vinheta ou fundo que não cobre o quadro inteiro, e a borda do mapa fica cortada de modo brusco.",
+   "t": 318.03333333333336,
+   "arquivo": "9541.png"
+  },
+  {
+   "quadro": "Q42",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Mapa esquemático e pobre: a costa é uma forma simples, as montanhas são fileiras de triângulos retas e a legenda no canto inferior direito ('schématique originale – pas à l'échelle') está quase ilegível. O rótulo 'LE GRAND GOLFE' encosta no marcador e o golfo não tem forma de golfo. Pode ser estilo, mas parece amador.",
+   "t": 318.03333333333336,
+   "arquivo": "9541.png"
+  },
+  {
+   "quadro": "Q44",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Pontos brancos espalhados sobre a imagem (chuva fina ou partículas) parecem manchas ou poeira. A figura de Ulmo na onda lê bem, mas o rosto está cortado pelo topo do quadro.",
+   "t": 331.26666666666665,
+   "arquivo": "9938.png"
+  },
+  {
+   "quadro": "Q47",
+   "categoria": "moldura",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos de faixa preta nas bordas vêm do fundo escuro e da moldura dourada do cartão de citação, que é intencional. O texto está em animação de digitação, então a linha incompleta é normal. A segunda linha recuada, desalinhada em relação à primeira, é uma dúvida de estilo.",
+   "t": 353.3,
+   "arquivo": "10599.png"
+  },
+  {
+   "quadro": "Q50",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "A legenda fica logo abaixo da moldura do cartão, quase encostada na linha inferior. Está legível, mas apertada.",
+   "t": 383.53333333333336,
+   "arquivo": "11506.png"
+  },
+  {
+   "quadro": "Q50",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos acusam faixas pretas nas bordas, mas é o fundo escuro em degradê do cartão 'VICTOIRES PAR LA FORCE', com moldura dourada intencional. Provável falso positivo; conferir só por precaução.",
+   "t": 383.53333333333336,
+   "arquivo": "11506.png"
+  },
+  {
+   "quadro": "Q51",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O título 'IL REVIENDRA' fica sobre colunas de mármore claras. O contraste é um pouco fraco, mas a leitura continua possível.",
+   "t": 391.1333333333333,
+   "arquivo": "11734.png"
+  },
+  {
+   "quadro": "Q54",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O título 'EÄRENDIL' fica sobre nuvens claras no canto superior esquerdo, com contraste reduzido no final da palavra.",
+   "t": 422.03333333333336,
+   "arquivo": "12661.png"
+  },
+  {
+   "quadro": "Q55",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O título 'LA GUERRE DE LA COLÈRE' fica sobre nuvens e raios claros, com contraste fraco. A parte central do texto perde legibilidade.",
+   "t": 427.53333333333336,
+   "arquivo": "12826.png"
+  },
+  {
+   "quadro": "Q56",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O título 'LES DRAGONS' se sobrepõe às águias no canto superior esquerdo. As asas e o corpo de uma águia passam sobre as letras 'LES' e atrapalham a leitura.",
+   "t": 432.96666666666664,
+   "arquivo": "12989.png"
+  },
+  {
+   "quadro": "Q57",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Bandeiras brancas do exército dos Valar no canto inferior esquerdo e a legenda sobre o campo de tropas: leitura da legenda aceitável, mas há pouco contraste na parte inferior sobre o terreno escuro. Sem defeito grave.",
+   "t": 438.0,
+   "arquivo": "13140.png"
+  },
+  {
+   "quadro": "Q58",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "A metade direita da pintura é quase toda preta (sombra da porta/vinheta), com ~12% de borda preta. Parece composição intencional (Morgoth na porta do Vazio), mas a área escura vazia é grande.",
+   "t": 445.3333333333333,
+   "arquivo": "13360.png"
+  },
+  {
+   "quadro": "Q59",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "Cartão de citação em animação de digitação: texto incompleto é esperado (cursor após 'sous le'). Fonte decorativa de legibilidade um pouco fraca e a metade inferior do cartão fica vazia. Apenas observação de estética.",
+   "t": 452.8666666666667,
+   "arquivo": "13586.png"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "fundo/faixa",
+   "severidade": "alto",
+   "descricao": "Mapa 'Beleriand sous la mer': o lado esquerdo (o mar, Belegaer) é uma área lisa e chapada cor verde-acinzentado (RGB 158,162,141), ocupando ~12% ou mais do quadro, sem textura nem relevo, em contraste com a terra texturizada à direita. Pode ser estilo de mapa antigo, mas parece faixa de fundo sem nada.",
+   "t": 469.3666666666667,
+   "arquivo": "14081.png"
+  },
+  {
+   "quadro": "Q61",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Mapa com pouca informação e movimento não visível: o rótulo 'GONDOR / pas à l'échelle' no canto inferior direito fica cortado/sobreposto à borda e quase ilegível. A legenda também cobre parte do mapa. Montanhas em linhas de triângulos parecem esquemáticas e amadoras.",
+   "t": 469.3666666666667,
+   "arquivo": "14081.png"
+  },
+  {
+   "quadro": "Q66",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Dragão alado no meio da erupção e águias no canto superior esquerdo. Há um navio ou estrutura etérea no canto superior esquerdo, nas nuvens, de leitura confusa. A legenda sobrepõe a tropa com estandartes brancos e perde um pouco de contraste na área clara.",
+   "t": 510.7,
+   "arquivo": "15321.png"
+  },
+  {
+   "quadro": "Q67",
+   "categoria": "moldura",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos de faixa preta nas bordas vêm do fundo escuro degradê do cartão HUD, que é intencional, e não de moldura de imagem de IA. Moldura dourada dupla e vinheta são estilo do cartão. Não é bloqueante; fica só como aviso de falso positivo.",
+   "t": 523.6333333333333,
+   "arquivo": "15709.png"
+  },
+  {
+   "quadro": "Q68",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda, em dourado claro, fica sobre terreno verde detalhado com pouco contraste na parte inferior. O título 'TROISIÈME VICTOIRE' repete a primeira frase da legenda.",
+   "t": 528.5666666666667,
+   "arquivo": "15857.png"
+  },
+  {
+   "quadro": "Q69",
+   "categoria": "fundo/faixa",
+   "severidade": "alto",
+   "descricao": "Mapa de fundo verde-acinzentado chapado, com faixa escura degradê na base atrás da legenda (cerca de 20% do quadro, com borda reta bem definida em y≈430). Parece uma faixa de cor diferente e não uma vinheta suave. O mapa em si é muito vazio e esquemático.",
+   "t": 536.1,
+   "arquivo": "16083.png"
+  },
+  {
+   "quadro": "Q69",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Na ilha, o rótulo 'MENELTARMA' fica sobreposto ao ícone de montanha e ao marcador, ficando apertado. A ilha em forma de estrela está ao lado de um continente cortado no canto superior direito, com símbolos de montanha cortados pela borda. O enquadramento do mapa parece pouco cuidado.",
+   "t": 536.1,
+   "arquivo": "16083.png"
+  },
+  {
+   "quadro": "Q69",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "Texto minúsculo e quase ilegível no canto inferior direito, algo como 'esquemático original · pas à l'échelle', apagado sobre a faixa escura. Também há dois rótulos 'NÚMENOR' (título e rótulo da ilha), redundantes.",
+   "t": 536.1,
+   "arquivo": "16083.png"
+  },
+  {
+   "quadro": "Q73",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "A legenda 'Il rassemble une flotte immense, débarque en Terre du Milieu, et marche sur lui.' fica sobre o mar agitado e claro, com contraste fraco e leitura difícil, principalmente no meio da primeira linha. Dúvida entre estilo e defeito.",
+   "t": 567.2,
+   "arquivo": "17016.png"
+  },
+  {
+   "quadro": "Q74",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "O título de capítulo 'IL GAGNE' fica sobre nuvens claras, com contraste fraco, e a última letra 'E' quase some.",
+   "t": 575.3333333333334,
+   "arquivo": "17260.png"
+  },
+  {
+   "quadro": "Q75",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "O cartão de citação está em efeito máquina de escrever (frase incompleta, o que é esperado). A linha 1 começa com recuo e o aspas '«' fica deslocado, e a quebra 'Barad-/dûr' separa o nome próprio. É detalhe de estilo. Os sinais de faixa preta vêm da vinheta e da moldura dourada, não são defeito.",
+   "t": 581.5,
+   "arquivo": "17445.png"
+  },
+  {
+   "quadro": "Q78",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O rótulo 'OTAGE' se sobrepõe ao emblema de sol dourado da bandeira no canto superior esquerdo, e o ícone atrapalha a leitura. A legenda também fica sobre o manto claro do rei, com contraste reduzido.",
+   "t": 614.9,
+   "arquivo": "18447.png"
+  },
+  {
+   "quadro": "Q80",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda fica sobre o piso escuro e reflexivo, e tem contraste um pouco fraco no início da linha.",
+   "t": 634.7666666666667,
+   "arquivo": "19043.png"
+  },
+  {
+   "quadro": "Q81",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A cidade com cúpula gigante e fumaça lembra uma Armenelos genérica, com arquitetura greco-romana. Pode contradizer a ficha de lore do canal, então vale conferir contra a ficha de Armenelos. Não é defeito técnico.",
+   "t": 642.5666666666667,
+   "arquivo": "19277.png"
+  },
+  {
+   "quadro": "Q82",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "O mapa é esquemático, com uma ilha em forma de estrela e um grande bloco escuro à direita, e fica amador. Pode ser estilo intencional do mapa do canal, mas há dúvida. A faixa escura inferior da legenda é um bloco chapado, provavelmente intencional.",
+   "t": 651.6666666666666,
+   "arquivo": "19550.png"
+  },
+  {
+   "quadro": "Q82",
+   "categoria": "texto_encavalado",
+   "severidade": "baixo",
+   "descricao": "A nota de rodapé 'schématique originale · pas à l'échelle' no canto inferior direito está quase ilegível: texto escuro sobre a faixa escura, sem contraste.",
+   "t": 651.6666666666666,
+   "arquivo": "19550.png"
+  },
+  {
+   "quadro": "Q86",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda quebra a linha deixando só ':' sozinho na segunda linha (viúva tipográfica) e se sobrepõe à paisagem, com contraste um pouco fraco sobre as nuvens.",
+   "t": 686.2,
+   "arquivo": "20586.png"
+  },
+  {
+   "quadro": "Q87",
+   "categoria": "legenda",
+   "severidade": "alto",
+   "descricao": "A legenda 'La flotte est engloutie. Et Númenor sombre, avec ses jardins, ses tours,' está quase invisível: texto claro e esmaecido sobre espuma e névoa clara, sem contraste. Pode ser fade-in da legenda, mas no quadro a leitura fica muito comprometida.",
+   "t": 695.7,
+   "arquivo": "20871.png"
+  },
+  {
+   "quadro": "Q89",
+   "categoria": "valor_errado",
+   "severidade": "baixo",
+   "descricao": "Cartão 'Victoires par la force': 'victoire n° 3' e contador '3 / 3' já completos enquanto as 3 linhas aparecem. Provavelmente intencional, mas confirme que o contador não começa no valor final. Também 'UTUMNO' com grafia diferente do padrão 'Utumno' (apenas caixa alta de estilo). As faixas pretas detectadas são o fundo escuro do cartão, não defeito.",
+   "t": 721.1333333333333,
+   "arquivo": "21634.png"
+  },
+  {
+   "quadro": "Q91",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Isildur aparece de armadura pesada com capa, bem de costas, sem rosto, e Barad-dûr ao fundo com torre alta: aceitável. Dúvida: o anel é mostrado na mão (a espada Narsil só cortou o dedo); a bandeira branca à direita com estrela parece genérica. Detalhe de lore a conferir.",
+   "t": 735.3666666666667,
+   "arquivo": "22061.png"
+  },
+  {
+   "quadro": "Q92",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A mão com o anel é enorme e anatomicamente estranha (dedos muito grossos, polegar desproporcional) e o fundo é uma paisagem serena/ruína clássica, que não combina com a legenda 'changé de main' sobre Isildur. Possível dúvida de estilo; pode soar gerada por IA.",
+   "t": 742.6333333333333,
+   "arquivo": "22279.png"
+  },
+  {
+   "quadro": "Q93",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "Título 'LES ERREURS D'AUTREFOIS' em cima do livro aberto, com a legenda logo abaixo; legibilidade do título fica um pouco comprometida pelas páginas claras do livro atrás. Também o livro tem ilustração, sem texto inventado visível.",
+   "t": 751.5,
+   "arquivo": "22545.png"
+  },
+  {
+   "quadro": "Q94",
+   "categoria": "texto_cortado",
+   "severidade": "baixo",
+   "descricao": "Citação com 'puissan|' incompleto, mas é efeito máquina de escrever em andamento (cursor visível), não é defeito. Fonte decorativa de legibilidade um pouco fraca (letras estilizadas), a conferir.",
+   "t": 761.1333333333333,
+   "arquivo": "22834.png"
+  },
+  {
+   "quadro": "Q97",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos de faixa preta nas bordas vêm da vinheta escura e da moldura dourada intencionais do cartão; não é defeito. Mas a seta vermelha à direita fica colada na moldura, quase tocando a borda, e o contador '3 / 3' está bem perto da moldura, com pouca respiração.",
+   "t": 797.9333333333333,
+   "arquivo": "23938.png"
+  },
+  {
+   "quadro": "Q98",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "Um barco é cortado na borda esquerda, em torno de y=265. É enquadramento normal, mas o fragmento fica estranho.",
+   "t": 807.6,
+   "arquivo": "24228.png"
+  },
+  {
+   "quadro": "Q99",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "Gandalf aparece com o chapéu azul pontudo de mago e Círdan com cabelo longo e solto, sem barba visível (está de costas). O chapéu é aceitável, mas o porto com casas de pedra e a proa de dragão/cisne lembram o estilo viking. Isso pode contrariar o lore élfico; é dúvida de estilo.",
+   "t": 818.3666666666667,
+   "arquivo": "24551.png"
+  },
+  {
+   "quadro": "Q100",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "O rótulo 'CÍRDAN' no canto superior esquerdo se sobrepõe ao cabelo e à cabeça da figura, que está cortada no topo. A legibilidade é boa, mas há sobreposição com o personagem.",
+   "t": 826.6666666666666,
+   "arquivo": "24800.png"
+  },
+  {
+   "quadro": "Q101",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A arquitetura à esquerda tem colunatas e arcos de estilo clássico/romano, e há cipreste e navios nórdicos. Pode destoar do cais élfico de Mithlond. É dúvida de estilo/lore.",
+   "t": 836.7666666666667,
+   "arquivo": "25103.png"
+  },
+  {
+   "quadro": "Q102",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Os sinais de faixa preta são a vinheta e a moldura intencionais do cartão de citação. O texto está em fonte decorativa com efeito de digitação, o que é normal ('dans un mo|'). A fonte rúnica estilizada reduz um pouco a legibilidade.",
+   "t": 846.8,
+   "arquivo": "25404.png"
+  },
+  {
+   "quadro": "Q103",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "As mãos em close são muito grandes e dominam o quadro. O close tende a parecer artificial, e o anel mal aparece como um brilho. A legenda cobre parte do fundo escuro, mas é legível.",
+   "t": 855.6,
+   "arquivo": "25668.png"
+  },
+  {
+   "quadro": "Q108",
+   "categoria": "moldura",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos de faixa preta nas bordas vêm do fundo escuro com vinheta e da moldura dourada fina do cartão 'LA PAIX VIGILANTE', que é intencional. Registrado só por precaução: a legenda 'L'ombre s'est retirée...' fica logo abaixo da moldura, quase encostada na linha inferior, mas sem sobrepor.",
+   "t": 898.0666666666667,
+   "arquivo": "26942.png"
+  },
+  {
+   "quadro": "Q110",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Na caverna escura à direita há dois borrões acinzentados circulares, que parecem manchas de névoa ou olhos. Podem ser atmosfera intencional, mas leem como artefato.",
+   "t": 911.1333333333333,
+   "arquivo": "27334.png"
+  },
+  {
+   "quadro": "Q111",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "Não há legenda no quadro, só o rótulo '2851' no canto superior esquerdo. Pode ser pausa na narração ou legenda ausente; vale confirmar.",
+   "t": 918.3666666666667,
+   "arquivo": "27551.png"
+  },
+  {
+   "quadro": "Q114",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Sinal automático de faixa escura (26,22,10) na borda direita, ~7%. Pode ser a vinheta intencional do mapa, mas o escurecimento é chapado e vai até a borda. Conferir se não é faixa de fundo. Marca d'água 'cartographique originale' quase ilegível no canto inferior direito.",
+   "t": 956.2333333333333,
+   "arquivo": "28687.png"
+  },
+  {
+   "quadro": "Q115",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A legenda 'Gandalf est clair...' fica colada na moldura dourada inferior e sobrepõe a linha da moldura. Os circunflexos de 'bientôt' e 'même' parecem estranhos, deslocados e encavalados com a letra. O texto continua legível.",
+   "t": 968.0333333333333,
+   "arquivo": "29041.png"
+  },
+  {
+   "quadro": "Q115",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "A placa diz 'QUATRE-VINGT-DIX ANS' com o contador em 2940. Os dois valores não combinam (2940 é um ano, não 90 anos). Conferir se o rótulo e o valor estão corretos.",
+   "t": 968.0333333333333,
+   "arquivo": "29041.png"
+  },
+  {
+   "quadro": "Q117",
+   "categoria": "glifo",
+   "severidade": "baixo",
+   "descricao": "A fonte decorativa rúnica/display da citação deixa o texto um pouco difícil de ler. O cursor de digitação está no fim, o que é normal para a animação.",
+   "t": 983.8666666666667,
+   "arquivo": "29516.png"
+  },
+  {
+   "quadro": "Q119",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Sinal automático de faixa escura (26,22,10) na borda direita, ~7%. Provavelmente a vinheta do mapa, mas conferir se não há faixa chapada. Legenda quebra 'Barad-/dûr' em duas linhas, o que prejudica a leitura.",
+   "t": 1000.6666666666666,
+   "arquivo": "30020.png"
+  },
+  {
+   "quadro": "Q119",
+   "categoria": "valor_errado",
+   "severidade": "baixo",
+   "descricao": "O rótulo 'DOL GULDUR' fica parcialmente sob a placa do título no topo do mapa, quase colado nela. O mapa também está cortado no topo, com montanhas escondidas atrás do título.",
+   "t": 1000.6666666666666,
+   "arquivo": "30020.png"
+  },
+  {
+   "quadro": "Q121",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A legenda inferior fica sobre uma área de pedra de brilho médio. Dá para ler graças ao gradiente, mas o contraste é limitado.",
+   "t": 1015.7,
+   "arquivo": "30471.png"
+  },
+  {
+   "quadro": "Q124",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "A mão enorme em close ocupa o quadro e tem anatomia estranha, com dedos longos e demais. A legenda fica sobre a pele clara da palma, com baixo contraste. Em outro ponto, o close de uma mão idosa vai contra a regra de rostos pequenos da bíblia, mas isso não é um rosto, então é dúvida de estilo.",
+   "t": 1044.8,
+   "arquivo": "31344.png"
+  },
+  {
+   "quadro": "Q125",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "A legenda 'Gandalf ferme les rideaux...' fica sobre o chão e o pé do Frodon, com baixo contraste. O título 'LE PIÈGE' fica no centro por cima de Gandalf e Frodon. Pode ser uma placa de capítulo intencional, mas a leitura da legenda é fraca.",
+   "t": 1054.9,
+   "arquivo": "31647.png"
+  },
+  {
+   "quadro": "Q128",
+   "categoria": "texto_encavalado",
+   "severidade": "alto",
+   "descricao": "O rótulo 'NE ME TENTEZ PAS' no canto superior esquerdo fica por cima do chapéu e da cabeça do Gandalf e da janela redonda. O chapéu corta as letras 'Z PAS' e atrapalha a leitura.",
+   "t": 1077.0666666666666,
+   "arquivo": "32312.png"
+  },
+  {
+   "quadro": "Q128",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "A legenda aparece sobre o fundo claro do tapete e da parede, com contraste moderado. O gradiente escuro na base ajuda pouco, então a leitura é um pouco fraca.",
+   "t": 1077.0666666666666,
+   "arquivo": "32312.png"
+  },
+  {
+   "quadro": "Q131",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda quebra em duas linhas e deixa a palavra isolada 'protéger.' na segunda linha, perto da borda inferior. A leitura é fraca, mas ela não sai do quadro.",
+   "t": 1102.5666666666666,
+   "arquivo": "33077.png"
+  },
+  {
+   "quadro": "Q132",
+   "categoria": "moldura",
+   "severidade": "medio",
+   "descricao": "Os sinais automáticos acusam faixa preta nas quatro bordas (3–6%), mas o cartão de citação tem fundo escuro com vinheta e moldura dourada intencionais. Provavelmente é estilo; vale confirmar que não é margem preta indevida.",
+   "t": 1113.6,
+   "arquivo": "33408.png"
+  },
+  {
+   "quadro": "Q136",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda quebra deixando 'non,' sozinho na segunda linha. A segunda linha fica sobre a mesa e as figuras, com contraste fraco.",
+   "t": 1156.6666666666667,
+   "arquivo": "34700.png"
+  },
+  {
+   "quadro": "Q136",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O rótulo de capítulo '2851' fica no canto superior esquerdo sobre as colunas e um cajado. O contraste é baixo, mas é legível.",
+   "t": 1156.6666666666667,
+   "arquivo": "34700.png"
+  },
+  {
+   "quadro": "Q137",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "A torre negra, lisa e alta, lembra a Orthanc, mas sem o formato de quatro chifres descrito no livro; a legenda também cita 'le chef des Istari' sem a imagem identificar claramente o lugar. Possível desvio de lore a conferir.",
+   "t": 1165.4666666666667,
+   "arquivo": "34964.png"
+  },
+  {
+   "quadro": "Q139",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda termina com 'dans' no fim da linha, frase aparentemente interrompida; pode ser só quebra de bloco de legenda, mas vale conferir se a frase continua no próximo quadro.",
+   "t": 1181.1666666666667,
+   "arquivo": "35435.png"
+  },
+  {
+   "quadro": "Q142",
+   "categoria": "valor_errado",
+   "severidade": "medio",
+   "descricao": "No cartão-resumo, a linha 'UTUMNO' lista como preço 'monde redessiné · Elfes arrachés', e 'SAROUMANE = L'ANCIENNE MÉTHODE' está bem justaposto à última linha da tabela, quase tocando o separador; ainda há dúvida sobre se o placar '3 / 3' deveria estar completo já neste ponto, pois a legenda ainda cita a 'Colère' e 'Ar-Pharazôn' (os itens já aparecem todos marcados antes da narração terminar).",
+   "t": 1212.0666666666666,
+   "arquivo": "36362.png"
+  },
+  {
+   "quadro": "Q144",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Cena muito escura e com pouca leitura: a fortaleza (Dol Guldur) fica no topo cortada e a floresta ocupa a maior parte do quadro; a legenda tem contraste razoável, mas a imagem é bem sombria. Provavelmente intencional.",
+   "t": 1230.5,
+   "arquivo": "36915.png"
+  },
+  {
+   "quadro": "Q148",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Os estandartes escuros à direita com a Árvore Branca e estrelas parecem corretos para Gondor. Há pequenos símbolos e detalhes ornamentais, mas nada de texto legível. Só um aviso leve de cortesia, sem correção obrigatória.",
+   "t": 1262.8666666666666,
+   "arquivo": "37886.png"
+  },
+  {
+   "quadro": "Q150",
+   "categoria": "fonte",
+   "severidade": "baixo",
+   "descricao": "Cartão de citação em fundo escuro com moldura dourada intencional (tipo 'citacao', máquina de escrever). O texto termina em 'sav' com cursor, o que é animação de digitação e não defeito. A fonte decorativa é pouco legível, e a primeira linha tem um recuo estranho em relação à segunda. Registrado como dúvida de estilo/legibilidade.",
+   "t": 1282.1333333333334,
+   "arquivo": "38464.png"
+  },
+  {
+   "quadro": "Q151",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "A Árvore Branca seca de onde pingam fios de água, em cima de uma fonte, tem aparência estranha, com muitos fios caindo dos galhos. O canto superior esquerdo tem folhagem cortando parte do título 'DES FLEURS ET DES FRUITS' ('D'). É um sobreposição leve e o título continua legível.",
+   "t": 1290.5666666666666,
+   "arquivo": "38717.png"
+  },
+  {
+   "quadro": "Q152",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A cena de 'Intendant · pas roi' mostra um rei dourado de costas, de coroa e com os braços nus, num trono, diante de uma paisagem costeira mediterrânea com vilas. Parece mais Númenor/Ar-Pharazôn do que o trono de Minas Tirith. Como o título é 'Intendant · pas roi', dá dúvida de lore (talvez intencional como contraste com Ar-Pharazôn, mas o 'sem rosto' fica ambíguo).",
+   "t": 1300.0,
+   "arquivo": "39000.png"
+  },
+  {
+   "quadro": "Q154",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "O título de capítulo 'LES HAVRES GRIS' fica sobre os galhos e folhas da árvore no canto superior esquerdo, com legibilidade reduzida. Também há dúvida de lore: o hobbit descalço, de colete, à esquerda parece Frodo/Bilbo, e os cabelos longos do segundo Gandalf (de branco) à direita podem confundir a leitura da cena.",
+   "t": 1312.9,
+   "arquivo": "39387.png"
+  },
+  {
+   "quadro": "Q155",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Gandalf aparece de chapéu azul pontudo, com visual próximo ao dos filmes. O livro descreve chapéu azul pontudo, então é aceitável. No primeiro plano, à esquerda, um tecido grande cortado pela borda cobre cerca de 15% do quadro; pode ser só enquadramento.",
+   "t": 1321.4666666666667,
+   "arquivo": "39644.png"
+  },
+  {
+   "quadro": "Q157",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O título 'L'ANNEAU DU FEU' fica sobre montanhas e névoa de fundo, com contraste um pouco baixo. Ainda é legível.",
+   "t": 1336.4,
+   "arquivo": "40092.png"
+  },
+  {
+   "quadro": "Q158",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "O cartão de citação está em animação de digitação ('depuis lo|'), o que é normal. O sinal automático de faixa preta nas bordas vem da vinheta e da moldura dourada intencionais do cartão, não é defeito. A fonte decorativa é intencional, mas um pouco pesada para leitura.",
+   "t": 1345.4,
+   "arquivo": "40362.png"
+  },
+  {
+   "quadro": "Q159",
+   "categoria": "anacronismo",
+   "severidade": "medio",
+   "descricao": "A cena mostra o acampamento de Isildur/Última Aliança, com tendas, estandartes, trono dourado e uma cidade com aqueduto. Há dúvida de fidelidade ao livro: arquitetura de cidade mediterrânea com aqueduto romano e trono sob dossel, enquanto o texto do livro fala do campo de batalha em Mordor/Gondor. Não há texto inventado visível.",
+   "t": 1353.7333333333333,
+   "arquivo": "40612.png"
+  },
+  {
+   "quadro": "Q161",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Na tabela, a linha GANDALF tem o texto \"la quatrième fois\" desalinhado verticalmente em relação ao rótulo e ao traço \"—\" (mais baixo que nas outras linhas). Os sinais de faixa preta nas bordas são o fundo escuro intencional do cartão, não defeito.",
+   "t": 1376.1,
+   "arquivo": "41283.png"
+  },
+  {
+   "quadro": "Q162",
+   "categoria": "elemento_fora",
+   "severidade": "medio",
+   "descricao": "Cena de inundação de Beleriand: o rótulo de capítulo \"UNE ERREUR\" aparece no canto superior esquerdo sobre o céu claro e com contraste reduzido. Há também pequenos pontos brancos (partículas) espalhados pela imagem. Se forem atmosfera intencional, está ok; vale conferir a legibilidade do rótulo.",
+   "t": 1383.0666666666666,
+   "arquivo": "41492.png"
+  },
+  {
+   "quadro": "Q166",
+   "categoria": "texto_encavalado",
+   "severidade": "medio",
+   "descricao": "O título grande \"APRÈS L'ANNEAU · PROCHAIN ÉPISODE\" fica sobre a figura de Galadriel e a pintura, e a legenda fica logo abaixo. A legibilidade é boa, mas o título cobre a silhueta da personagem. Pode ser estilo de cartão final; confirmar.",
+   "t": 1415.4666666666667,
+   "arquivo": "42464.png"
+  },
+  {
+   "quadro": "Q167",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A legenda de duas linhas (\"Elle aussi a hésité.\") quebra com a palavra \"hésité.\" sozinha na segunda linha. Ela fica por cima da vegetação e da barra de baixo com contraste mediano. Não corta, mas o contraste é fraco.",
+   "t": 1421.0,
+   "arquivo": "42630.png"
+  },
+  {
+   "quadro": "Q168",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "O rótulo \"GALADRIEL\" no topo esquerdo fica sobre troncos claros e o sublinhado dourado se confunde com o tronco. A legibilidade é um pouco prejudicada.",
+   "t": 1427.2,
+   "arquivo": "42816.png"
+  },
+  {
+   "quadro": "Q169",
+   "categoria": "encavalado",
+   "severidade": "medio",
+   "descricao": "O título 'VOTRE VERDICT ?' no canto superior esquerdo fica sobre a ponta do chapéu azul do mago, e o texto dourado perde contraste na área escura. É legível e pode ser intencional (placa de capítulo). O sublinhado dourado também encosta na aba do chapéu.",
+   "t": 1437.7333333333333,
+   "arquivo": "43132.png"
+  },
+  {
+   "quadro": "Q169",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda, em duas linhas centralizadas no rodapé, fica sobre o manto escuro e a paisagem de fundo sem contorno forte nem faixa. O contraste é razoável, mas a legibilidade é um pouco fraca sobre as texturas. Está dentro do quadro.",
+   "t": 1437.7333333333333,
+   "arquivo": "43132.png"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 2.1666666666666665,
+   "nome": "65.png",
+   "sinais": []
+  },
+  {
+   "id": "Q02",
+   "t": 6.433333333333334,
+   "nome": "193.png",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 10.766666666666667,
+   "nome": "323.png",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 14.333333333333334,
+   "nome": "430.png",
+   "sinais": []
+  },
+  {
+   "id": "Q05",
+   "t": 17.133333333333333,
+   "nome": "514.png",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 20.733333333333334,
+   "nome": "622.png",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 25.1,
+   "nome": "753.png",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 29.633333333333333,
+   "nome": "889.png",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 34.733333333333334,
+   "nome": "1042.png",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 39.666666666666664,
+   "nome": "1190.png",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 45.7,
+   "nome": "1371.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q12",
+   "t": 49.93333333333333,
+   "nome": "1498.png",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 56.53333333333333,
+   "nome": "1696.png",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 64.36666666666666,
+   "nome": "1931.png",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 72.9,
+   "nome": "2187.png",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 76.66666666666667,
+   "nome": "2300.png",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 83.6,
+   "nome": "2508.png",
+   "sinais": []
+  },
+  {
+   "id": "Q18",
+   "t": 90.4,
+   "nome": "2712.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q19",
+   "t": 96.0,
+   "nome": "2880.png",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 104.6,
+   "nome": "3138.png",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 113.63333333333334,
+   "nome": "3409.png",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 120.66666666666667,
+   "nome": "3620.png",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 128.73333333333332,
+   "nome": "3862.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q24",
+   "t": 140.5,
+   "nome": "4215.png",
+   "sinais": []
+  },
+  {
+   "id": "Q25",
+   "t": 153.2,
+   "nome": "4596.png",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 165.6,
+   "nome": "4968.png",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 179.9,
+   "nome": "5397.png",
+   "sinais": []
+  },
+  {
+   "id": "Q28",
+   "t": 193.73333333333332,
+   "nome": "5812.png",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 204.76666666666668,
+   "nome": "6143.png",
+   "sinais": []
+  },
+  {
+   "id": "Q30",
+   "t": 212.6,
+   "nome": "6378.png",
+   "sinais": []
+  },
+  {
+   "id": "Q31",
+   "t": 219.63333333333333,
+   "nome": "6589.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q32",
+   "t": 227.06666666666666,
+   "nome": "6812.png",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 238.43333333333334,
+   "nome": "7153.png",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 246.3,
+   "nome": "7389.png",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 254.73333333333332,
+   "nome": "7642.png",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(49,47,49)",
+    "faixa uniforme na borda esquerda: 8% do quadro, cor RGB(86,89,91)",
+    "faixa uniforme na borda direita: 4% do quadro, cor RGB(24,24,29)"
+   ]
+  },
+  {
+   "id": "Q36",
+   "t": 259.93333333333334,
+   "nome": "7798.png",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 267.1666666666667,
+   "nome": "8015.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q38",
+   "t": 273.5,
+   "nome": "8205.png",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 280.6333333333333,
+   "nome": "8419.png",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 291.23333333333335,
+   "nome": "8737.png",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 302.3666666666667,
+   "nome": "9071.png",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 318.03333333333336,
+   "nome": "9541.png",
+   "sinais": [
+    "faixa uniforme na borda direita: 6% do quadro, cor RGB(26,22,10)"
+   ]
+  },
+  {
+   "id": "Q43",
+   "t": 323.73333333333335,
+   "nome": "9712.png",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 331.26666666666665,
+   "nome": "9938.png",
+   "sinais": []
+  },
+  {
+   "id": "Q45",
+   "t": 339.1333333333333,
+   "nome": "10174.png",
+   "sinais": []
+  },
+  {
+   "id": "Q46",
+   "t": 346.0,
+   "nome": "10380.png",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 353.3,
+   "nome": "10599.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q48",
+   "t": 360.93333333333334,
+   "nome": "10828.png",
+   "sinais": []
+  },
+  {
+   "id": "Q49",
+   "t": 368.93333333333334,
+   "nome": "11068.png",
+   "sinais": []
+  },
+  {
+   "id": "Q50",
+   "t": 383.53333333333336,
+   "nome": "11506.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q51",
+   "t": 391.1333333333333,
+   "nome": "11734.png",
+   "sinais": []
+  },
+  {
+   "id": "Q52",
+   "t": 401.6,
+   "nome": "12048.png",
+   "sinais": []
+  },
+  {
+   "id": "Q53",
+   "t": 413.3,
+   "nome": "12399.png",
+   "sinais": []
+  },
+  {
+   "id": "Q54",
+   "t": 422.03333333333336,
+   "nome": "12661.png",
+   "sinais": []
+  },
+  {
+   "id": "Q55",
+   "t": 427.53333333333336,
+   "nome": "12826.png",
+   "sinais": []
+  },
+  {
+   "id": "Q56",
+   "t": 432.96666666666664,
+   "nome": "12989.png",
+   "sinais": []
+  },
+  {
+   "id": "Q57",
+   "t": 438.0,
+   "nome": "13140.png",
+   "sinais": []
+  },
+  {
+   "id": "Q58",
+   "t": 445.3333333333333,
+   "nome": "13360.png",
+   "sinais": [
+    "faixa preta na borda direita: 12% do quadro"
+   ]
+  },
+  {
+   "id": "Q59",
+   "t": 452.8666666666667,
+   "nome": "13586.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q60",
+   "t": 458.73333333333335,
+   "nome": "13762.png",
+   "sinais": []
+  },
+  {
+   "id": "Q61",
+   "t": 469.3666666666667,
+   "nome": "14081.png",
+   "sinais": [
+    "faixa uniforme na borda esquerda: 12% do quadro, cor RGB(158,162,141)"
+   ]
+  },
+  {
+   "id": "Q62",
+   "t": 476.4,
+   "nome": "14292.png",
+   "sinais": []
+  },
+  {
+   "id": "Q63",
+   "t": 487.06666666666666,
+   "nome": "14612.png",
+   "sinais": []
+  },
+  {
+   "id": "Q64",
+   "t": 498.76666666666665,
+   "nome": "14963.png",
+   "sinais": []
+  },
+  {
+   "id": "Q65",
+   "t": 505.6333333333333,
+   "nome": "15169.png",
+   "sinais": []
+  },
+  {
+   "id": "Q66",
+   "t": 510.7,
+   "nome": "15321.png",
+   "sinais": []
+  },
+  {
+   "id": "Q67",
+   "t": 523.6333333333333,
+   "nome": "15709.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q68",
+   "t": 528.5666666666667,
+   "nome": "15857.png",
+   "sinais": []
+  },
+  {
+   "id": "Q69",
+   "t": 536.1,
+   "nome": "16083.png",
+   "sinais": []
+  },
+  {
+   "id": "Q70",
+   "t": 539.2666666666667,
+   "nome": "16178.png",
+   "sinais": []
+  },
+  {
+   "id": "Q71",
+   "t": 543.6333333333333,
+   "nome": "16309.png",
+   "sinais": []
+  },
+  {
+   "id": "Q72",
+   "t": 553.2333333333333,
+   "nome": "16597.png",
+   "sinais": []
+  },
+  {
+   "id": "Q73",
+   "t": 567.2,
+   "nome": "17016.png",
+   "sinais": []
+  },
+  {
+   "id": "Q74",
+   "t": 575.3333333333334,
+   "nome": "17260.png",
+   "sinais": []
+  },
+  {
+   "id": "Q75",
+   "t": 581.5,
+   "nome": "17445.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q76",
+   "t": 592.8333333333334,
+   "nome": "17785.png",
+   "sinais": []
+  },
+  {
+   "id": "Q77",
+   "t": 605.3333333333334,
+   "nome": "18160.png",
+   "sinais": []
+  },
+  {
+   "id": "Q78",
+   "t": 614.9,
+   "nome": "18447.png",
+   "sinais": []
+  },
+  {
+   "id": "Q79",
+   "t": 624.6333333333333,
+   "nome": "18739.png",
+   "sinais": []
+  },
+  {
+   "id": "Q80",
+   "t": 634.7666666666667,
+   "nome": "19043.png",
+   "sinais": []
+  },
+  {
+   "id": "Q81",
+   "t": 642.5666666666667,
+   "nome": "19277.png",
+   "sinais": []
+  },
+  {
+   "id": "Q82",
+   "t": 651.6666666666666,
+   "nome": "19550.png",
+   "sinais": []
+  },
+  {
+   "id": "Q83",
+   "t": 656.3,
+   "nome": "19689.png",
+   "sinais": []
+  },
+  {
+   "id": "Q84",
+   "t": 665.8,
+   "nome": "19974.png",
+   "sinais": []
+  },
+  {
+   "id": "Q85",
+   "t": 676.6333333333333,
+   "nome": "20299.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q86",
+   "t": 686.2,
+   "nome": "20586.png",
+   "sinais": []
+  },
+  {
+   "id": "Q87",
+   "t": 695.7,
+   "nome": "20871.png",
+   "sinais": []
+  },
+  {
+   "id": "Q88",
+   "t": 705.1,
+   "nome": "21153.png",
+   "sinais": []
+  },
+  {
+   "id": "Q89",
+   "t": 721.1333333333333,
+   "nome": "21634.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q90",
+   "t": 727.6666666666666,
+   "nome": "21830.png",
+   "sinais": []
+  },
+  {
+   "id": "Q91",
+   "t": 735.3666666666667,
+   "nome": "22061.png",
+   "sinais": []
+  },
+  {
+   "id": "Q92",
+   "t": 742.6333333333333,
+   "nome": "22279.png",
+   "sinais": [
+    "faixa preta na borda base: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q93",
+   "t": 751.5,
+   "nome": "22545.png",
+   "sinais": []
+  },
+  {
+   "id": "Q94",
+   "t": 761.1333333333333,
+   "nome": "22834.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q95",
+   "t": 770.0,
+   "nome": "23100.png",
+   "sinais": []
+  },
+  {
+   "id": "Q96",
+   "t": 780.5,
+   "nome": "23415.png",
+   "sinais": []
+  },
+  {
+   "id": "Q97",
+   "t": 797.9333333333333,
+   "nome": "23938.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q98",
+   "t": 807.6,
+   "nome": "24228.png",
+   "sinais": []
+  },
+  {
+   "id": "Q99",
+   "t": 818.3666666666667,
+   "nome": "24551.png",
+   "sinais": []
+  },
+  {
+   "id": "Q100",
+   "t": 826.6666666666666,
+   "nome": "24800.png",
+   "sinais": []
+  },
+  {
+   "id": "Q101",
+   "t": 836.7666666666667,
+   "nome": "25103.png",
+   "sinais": []
+  },
+  {
+   "id": "Q102",
+   "t": 846.8,
+   "nome": "25404.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q103",
+   "t": 855.6,
+   "nome": "25668.png",
+   "sinais": []
+  },
+  {
+   "id": "Q104",
+   "t": 865.6666666666666,
+   "nome": "25970.png",
+   "sinais": []
+  },
+  {
+   "id": "Q105",
+   "t": 875.8333333333334,
+   "nome": "26275.png",
+   "sinais": []
+  },
+  {
+   "id": "Q106",
+   "t": 883.2333333333333,
+   "nome": "26497.png",
+   "sinais": []
+  },
+  {
+   "id": "Q107",
+   "t": 888.9,
+   "nome": "26667.png",
+   "sinais": []
+  },
+  {
+   "id": "Q108",
+   "t": 898.0666666666667,
+   "nome": "26942.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 7% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q109",
+   "t": 903.6666666666666,
+   "nome": "27110.png",
+   "sinais": []
+  },
+  {
+   "id": "Q110",
+   "t": 911.1333333333333,
+   "nome": "27334.png",
+   "sinais": []
+  },
+  {
+   "id": "Q111",
+   "t": 918.3666666666667,
+   "nome": "27551.png",
+   "sinais": []
+  },
+  {
+   "id": "Q112",
+   "t": 928.3,
+   "nome": "27849.png",
+   "sinais": []
+  },
+  {
+   "id": "Q113",
+   "t": 940.3666666666667,
+   "nome": "28211.png",
+   "sinais": []
+  },
+  {
+   "id": "Q114",
+   "t": 956.2333333333333,
+   "nome": "28687.png",
+   "sinais": [
+    "faixa uniforme na borda direita: 7% do quadro, cor RGB(26,22,10)"
+   ]
+  },
+  {
+   "id": "Q115",
+   "t": 968.0333333333333,
+   "nome": "29041.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 7% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q116",
+   "t": 975.7666666666667,
+   "nome": "29273.png",
+   "sinais": []
+  },
+  {
+   "id": "Q117",
+   "t": 983.8666666666667,
+   "nome": "29516.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q118",
+   "t": 989.8,
+   "nome": "29694.png",
+   "sinais": []
+  },
+  {
+   "id": "Q119",
+   "t": 1000.6666666666666,
+   "nome": "30020.png",
+   "sinais": [
+    "faixa uniforme na borda direita: 7% do quadro, cor RGB(26,22,10)"
+   ]
+  },
+  {
+   "id": "Q120",
+   "t": 1005.9666666666667,
+   "nome": "30179.png",
+   "sinais": []
+  },
+  {
+   "id": "Q121",
+   "t": 1015.7,
+   "nome": "30471.png",
+   "sinais": []
+  },
+  {
+   "id": "Q122",
+   "t": 1025.4,
+   "nome": "30762.png",
+   "sinais": []
+  },
+  {
+   "id": "Q123",
+   "t": 1033.6333333333334,
+   "nome": "31009.png",
+   "sinais": [
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q124",
+   "t": 1044.8,
+   "nome": "31344.png",
+   "sinais": []
+  },
+  {
+   "id": "Q125",
+   "t": 1054.9,
+   "nome": "31647.png",
+   "sinais": []
+  },
+  {
+   "id": "Q126",
+   "t": 1062.6,
+   "nome": "31878.png",
+   "sinais": []
+  },
+  {
+   "id": "Q127",
+   "t": 1070.0333333333333,
+   "nome": "32101.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q128",
+   "t": 1077.0666666666666,
+   "nome": "32312.png",
+   "sinais": []
+  },
+  {
+   "id": "Q129",
+   "t": 1084.5333333333333,
+   "nome": "32536.png",
+   "sinais": []
+  },
+  {
+   "id": "Q130",
+   "t": 1092.1333333333334,
+   "nome": "32764.png",
+   "sinais": []
+  },
+  {
+   "id": "Q131",
+   "t": 1102.5666666666666,
+   "nome": "33077.png",
+   "sinais": []
+  },
+  {
+   "id": "Q132",
+   "t": 1113.6,
+   "nome": "33408.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q133",
+   "t": 1122.6,
+   "nome": "33678.png",
+   "sinais": []
+  },
+  {
+   "id": "Q134",
+   "t": 1133.2,
+   "nome": "33996.png",
+   "sinais": []
+  },
+  {
+   "id": "Q135",
+   "t": 1144.8666666666666,
+   "nome": "34346.png",
+   "sinais": []
+  },
+  {
+   "id": "Q136",
+   "t": 1156.6666666666667,
+   "nome": "34700.png",
+   "sinais": []
+  },
+  {
+   "id": "Q137",
+   "t": 1165.4666666666667,
+   "nome": "34964.png",
+   "sinais": []
+  },
+  {
+   "id": "Q138",
+   "t": 1171.2666666666667,
+   "nome": "35138.png",
+   "sinais": []
+  },
+  {
+   "id": "Q139",
+   "t": 1181.1666666666667,
+   "nome": "35435.png",
+   "sinais": []
+  },
+  {
+   "id": "Q140",
+   "t": 1191.7666666666667,
+   "nome": "35753.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q141",
+   "t": 1199.3,
+   "nome": "35979.png",
+   "sinais": []
+  },
+  {
+   "id": "Q142",
+   "t": 1212.0666666666666,
+   "nome": "36362.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q143",
+   "t": 1220.0333333333333,
+   "nome": "36601.png",
+   "sinais": []
+  },
+  {
+   "id": "Q144",
+   "t": 1230.5,
+   "nome": "36915.png",
+   "sinais": []
+  },
+  {
+   "id": "Q145",
+   "t": 1240.8,
+   "nome": "37224.png",
+   "sinais": []
+  },
+  {
+   "id": "Q146",
+   "t": 1249.6,
+   "nome": "37488.png",
+   "sinais": []
+  },
+  {
+   "id": "Q147",
+   "t": 1256.2666666666667,
+   "nome": "37688.png",
+   "sinais": []
+  },
+  {
+   "id": "Q148",
+   "t": 1262.8666666666666,
+   "nome": "37886.png",
+   "sinais": []
+  },
+  {
+   "id": "Q149",
+   "t": 1272.0666666666666,
+   "nome": "38162.png",
+   "sinais": []
+  },
+  {
+   "id": "Q150",
+   "t": 1282.1333333333334,
+   "nome": "38464.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q151",
+   "t": 1290.5666666666666,
+   "nome": "38717.png",
+   "sinais": []
+  },
+  {
+   "id": "Q152",
+   "t": 1300.0,
+   "nome": "39000.png",
+   "sinais": []
+  },
+  {
+   "id": "Q153",
+   "t": 1306.8666666666666,
+   "nome": "39206.png",
+   "sinais": []
+  },
+  {
+   "id": "Q154",
+   "t": 1312.9,
+   "nome": "39387.png",
+   "sinais": []
+  },
+  {
+   "id": "Q155",
+   "t": 1321.4666666666667,
+   "nome": "39644.png",
+   "sinais": []
+  },
+  {
+   "id": "Q156",
+   "t": 1328.5,
+   "nome": "39855.png",
+   "sinais": []
+  },
+  {
+   "id": "Q157",
+   "t": 1336.4,
+   "nome": "40092.png",
+   "sinais": []
+  },
+  {
+   "id": "Q158",
+   "t": 1345.4,
+   "nome": "40362.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q159",
+   "t": 1353.7333333333333,
+   "nome": "40612.png",
+   "sinais": []
+  },
+  {
+   "id": "Q160",
+   "t": 1363.3666666666666,
+   "nome": "40901.png",
+   "sinais": []
+  },
+  {
+   "id": "Q161",
+   "t": 1376.1,
+   "nome": "41283.png",
+   "sinais": [
+    "faixa preta na borda topo: 4% do quadro",
+    "faixa preta na borda base: 6% do quadro",
+    "faixa preta na borda esquerda: 3% do quadro",
+    "faixa preta na borda direita: 3% do quadro"
+   ]
+  },
+  {
+   "id": "Q162",
+   "t": 1383.0666666666666,
+   "nome": "41492.png",
+   "sinais": []
+  },
+  {
+   "id": "Q163",
+   "t": 1392.1333333333334,
+   "nome": "41764.png",
+   "sinais": []
+  },
+  {
+   "id": "Q164",
+   "t": 1400.0,
+   "nome": "42000.png",
+   "sinais": []
+  },
+  {
+   "id": "Q165",
+   "t": 1408.3,
+   "nome": "42249.png",
+   "sinais": []
+  },
+  {
+   "id": "Q166",
+   "t": 1415.4666666666667,
+   "nome": "42464.png",
+   "sinais": []
+  },
+  {
+   "id": "Q167",
+   "t": 1421.0,
+   "nome": "42630.png",
+   "sinais": []
+  },
+  {
+   "id": "Q168",
+   "t": 1427.2,
+   "nome": "42816.png",
+   "sinais": []
+  },
+  {
+   "id": "Q169",
+   "t": 1437.7333333333333,
+   "nome": "43132.png",
+   "sinais": []
+  }
+ ]
+}

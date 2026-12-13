@@ -3,7 +3,7 @@ import { AbsoluteFill, Easing, Img, Sequence, interpolate, staticFile, useCurren
 import timeline from './timeline.json';
 import { C, F, clamp } from './tema.jsx';
 import { Atmos } from './Atmos.jsx';
-import { Appels, Citacao, FundoEscuro, HUD, SetaMissao, TabelaIstari } from './Telas.jsx';
+import { Citacao, HUD } from './Telas.jsx';
 import { MapBase } from './MapBase.jsx';
 import { HUDS, MAPAS } from './config.jsx';
 
@@ -13,7 +13,7 @@ const EASE = Easing.bezier(0.16, 1, 0.3, 1);
 const FONTS = { title: F.titulo, body: F.corpo };
 
 // foco (fração x,y da imagem) dos reenquadramentos/close, olhados no contact sheet
-const FOCO = { I001: [0.3, 0.72], I006: [0.55, 0.74], I008: [0.72, 0.68], I009: [0.72, 0.38], I010: [0.55, 0.7], I012: [0.5, 0.84], I013: [0.3, 0.7], I004: [0.74, 0.18], I014: [0.3, 0.7], I004b: [0.74, 0.18] };
+const FOCO = {};
 
 const camera = (p, idx) => {
   const m = (p.movimento || '').toLowerCase();
@@ -88,7 +88,7 @@ const Mapa = ({ plano }) => {
       <div style={{ position: 'absolute', top: 54, left: 0, right: 0, textAlign: 'center', opacity: a }}>
         <span style={{ fontFamily: F.titulo, fontWeight: 700, fontSize: 56, letterSpacing: 12, color: '#2f2416', background: 'rgba(238,226,196,.82)', padding: '6px 34px', border: '3px solid #8a6a2a' }}>{plano.texto_tela}</span>
       </div>
-      <div style={{ position: 'absolute', left: 36, bottom: 18, fontFamily: F.corpo, fontStyle: 'italic', fontSize: 26, color: '#4d3b22' }}>Carte schématique originale · pas à l’échelle</div>
+      <div style={{ position: 'absolute', right: 36, bottom: 12, fontFamily: F.corpo, fontStyle: 'italic', fontSize: 22, color: '#4d3b22' }}>Carte schématique originale · pas à l’échelle</div>
     </AbsoluteFill>
   );
 };
@@ -96,13 +96,8 @@ const Mapa = ({ plano }) => {
 const Numero = ({ plano }) => {
   const h = HUDS[plano.id];
   if (!h) throw new Error(`sem HUD configurado para ${plano.id}`);
-  if (h.kind === 'istari') return <TabelaIstari plano={plano} />;
-  if (h.kind === 'seta') return <SetaMissao plano={plano} />;
-  if (h.kind === 'appels') {
-    const ac = h.cfg.acende.map((x) => (x == null ? null : x < 1 ? Math.floor(x * plano.dur) : x));
-    return <Appels cfg={{ ...h.cfg, acende: ac }} plano={plano} />;
-  }
-  return <HUD.Quadro cfg={h.cfg} plano={plano} />;
+  if (h.kind === 'anos') return <HUD.Anos cfg={h.cfg} plano={plano} />;
+  return <HUD.Placar cfg={h.cfg} plano={plano} />;
 };
 
 const Plano = ({ plano, idx }) => {
@@ -138,7 +133,7 @@ const Fim = () => {
   return <AbsoluteFill style={{ background: '#000', opacity: a }} />;
 };
 
-export const Radagast = () => (
+export const Gandalf = () => (
   <AbsoluteFill style={{ background: '#000' }}>
     {timeline.planos.map((p, i) => {
       const xf = i ? XF : 0;

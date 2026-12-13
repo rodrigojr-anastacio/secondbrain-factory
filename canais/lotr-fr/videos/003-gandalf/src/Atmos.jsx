@@ -2,10 +2,11 @@ import React from 'react';
 import { AbsoluteFill, interpolate, random, useCurrentFrame } from 'remotion';
 
 // Atmosfera por camadas de código (determinística, sem parallax e sem vídeo de IA): bíblia v2 / visual.md.
+import LUM from './lum.json';
 const W = 1920, H = 1080;
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 const wrapX = (x, span) => ((x % span) + span) % span;
-const MOON = { I004: [0.73, 0.1], I044: [0.6, 0.1], I045: [0.6, 0.1], I046: [0.45, 0.1], I043: [0.5, 0.1], I042: [0.5, 0.12], I003: [0.5, 0.1] };
+const MOON = { I091: [0.5, 0.1] };
 
 const Dust = ({ seed, n = 46 }) => {
   const f = useCurrentFrame();
@@ -185,7 +186,7 @@ const Rain = ({ seed, dur }) => {
 export const Atmos = ({ tags, seed, img, dur }) => {
   const t = (tags || '').toLowerCase();
   if (!t || t === 'nenhuma') return null;
-  const dark = t.includes('lua') || ['I004', 'I044', 'I045', 'I046', 'I043', 'I042'].includes(img);
+  const dark = t.includes('lua') || (LUM[img] ?? 1) < 0.3;
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
       {t.includes('nuvens') && <Clouds seed={seed} dark={dark} />}

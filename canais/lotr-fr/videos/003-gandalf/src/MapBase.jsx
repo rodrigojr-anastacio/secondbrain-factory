@@ -42,6 +42,12 @@ export const VIEWS = {
   sentinelas: { c: [880, 330], z: 1.6 },
   rb: { c: [1640, 480], z: 1.15 },
   rb_wide: { c: [1700, 480], z: 0.92 },
+  estrelas: { c: [1300, 520], z: 0.8 },
+  erebor: { c: [1760, 400], z: 1.35 },
+  dg_mordor: { c: [1950, 740], z: 0.95 },
+  aman: { c: [560, 1120], z: 1.0 },
+  mundo: { c: [1200, 780], z: 0.7 },
+  eriador_l: { c: [1560, 500], z: 1.2 },
 };
 
 // Coastline (sea to the west/south). PRE = before the War of Wrath; POST = Beleriand drowned, Gulf of Lhûn.
@@ -98,6 +104,17 @@ const Mountains = ({ pts, size = 22, seed }) => (
   </g>
 );
 
+const alongPath = (pts, t) => {
+  const segs = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i][0], p[1] - pts[i][1]));
+  const tot = segs.reduce((a, b) => a + b, 0);
+  let d = Math.max(0, Math.min(1, t)) * tot;
+  for (let i = 0; i < segs.length; i++) {
+    if (d <= segs[i] || i === segs.length - 1) { const u = segs[i] ? d / segs[i] : 0; return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * u, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * u]; }
+    d -= segs[i];
+  }
+  return pts[0];
+};
+
 const star = (cx, cy, r1, r2) => {
   const pts = [];
   for (let i = 0; i < 10; i++) {
@@ -127,7 +144,7 @@ export const MapBase = ({ shot, fonts }) => {
 
   const sinkT = shot.sink ? interpolate(f, [15, Math.max(30, D * 0.75)], [0, 1], { ...clamp, easing: EASE }) : shot.sunk ? 1 : 0;
   const coast = lerpPts(PRE, POST, sinkT);
-  const seaD = smooth(coast) + ' L0 1500 L0 0 Z';
+  const seaD = smooth(coast) + ' L1700 4500 L-2000 4500 L-2000 -3000 L600 -3000 Z';
   const coastD = smooth(coast);
 
   const show = shot.show === 'all' ? Object.keys(CITIES).filter((k) => !['lindon', 'eregion', 'annuminas', 'armenelos'].includes(k)) : shot.show || [];
@@ -184,11 +201,13 @@ export const MapBase = ({ shot, fonts }) => {
           <Mountains pts={Array.from({ length: 19 }, (_, i) => [870 + Math.cos((i / 18) * Math.PI * 2) * 62, 320 + Math.sin((i / 18) * Math.PI * 2) * 52])} size={14} seed="ech" />
         </g>
         {/* region labels */}
+        {!shot.nolabels && <>
         <g opacity={1 - sinkT}><Label x={820} y={700} text="BELERIAND" size={30 * s} italic spacing={10 * s} font={fonts.title} color="#5a4630" /></g>
         <Label x={1400} y={300} text="ERIADOR" size={30 * s} italic spacing={10 * s} font={fonts.title} color="#5a4630" />
         <Label x={1690} y={1110} text="GONDOR" size={26 * s} italic spacing={8 * s} font={fonts.title} color="#5a4630" />
         <Label x={2160} y={1080} text="MORDOR" size={26 * s} italic spacing={8 * s} font={fonts.title} color="#5a4630" />
         <Label x={sinkT > 0.5 ? 760 : 380} y={420} text="BELEGAER" size={28 * s} italic spacing={12 * s} font={fonts.title} color="#4d6466" />
+        </>}
         {showNumenor && <g opacity={1 - numSink}><Label x={380} y={1415} text="NÚMENOR" size={26 * s} italic spacing={8 * s} font={fonts.title} color="#5a4630" /></g>}
         {/* route of the crown */}
         {route && (() => {
@@ -262,6 +281,28 @@ export const MapBase = ({ shot, fonts }) => {
               </g>
             );
           }
+          if (e.type === 'shadow') { // sombra que se espalha (floresta / fortaleza)
+            const tt = interpolate(f, [t0, e.to || D - 10], [0, 1], { ...clamp, easing: EASE });
+            return (
+              <g key={i}>
+                <defs><radialGradient id={`shg${i}`}><stop offset="0%" stopColor={e.color || '#1d2a16'} stopOpacity="0.78" /><stop offset="70%" stopColor={e.color || '#1d2a16'} stopOpacity="0.45" /><stop offset="100%" stopColor={e.color || '#1d2a16'} stopOpacity="0" /></radialGradient></defs>
+                <circle cx={e.p[0]} cy={e.p[1]} r={(e.r0 || 10) + ((e.r1 || 200) - (e.r0 || 10)) * tt} fill={`url(#shg${i})`} opacity={tt > 0 ? 1 : 0} />
+              </g>
+            );
+          }
+          if (e.type === 'ship') { // barquinho que avança por uma rota
+            const tt = interpolate(f, [t0, e.to || D - 8], [0, 1], { ...clamp, easing: EASE });
+            const [x, y] = alongPath(e.pts, tt);
+            return (
+              <g key={i} opacity={tt > 0 ? 1 : 0}>
+                <path d={smooth(e.pts)} fill="none" stroke="#2f4a55" strokeWidth={3.5 * s} strokeDasharray={`${4 * s} ${12 * s}`} strokeLinecap="round" opacity={0.7} />
+                <g transform={`translate(${x} ${y}) scale(${s * 1.5})`}>
+                  <path d="M-16 6 L16 6 L10 14 L-10 14 Z" fill="#f3ead2" stroke={INK} strokeWidth={2.4} strokeLinejoin="round" />
+                  <path d="M0 -22 L0 6 M0 -22 L14 2 L0 2 Z" fill="#f3ead2" stroke={INK} strokeWidth={2.4} strokeLinejoin="round" />
+                </g>
+              </g>
+            );
+          }
           if (e.type === 'dots') { // pontos que se espalham de e.from para cada alvo
             return (
               <g key={i}>
@@ -300,6 +341,15 @@ export const MapBase = ({ shot, fonts }) => {
           );
         })}
       </g>
+      {shot.night && (
+        <g>
+          <rect x={0} y={0} width={1920} height={1080} fill="rgba(14,22,58,.5)" />
+          {Array.from({ length: 90 }, (_, i) => (
+            <circle key={i} cx={random(`sx${i}`) * 1920} cy={random(`sy${i}`) * 1080} r={1.2 + random(`sr${i}`) * 2.2} fill="#fff7dc"
+              opacity={0.35 + 0.65 * Math.abs(Math.sin(f / (20 + random(`st${i}`) * 40) + i))} />
+          ))}
+        </g>
+      )}
     </svg>
   );
 };
