@@ -1,0 +1,105 @@
+[0:00] Trying to connect ChatGBT to click up salesforce, claveo or air table. Well, you've probably hit
+[0:05] this roadblock, please enter your open AI API key. And that's usually where people get stuck
+[0:11] because they already have ChatGBT, they might even be paying for plus yet somehow this software is
+[0:16] asking for a key that they didn't even know existed. So naturally, the questions start,
+[0:21] where do I find it? What is it? Is it included in my plan? Do I need to pay extra? In this
+[0:26] video, I'll answer those questions and show you exactly how to generate an API key in ChatGBT,
+[0:32] what to use it for, and how to connect with the rest of your tech stack.
+[0:36] Before we create an API key, let's take a look at what's actually happening here. Now,
+[0:40] you should think of an API key as a secure digital password. It allows another application
+[0:46] to chat with ChatGBT on your behalf. When you are using ChatGBT through the website,
+[0:51] the browser, you're typing directly into ChatGBT. But when you are using tools or your own software,
+[0:57] you need a secure way to connect those systems. And that's what an API key does. It proves that
+[1:03] the request is coming from you and your account, which proves that it is authorized to interact
+[1:08] with your open AI services. In simple terms, it's like giving a trusted system permission
+[1:14] to speak to ChatGBT for you, or a digital key that unlocks access. Now an API key isn't
+[1:19] limited to ChatGBT, you can connect your Clavio to your Salesforce, your Salesforce to your Airtable,
+[1:24] your Airtable to your Slack. This enables you to connect all of your disconnected apps into one
+[1:30] cohesive ecosystem. But you're probably now wondering, do I need an API key for ChatGBT?
+[1:35] Well, this is an important distinction. If you are just using ChatGBT through the website,
+[1:40] through your browser, well, no, you don't need an API key. Your ChatGBT subscription and API
+[1:46] usage are actually separate products. Many people assume that because they pay for ChatGBT plus,
+[1:51] they automatically have API access. But that's not how it works. The API platform has its
+[1:57] own billing and usage system. And you only need an API key when you connect your ChatGBT
+[2:02] to other services, other apps, other systems. For example, if you're trying to connect
+[2:07] ChatGBT to Zapier, make NAN, air table, click up or a custom application, that's when you'll
+[2:13] need an API key. So let's look at the process. You will need to navigate to the OpenAI platform.
+[2:19] I left the link in the description of this video below. So go there. And it's here that
+[2:22] you will see API keys over in the left side panel. That's the place that you can create
+[2:27] and manage your keys. So we're going to create a new secret key. We won't use that old one.
+[2:32] You'll be presented with a few options. Now the first is the name of your key.
+[2:36] And while this is optional, I highly recommend giving your key a descriptive name.
+[2:40] Say for instance, you're connecting OpenAI to air table, you might call it air table
+[2:45] integration or air table ChatGBT. For this, I'm connecting it to Zapier. So I'm going to call it
+[2:50] Zapier integration. Now if you're building a customer support assistant, well, a great name
+[2:55] for it would be customer support bot. Naming your keys properly makes it
+[2:58] significantly easier to manage and organize later, especially if you're creating
+[3:03] multiple workflows. Next, you'll choose which project the key belongs to. And for most
+[3:08] people getting started, the default project is more than enough. It's perfectly fine. However,
+[3:12] if you are managing multiple system, multiple workflows, teams or businesses,
+[3:16] creating separate projects, well, that can help usage keep organized and make troubleshooting
+[3:20] much easier. Then you'll see the permission settings. Now for most integrations and
+[3:25] automation platforms, you'll typically select the permissions required for that workflow.
+[3:29] If you're just testing and learning, users choose all permissions to get started quickly.
+[3:34] I'll leave in the description of this video some helpful resources so you can better
+[3:37] understand the settings there. Once you're happy with your settings, it's time to create your
+[3:41] secret key. Open AI will then generate your key once you click the button. And this is the part
+[3:45] that catches a lot of people out. You will only be shown the full key once after you close this
+[3:50] window, open AI won't display it again. So make sure you copy it immediately and store it
+[3:56] somewhere secure somewhere safe, like one password or another password manages the best
+[4:01] option. You want to treat this like a password because if anyone has access to your API key,
+[4:06] well, they're able to make changes on your behalf and are given that authorized access
+[4:11] before your API key can actually be used, you'll also need to set up or add a payment method.
+[4:17] Remember, API usage works on a pay as you go model that is separate from any of your
+[4:22] Chatchapiti plans. Unlike a fixed subscription, you're charged on the base of how much you
+[4:28] use your API, how much you use in your workflows. So for most businesses and automations,
+[4:34] it's surprisingly low. However, you will want to keep an eye on your usage so you don't get any
+[4:38] nasty surprises down the line. So now that you have your API key, where do you actually use it?
+[4:43] Typically, you'll paste it into another platform that's integrating with open AI. Once connected,
+[4:48] those systems can send requests to Chatchapiti automatically, without you having to manually
+[4:53] log in and type prompts every time. So let's look at a practical example. Let's imagine that a
+[4:58] lead inquiry comes through your website. Traditionally, someone on your team would
+[5:01] have to look at that inquiry, determine who should follow up if they actually suit and they
+[5:05] qualify and manually create tasks or update your CRM with an AI powered workflow bringing Chatchapiti
+[5:12] into the process. Well, that inquiry being submitted through the form can be sent to
+[5:16] Chatchapiti for your open AI's API or Zapier like we just looked at. Chatchapiti can then
+[5:22] generate a summary of the inquiry, identify the customer's needs, categorize the lead by
+[5:27] service type, assess potential value, and even create recommended next steps for your sales team.
+[5:32] The results can then be written directly back into your CRM, your air table, your ClickUp,
+[5:37] your database. And along with that follow up tasks would automatically be assigned to the
+[5:42] appropriate team. A billing question could be routed to finance, a bug report can be
+[5:47] escalated to product. A feature request could be sent to engineering, all automatically.
+[5:53] It's the kind of workflows businesses are building every day with platforms like Zapier,
+[5:57] Make, Pipedream and N8n. And it's exactly what an API key enables. It acts as the secure connection
+[6:04] between your software and open AI, allowing applications to send information, receive
+[6:09] generated responses, and become part of a larger automated business process. Most people
+[6:14] see an API key and think it's just another technical requirement, but it's the gateway to
+[6:19] automation and AI powered workflows. Once you have access to the API, you're no longer limited
+[6:25] to typing questions into Chatchapiti. You can start embedding AI into your business processes,
+[6:31] content creation, client onboarding, customer support, data processing, reporting. The API is
+[6:37] what allows Chatchapiti to become part of your systems, rather than just another tool you
+[6:42] open in your browser. Another exciting opportunity is using Chatchapiti in an MCP, a model
+[6:48] context protocol. MCP is quickly becoming one of the most important developments in the AI space.
+[6:54] And that's because it allows an AI model, Chatchapiti, to connect to external tools and services in a
+[7:00] standardized way. Think of it like giving Chatchapiti extended capabilities beyond just
+[7:05] providing you with text. For example, Chatchapiti could connect to Zapier through MCP. And once
+[7:09] connected, it can understand what tools are available and request actions across thousands
+[7:14] of connected apps that might include creating tasks and click up updating CRM records in HubSpot
+[7:20] and adding records to your air table ticketing system or triggering business workflows, instead
+[7:25] of building a custom integration for every application. And MCP provides a common framework
+[7:31] that allows Chatchapiti to interact with those systems through supported MCP service.
+[7:36] And this is where things start to move on beyond traditional automation, because rather than
+[7:40] creating a fixed workflow with predefined steps like we saw earlier, Chatchapiti can
+[7:45] dynamically determine which tools to use based on the task is trying to complete and your API key
+[7:51] will that is what allows your systems to communicate and interact with Chatchapiti creating
+[7:56] an API key with Chatchapiti takes a matter of minutes, but it opens up a world of possibilities.
+[8:01] Just remember that Chatchapiti subscriptions and API access are separate. You can create your
+[8:06] key through the open AI developer platform, you never should share it publicly. And you'll use it
+[8:11] to connect open AI with your automation tools and the rest of your business systems. Once you are
+[8:16] ready to start saving hours and building out automated workflows, go ahead and create your
+[8:21] API key to connect your systems. If you and your team are looking for help in connecting
+[8:26] your disconnected systems, or you're looking to streamline and automate parts of your business
+[8:31] operations, well, we can help at automation helpers, I've left a link in the description of this video
+[8:36] where you can get a completely free 30 minute consultation with one of our experts. So go
+[8:42] ahead and learn how we can get into your business, understand how it works and build
+[8:46] better systems that unblock your bottlenecks.

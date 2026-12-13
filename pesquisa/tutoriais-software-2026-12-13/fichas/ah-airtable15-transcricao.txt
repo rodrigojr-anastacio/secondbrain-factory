@@ -1,0 +1,134 @@
+[0:00] If you are trying to keep track of tasks, clients, or projects across your spreadsheets,
+[0:05] notes, or random tools, it gets messy fast. That's where Airtable comes in. It's powerful,
+[0:12] flexible, but when you first open it, it isn't exactly obvious how you actually use it. So,
+[0:18] in the next 15 minutes, I'm going to show you exactly how Airtable works. And together,
+[0:23] we'll build something along the way so that it makes sense. By the end of this video,
+[0:28] you'll know how to organize your work, structure your data, and build something in Airtable
+[0:33] that you can actually use. Hey then, I'm Alex Knowles from AutomationHelpers.com,
+[0:38] and we spend a lot of time helping people implement tools like Airtable properly,
+[0:43] because once it's set up right, everything becomes easier to manage. Before we jump in,
+[0:49] here's the key thing that most people miss. Airtable looks like a spreadsheet,
+[0:54] but it doesn't behave like one. Instead of just storing your information,
+[0:59] you're actually building a system, a place where everything can be structured, connected,
+[1:04] and even automated. So rather than trying to learn every feature up front, we are going to
+[1:10] take a different approach. We will build as we go, and I'll only explain things as they matter.
+[1:16] So by the end of this video, you won't only know what Airtable does,
+[1:20] you'll understand how to use it. So let's start off. What actually is Airtable?
+[1:26] The easiest way to think about this is it looks like a spreadsheet, but it works more like a
+[1:32] database. Now that might sound technical, but here's what I actually mean. In a spreadsheet,
+[1:37] you're mostly just storing information, rows, columns, and a lot of manual organization.
+[1:42] And that's how most people manage their work, adding formulas, organizing things themselves,
+[1:48] and it works until things start to get messy. Airtable takes that same idea, but instead of
+[1:54] just storing data, you structure it so everything stays organized, connected, and easier to manage.
+[2:00] And that's why people use Airtable to track clients, manage projects, or run internal
+[2:06] workflows, because everything stays clean and connected without the manual effort.
+[2:11] Let's start simple. Now, here we are in our Airtable workspace, and we're going to create
+[2:16] a base. A base is where your work lives. That could be the entire work of your business or company or
+[2:23] a department specific base. Now, we're going to create a base for our sales team. So it will
+[2:29] create it. And once you open your base, you'll see your first table. Now, at first glance,
+[2:35] this looks like a spreadsheet. You've got rows and columns. And that's intentional.
+[2:41] But here's where things start to work differently. Each row in Airtable is called a record, a single
+[2:48] item like a person or a task. And each column is a field, which defines what kind of information
+[2:56] you are storing. Let's rename this table contacts. And this will just be a simple
+[3:01] list of people. Nothing complicated. Now we will add our fields. We'll keep it practical to start.
+[3:08] Name, email, company, and status. And this is where Airtable starts to separate itself from
+[3:18] a normal spreadsheet, because each of these fields has a type. So instead of typing anything
+[3:25] anywhere, you can define exactly what kind of data goes into each color. Now, yes,
+[3:30] this is possible to do with the spreadsheet. However, we can take it much further with
+[3:35] Airtable because in Airtable, each of these fields or column has a field type. So instead
+[3:41] of typing anything anywhere, you can define what kind of data goes into each color. For example,
+[3:48] the status field, instead of leaving it as plain text, we have it as a single select field.
+[3:53] Now, you can define options like lead, contacted or client. Instead of messy, inconsistent data,
+[4:01] everything stays clean and structured automatically. Now to show you where Airtable really becomes
+[4:07] powerful, I've gone ahead and behind the scenes, I've added two more tables to our base. We've
+[4:12] got contacts, deals and tasks. And this is where Airtable starts to move beyond a spreadsheet,
+[4:19] because instead of keeping everything in one place in one table, you can separate different
+[4:24] types of information, but still have them connected together. That means instead of
+[4:29] your team duplicating information, everything continues to stay connected. You can click into
+[4:35] a contact and instantly see all related deals or tasks to that contact. And this is the key shift
+[4:41] here. Your data isn't just stored, it's related. And once you have that data structure in place,
+[4:47] that's where things start to become really useful, because you don't have just one single way
+[4:53] of viewing that data. Like for example, right now, we're looking at everything in our table.
+[4:58] In a grid view, like a spreadsheet, but we can switch to a different view. Let's change this to
+[5:04] a Kanban view based on the status. And now instead of a list, you've got a visual pipeline. You can
+[5:11] see exactly where everything sits, move between stages and track progress at a glance. Same data,
+[5:19] completely different way of interacting with it. And that's the key idea behind views in Airtable.
+[5:24] With views in Airtable, you're not creating multiple data. You're just changing the way that you
+[5:29] view and interact with it. So depending on what you're doing, you might use a grid view to organize
+[5:34] info, a Kanban view to manage progress and pipelines, or a calendar view to track deadlines.
+[5:40] Same data, completely different way of interacting with it. And once you are working with more
+[5:45] structured data, this becomes really useful. But this goes beyond just having different views,
+[5:51] because you can also filter the data that you have available. For example, you might only want to see
+[5:57] deals that are currently active, or contacts that are assigned to a certain sales person. So instead
+[6:04] of scrolling through everything, all of your data, you can just apply a filter. And now you're
+[6:10] looking at what actually matters. You also have the ability to save different views with those
+[6:16] filters. So you might have multiple grid views or Kanban views that are there to achieve certain
+[6:23] things. The important thing here to remember is that you are not changing that underlying data,
+[6:28] you're just changing what you are looking at. Like here, we might have different Kanban views
+[6:33] depending on the quarter or different grid views for each sales person that keeps everything
+[6:38] running smoothly and focused. So between views and filters, you have the ability to change
+[6:44] how you interact with that data, depending on what you are trying to achieve. And once you
+[6:49] have your data structured and easy to work with, this is where Airtable can start doing things
+[6:55] for you. So between views and filters, you already have a lot of control over how you manage and
+[7:01] view your data. And at this point, you already have something genuinely usable in your Airtable
+[7:07] base. You can organize information, track progress and focus on exactly what matters all in one place.
+[7:14] But we can take this a step further still, because once you've got structured data that is easy to
+[7:20] work with, this is where Airtable can start doing things for you. Instead of manually updating
+[7:26] everything like you would in a spreadsheet, you can set up automations, simple or advanced.
+[7:33] For example, when a deal moves to contacted, you could automatically trigger a follow up reminder,
+[7:40] you could notify your sales team through a Slack message, or you could update another
+[7:45] field in the background or even another table in your base. The key thing here is,
+[7:50] you don't need to overcomplicate it. Airtable gives you the tools to set up automated
+[7:55] workflows, even a simple automation like this one can save you time and allow you or your
+[8:01] team to focus on the more important aspects of your business, making sure things don't slip
+[8:06] through the cracks, and your team are always aware and focused. So instead of constantly
+[8:11] managing your system, your system is there for you to manage your work. So what have we
+[8:16] actually achieved here? Well, we didn't just build a few tables. We actually built a working
+[8:22] system. We structured our data so it stays clean and consistent. We connected different
+[8:26] pieces of information together, we use views and filters to interact with that data in different
+[8:32] ways. And we added automation to make it easier to manage. And that's really what Airtable is,
+[8:37] not just a spreadsheet, but a better way to organize your work and your data. And this is
+[8:43] just the foundation of what Airtable is capable of, because there's a lot more that you can
+[8:48] build on top of this, you can create custom interfaces for different users, build forms
+[8:52] to collect data, use formulas to calculate and transform information and create more advanced
+[8:58] automations as your workflows grow. But the key thing to take away is everything is built
+[9:03] on top of what you've just seen. So now that you understand how Airtable works,
+[9:08] let's look at how you'd actually use this day to day. Most of the time, you're not thinking
+[9:12] about tables or fields. You're thinking about how to interact with the system that you've
+[9:17] built. For example, you might come in and add a new contact, update the status of a deal or move
+[9:24] something through the pipeline. But because Airtable is able to connect with the rest of your tech stack,
+[9:29] you wouldn't need to come in and add a contact. Perhaps you're using an Airtable form that
+[9:34] automatically brings that data in. Or you've connected a form builder like fill out or type
+[9:40] form so that that data automatically pulls into your contacts table. And that's the real win
+[9:45] here is that Airtable isn't a system that's stuck within itself. It has the ability to connect
+[9:51] with the rest of your tools. And because everything is connected, you're not wasting time jumping
+[9:56] between different tabs and different platforms. You're working in one place where everything
+[10:01] stays organized. And that's the goal of most businesses, not just to store information,
+[10:06] but to make it easier to manage and act on. So now that you understand how this works,
+[10:11] let's also talk about the different ways that people are utilizing Airtable because this same
+[10:16] structure can be adapted to almost any use case. For example, you could use it as a CRM like we have
+[10:22] tracking leads, clients, deals and tasks or in one place, or for project management,
+[10:28] organizing your tasks, assigning work and tracking progress across a team. You could
+[10:33] also use it for content planning, managing ideas, status and keeping everything organized,
+[10:39] or internal workflows, things like hiring pipelines, onboarding processes, SOPs or approvals. And in each
+[10:47] use case, the setup is very similar fundamentally. You've got structured data, connected information,
+[10:53] different views and automations. You were just changing what that data represents.
+[10:59] That's really the power of Airtable. It adapts to how you work instead of forcing you into
+[11:04] a fixed system. So once you understand those fundamentals, you're not just learning a tool,
+[11:09] you are learning how to build your own systems. But something else that we should touch on is,
+[11:15] why Airtable over other tools? Most tools force you into a specific way of working. If you've
+[11:21] used things like CRMs or project management tools before, you've probably noticed this,
+[11:27] they come with a predefined structure, and you have to adapt to how they are built. Sometimes
+[11:32] that works, but often it doesn't quite fit what you need. What makes Airtable different, you have
+[11:37] configurability with functionality. You're building your own system based on how you actually work.
+[11:43] So instead of changing your process to fit the tool, the tool adapts to your process. With Airtable,
+[11:50] you choose what fields you want, whether that's text, dropdowns, dates, checkboxes or custom
+[11:56] fields. Whatever makes sense for your workflow, you decide how your data is structured, how things
+[12:02] connect and how the process works. And that's usually where tools start to break down when your
+[12:07] process doesn't quite fit the system. But if you want to go deeper into Airtable, make sure to
+[12:12] subscribe to this channel, because we release content on learning Airtable weekly. We also
+[12:17] have a playlist. If you want to go ahead and check that out, I've made sure to leave a link
+[12:21] to it in the description of this video. And if you're at the point that your business needs
+[12:26] help setting something up that really works for your unique business needs, well, then don't
+[12:31] hesitate to reach out to us at automationhelpers.com, where our team of experts are offering a free
+[12:37] 30 minute consultation. So book yours today.

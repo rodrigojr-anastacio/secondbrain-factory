@@ -1,0 +1,156 @@
+[0:00] What if I told you that you could turn the Excel spreadsheet your business relies on
+[0:04] into a fully functional app in less than 10 minutes? No coding, no development team and no
+[0:10] starting from scratch. Today I'm going to show you exactly how you can do it and why your Excel
+[0:16] spreadsheet is already much closer to becoming an app than you probably think. If you are like
+[0:21] most business owners there's probably a spreadsheet that you and your team open
+[0:25] every single day. Maybe it's a spreadsheet where you track your customers and sales,
+[0:30] maybe it's your quoting system, maybe your job management, maybe it's a spreadsheet that somehow
+[0:36] ended up running half your business. Now it probably didn't start that way. You added some
+[0:40] columns, a few rows, some formulas and before you knew it that spreadsheet became one of the most
+[0:46] important tools in your business. So today I'm going to show you how you can take an Excel
+[0:51] spreadsheet like this one where you and your team manage your work and build a fully functional app
+[0:56] like this, giving you better visibility and a more focused way of getting your work done.
+[1:02] Not to mention that it removes those manual tedious tasks that were holding your team back
+[1:06] so that they can now focus on the more important aspects of your business. And the best part
+[1:11] is that you can access your app from your work at your home office, sitting at your desk
+[1:16] or even from your mobile phone as a progressive web app. So let's get started.
+[1:21] The AI app builder we are using today is Zyte. We have spent a lot of time testing different
+[1:27] AI app builders and for internal business applications like this, Zyte has become the
+[1:32] clear winner. What sets Zyte apart from the competitors is that it doesn't just
+[1:36] generate a nice to look at interface. Zyte understands proper business workflows and
+[1:41] processes. And that's exactly what we are building today. An internal business application
+[1:46] that helps you and your team get more done. Now I've left the link in the description of this
+[1:51] video. So go ahead and get started with Zyte and you can follow along. Now the first thing we need
+[1:55] to do is to connect our Excel workbook, our spreadsheet with Zyte. If we jump into Zyte
+[2:01] and select integrations down here, we'll notice that it's not a currently supported platform.
+[2:06] If you're running your business through Airtable, Google Sheets, Notion, well,
+[2:11] lucky days, you're able to use that as your data source without building a new database.
+[2:15] So firstly, what we want to do is jump into Excel and we'll need to export this sheet. You'll
+[2:21] need to export your spreadsheet, the sheet where you get your work done. That's pretty
+[2:25] simple. We select file, export, and then download it as a CSV. I've already done this,
+[2:31] but you'll want to upload the CSV file by selecting the plus icon and uploading an
+[2:35] attachment. Next, it's time to prompt the AI model. Now with the magic of video editing,
+[2:41] I've already included this, but you want to ensure that your prompt is solid so that you can give
+[2:46] Zyte the best understanding of the business processes, the workflows and the application
+[2:51] that you want generated. I'll quickly touch on some points in what I have, but don't worry,
+[2:56] I've left a link in the description of this video so that you can get this exact prompt.
+[3:00] Create a modern responsive job management app using the attached Excel workbook as the primary
+[3:05] data source. The application should be designed for small to medium sized service businesses,
+[3:10] such as electricians, plumbers, HVAC, yada yada. Here we've got a primary goal. What's the
+[3:16] real focus? Well, we want to replace this spreadsheet with an easy to use application
+[3:21] while preserving all of the existing business data and relationships. The app should work
+[3:26] equally well on desktop, tablet and mobile devices and be installable as a progressive
+[3:31] web app. I'll touch on this later in the video. Here we've got our core modules, our dashboard,
+[3:37] which will include total jobs, scheduled jobs currently in progress, completed, overdue jobs.
+[3:43] We also need to include charts where appropriate. And within jobs, we need to be able to,
+[3:48] that is a separate tab, we're prompting, we need jobs as a separate tab. We need to
+[3:52] view all jobs, search jobs, filtered by technicians, status, priority, etc. Each job,
+[3:58] when we highlight or bring it up as an individual item or record should show the job number,
+[4:03] customer address, we're bringing in and we're highlighting what data we want to see from
+[4:08] our spreadsheet in the application. Now I'm not going to dive too deep into this again,
+[4:12] you can view this prompt down below. But we've also selected to plan first. Well,
+[4:18] you can jump straight into a build, pump this out, and so I will begin building the
+[4:22] application for you. Or we can be responsible and take a planning step first. So before Zyde
+[4:28] actually begins building the application, it's going to check with us if what it's going to
+[4:32] build is what we have asked for. Now this is going to take several minutes, looking at three
+[4:37] to five minutes, it will usually come back with some questions prompting us to respond.
+[4:42] Or we will see a fully build plan. Okay, so I've actually lied because this took a matter of
+[4:49] 30 seconds, perhaps a minute tops. And we can already see the plan starting. The dashboard
+[4:54] will be the landing page show key metrics and recent activity at a glance. It's going to
+[4:59] sketch a preview of that. Here we can see total jobs scheduled today live metrics cards.
+[5:04] And the great thing about the planning functionality or feature is that we can
+[5:08] actually jump into each of these individual plan cards or chapters and reference and decide
+[5:15] what we want to have changed. We've got the jobs list coming, and we'll come back once the rest
+[5:20] of the plan has been generated. Okay, so that bill plan took two minutes and 10 seconds to
+[5:26] generate. Now I should probably use slide as better terminology for each of these cards.
+[5:32] We can jump in and reference or edit them directly. Or if we're happy with the bill
+[5:36] plan, we can go ahead and build. We can see that it's cut that up into eight separate slides.
+[5:41] We've got the field flow, which is the name of our application custom theme. We've got no theme
+[5:46] picture. We've got dashboard. We've got the jobs list. We've got job details when we're
+[5:51] opening those individual jobs, the ability to edit or create a new job. We've got a form here.
+[5:57] We've also got customers, the customer directory, we asked to be able to see that the
+[6:02] technicians who's getting the jobs done for us, the data and rules or data, depending on how you
+[6:07] pronounce that. And from there, I'm pretty happy with what we have, but I will quickly touch on this.
+[6:13] So you're running everything through an Excel spreadsheet. Perhaps it's time to move it
+[6:17] over to an application. Now we could set this up so it connects directly through Excel,
+[6:23] or we could lean on Zeit databases to get the job done for us and move our information
+[6:28] from Excel, which can be clunky, hard to use and misinterpreted into the database that Zeit
+[6:35] offers. So we're going to select a build plan. And then we'll take a look at what that database
+[6:40] actually looks like. Now it's going ahead and creating the app for us. We just need to approve
+[6:45] some prompts from the AI model. So here's another prompt. We're being asked if we want
+[6:49] this application to be accessible via the web, or only those in our organization,
+[6:54] only users that have access to our site account. We're going to select accept,
+[7:00] because we only want this to be an internal tool. However, if you do want to share it to the web,
+[7:05] Zeit offers user authentication roles and permissions, so you can decide how and who
+[7:11] actually has access to your application. I've made sure to leave in the description of this
+[7:15] video some helpful materials on the best way that you can use Zeit for security permissions
+[7:20] and to share with the rest of your team. Now while we wait for Zeit to build that out,
+[7:24] I want to mention that this is an exceptional way for those that aren't tech savvy to start
+[7:28] building internal software for their business. You understand your business processes,
+[7:34] your workflows, but you're struggling with the tools that are out there. Not only that,
+[7:39] you're having to pay hefty subscriptions to mold your business processes into a system or
+[7:45] software doesn't really work for you. And that's where Zeit comes in. You're able to mold
+[7:50] or change the software to suit your preexisting processes. Okay, here we can see we're being
+[7:57] asked to perform actions, which is bringing all the data in from our Excel workbook or our Excel
+[8:02] spreadsheet. Now, of course, depending on the complexity of the application, the software
+[8:07] that you want to build, and the data source that you're using, your Excel workbook, your
+[8:12] spreadsheet worksheets, well, that's going to determine how long it actually takes for Zeit
+[8:18] to build the application. But we can see here that we've actually had a finalized build. It's
+[8:23] just going to load for us. There we can see it's loading and time check. That was a total of seven
+[8:30] minutes and 55 seconds, of course, with some prompts in between. But here we can see let's
+[8:37] actually take this to full screen. We've got a fully functional and amazing visual
+[8:43] workbook that is now an application. Here we can see we've got our dashboard, our total job
+[8:49] scheduled for today in progress completed. And all of this is pulling out of the data from our
+[8:54] Excel spreadsheet. Here we can see recent jobs, we've got some graphs, we've got interactive layers.
+[9:00] If we jump into jobs, let's select that, waiting for it to load. Here we can see,
+[9:04] can we open these? Yep, now we have individual jobs shown with the details,
+[9:09] we're able to edit those, change the status, our customers directory, let's check it out. Here we
+[9:14] can see, Habitantal, right street care, let's open that. And there we can see, wow, how awesome
+[9:21] is that way, we're able to see completed jobs, technicians, those who are working on our behalf.
+[9:27] Amazing, here we go, we've got Sarah with a total of three to act in one done,
+[9:31] Chris with three, we can search jobs customers up here. That is from the first prompt,
+[9:37] a fully functional app ready for our team to use. But it doesn't stop there. Because at any time,
+[9:43] you're able to improve on the app that you built by using the AI model. Here we can select to just
+[9:48] build straightaway jump back into that plan mode or converse with Zeit in order to understand and
+[9:54] decide on what prompts we want to run. If you don't like the design, well, that's easy enough,
+[9:58] you can jump in and change how your application looks, you can select elements and then
+[10:03] define how you want those elements to change. You also have workflows which enable you to build out
+[10:09] automated processes, automated workflows. Perhaps once you have a job completed, you can connect
+[10:16] your application to Slack or to Gmail and send a notification to the technician, the right team
+[10:21] member and the client itself. Now databases is something we wanted to discuss. Here we can
+[10:27] see we've got our customers, our technicians and our jobs. Yeah, we've got jobs, customers,
+[10:33] technicians and the dashboard that we had built out. What do you think? Do we think we've got
+[10:37] an improvement there? Let me jump back out to app. Let me remove there. And we'll go back to
+[10:44] I think that's an improvement. But we'll take a look at databases. Now, unlike our
+[10:49] Excel spreadsheet, unlike our workbook, we also have the ability to bring in linked
+[10:54] records. So here we can see customers, we've also got jobs. So this is a linked
+[10:58] field. This is connected directly to our jobs table, which is what we call. And within jobs,
+[11:04] we're linking to our customers and our technicians. I'll also leave in the description of this video
+[11:10] the fields that are supported by ZYTE. So you'll want to go ahead and check those out. Now
+[11:14] users is something I quickly mentioned. Again, there'll be some helpful material in the
+[11:18] description here. This is where we can define who actually has access to this application as
+[11:22] well as the role that they have or defining the role. So you'll want to go ahead and sign up for
+[11:28] ZYTE today so that you can start building software and applications for your business so that you
+[11:33] can get more done and focus on the important aspects of your business. Once your application
+[11:37] is ready, it's simple, just publish it. And then your team will be able to access it. You
+[11:43] can share it via a link and also share it to the web. But beyond that, you also have
+[11:48] the ability to create a progressive app. Now, it's a simple process. If you want to learn how
+[11:52] you can have the application on your mobile phone, your iPhone, make sure to leave a comment and I'll
+[11:57] create a video on how to get that done. But here we can see, let me just quickly get in.
+[12:02] I have created a personal productivity app with ZYTE that I now have access to on my mobile
+[12:08] phone. All I need to do is open that up. And it's going to load my data. Here we can see
+[12:13] I've got my shopping list. So I know the things I need to purchase. We select there,
+[12:17] I've got the dashboard, which gives me a snapshot of everything I've got going on,
+[12:20] my tasks for today, my meetings, my next event, which is Rockin' Rio. Beyond that, I've also got
+[12:27] a fitness hub, my YouTube, where I manage our videos, travel, finance, languages, shopping.
+[12:33] I'm currently in the process of purchasing property. And I've been going through here
+[12:38] to be able to define what I'm interested in when I'm booked, what is the best ROI. So the
+[12:43] great thing about ZYTE is that you're able to access the application you build, not only from
+[12:47] your desktop, from a tablet, but also your mobile phone as you're on the move. So you've got a job
+[12:53] management tool here. Think about those technicians on field. You can create a software that's
+[12:58] easy for them to access, update and keep the rest of your team informed on what's going on.
+[13:03] So what are you waiting for? We know that spreadsheets can become clunky, cumbersome
+[13:07] and hard to manage. Well, you now have access to build your own custom internal software
+[13:12] without that expensive price tag and without having to mold your business processes into a
+[13:18] platform's set rules. So again, I've left a description in the link of this video where
+[13:23] you can get started with ZYTE today completely free.

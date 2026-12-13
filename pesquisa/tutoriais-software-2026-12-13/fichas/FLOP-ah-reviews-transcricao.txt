@@ -1,0 +1,95 @@
+[0:00] If you and your team are still manually managing reviews and testimonials after every job, sale,
+[0:06] service or client interaction, you're making your life harder because the problem isn't
+[0:11] usually getting good feedback, rather it's remembering to ask for the feedback and avoiding
+[0:17] that awkward moment when you've asked for a review the third time this quarter. When review
+[0:22] requests depend on memory spreadsheets and I'll do it later, usually nothing happens.
+[0:26] So in this video, I'll show you how to automate your review process using Airtable. Simple,
+[0:32] clean and actually practical. Hi there, I'm Alex Knowles from AutomationHelpers.com,
+[0:38] where we help companies automate and streamline their process using industry leading,
+[0:42] portals, apps and integrations. And today we are building a practical Airtable workflow
+[0:48] that helps automate customer reviews, testimonials and content collection in one place.
+[0:53] By the end of this video, you should have a clear understanding of how to use Airtable
+[0:58] to build a system that requests reviews automatically, collects customer permissions properly,
+[1:04] captures both written and video content and organizes media assets in one single workflow.
+[1:11] But even better, this system can be easily integrated with the rest of your operations
+[1:16] because a tool like Airtable isn't just useful for storing information,
+[1:20] it becomes the operational layer that connects your business together, your reviews, your CRM,
+[1:25] your projects, your tasks and your onboarding, all connected in one place. So what we're building
+[1:31] here isn't just a review workflow, it's a repeatable system, one that automatically captures
+[1:36] trust, content, permissions and feedback, all while the customer interaction is still fresh.
+[1:44] So rather than us immediately jumping into the automated parts of the system,
+[1:48] let's really think about what this system needs. Because once that logic is clear,
+[1:52] building it inside Airtable becomes much simpler. Now, at a high level, the workflow is
+[1:58] straightforward, a service here gets delivered. And at that moment, the business has an
+[2:02] opportunity to capture valuable customer feedback, especially while the interaction
+[2:07] was recent, it's still fresh. And if the experience was good, the customer is far more
+[2:12] likely to give you a good response and actually respond. Now traditionally, this
+[2:17] process is usually handled manually. But with our Airtable system, we can start turning that into
+[2:22] a consistent operational workflow instead of relying on memory. Let's look at the structure
+[2:27] behind our system. And this is important because if the data is messy, well, the automation
+[2:33] becomes messy. So the structure, we need somewhere to track the customer, somewhere to track
+[2:38] the service that was delivered of course, somewhere to track the actual review or
+[2:42] testimonial, and somewhere to store permissions and media assets, think MSAs, documents that are
+[2:49] signed. So that's the foundation. And the reason we separate these things instead of
+[2:54] dumping everything into one giant spreadsheet is because each part of the workflow serves
+[2:58] a different purpose. But importantly, the information is linked and that's the power
+[3:03] of Airtable's relational databases. The customer connects to the service,
+[3:08] the service connects to the testimonial, and the testimonial connects to permissions.
+[3:13] So over here, we have a service that's been completed. Maybe it's a consulting session,
+[3:18] a website build, a detailing service. It doesn't really matter. The flow will still be the same.
+[3:24] The service is completed, which then triggers a bunch of internal work. Usually, this is
+[3:29] where someone on the team has to remember what to do next. Did we send the review request?
+[3:33] Did the customer respond? Did we collect permissions? Did anyone save the testimonial?
+[3:37] Can marketing use this publicly? And once your business starts to scale,
+[3:41] starts to grow, well, that process becomes completely unmanageable.
+[3:46] So here, that service gets marked as complete. Airtable recognizes the status change,
+[3:51] then the system can start checking conditions behind the scenes. This is also incredibly
+[3:56] important because we need to know, has this customer already been contacted recently?
+[4:01] Are they eligible for a review request? And was this service successfully completed?
+[4:07] And this is where this system starts becoming the useful operation, because if we jump into
+[4:12] automations, we'll be able to see what's happening. The correct conditions are met first,
+[4:17] then the customer receives a simple follow-up request. And those conditions are what we
+[4:21] just mentioned. Then the request that we send, we're going to keep that personal because we
+[4:26] can use the information that we already have of our customer within the email body itself,
+[4:31] that is, as we can see here, we're piping in the fields from our client info,
+[4:35] from the service info. And we can also include a review form, which is directly tied to,
+[4:42] if we jump out, our reviews table. Now, next is where the workflow becomes much more than just
+[4:48] a review and request system. Yes, we can send an email request automatically, but we're also
+[4:53] deciding where the feedback will live, what permissions are required, and what content
+[4:59] we are collecting and distributing, but also how that all flows back into the system itself.
+[5:04] So for our example, let's say that the email request you sent out, well, that includes a
+[5:08] Google Meet or a Zoom link. Immediately, you're enhancing the content you can capture,
+[5:13] because you're not just grabbing a short written review, you're having a conversation.
+[5:18] And let's say that you use an AI meeting note taker to capture and record that conversation,
+[5:23] Fireflies, fellow AI, Gemini, there's heaps out there, I've actually got a video on the
+[5:27] top tools, check that out in the link below. But let's say that you've got that, well,
+[5:31] we can actually use the transcript, the content, the summary of that call, and pipe it straight
+[5:37] back into air table. And this is where the system is thinking and becoming really powerful.
+[5:43] Now, alongside that, we also need to think about permissions and legal usage properly,
+[5:47] because if you're collecting reviews, testimonials, video recordings, one on
+[5:52] ones, well, you need to think about how you can use that legally. So part of the workflow
+[5:58] should also include sending updated documentation or agreements. And this matters a lot more
+[6:03] than people realize or are willing to admit, because most businesses are collecting customer
+[6:08] content first, and then requesting approvals later. And later on, nobody knows what was
+[6:14] approved for you. So linking an agreement and actually attaching it in an initial request
+[6:19] is so important. Trust me, save so much back and forth. Don't find yourself asking a client
+[6:26] if you can use the review on your website in three months or six months time, get it all done from
+[6:31] day dot. If you want to watch how to generate custom documents from your air table data,
+[6:36] think contracts, invoices, I've got videos that I've left below or check out this video here.
+[6:42] Now, obviously, not every customer is going to leave a testimonial, not every workflow will
+[6:47] be perfect immediately. And you'll probably refine this system over time. But having
+[6:51] a structured process puts your business far ahead of relying on memory and scattered follow ups.
+[6:57] And once all this starts to flow back into air table, you can then use that information. For
+[7:02] example, a really positive testimonial with a high rating could automatically notify the marketing
+[7:07] team or a strong video clip could be tagged for social media content. And a successful
+[7:12] project could be moved into a case study pipeline. Now, suddenly the review process
+[7:18] isn't isolated anymore. It's connected to marketing, sales, customer success, content
+[7:23] creation, and even future business development. Most companies collect reviews passively, but
+[7:28] operationally mature businesses, well, they treat customer proof like reusable business
+[7:33] infrastructure. And with the power of a relational database using air table, you can build out a
+[7:37] review system and air table base that connects to your CRM, your project tracker, your operations.
+[7:43] So you don't have to start from scratch. Your review system works around what you already
+[7:47] have in place. If you or your team are looking to get your system streamlined and automated,
+[7:53] well, don't hesitate to reach out to us at Automation Helpers. I've left a link in the
+[7:57] description of this video where you can get a free 30 minute consultation with one of our experts
+[8:02] today.

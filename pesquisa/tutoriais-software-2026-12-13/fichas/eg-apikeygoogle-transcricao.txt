@@ -1,0 +1,196 @@
+[0:00] If you already imagined to incorporate the best models in your projects, that's what I'm going to show you here in practice,
+[0:06] how you create Google's API for you when you can put this in your automations, in your agents, in your applications for you to have a lot of more results.
+[0:19] So if you don't know what Google's API is, I'm going to explain it to you here in a super short way, okay?
+[0:25] It's basically a way you interact with all the models of Google, in the case of AI, in an automatic way, okay?
+[0:34] So you can plug this into your application, your automation, your agents, and how I structured this video here to make it easier for you.
+[0:41] I'm going to explain how you create the Google API here, some cases of use for you to understand how you apply it to your projects.
+[0:48] So we're going to talk about creation of images, video, anyway, other things here, we're going to talk about prices too.
+[0:53] And some important issues that a lot of people get lost, especially when you're going to move here inside Google Cloud, okay?
+[1:00] So I'm going to explain all of this here for you to be cracked and be able to extract the best of the best AI models inside your business.
+[1:14] So the first thing you need to do to create Google's API is to enter the AI Studio and then you're going to create a account.
+[1:22] If you don't have an account yet, you create it, right? Obviously, I imagine you're going to have an account.
+[1:26] The first thing you're going to do is get the API here, as simple as that.
+[1:29] And what's going to happen? You have the APIs here and you have the projects.
+[1:34] I recommend you create a project for each project you're going to work on.
+[1:37] So you can, for example, put YouTube video here, to create a new project, just click here and write the name of the project.
+[1:43] I created a YouTube video here.
+[1:45] Then you come to Apex and you're going to create an API that will select here, for example, Apex Test.
+[1:54] And then we're going to select here which is the project.
+[1:57] I'm going to put YouTube video here, I'm going to create it and voila, we have the API here created, okay?
+[2:04] We're going to select here to copy and once you've clicked here to copy, what do you do?
+[2:10] You see inside the MAKE or inside the N8N or the tool you're using, you're going to select here, Google.
+[2:18] But I think it's going to be like Google Gemini.
+[2:22] You're going to select here Google Gemini and select any option, okay?
+[2:25] And then you're going to select here to create a new account, okay?
+[2:30] So you're going to create a new connection.
+[2:32] To create a new connection, there's going to be an ad here, okay?
+[2:36] So every time you're going to create a new connection, you come here, look.
+[2:41] You come here, click on the ad, select the name of the connection that you're going to put.
+[2:46] So you can put the project, video, YouTube, and then you're going to paste your API here, okay?
+[2:52] You pasted the API here, ready, it's connected, you can already use these models.
+[2:57] So that allows you to do a lot of things and we're going to talk a little bit about it.
+[3:01] However, it's important for you to understand something extremely critical, okay?
+[3:09] First, I'm going to do the following.
+[3:10] I'm going to paste these APIs here because it doesn't make sense to leave them open, okay?
+[3:17] And then what do you do?
+[3:19] You're not using an API here, delete it, take the access, okay?
+[3:24] Don't leave it open so you don't have it.
+[3:27] One important thing is the usage and billing, okay?
+[3:29] So you have here the project, you can select the project, you have a rate limit here.
+[3:35] So it's basically the rate limit that you have for some of the uses, sometimes depending on the time that you're in.
+[3:46] And then you're going to put it here in billing.
+[3:48] Once you put it here in billing, you're going to go to Google Cloud, okay?
+[3:53] So once you go here to Google Cloud, you're going to do the following.
+[3:56] You're going to link the billing account, putting it to link this billing account.
+[4:02] So I'm going to select here, for example, with the new web, we put here this billing account.
+[4:08] And we can do some questions about the use of this here, okay?
+[4:15] So we come here, oh, budgets and alerts, okay?
+[4:18] So here on your left side, you can create a budget and an alert.
+[4:22] So you can say, look, I want it month by month, I can use a certain value within this project, okay?
+[4:29] So you select here, then it will appear, oh, I'm going to put here the test.
+[4:33] And then you give the next, and then you have here the amount you want to spend every month, okay?
+[4:41] This is important for you to put so you don't get scared, okay?
+[4:45] Because people who are excited, use some things without criteria and end up spending too much.
+[4:52] When we talk about video generation, they are models that usually cost more expensive.
+[4:56] And those who don't pay much attention to these aspects here end up taking the support at some point, okay?
+[5:02] This is super important to take into consideration.
+[5:05] But I want to talk about use cases with you.
+[5:07] So, use cases that we have.
+[5:12] There is a case here of use that I have already explained in another video, okay?
+[5:16] I'm going to take this same flow here for you to take a look.
+[5:19] Which is a case of use here of weekly suggestion of content, okay?
+[5:22] So imagine that every day you can have content.
+[5:25] I made the video, one of the most recent here.
+[5:27] In the last video I mentioned it too, which is for you to understand.
+[5:30] Here, for example, we are making the creation of an image.
+[5:33] And if we want to add, for example, the Google, right?
+[5:39] In the case of the Gemini, to use the NanoBanana, which is one of the best models you have to be able to create images, okay?
+[5:48] Basically what you're going to do is select the model here.
+[5:51] So you're going to select here the NanoBanana.
+[5:53] Here we are talking about the NanoBanana to make this use.
+[5:57] Normally, the NanoBanana Pro can have a better result, right?
+[6:01] You're going to select here the message.
+[6:03] You're going to put here any prompt that you want to determine the message.
+[6:07] And there you go.
+[6:08] It will leave the image being generated here.
+[6:10] In the same way, you can do the following.
+[6:12] You can have the video generation, okay?
+[6:15] So basically everything you have here, you can generate video, image.
+[6:19] You can talk to it and you can put this model as a way to be the reason behind your agents, okay?
+[6:30] So if you have agents of AI running, you can change your agents of AI to be used.
+[6:36] To use, in the case of the Google models, okay?
+[6:40] Which are good, okay?
+[6:41] They are very good, depending on the use case, it makes a lot of sense.
+[6:44] One of the things that is very cool here inside the Gemini that I have explored a little bit,
+[6:48] but I'm exploring a little bit more now, is the development of applications, okay?
+[6:52] Because the front-end part of the Gemini is very good.
+[6:56] And I'm sure that this can be very good for you, for you to develop prototypes,
+[7:01] think about product development, some very cool things.
+[7:04] But you want a way to connect strategy with technology,
+[7:08] for you to know how you use it, how you do it to have more results,
+[7:12] choose the use cases, think about different use cases,
+[7:16] and have a strategic look at your business.
+[7:18] For us to think and scale, you can count on me, I do this for a lot of people,
+[7:22] so you can talk diagonally with me.
+[7:24] It's free, I know you, you know me, I know your project,
+[7:27] I know what you need, and if I can help you.
+[7:30] So if you have a business that helps me, you can talk to me.
+[7:34] It's free, worst of all, you know me.
+[7:37] I'm going to talk about price, for you to understand how much it costs
+[7:42] for you to access all the intelligence of Google's models.
+[7:45] Google's models are more expensive, obviously,
+[7:48] you will find cheaper models in the market,
+[7:51] but they are very good models.
+[7:53] If we are talking about the Gemini 3 Pro,
+[7:55] we are talking about a cost of $12 per 200,000 tokens.
+[8:01] So it's a very high cost,
+[8:05] anyway, you will have a slightly higher cost here.
+[8:09] If I'm not mistaken, I think it's wrong here,
+[8:12] or I'm explaining it in a wrong way.
+[8:14] A good way to visualize prices here is using the open router,
+[8:18] you can visualize it, make comparisons of prices, etc.
+[8:21] So you have a significant cost here.
+[8:24] If we are talking, for example, about creating images,
+[8:28] we are talking about $12 per 1 million tokens,
+[8:33] or about $120 per image,
+[8:39] so we are talking about $0.13 for each generated image.
+[8:48] It's an acceptable cost,
+[8:51] we are talking about less than $1 for each image.
+[8:54] But if you are going to do this in mass,
+[8:56] it will start to be expensive,
+[8:57] but we are talking about the Gemini 3 Pro,
+[9:00] for something very good.
+[9:01] When we talk about videos,
+[9:03] then it starts to get more expensive.
+[9:05] So if we are talking about video creation,
+[9:08] we are talking about $60 in the best model of cases.
+[9:12] We are talking about $0.60 for 4K videos
+[9:19] or $0.40 for videos up to 1080p.
+[9:23] It's a higher cost, depending on your case,
+[9:27] it makes sense.
+[9:28] Remember, a video is not that you will generate a video of 10 minutes.
+[9:32] You won't be able to generate a video of 10 minutes.
+[9:34] So they are shorter videos.
+[9:35] So for you to make a long video, you have to generate some times.
+[9:38] This makes each video sometimes have a higher cost.
+[9:41] But you can incorporate this into an automation.
+[9:43] If this is a business model,
+[9:45] it can be something that can make a lot of sense.
+[9:47] One thing I think is important to bring here is what?
+[9:50] The costs of this tend to decrease.
+[9:53] In other words, there are several models.
+[9:55] Each time there is a new model,
+[9:56] the models are increasingly stronger
+[9:58] and the price for a similar result always decreases.
+[10:02] So if we were to compare what we had to contract
+[10:06] eventually to have a result that a Gemini Flash today
+[10:10] you would need to pay a lot more.
+[10:12] So today it's much cheaper.
+[10:13] And the tendency is to always be cheaper too.
+[10:16] So this is something that positively weighs on your business
+[10:19] and that can make a lot of difference
+[10:21] when you do the account here to close.
+[10:23] I have particularly explored a lot of cases of use,
+[10:26] a lot of asias here,
+[10:27] whether it is a Gemini model or not.
+[10:30] But it helps you a lot to have a pay key.
+[10:34] It is an extremely simple process.
+[10:36] It dismisses this process of having to be a developer.
+[10:40] Of course, the technical knowledge will help you get further
+[10:43] but to create this is something simple.
+[10:46] You start to see the potential of this.
+[10:51] You can have a lot of results if I can guarantee you.
+[10:54] I will ask you to tell me what are the cases of use
+[10:57] that you would have there in your business.
+[11:00] Again, I make videos here to complement that.
+[11:03] If you want to receive content about innovation,
+[11:07] automation, strategy and so on,
+[11:09] you can receive this from the newsletter.
+[11:11] It's free.
+[11:12] All Friday is on your email.
+[11:14] And you can also be part of the WhatsApp community.
+[11:16] The link will also be down here in the description
+[11:19] as well as the link to be able to have a chat there with me
+[11:22] when we talk.
+[11:23] There are few people who release this time.
+[11:25] I've never seen a YouTuber release an agenda
+[11:28] or someone who creates content release an agenda
+[11:31] for any person to mark.
+[11:33] But if you have a business and you want to scale up,
+[11:35] you can count on my support.
+[11:37] I've done this for big companies,
+[11:38] small companies, startups.
+[11:40] I've done a lot of things that I can help you with.
+[11:42] And remember that if you want to give me strength,
+[11:45] help me buy the dog that is lying here on the side.
+[11:48] You can become a member of the channel.
+[11:50] Give this strength here.
+[11:51] You have access to some videos,
+[11:53] you have content there,
+[11:54] the most that I should be releasing for members.
+[11:56] So this can help you a lot there too,
+[11:58] while you help me to make this channel continue to grow.
+[12:02] And send this video to someone.
+[12:04] Subscribe to the channel, obviously,
+[12:06] and send this video to someone who can benefit from this content too.
+[12:09] I really hope you enjoyed this video and thank you.
