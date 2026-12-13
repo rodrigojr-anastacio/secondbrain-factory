@@ -1,0 +1,18 @@
+{
+  "name": "sensitive-en-remotion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "sensitive-en: projeto Remotion base do canal (componentes de movimento calmo; amostra de movimento 09/12/2026)",
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "texturas": "../../../tools/.venv/bin/python tools/texturas.py",
+    "piano": "../../../tools/.venv/bin/python tools/piano.py --saida public/audio/piano.wav --duracao 25.5"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "@remotion/media": "4.0.539",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.539"
+  }
+}

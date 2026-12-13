@@ -1,0 +1,541 @@
+{
+ "alvo": "/home/hermes/workspace/fabrica-youtube/canais/sensitive-en/videos/002-giving-too-much/out/video.mp4",
+ "modelo": "claude-sonnet-5-5",
+ "custo_usd": 0.1705,
+ "contagem": {
+  "bloqueante": 0,
+  "alto": 1,
+  "medio": 11,
+  "baixo": 13
+ },
+ "bloqueante": false,
+ "problemas": [
+  {
+   "quadro": "Q04",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "Os sinais automáticos acusam faixas uniformes nas bordas (topo 4%, base 8%, esquerda 6%). Visualmente parecem vinheta e desfoque do close de livros, sem faixa chapada clara. Na dúvida entre estilo e defeito, vale conferir as bordas no render. O quadro também está em sépia, fora da paleta de ilustração do canal, e pode ser plano real intencional.",
+   "t": 87.5,
+   "arquivo": "f0004.jpg"
+  },
+  {
+   "quadro": "Q05",
+   "categoria": "legenda",
+   "severidade": "baixo",
+   "descricao": "A legenda 'in her voice before' fica sobre a mesa e a perna da Mira, com contraste razoável. Não há problema bloqueante.",
+   "t": 112.5,
+   "arquivo": "f0005.jpg"
+  },
+  {
+   "quadro": "Q07",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A cena é uma dupla exposição: a Mira com o celular sobreposta a uma geladeira e a um escritório, com transparência pesada. Se for crossfade de transição, não é defeito. Se ficar parada, fica confusa e suja. Há um bilhete com coração e xícara desenhados, mas sem texto inventado.",
+   "t": 162.5,
+   "arquivo": "f0007.jpg"
+  },
+  {
+   "quadro": "Q10",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "O bilhete preso na geladeira tem uma grade de calendário com um círculo e um desenho de gato. Não há letras legíveis, mas a grade pode passar por calendário inventado.",
+   "t": 237.5,
+   "arquivo": "f0010.jpg"
+  },
+  {
+   "quadro": "Q11",
+   "categoria": "elemento_fora",
+   "severidade": "baixo",
+   "descricao": "O monitor à direita está cortado pela borda e o lápis e o porta-lápis se confundem com ele. Parece enquadramento normal, mas a composição do canto direito está apertada.",
+   "t": 262.5,
+   "arquivo": "f0011.jpg"
+  },
+  {
+   "quadro": "Q14",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "O caderno aberto tem linhas de caligrafia cursiva ilegível, escrita falsa pela IA, na página esquerda e no topo da página direita. Está bem visível, mas é textura de escrita e não um letreiro legível. Em caso de dúvida entre estilo e defeito, fica como médio.",
+   "t": 337.5,
+   "arquivo": "f0014.jpg"
+  },
+  {
+   "quadro": "Q16",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A geladeira cortada no canto direito tem um papel quase invisível. Não chega a ser defeito, mas é um elemento solto na borda.",
+   "t": 387.5,
+   "arquivo": "f0016.jpg"
+  },
+  {
+   "quadro": "Q23",
+   "categoria": "valor_errado",
+   "severidade": "baixo",
+   "descricao": "A Mira usa calça cinza com cinto de couro visível na cintura, detalhe fora da roupa fixa. O cardigã tem botões, o que é aceitável. Variação mínima.",
+   "t": 562.5,
+   "arquivo": "f0023.jpg"
+  },
+  {
+   "quadro": "Q24",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Provável plano real (foto/vídeo de stock), dessaturado e com tom sépia, usado como 'plano real' do canal. Dúvida entre estilo e defeito: a bíblia prevê planos reais, mas a pessoa e a sala (sofá cinza, estante dourada) destoam do universo ilustrado de Mira.",
+   "t": 587.5,
+   "arquivo": "f0024.jpg"
+  },
+  {
+   "quadro": "Q24",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Os sinais automáticos acusam faixa escura de ~4% na base (RGB 22,24,22) e faixa de ~6% na esquerda (RGB 53,50,44). Visualmente parecem vinheta/escurecimento de borda e não moldura clara, mas convém conferir se não há margem chapada.",
+   "t": 587.5,
+   "arquivo": "f0024.jpg"
+  },
+  {
+   "quadro": "Q26",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "A tira de papel sobre a mesa traz ícones minúsculos (xícara, livro, chave, câmera, bule, cadeira, planta, lanterna). São pictogramas, não letras, então parecem intencionais. Dúvida: podem ter sido gerados sem controle e não combinam com o ritmo do restante.",
+   "t": 637.5,
+   "arquivo": "f0026.jpg"
+  },
+  {
+   "quadro": "Q27",
+   "categoria": "fundo/faixa",
+   "severidade": "medio",
+   "descricao": "O sinal automático acusa faixa escura uniforme RGB(19,19,18) na borda inferior (~6%). Visualmente é a prateleira de madeira escura e a base da cena, então provavelmente é parte da imagem. Dúvida: confirmar que não é margem preta de IA.",
+   "t": 662.5,
+   "arquivo": "f0027.jpg"
+  },
+  {
+   "quadro": "Q29",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A lâmpada no topo do quadro é cortada pela borda superior e fica como mancha clara. É enquadramento aceitável, mas chama atenção.",
+   "t": 712.5,
+   "arquivo": "f0029.jpg"
+  },
+  {
+   "quadro": "Q31",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "A legenda 'you feel the care,' está com contraste muito baixo, em cinza claro sobre o tampo da mesa esverdeado e escuro, e fica quase ilegível. Isso difere das outras legendas.",
+   "t": 762.5,
+   "arquivo": "f0031.jpg"
+  },
+  {
+   "quadro": "Q31",
+   "categoria": "anacronismo",
+   "severidade": "baixo",
+   "descricao": "O celular na mesa tem lente tripla e silhueta de smartphone atual. É coerente com o tema e com o Q25, sem problema real.",
+   "t": 762.5,
+   "arquivo": "f0031.jpg"
+  },
+  {
+   "quadro": "Q33",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "A pinta sob o olho esquerdo da Mira aparece no rosto à direita, mas a pulseira de couro no pulso não é visível. A cena está consistente com o estilo, mas conferir a pulseira.",
+   "t": 812.5,
+   "arquivo": "f0033.jpg"
+  },
+  {
+   "quadro": "Q34",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A personagem central está em tons de cinza dessaturados, e o cardigã não aparece em mostarda. Pode ser um efeito intencional de isolamento, mas contraria a regra do design system de que o cardigã é sempre ocre #C9962E. Confirmar se foi proposital.",
+   "t": 837.5,
+   "arquivo": "f0034.jpg"
+  },
+  {
+   "quadro": "Q39",
+   "categoria": "legenda",
+   "severidade": "alto",
+   "descricao": "A legenda no rodapé está quase ilegível: texto fraco e transparente sobre as pernas e o caminho da personagem, na altura de y≈645. Parece uma legenda em fade ou borrada, sem contraste com o fundo claro de névoa.",
+   "t": 962.5,
+   "arquivo": "f0039.jpg"
+  },
+  {
+   "quadro": "Q41",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "A Mira está com calça larga marrom-acinzentada, bolsa e corda, o que é plausível, mas a cena é de resgate em um lago com um barco de remo e um homem barbado de roupa musgo. Não é um defeito claro, só uma dúvida de estilo: o cenário é mais 'aventura' que o tom do canal.",
+   "t": 1012.5,
+   "arquivo": "f0041.jpg"
+  },
+  {
+   "quadro": "Q46",
+   "categoria": "legenda",
+   "severidade": "medio",
+   "descricao": "A legenda 'back to you.\"' fica por cima da borda da tigela e da colher, na parte de baixo do quadro. A leitura fica prejudicada pelo fundo claro da tigela e a aspa final encosta na tigela.",
+   "t": 1137.5,
+   "arquivo": "f0046.jpg"
+  },
+  {
+   "quadro": "Q47",
+   "categoria": "texto_inventado",
+   "severidade": "baixo",
+   "descricao": "Há um texto fraquinho e quase ilegível no centro inferior, perto do cinto da Mira (aprox. x=640, y=610), parecendo uma legenda residual ou marca d'água apagada.",
+   "t": 1162.5,
+   "arquivo": "f0047.jpg"
+  },
+  {
+   "quadro": "Q48",
+   "categoria": "texto_inventado",
+   "severidade": "medio",
+   "descricao": "As páginas do caderno aberto têm linhas de escrita cursiva falsa e ilegível, que a IA inventou. É bem visível na página esquerda, com texto repetido tipo 'Gardalaberon'. O ideal é deixar as linhas sem escrita ou borradas.",
+   "t": 1187.5,
+   "arquivo": "f0048.jpg"
+  },
+  {
+   "quadro": "Q49",
+   "categoria": "outro",
+   "severidade": "medio",
+   "descricao": "Quadro é uma foto/vídeo realista de mulher de preto com fones, fora do estilo ilustrado D2 da bíblia (traço fino, Mira de cardigã mostarda). Pode ser plano real intencional, mas a personagem e a paleta sépia dessaturada fogem do padrão; confirmar se é plano real previsto.",
+   "t": 1212.5,
+   "arquivo": "f0049.jpg"
+  },
+  {
+   "quadro": "Q49",
+   "categoria": "fundo/faixa",
+   "severidade": "baixo",
+   "descricao": "Sinais automáticos de faixa uniforme no topo, base e direita, mas visualmente é céu liso nublado com vinheta e grão, parte da cena. Sem faixa chapada visível; só registrar a dúvida.",
+   "t": 1212.5,
+   "arquivo": "f0049.jpg"
+  },
+  {
+   "quadro": "Q51",
+   "categoria": "outro",
+   "severidade": "baixo",
+   "descricao": "Mira de costas com cardigã mostarda sem a calça cinza-carvão (calça clara/cinza-claro) e sem casaco; leve desvio da roupa fixa. Detalhe pequeno.",
+   "t": 1262.5,
+   "arquivo": "f0051.jpg"
+  }
+ ],
+ "falhas": [],
+ "quadros": [
+  {
+   "id": "Q01",
+   "t": 12.5,
+   "nome": "f0001.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q02",
+   "t": 37.5,
+   "nome": "f0002.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q03",
+   "t": 62.5,
+   "nome": "f0003.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q04",
+   "t": 87.5,
+   "nome": "f0004.jpg",
+   "sinais": [
+    "faixa uniforme na borda topo: 4% do quadro, cor RGB(88,81,67)",
+    "faixa uniforme na borda base: 8% do quadro, cor RGB(46,42,35)",
+    "faixa uniforme na borda esquerda: 6% do quadro, cor RGB(94,87,71)"
+   ]
+  },
+  {
+   "id": "Q05",
+   "t": 112.5,
+   "nome": "f0005.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q06",
+   "t": 137.5,
+   "nome": "f0006.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q07",
+   "t": 162.5,
+   "nome": "f0007.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q08",
+   "t": 187.5,
+   "nome": "f0008.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q09",
+   "t": 212.5,
+   "nome": "f0009.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q10",
+   "t": 237.5,
+   "nome": "f0010.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q11",
+   "t": 262.5,
+   "nome": "f0011.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q12",
+   "t": 287.5,
+   "nome": "f0012.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q13",
+   "t": 312.5,
+   "nome": "f0013.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q14",
+   "t": 337.5,
+   "nome": "f0014.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q15",
+   "t": 362.5,
+   "nome": "f0015.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q16",
+   "t": 387.5,
+   "nome": "f0016.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q17",
+   "t": 412.5,
+   "nome": "f0017.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q18",
+   "t": 437.5,
+   "nome": "f0018.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q19",
+   "t": 462.5,
+   "nome": "f0019.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q20",
+   "t": 487.5,
+   "nome": "f0020.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q21",
+   "t": 512.5,
+   "nome": "f0021.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q22",
+   "t": 537.5,
+   "nome": "f0022.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q23",
+   "t": 562.5,
+   "nome": "f0023.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q24",
+   "t": 587.5,
+   "nome": "f0024.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 4% do quadro, cor RGB(22,24,22)",
+    "faixa uniforme na borda esquerda: 6% do quadro, cor RGB(53,50,44)"
+   ]
+  },
+  {
+   "id": "Q25",
+   "t": 612.5,
+   "nome": "f0025.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q26",
+   "t": 637.5,
+   "nome": "f0026.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q27",
+   "t": 662.5,
+   "nome": "f0027.jpg",
+   "sinais": [
+    "faixa uniforme na borda base: 6% do quadro, cor RGB(19,19,18)"
+   ]
+  },
+  {
+   "id": "Q28",
+   "t": 687.5,
+   "nome": "f0028.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q29",
+   "t": 712.5,
+   "nome": "f0029.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q30",
+   "t": 737.5,
+   "nome": "f0030.jpg",
+   "sinais": [
+    "faixa uniforme na borda topo: 32% do quadro, cor RGB(20,27,37)",
+    "faixa uniforme na borda base: 22% do quadro, cor RGB(12,18,24)",
+    "faixa uniforme na borda esquerda: 33% do quadro, cor RGB(20,28,37)",
+    "faixa uniforme na borda direita: 33% do quadro, cor RGB(19,26,34)"
+   ]
+  },
+  {
+   "id": "Q31",
+   "t": 762.5,
+   "nome": "f0031.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q32",
+   "t": 787.5,
+   "nome": "f0032.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q33",
+   "t": 812.5,
+   "nome": "f0033.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q34",
+   "t": 837.5,
+   "nome": "f0034.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q35",
+   "t": 862.5,
+   "nome": "f0035.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q36",
+   "t": 887.5,
+   "nome": "f0036.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q37",
+   "t": 912.5,
+   "nome": "f0037.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q38",
+   "t": 937.5,
+   "nome": "f0038.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q39",
+   "t": 962.5,
+   "nome": "f0039.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q40",
+   "t": 987.5,
+   "nome": "f0040.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q41",
+   "t": 1012.5,
+   "nome": "f0041.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q42",
+   "t": 1037.5,
+   "nome": "f0042.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q43",
+   "t": 1062.5,
+   "nome": "f0043.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q44",
+   "t": 1087.5,
+   "nome": "f0044.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q45",
+   "t": 1112.5,
+   "nome": "f0045.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q46",
+   "t": 1137.5,
+   "nome": "f0046.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q47",
+   "t": 1162.5,
+   "nome": "f0047.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q48",
+   "t": 1187.5,
+   "nome": "f0048.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q49",
+   "t": 1212.5,
+   "nome": "f0049.jpg",
+   "sinais": [
+    "faixa uniforme na borda topo: 13% do quadro, cor RGB(107,101,83)",
+    "faixa uniforme na borda base: 5% do quadro, cor RGB(35,37,34)",
+    "faixa uniforme na borda direita: 12% do quadro, cor RGB(95,89,74)"
+   ]
+  },
+  {
+   "id": "Q50",
+   "t": 1237.5,
+   "nome": "f0050.jpg",
+   "sinais": []
+  },
+  {
+   "id": "Q51",
+   "t": 1262.5,
+   "nome": "f0051.jpg",
+   "sinais": []
+  }
+ ]
+}
