@@ -99,3 +99,14 @@
 - Canais com ≤5k inscritos geraram 4 vídeos acima de 900k — o formato carrega, não o canal; mas cada fórmula tem só 1 canal de prova
 - Variância intra-canal de até 90x (IF Animations: 10k vs 919k) — validar fórmula com 3 ou mais vídeos
 - Fonte: `pesquisa/tendencias/2026-12-10-batch.md`.
+
+## 2026-12-14 — 33 vídeos
+- Lore de franquia com arte IA cinematográfica — 1 canal (The Journey), 6 vídeos, mediana ~231 mil, de 1.821 a 983 mil
+- "What If You Were Born as [PERSONAGEM]?" — 1 canal, 218.788 views, nota 5
+- "Missing [N] Years Between X and Y" — 1 canal, 423.526 views
+- "Missing from History"/"Exposed"/"Every Clue" (gatilho de mistério) — 4 canais, 502 a 1,3M views
+- Thumb sem texto, com letterbox e logo da franquia — 4 vídeos do The Journey, 58 mil a 983 mil
+- "Full Movie in Hindi" — 1 canal, 28 vídeos, mediana baixa (~28 mil), 289 a 2,65M, risco de direitos autorais
+- Thumb com rosto em choque e cena de perigo — Erik Hudson, 3 vídeos, 612 mil a 7,39M, não faceless
+- Hadalogy (Chernobyl, MH370) — 2 vídeos, 378 e 502 views, formato não comprovado
+- Fonte: `pesquisa/tendencias/2026-12-14-batch.md`.
