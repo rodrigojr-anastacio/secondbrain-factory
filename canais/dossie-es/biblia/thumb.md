@@ -118,3 +118,6 @@ Regra provisória: o nome do tema (ou "mafia + país") sempre grande na thumb **
 - **Conferir a grade inteira do canal (001–024), não só as 3 últimas.** Na r1 caíram A (livro já usado no 006 A) e B (tira recortada = 018 A) porque só olhei 022–024. Montar `embalagem/grade-canal.jpg` com todas as thumbs antes de desenhar.
 - **3 tratamentos de texto diferentes entre A/B/C** (letras cor papel em ardósia; manuscrito grosso em tinta, fonte ≠ 023 C; preto sobre céu claro + sello pequeno). O crivo reprova quando 2 conceitos repetem cabeçalho impresso/selo dourado (= 017 B).
 - **Nada de figurinhas pequenas de costas** nem ferida/rosto machucado em cena-acao (r1/r2 do C): pessoa grande, meio corpo, porta/objeto legível; nada no ombro (≠ 016 B).
+
+## Placar do Testar e comparar (14/12/2026, `embalagem_variantes.py placar`)
+- **Hipótese:** `objeto-simbolo` como controle A venceu só 1 de 6 testes com resultado (17%, share médio 39,5%); `rosto-emocao` 1/3 (33%); `cena-acao` 0/4. Abaixo do acaso (33% com 3 variantes); amostra pequena. Testar `rosto-emocao` como A em um vídeo. Fonte: relatório `pesquisa/metricas/2026-12-14.md`.
