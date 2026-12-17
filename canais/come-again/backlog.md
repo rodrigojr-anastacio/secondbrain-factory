@@ -6,7 +6,7 @@ Fora da 1ª leva: remédios (YMYL) e bebê (pesado demais para "nada apelativo")
 
 <!-- backlog-vivo:inicio (gerado por tools/rotinas/backlog.py; não edite à mão) -->
 
-## Backlog vivo (14/12/2026 09:38)
+## Backlog vivo (17/12/2026 09:38)
 
 Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); esta seção é espelho, gerada por `tools/rotinas/backlog.py md`. Reordenação seg/qui depois do garimpo (rotina `backlog`); a produção noturna (`tools/rotinas/noturna.py`) produz 1 vídeo por canal nas noites de sáb, dom, seg e ter (20:00), pegando o 1º item agendado; a data abaixo é a **noite de produção**; quem escolhe o dia de ir ao ar é o Rodrigo (a fábrica só sugere a janela). Nota = (demanda × encaixe × urgência)^(1/3). Item em produção ou além é congelado.
 
@@ -14,8 +14,6 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 
 | noite | pode ir ao ar | tema | status |
 |---|---|---|---|
-| seg 14/12 | qua ou sex | — (vaga) | |
-| ter 15/12 | sex ou sáb | — (vaga) | |
 | sáb 19/12 | dom ou seg | — (vaga) | |
 | dom 20/12 | seg ou qua | — (vaga) | |
 | seg 21/12 | qua ou sex | — (vaga) | |
@@ -23,6 +21,7 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 | sáb 26/12 | dom ou seg | — (vaga) | |
 | dom 27/12 | seg ou qua | — (vaga) | |
 | seg 28/12 | qua ou sex | — (vaga) | |
+| ter 29/12 | sex ou sáb | — (vaga) | |
 
 ### Temas (ordem da fila)
 
@@ -39,7 +38,5 @@ Fonte da verdade: tabela `youtube.backlog` (DDL `tools/db/schema_backlog.sql`); 
 | 81 | Snacks of the 70s–90s | 6.6 (8·6·6) | proposto | - | perene | Steve Talks Food (snacks): 2,8 mi views |
 | 82 | Beauty products in history (radium, chumbo, arsênico) | 6.6 (6·8·6) | proposto | - | perene | pesquisa/novo-canal-2026-11-28-produtos-vs-golpes/RELATORIO.md §8: sem número na busca (NA) |
 | 78 | Halloween costumes & candy | 6.3 (8·8·4) | proposto | - | 31/10 | Steve Talks Food (Halloween): 804 mil views |
-
-Prontos/publicados recentes: Most Controversial Christmas Toys (publicado, ter 08/12)
 
 <!-- backlog-vivo:fim -->
