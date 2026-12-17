@@ -44,3 +44,6 @@ O arquivo `.sql` tem ainda a visão vídeo a vídeo (views e % assistido no últ
 Born in Lore (40 d, 16,05 mi, 9 de 13 vídeos > 500 mil) usa bonecos de cabeça redonda + 2ª pessoa + vida inteira por capítulos numerados; thumb dividida bebê com raiva × personagem realista, 2 blocos de texto curtos; hook em escada de 4 choques. Original é IP de games; para nós, só figuras históricas. Sem dado próprio: testar 1 vídeo antes de virar regra. Fonte: `pesquisa/tendencias/2026-12-07-analise.md`.
 
 > **Aviso (09/12/2026):** o canal `sensitive-en` (psicologia em inglês, pessoas altamente sensíveis; estilo tinta+aquarela com a personagem Mira, texto Anton branco/amarelo, planos reais Pexels, voz Emily drama-3) é outra caixinha: nada do molde, do visual, da voz ou dos crivos dele vale aqui, e nada daqui vale lá.
+
+## Garimpo 2026-12-17 — Hipótese: "Why [Inimigo] Were Terrified of [X]?" com countdown de razões
+History Haven (6 d, 1.280 insc.): 1 hit de 1,21 mi ("Why German Soldiers Were Terrified of Americans", 19 min); demais 27–105 mil. Thumb cartoon cara a cara (general suando × GI com chiclete) + 3–4 palavras; hook em 2ª pessoa na cena ("You are a German machine gunner…") + "you have about three minutes left"; countdown No. 6…1 e epílogo. Sem dado próprio: testar 1 vídeo antes de virar regra. Fonte: `pesquisa/tendencias/2026-12-17-analise.md`.
