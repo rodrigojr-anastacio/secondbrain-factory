@@ -110,3 +110,14 @@
 - Thumb com rosto em choque e cena de perigo — Erik Hudson, 3 vídeos, 612 mil a 7,39M, não faceless
 - Hadalogy (Chernobyl, MH370) — 2 vídeos, 378 e 502 views, formato não comprovado
 - Fonte: `pesquisa/tendencias/2026-12-14-batch.md`.
+
+## 2026-12-17 — 43 vídeos
+- Títulos "What If…" — 3 canais, 29 vídeos, mediana ~75 mil views
+- "What If a [criatura extinta] Was Born Today?" — 1 canal, 17 vídeos, mediana 65 mil, máx. 879 mil
+- Thumb "câmera de trilha/CCTV + texto vermelho 2 a 3 palavras" — 17 de 17 vídeos NOWBORN, mediana 65 mil
+- Contraste de escala ou emoção (presa pequena contra predador, pânico contra calma) — presente nas thumbs de 4 dos 5 vídeos mais vistos
+- "Why [inimigo] Were Terrified of [X]" — 1 canal, 2 vídeos, 1,21M e 39 mil (alta dispersão)
+- Hook com cena + contagem de tempo/risco antes do contexto — 3 de 4 vídeos transcritos (Rocketyard, History Haven, NOWBORN)
+- Crush "tabu/extremo" no Curious Guy — 3 vídeos entre 15 e 36 mil, nota 2 (evitar)
+- Bodycam real não é modelável faceless — 3 de 5 vídeos do Sirens Off marcados 0, mediana abaixo de 30 mil fora do top
+- Fonte: `pesquisa/tendencias/2026-12-17-batch.md`.
