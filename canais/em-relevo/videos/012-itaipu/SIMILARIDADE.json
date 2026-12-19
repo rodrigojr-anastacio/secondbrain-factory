@@ -1,0 +1,173 @@
+{
+ "pasta": "/home/hermes/workspace/fabrica-youtube/canais/em-relevo/videos/012-itaipu",
+ "roteiro": "/home/hermes/workspace/fabrica-youtube/canais/em-relevo/videos/012-itaipu/shared/blocos.json",
+ "idioma": "pt",
+ "blocos": 46,
+ "nota": 10.4,
+ "veredito": "ok",
+ "limites": {
+  "ATENCAO": 18,
+  "COPIA": 30
+ },
+ "limiar_gemeo": 0.3,
+ "custo_traducao_usd": 0.0,
+ "blocos_consenso_manada": [],
+ "referencias": [
+  {
+   "cobertura": 0.10869565217391304,
+   "ordem": 0.8,
+   "ngramas": 0.028683181225554105,
+   "sim_media": 0.19744118827432247,
+   "gemeos": 5,
+   "blocos": 46,
+   "posicoes": [
+    [
+     15,
+     19
+    ],
+    [
+     21,
+     80
+    ],
+    [
+     22,
+     32
+    ],
+    [
+     27,
+     50
+    ],
+    [
+     28,
+     57
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 15,
+     "cos": 0.41,
+     "nosso": "Quem segura esse mês de rio são quase oito quilômetros de barragem, em dez trechos: concreto no meio, pedra e terra nas pontas.",
+     "ref": "Itaipu não é um muro só. Além da barragem principal de concreto, tem trechos de contrafortes, de pedra e de terra. Juntos, quase 8 quilômetros. Agora, o tamanho do lago. Atrás desse"
+    },
+    {
+     "bloco": 28,
+     "cos": 0.38,
+     "nosso": "Na Ponte da Amizade, entre Foz e Ciudad del Este, cento e trinta e três. No Marco das Três Fronteiras, onde o Iguaçu encontra o Paraná, cento e nove.",
+     "ref": "ponte da amizade, 14 quilômetros abaixo, e o rio sobe o primeiro metro. 31 minutos. No encontro com o iguaço, no marco das três fronteiras, o rio sobe o primeiro metro."
+    },
+    {
+     "bloco": 27,
+     "cos": 0.34,
+     "nosso": "Desça a câmera até o rio. Este é o corte do vale logo abaixo da barragem, medido por nós num modelo de relevo de satélite. Da borda até a água, cento e trinta e cinco metros.",
+     "ref": "Leva um segundo. Pegamos o relevo real da região, medido por satélite, com um ponto a cada 30 metros, da barragem até 50 quilômetros rio abaixo. Colocamos o rio"
+    },
+    {
+     "bloco": 22,
+     "cos": 0.33,
+     "nosso": "O pico chega a duzentos e vinte e um mil cento e quarenta e nove metros cúbicos por segundo. Cinco vezes e meia a cheia de mil novecentos e oitenta e três. Três vezes e meia o vertedouro inteiro aberto.",
+     "ref": "aconteceu numa barragem na Ucrânia em 2023, seriam cerca de 100 mil. Mais de uma vez e meia o vertedoro de Taipu inteiro aberto. E se a barragem inteira sumisse de uma vez,"
+    },
+    {
+     "bloco": 21,
+     "cos": 0.32,
+     "nosso": "Em Itaipu, cinquenta e um mil quatrocentos e cinquenta e um metros cúbicos por segundo, um vírgula três vez a de mil novecentos e oitenta e três. Só isso não rompe a barragem: o vertedouro dá conta. Para a água passar por cima, os autores somaram outra coisa i",
+     "ref": "cenário, a água passa por cima da barragem de terra, na margem brasileira. E é ela que se rompe. Não é de concreto. O pico chega a 221 mil metros cúbicos por segundo. Da ordem da vazão média"
+    }
+   ],
+   "ref": "/home/hermes/workspace/fabrica-youtube/canais/em-relevo/videos/012-itaipu/ref/manada--wqRWnZ8q6A.txt",
+   "idioma_ref": "pt",
+   "traduzido": false,
+   "palavras_ref": 1589,
+   "nota": 10.4,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.021739130434782608,
+   "ordem": 0.0,
+   "ngramas": 0.001303780964797914,
+   "sim_media": 0.1329186753232703,
+   "gemeos": 1,
+   "blocos": 46,
+   "posicoes": [
+    [
+     1,
+     37
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 1,
+     "cos": 0.35,
+     "nosso": "Isto não aconteceu. Não há nenhum alerta. É uma hipótese: e se a barragem de Itaipu se rompesse?",
+     "ref": "água toda >> Sim, rebentar, né? >> É, descer aquela água toda de uma vez só. >> Uhum. >> E isso não não acontece em nenhuma barragem. Né? Eh, teve uma barragem que rompeu recentemente aí que a gente vê uma uma uma brecha"
+    }
+   ],
+   "ref": "/home/hermes/workspace/fabrica-youtube/canais/em-relevo/videos/012-itaipu/ref/manada-2Zl5g7GsoWk.txt",
+   "idioma_ref": "pt",
+   "traduzido": false,
+   "palavras_ref": 2738,
+   "nota": 1.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.021739130434782608,
+   "ordem": 0.0,
+   "ngramas": 0.001303780964797914,
+   "sim_media": 0.13335027487558307,
+   "gemeos": 1,
+   "blocos": 46,
+   "posicoes": [
+    [
+     16,
+     15
+    ]
+   ],
+   "trechos": [
+    {
+     "bloco": 16,
+     "cos": 0.31,
+     "nosso": "A crista fica a duzentos e vinte e cinco metros acima do nível do mar. No pé da barragem, o rio corre perto dos cem. Guarde essa diferença: é ela que diz para onde a água iria.",
+     "ref": "acima do nível do mar. A gente tá aqui na entrada da barragem, na cota 144. O leito do rio Paraná, o fundo original do rio, tá mais ou menos na cota 40. Então, se a cota 20 tá a 20 m acima"
+    }
+   ],
+   "ref": "/home/hermes/workspace/fabrica-youtube/canais/em-relevo/videos/012-itaipu/ref/manada-mAqCG-eXy_Y.txt",
+   "idioma_ref": "pt",
+   "traduzido": false,
+   "palavras_ref": 1983,
+   "nota": 1.3,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.002607561929595828,
+   "sim_media": 0.14240998038550706,
+   "gemeos": 0,
+   "blocos": 46,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "/home/hermes/workspace/fabrica-youtube/canais/em-relevo/videos/012-itaipu/ref/manada-odxZUsaNtPI.txt",
+   "idioma_ref": "pt",
+   "traduzido": false,
+   "palavras_ref": 3348,
+   "nota": 0.2,
+   "veredito": "ok"
+  },
+  {
+   "cobertura": 0.0,
+   "ordem": 0.0,
+   "ngramas": 0.001303780964797914,
+   "sim_media": 0.11929552157946777,
+   "gemeos": 0,
+   "blocos": 46,
+   "posicoes": [],
+   "trechos": [],
+   "ref": "/home/hermes/workspace/fabrica-youtube/canais/em-relevo/videos/012-itaipu/ref/manada-yVOwIKFUGXY.txt",
+   "idioma_ref": "pt",
+   "traduzido": false,
+   "palavras_ref": 2351,
+   "nota": 0.1,
+   "veredito": "ok"
+  }
+ ]
+}

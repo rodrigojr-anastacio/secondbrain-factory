@@ -1,0 +1,554 @@
+{
+ "_doc": "Lista plana de planos/mídias. ZERO imagem de IA no corpo; relevo/satélite/perfis reais, fotos Commons com licença por arquivo, documentos públicos. Hipótese só como número com selo, nunca como mancha/onda.",
+ "cenas": [
+  {
+   "bloco": "b01",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "Câmera alta e lenta sobre o lago e a barragem em satélite claro (o plano de abertura do b13, ainda sem rótulos); na palavra 'hipótese' a imagem dessatura 30% e entra a faixa coral."
+  },
+  {
+   "bloco": "b02",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "FLASH de b14: o lago inteiro visto do alto, o contorno pisca em ciano; contador sobe até 29 BI m³ e vira '≈ 30 DIAS DE RIO'."
+  },
+  {
+   "bloco": "b02",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/A02.jpg",
+   "gatilho": "lago",
+   "formato": "inserto 1,5 s"
+  },
+  {
+   "bloco": "b03",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "FLASH de b10/b20: a 1ª página do estudo em papel claro, push-in no título; corte para o hidrograma de 1983 (linha) por 1 s."
+  },
+  {
+   "bloco": "b03",
+   "tipo": "foto",
+   "arquivo": "dl/docs/levis-palu-2024.pdf",
+   "gatilho": "conta",
+   "formato": "documento 2 s"
+  },
+  {
+   "bloco": "b04",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "FLASH de b22: a RÉGUA DA ÁGUA estica para cima e a câmera recua até 221.149; marca de 1983 lá embaixo."
+  },
+  {
+   "bloco": "b05",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "FLASH de b23–b24: as duas colunas de Foz (23 → 361 ha) crescem; corte para as de Ciudad del Este (109 → 578)."
+  },
+  {
+   "bloco": "b05",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J10.jpg",
+   "gatilho": "Foz",
+   "formato": "fundo esmaecido 1,5 s"
+  },
+  {
+   "bloco": "b06",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "FLASH de b27: o bloco 3D cortado logo abaixo da barragem; a régua branca desce da borda ao rio."
+  },
+  {
+   "bloco": "b06",
+   "tipo": "dado",
+   "arquivo": "dados/perfis_vale.json",
+   "gatilho": "cânion",
+   "formato": "perfil"
+  },
+  {
+   "bloco": "b07",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "FLASH de b34: a câmera desce o rio e pousa em Posadas–Encarnación; as bordas do vale se abaixam e o rio se alarga."
+  },
+  {
+   "bloco": "b07",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/posadas-encarnacion.jpg",
+   "gatilho": "acaba",
+   "formato": "inserto 1,5 s"
+  },
+  {
+   "bloco": "b08",
+   "tipo": "mapa",
+   "estilo": "B",
+   "descricao": "FLASH de b35: o rio depois de Posadas em relevo editorial navy, sem nenhum dado (vazio proposital); depois a transição de volta ao início."
+  },
+  {
+   "bloco": "b09",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "Satélite de 1983 (Landsat, o lago com 8 meses) em Ken Burns; a câmera desce até o rio abaixo da barragem; contador de vazão sobe até 39.790."
+  },
+  {
+   "bloco": "b09",
+   "tipo": "foto",
+   "arquivo": "dl/sat/landsat-1983-itaipu.jpg",
+   "gatilho": "1983",
+   "formato": "tela cheia 4 s"
+  },
+  {
+   "bloco": "b10",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "A 1ª página do estudo em papel claro (título, autores, evento) e o hidrograma de 1983 desenhado por baixo."
+  },
+  {
+   "bloco": "b10",
+   "tipo": "foto",
+   "arquivo": "dl/docs/levis-palu-2024.pdf",
+   "gatilho": "estudo",
+   "formato": "documento 3 s"
+  },
+  {
+   "bloco": "b11",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "As três cidades em satélite claro com pinos (Foz, Ciudad del Este, Puerto Iguazú); na palavra 'você', os pinos pulsam."
+  },
+  {
+   "bloco": "b11",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/C04.jpg",
+   "gatilho": "cidade",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b12",
+   "tipo": "mapa",
+   "estilo": "B",
+   "descricao": "Relevo editorial navy; o rio inteiro até Posadas aparece como fio e a parte depois de Posadas fica apagada (o loop)."
+  },
+  {
+   "bloco": "b13",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "ASSINATURA 3 abre: o lago em satélite claro (Sentinel-2), câmera alta acompanhando os 170 km."
+  },
+  {
+   "bloco": "b13",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/A02.jpg",
+   "gatilho": "lago",
+   "formato": "inserto 2,5 s"
+  },
+  {
+   "bloco": "b14",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Relógio de dias em papel claro: a vazão média enche um tanque com o volume do lago; o calendário corre até 30."
+  },
+  {
+   "bloco": "b15",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "A barragem inteira vista de cima em satélite; os dez trechos acendem em sequência como uma linha (sem zoom em nenhum)."
+  },
+  {
+   "bloco": "b15",
+   "tipo": "foto",
+   "arquivo": "dl/thumbs-base/J04.jpg",
+   "gatilho": "barragem",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b15",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J03.jpg",
+   "gatilho": "trechos",
+   "formato": "inserto 1,5 s"
+  },
+  {
+   "bloco": "b16",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "Corte lateral 3D na barragem: a crista a 225 m e o rio a ~100 m; a diferença é marcada com uma régua (prévia da ASSINATURA 2)."
+  },
+  {
+   "bloco": "b16",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J08.jpg",
+   "gatilho": "pé da barragem",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b16",
+   "tipo": "dado",
+   "arquivo": "dados/perfis_vale.json",
+   "gatilho": "diferença",
+   "formato": "perfil"
+  },
+  {
+   "bloco": "b17",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "ASSINATURA 1 abre: a RÉGUA DA ÁGUA vazia; marca da média (11 mil) e de 13/10/2026 (10.700, 17,2%). Foto real do vertedouro aberto em Ken Burns ao lado (legenda com o ANO DA FOTO, nunca 2026 se não for)."
+  },
+  {
+   "bloco": "b17",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/V10.jpg",
+   "gatilho": "vertedouro",
+   "formato": "foto 1240 px, 3 s; VÍDEO SE HOUVER"
+  },
+  {
+   "bloco": "b18",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Na régua: 1983 (39.790); o topo do vertedouro (62.200) como linha grossa; a cheia de projeto (72.020) tracejada acima."
+  },
+  {
+   "bloco": "b18",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/V07.jpg",
+   "gatilho": "vertedouro",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b19",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "A marca de 1983 brilha bem abaixo da linha do vertedouro (a folga em destaque); acima de 72.020, a régua continua em branco com a faixa HIPÓTESE."
+  },
+  {
+   "bloco": "b19",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/V14.jpg",
+   "gatilho": "folga",
+   "formato": "inserto 2 s, legenda VERTEDOURO DE ITAIPU · JAN 2016"
+  },
+  {
+   "bloco": "b20",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "O estudo em papel claro (título, autores, evento) e o hidrograma de 1983 sendo escalado para cima (a mesma forma, mais alta)."
+  },
+  {
+   "bloco": "b20",
+   "tipo": "foto",
+   "arquivo": "dl/docs/levis-palu-2024.pdf",
+   "gatilho": "estudo",
+   "formato": "documento 2,5 s"
+  },
+  {
+   "bloco": "b21",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Na régua: 51.451 abaixo da linha do vertedouro (o vertedouro dá conta). Depois, dois chips de condição do cenário (CHEIA DE 10 MIL ANOS + 6 DE 14 COMPORTAS SEM ABRIR). O mapa geral da barragem pequeno no canto com o nome do trecho de terra, sem zoom, sem seta."
+  },
+  {
+   "bloco": "b22",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "A régua estica e a câmera recua até 221.149; as marcas reais viram tracinhos lá embaixo."
+  },
+  {
+   "bloco": "b23",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "ASSINATURA 4: duas colunas para Foz (SÓ A CHEIA 23 ha × CHEIA + RUPTURA 361 ha); a diferença +338 se destaca; foto real do rio visto da ponte em direção a Foz ao fundo, esmaecida."
+  },
+  {
+   "bloco": "b23",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J10.jpg",
+   "gatilho": "Foz",
+   "formato": "fundo esmaecido"
+  },
+  {
+   "bloco": "b24",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "As colunas de Ciudad del Este (109 → 578) e Puerto Iguazú (9 → 153) entram ao lado; soma +950 ha."
+  },
+  {
+   "bloco": "b24",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/C02.jpg",
+   "gatilho": "Ciudad del Este",
+   "formato": "inserto 1,5 s"
+  },
+  {
+   "bloco": "b24",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/puerto-iguazu.jpg",
+   "gatilho": "Puerto Iguazú",
+   "formato": "inserto 1,5 s"
+  },
+  {
+   "bloco": "b25",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "As três cidades inteiras em satélite claro, sem nenhuma mancha; contorno urbano leve (a escala da cidade × os hectares, sem fração)."
+  },
+  {
+   "bloco": "b26",
+   "tipo": "mapa",
+   "estilo": "B",
+   "descricao": "Relevo editorial navy; o número 221.149 encolhe ao lado de um ponto de interrogação; a câmera começa a descer para o rio."
+  },
+  {
+   "bloco": "b27",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "ASSINATURA 2: o bloco 3D cortado logo abaixo da barragem (relevo real, exagero vertical declarado); a régua desce da borda ao rio."
+  },
+  {
+   "bloco": "b27",
+   "tipo": "dado",
+   "arquivo": "dados/perfis_vale.json",
+   "gatilho": "corte",
+   "formato": "perfil"
+  },
+  {
+   "bloco": "b27",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J07.jpg",
+   "gatilho": "vale",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b28",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "Novas fatias: Ponte da Amizade (133 m) e Marco das Três Fronteiras (109 m), com fotos reais nos dois lugares."
+  },
+  {
+   "bloco": "b28",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J11.jpg",
+   "gatilho": "Ponte da Amizade",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b28",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J14.jpg",
+   "gatilho": "Marco",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b29",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "Volta ao corte da barragem: crista 225 e rio ~100 lado a lado; o fundo do cânion acende; as cidades aparecem lá em cima, nas bordas."
+  },
+  {
+   "bloco": "b29",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J05.jpg",
+   "gatilho": "cânion",
+   "formato": "foto 1240 px, 2,5 s"
+  },
+  {
+   "bloco": "b30",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "No corte, uma faixa ciano TRANSLÚCIDA e rotulada sobe só como ESQUEMA (sem cota, sem cidade) para mostrar 'partes baixas junto ao rio'."
+  },
+  {
+   "bloco": "b31",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "ASSINATURA 3: a câmera segue o rio com Paraguai e Argentina dos lados; fatias aparecem em Eldorado (156), Corpus (75) e Candelaria (60)."
+  },
+  {
+   "bloco": "b31",
+   "tipo": "dado",
+   "arquivo": "dados/perfis_vale.json",
+   "gatilho": "cânion continua",
+   "formato": "perfis"
+  },
+  {
+   "bloco": "b32",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "As cinco cidades da tríplice fronteira com pinos e população somada."
+  },
+  {
+   "bloco": "b32",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/C03.jpg",
+   "gatilho": "cidades",
+   "formato": "inserto 2 s"
+  },
+  {
+   "bloco": "b33",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "ASSINATURA 3: marcos da hidrovia 1927 → 1585 passando; pouso em Posadas–Encarnación."
+  },
+  {
+   "bloco": "b33",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/posadas-encarnacion.jpg",
+   "gatilho": "Posadas",
+   "formato": "foto 1240 px, 2,5 s"
+  },
+  {
+   "bloco": "b34",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "A fatia de Posadas–Encarnación: bordas a ~15 m; uma linha +20 m mostra o vale passando de 9 km de largura; comparação com a fatia da barragem (135 m)."
+  },
+  {
+   "bloco": "b34",
+   "tipo": "dado",
+   "arquivo": "dados/perfis_vale.json",
+   "gatilho": "acaba",
+   "formato": "perfil"
+  },
+  {
+   "bloco": "b35",
+   "tipo": "mapa",
+   "estilo": "B",
+   "descricao": "Relevo editorial: a área do modelo do estudo (412 km) acesa; Yacyretá logo abaixo e tudo depois dela apagado."
+  },
+  {
+   "bloco": "b36",
+   "tipo": "mapa",
+   "estilo": "B",
+   "descricao": "O trecho apagado pisca uma vez (paga o loop do b12)."
+  },
+  {
+   "bloco": "b37",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "Satélite de 1983 da cheia real no Paraná (Corrientes/Resistencia), legenda com o ano; a câmera mostra a planície."
+  },
+  {
+   "bloco": "b37",
+   "tipo": "foto",
+   "arquivo": "dl/sat/landsat-1983-corrientes.jpg",
+   "gatilho": "planícies",
+   "formato": "tela cheia 4 s"
+  },
+  {
+   "bloco": "b38",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Duas barras de escala em papel claro: CÂNION (centenas de ha, estudo) × PLANÍCIE (milhões de ha, cheia real de 1983); a de cima quase some."
+  },
+  {
+   "bloco": "b38",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J05.jpg",
+   "gatilho": "cânion",
+   "formato": "inserto 1,5 s"
+  },
+  {
+   "bloco": "b38",
+   "tipo": "foto",
+   "arquivo": "dl/sat/landsat-1983-corrientes.jpg",
+   "gatilho": "planície",
+   "formato": "inserto 1,5 s"
+  },
+  {
+   "bloco": "b39",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "A barragem em satélite claro; ícones simples (instrumento, dreno, sismógrafo) contam; foto real da parede de jusante."
+  },
+  {
+   "bloco": "b39",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J02.jpg",
+   "gatilho": "barragem",
+   "formato": "foto 1240 px, 2,5 s"
+  },
+  {
+   "bloco": "b40",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Linha do tempo em papel claro de 1975 a 2026 com 24 marcas; a última acende."
+  },
+  {
+   "bloco": "b41",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Os dois boatos como documentos: a nota de desmentido da Itaipu (29/09/2026) e o selo FALSO do Chequeado (14/10/2026)."
+  },
+  {
+   "bloco": "b41",
+   "tipo": "foto",
+   "arquivo": "dl/docs/itaipu-nota-2026-09-29.png",
+   "gatilho": "desmentiu",
+   "formato": "documento 2 s"
+  },
+  {
+   "bloco": "b41",
+   "tipo": "foto",
+   "arquivo": "dl/docs/chequeado-2026-10-14.png",
+   "gatilho": "Chequeado",
+   "formato": "documento 2 s"
+  },
+  {
+   "bloco": "b42",
+   "tipo": "mapa",
+   "estilo": "G",
+   "descricao": "A RESPOSTA: o caminho inteiro em um só movimento: lago → crista → corte do cânion (+100 m)."
+  },
+  {
+   "bloco": "b42",
+   "tipo": "dado",
+   "arquivo": "dados/perfis_vale.json",
+   "gatilho": "cânion",
+   "formato": "perfil"
+  },
+  {
+   "bloco": "b42",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J06.jpg",
+   "gatilho": "rocha",
+   "formato": "foto 1240 px, 2 s"
+  },
+  {
+   "bloco": "b43",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "As três colunas por cidade juntas (ASSINATURA 4), com o selo de hipótese."
+  },
+  {
+   "bloco": "b44",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "Pouso em Posadas–Encarnación; o trecho depois fica apagado; inserto do satélite de 1983 (milhões de ha)."
+  },
+  {
+   "bloco": "b44",
+   "tipo": "foto",
+   "arquivo": "dl/sat/landsat-1983-corrientes.jpg",
+   "gatilho": "1983",
+   "formato": "inserto 1,5 s"
+  },
+  {
+   "bloco": "b45",
+   "tipo": "doc",
+   "estilo": "doc",
+   "descricao": "Duas colunas em papel claro: O QUE SE SABE × O QUE NÃO SE SABE (3 itens cada)."
+  },
+  {
+   "bloco": "b46",
+   "tipo": "mapa",
+   "estilo": "A",
+   "descricao": "Fecho: a fronteira em satélite; cartão do SMS; 'confira no site da Itaipu'; foto real da Ponte da Amizade."
+  },
+  {
+   "bloco": "b46",
+   "tipo": "foto",
+   "arquivo": "dl/fotos/J12.jpg",
+   "gatilho": "Foz",
+   "formato": "foto 1240 px, 3 s"
+  }
+ ]
+}

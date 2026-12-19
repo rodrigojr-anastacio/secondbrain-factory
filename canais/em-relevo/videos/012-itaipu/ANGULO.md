@@ -58,3 +58,5 @@ Previsto: ~18 dados/cenas próprios de ~24 principais (~75%).
 6. Cap. 5 · ONDE O CÂNION ACABA (Posadas–Encarnación; Yacyretá; 1982–83 na Argentina; o que ninguém calculou).
 7. Cap. 6 · QUEM VIGIA (uma camada curta: Board, sísmica, leitura diária; boatos).
 8. A RESPOSTA + fecho útil (alertas, como checar boato, "manda para quem mora na fronteira").
+
+> Nota do crivo de ângulo r1 (19/12/2026, `roteiro-crivo/crivo-angulo-r1.md`): "62.200" e "crista 225" aparecem no Manual do Mundo (`mAqCG-eXy_Y`, 7:59 e 2:01); reclassificados como fato da manada. A cota própria segue acima da meta (14 de 22 = 64%).

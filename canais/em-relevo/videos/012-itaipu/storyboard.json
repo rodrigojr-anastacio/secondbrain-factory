@@ -1,0 +1,940 @@
+{
+ "_doc": "Etapa 1: plano por bloco (tempos estimados). A etapa 2 converte em cues.json amarrado ao Whisper. Trailer = b01–b08 (flash_de = bloco do corpo de onde sai o plano).",
+ "duracao_est_s": 603.3,
+ "blocos": [
+  {
+   "id": "b01",
+   "cap": "TRAILER",
+   "t_est": 0.4,
+   "dur_est": 6.4,
+   "estilo": "A",
+   "transicao": "abre no preto, 0,5 s sem trilha",
+   "plano": "Câmera alta e lenta sobre o lago e a barragem em satélite claro (o plano de abertura do b13, ainda sem rótulos); na palavra 'hipótese' a imagem dessatura 30% e entra a faixa coral.",
+   "camadas": [
+    "faixa coral grande HIPÓTESE (fica 3 s)",
+    "texto E SE ITAIPU SE ROMPESSE?"
+   ],
+   "midias": [],
+   "flash_de": "—"
+  },
+  {
+   "id": "b02",
+   "cap": "TRAILER",
+   "t_est": 6.8,
+   "dur_est": 5.7,
+   "estilo": "A",
+   "transicao": "corte seco + tum",
+   "plano": "FLASH de b14: o lago inteiro visto do alto, o contorno pisca em ciano; contador sobe até 29 BI m³ e vira '≈ 30 DIAS DE RIO'.",
+   "camadas": [
+    "contador 29 BILHÕES DE m³",
+    "chip ≈ 1 MÊS DE RIO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/A02.jpg",
+     "gatilho": "lago",
+     "formato": "inserto 1,5 s"
+    }
+   ],
+   "flash_de": "b14"
+  },
+  {
+   "id": "b03",
+   "cap": "TRAILER",
+   "t_est": 12.5,
+   "dur_est": 4.2,
+   "estilo": "doc",
+   "transicao": "whoosh de papel",
+   "plano": "FLASH de b10/b20: a 1ª página do estudo em papel claro, push-in no título; corte para o hidrograma de 1983 (linha) por 1 s.",
+   "camadas": [
+    "chip 1983"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/docs/levis-palu-2024.pdf",
+     "gatilho": "conta",
+     "formato": "documento 2 s"
+    }
+   ],
+   "flash_de": "b10"
+  },
+  {
+   "id": "b04",
+   "cap": "TRAILER",
+   "t_est": 16.7,
+   "dur_est": 9.4,
+   "estilo": "doc",
+   "transicao": "corte seco, 0,5 s sem trilha antes do número",
+   "plano": "FLASH de b22: a RÉGUA DA ÁGUA estica para cima e a câmera recua até 221.149; marca de 1983 lá embaixo.",
+   "camadas": [
+    "selo fixo HIPÓTESE · ESTUDO UFPR 2024",
+    "contador 221.149 m³/s",
+    "chip 5,6× 1983"
+   ],
+   "midias": [],
+   "flash_de": "b22"
+  },
+  {
+   "id": "b05",
+   "cap": "TRAILER",
+   "t_est": 26.1,
+   "dur_est": 7.3,
+   "estilo": "doc",
+   "transicao": "corte seco",
+   "plano": "FLASH de b23–b24: as duas colunas de Foz (23 → 361 ha) crescem; corte para as de Ciudad del Este (109 → 578).",
+   "camadas": [
+    "selo fixo HIPÓTESE · ESTUDO UFPR 2024",
+    "FOZ +338 ha",
+    "CIUDAD DEL ESTE +469 ha"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/J10.jpg",
+     "gatilho": "Foz",
+     "formato": "fundo esmaecido 1,5 s"
+    }
+   ],
+   "flash_de": "b23"
+  },
+  {
+   "id": "b06",
+   "cap": "TRAILER",
+   "t_est": 33.4,
+   "dur_est": 3.6,
+   "estilo": "G",
+   "transicao": "voo rápido para baixo",
+   "plano": "FLASH de b27: o bloco 3D cortado logo abaixo da barragem; a régua branca desce da borda ao rio.",
+   "camadas": [
+    "régua +100 m"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/perfis_vale.json",
+     "gatilho": "cânion",
+     "formato": "perfil"
+    }
+   ],
+   "flash_de": "b27"
+  },
+  {
+   "id": "b07",
+   "cap": "TRAILER",
+   "t_est": 37.0,
+   "dur_est": 5.1,
+   "estilo": "A",
+   "transicao": "voo longo e rápido rio abaixo (whoosh)",
+   "plano": "FLASH de b34: a câmera desce o rio e pousa em Posadas–Encarnación; as bordas do vale se abaixam e o rio se alarga.",
+   "camadas": [
+    "marco km 1585",
+    "cartão POSADAS · ENCARNACIÓN"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/posadas-encarnacion.jpg",
+     "gatilho": "acaba",
+     "formato": "inserto 1,5 s"
+    }
+   ],
+   "flash_de": "b34"
+  },
+  {
+   "id": "b08",
+   "cap": "TRAILER",
+   "t_est": 42.2,
+   "dur_est": 3.6,
+   "estilo": "B",
+   "transicao": "na palavra 'começo': corte de câmera duro + whoosh reverso + 0,4 s de preto (a transição de volta)",
+   "plano": "FLASH de b35: o rio depois de Posadas em relevo editorial navy, sem nenhum dado (vazio proposital); depois a transição de volta ao início.",
+   "camadas": [
+    "texto SEM CONTA PUBLICADA"
+   ],
+   "midias": [],
+   "flash_de": "b35"
+  },
+  {
+   "id": "b09",
+   "cap": "ITAIPU · 15 JUN 1983",
+   "t_est": 45.8,
+   "dur_est": 17.6,
+   "estilo": "A",
+   "transicao": "abre parado e começa a descer (sem eco do trailer)",
+   "plano": "Satélite de 1983 (Landsat, o lago com 8 meses) em Ken Burns; a câmera desce até o rio abaixo da barragem; contador de vazão sobe até 39.790.",
+   "camadas": [
+    "cartão RIO PARANÁ · 15 JUN 1983",
+    "contador 39.790 m³/s",
+    "chip MAIOR VAZÃO DIÁRIA DA SÉRIE (1983–2019)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/sat/landsat-1983-itaipu.jpg",
+     "gatilho": "1983",
+     "formato": "tela cheia 4 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b10",
+   "cap": "ITAIPU · 15 JUN 1983",
+   "t_est": 63.4,
+   "dur_est": 10.0,
+   "estilo": "doc",
+   "transicao": "corte para papel",
+   "plano": "A 1ª página do estudo em papel claro (título, autores, evento) e o hidrograma de 1983 desenhado por baixo.",
+   "camadas": [
+    "rótulo LEVIS & PALÚ · UFPR · 2024"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/docs/levis-palu-2024.pdf",
+     "gatilho": "estudo",
+     "formato": "documento 3 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b11",
+   "cap": "A PERGUNTA",
+   "t_est": 73.3,
+   "dur_est": 10.0,
+   "estilo": "A",
+   "transicao": "câmera sobe devagar sobre a tríplice fronteira",
+   "plano": "As três cidades em satélite claro com pinos (Foz, Ciudad del Este, Puerto Iguazú); na palavra 'você', os pinos pulsam.",
+   "camadas": [
+    "pergunta PARA ONDE IRIA TODA ESSA ÁGUA?",
+    "pinos FOZ · CIUDAD DEL ESTE · PUERTO IGUAZÚ"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/C04.jpg",
+     "gatilho": "cidade",
+     "formato": "inserto 2 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b12",
+   "cap": "A PERGUNTA",
+   "t_est": 83.3,
+   "dur_est": 11.3,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Relevo editorial navy; o rio inteiro até Posadas aparece como fio e a parte depois de Posadas fica apagada (o loop).",
+   "camadas": [
+    "faixa coral HIPÓTESE · SÓ NÚMEROS PUBLICADOS",
+    "na palavra 'ninguém': trecho apagado pisca"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b13",
+   "cap": "1 · O LAGO",
+   "t_est": 94.6,
+   "dur_est": 10.6,
+   "estilo": "A",
+   "transicao": "voo do sul para o norte sobre o lago",
+   "plano": "ASSINATURA 3 abre: o lago em satélite claro (Sentinel-2), câmera alta acompanhando os 170 km.",
+   "camadas": [
+    "aba 1 · O LAGO",
+    "fichas 170 km · 1.350 km² · 29 BI m³"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/A02.jpg",
+     "gatilho": "lago",
+     "formato": "inserto 2,5 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b14",
+   "cap": "1 · O LAGO",
+   "t_est": 105.2,
+   "dur_est": 16.5,
+   "estilo": "doc",
+   "transicao": "o mapa encolhe para o canto",
+   "plano": "Relógio de dias em papel claro: a vazão média enche um tanque com o volume do lago; o calendário corre até 30.",
+   "camadas": [
+    "11.263 m³/s · MÉDIA 1983–2019",
+    "≈ 30 DIAS",
+    "UM MÊS DE RIO"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b15",
+   "cap": "1 · O LAGO",
+   "t_est": 121.7,
+   "dur_est": 8.5,
+   "estilo": "A",
+   "transicao": "câmera desce até a crista",
+   "plano": "A barragem inteira vista de cima em satélite; os dez trechos acendem em sequência como uma linha (sem zoom em nenhum).",
+   "camadas": [
+    "chip ~8 km · 10 TRECHOS",
+    "legenda CONCRETO · PEDRA · TERRA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/thumbs-base/J04.jpg",
+     "gatilho": "barragem",
+     "formato": "inserto 2 s"
+    },
+    {
+     "arquivo": "dl/fotos/J03.jpg",
+     "gatilho": "trechos",
+     "formato": "inserto 1,5 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b16",
+   "cap": "1 · O LAGO",
+   "t_est": 130.2,
+   "dur_est": 13.4,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Corte lateral 3D na barragem: a crista a 225 m e o rio a ~100 m; a diferença é marcada com uma régua (prévia da ASSINATURA 2).",
+   "camadas": [
+    "225 m (CRISTA)",
+    "~100 m (RIO)",
+    "na palavra 'guarde': a régua pisca"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/J08.jpg",
+     "gatilho": "pé da barragem",
+     "formato": "inserto 2 s"
+    },
+    {
+     "arquivo": "dados/perfis_vale.json",
+     "gatilho": "diferença",
+     "formato": "perfil"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b17",
+   "cap": "2 · A RÉGUA DA ÁGUA",
+   "t_est": 143.6,
+   "dur_est": 18.5,
+   "estilo": "doc",
+   "transicao": "papel sobe do rodapé",
+   "plano": "ASSINATURA 1 abre: a RÉGUA DA ÁGUA vazia; marca da média (11 mil) e de 13/10/2026 (10.700, 17,2%). Foto real do vertedouro aberto em Ken Burns ao lado (legenda com o ANO DA FOTO, nunca 2026 se não for).",
+   "camadas": [
+    "aba 2 · A RÉGUA DA ÁGUA",
+    "marca MÉDIA 11.263",
+    "marca 13 OUT 2026 · 10.700 (17,2%)"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/V10.jpg",
+     "gatilho": "vertedouro",
+     "formato": "foto 1240 px, 3 s; VÍDEO SE HOUVER"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b18",
+   "cap": "2 · A RÉGUA DA ÁGUA",
+   "t_est": 162.1,
+   "dur_est": 16.5,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Na régua: 1983 (39.790); o topo do vertedouro (62.200) como linha grossa; a cheia de projeto (72.020) tracejada acima.",
+   "camadas": [
+    "marca 1983 · 39.790",
+    "linha VERTEDOURO 62.200",
+    "tracejado PROJETO 72.020"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/V07.jpg",
+     "gatilho": "vertedouro",
+     "formato": "inserto 2 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b19",
+   "cap": "2 · A RÉGUA DA ÁGUA",
+   "t_est": 178.6,
+   "dur_est": 11.6,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "A marca de 1983 brilha bem abaixo da linha do vertedouro (a folga em destaque); acima de 72.020, a régua continua em branco com a faixa HIPÓTESE.",
+   "camadas": [
+    "chip FOLGA",
+    "faixa coral ACIMA DISTO: HIPÓTESE"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/V14.jpg",
+     "gatilho": "folga",
+     "formato": "inserto 2 s, legenda VERTEDOURO DE ITAIPU · JAN 2016"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b20",
+   "cap": "3 · A CONTA DO ESTUDO",
+   "t_est": 190.2,
+   "dur_est": 20.9,
+   "estilo": "doc",
+   "transicao": "corte para papel",
+   "plano": "O estudo em papel claro (título, autores, evento) e o hidrograma de 1983 sendo escalado para cima (a mesma forma, mais alta).",
+   "camadas": [
+    "aba 3 · A CONTA DO ESTUDO",
+    "selo fixo HIPÓTESE · ESTUDO UFPR 2024",
+    "chip CHEIA DE 10 MIL ANOS = 1 VEZ A CADA 10 MIL ANOS, EM MÉDIA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/docs/levis-palu-2024.pdf",
+     "gatilho": "estudo",
+     "formato": "documento 2,5 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b21",
+   "cap": "3 · A CONTA DO ESTUDO",
+   "t_est": 211.2,
+   "dur_est": 30.3,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Na régua: 51.451 abaixo da linha do vertedouro (o vertedouro dá conta). Depois, dois chips de condição do cenário (CHEIA DE 10 MIL ANOS + 6 DE 14 COMPORTAS SEM ABRIR). O mapa geral da barragem pequeno no canto com o nome do trecho de terra, sem zoom, sem seta.",
+   "camadas": [
+    "selo fixo HIPÓTESE · ESTUDO UFPR 2024",
+    "marca 51.451 (1,3× 1983)",
+    "chips CONDIÇÕES DO CENÁRIO",
+    "nota OUTROS MODOS NÃO AVALIADOS"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b22",
+   "cap": "3 · A CONTA DO ESTUDO",
+   "t_est": 241.4,
+   "dur_est": 14.4,
+   "estilo": "doc",
+   "transicao": "0,5 s sem trilha antes do número",
+   "plano": "A régua estica e a câmera recua até 221.149; as marcas reais viram tracinhos lá embaixo.",
+   "camadas": [
+    "selo fixo HIPÓTESE · ESTUDO UFPR 2024",
+    "contador 221.149 m³/s",
+    "chips 5,6× 1983 · 3,6× VERTEDOURO"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b23",
+   "cap": "3 · A CONTA DO ESTUDO",
+   "t_est": 255.8,
+   "dur_est": 20.3,
+   "estilo": "doc",
+   "transicao": "corte",
+   "plano": "ASSINATURA 4: duas colunas para Foz (SÓ A CHEIA 23 ha × CHEIA + RUPTURA 361 ha); a diferença +338 se destaca; foto real do rio visto da ponte em direção a Foz ao fundo, esmaecida.",
+   "camadas": [
+    "selo fixo HIPÓTESE · ESTUDO UFPR 2024",
+    "FOZ DO IGUAÇU · 23 → 361 ha",
+    "+338 ha ≈ 3,4 km²",
+    "nota FAIXA AO LONGO DO RIO · SEM MAPA PUBLICADO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/J10.jpg",
+     "gatilho": "Foz",
+     "formato": "fundo esmaecido"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b24",
+   "cap": "3 · A CONTA DO ESTUDO",
+   "t_est": 276.1,
+   "dur_est": 16.8,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "As colunas de Ciudad del Este (109 → 578) e Puerto Iguazú (9 → 153) entram ao lado; soma +950 ha.",
+   "camadas": [
+    "selo fixo HIPÓTESE · ESTUDO UFPR 2024",
+    "CIUDAD DEL ESTE +469",
+    "PUERTO IGUAZÚ +144",
+    "TOTAL +950 ha"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/C02.jpg",
+     "gatilho": "Ciudad del Este",
+     "formato": "inserto 1,5 s"
+    },
+    {
+     "arquivo": "dl/fotos/puerto-iguazu.jpg",
+     "gatilho": "Puerto Iguazú",
+     "formato": "inserto 1,5 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b25",
+   "cap": "3 · A CONTA DO ESTUDO",
+   "t_est": 292.9,
+   "dur_est": 10.3,
+   "estilo": "A",
+   "transicao": "o papel sai; satélite claro",
+   "plano": "As três cidades inteiras em satélite claro, sem nenhuma mancha; contorno urbano leve (a escala da cidade × os hectares, sem fração).",
+   "camadas": [
+    "chip NÃO É A CIDADE INTEIRA",
+    "chip SEM TEMPO DE CHEGADA"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b26",
+   "cap": "3 · A CONTA DO ESTUDO",
+   "t_est": 303.1,
+   "dur_est": 14.4,
+   "estilo": "B",
+   "transicao": "botão de inscrição 2 s",
+   "plano": "Relevo editorial navy; o número 221.149 encolhe ao lado de um ponto de interrogação; a câmera começa a descer para o rio.",
+   "camadas": [
+    "botão INSCREVA-SE (2 s)",
+    "pergunta POR QUE TÃO POUCO?"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b27",
+   "cap": "4 · O CÂNION",
+   "t_est": 317.5,
+   "dur_est": 13.0,
+   "estilo": "G",
+   "transicao": "voo para baixo até o rio (whoosh)",
+   "plano": "ASSINATURA 2: o bloco 3D cortado logo abaixo da barragem (relevo real, exagero vertical declarado); a régua desce da borda ao rio.",
+   "camadas": [
+    "aba 4 · O CÂNION",
+    "régua 135 m",
+    "nota RELEVO REAL · VERTICAL 2×"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/perfis_vale.json",
+     "gatilho": "corte",
+     "formato": "perfil"
+    },
+    {
+     "arquivo": "dl/fotos/J07.jpg",
+     "gatilho": "vale",
+     "formato": "inserto 2 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b28",
+   "cap": "4 · O CÂNION",
+   "t_est": 330.5,
+   "dur_est": 10.6,
+   "estilo": "G",
+   "transicao": "a câmera desliza rio abaixo de fatia em fatia",
+   "plano": "Novas fatias: Ponte da Amizade (133 m) e Marco das Três Fronteiras (109 m), com fotos reais nos dois lugares.",
+   "camadas": [
+    "PONTE DA AMIZADE · 133 m",
+    "MARCO DAS TRÊS FRONTEIRAS · 109 m"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/J11.jpg",
+     "gatilho": "Ponte da Amizade",
+     "formato": "inserto 2 s"
+    },
+    {
+     "arquivo": "dl/fotos/J14.jpg",
+     "gatilho": "Marco",
+     "formato": "inserto 2 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b29",
+   "cap": "4 · O CÂNION",
+   "t_est": 341.1,
+   "dur_est": 16.1,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "Volta ao corte da barragem: crista 225 e rio ~100 lado a lado; o fundo do cânion acende; as cidades aparecem lá em cima, nas bordas.",
+   "camadas": [
+    "225 → ~100",
+    "MAIS DE 100 m DE FUNDO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/J05.jpg",
+     "gatilho": "cânion",
+     "formato": "foto 1240 px, 2,5 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b30",
+   "cap": "4 · O CÂNION",
+   "t_est": 357.2,
+   "dur_est": 12.7,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "No corte, uma faixa ciano TRANSLÚCIDA e rotulada sobe só como ESQUEMA (sem cota, sem cidade) para mostrar 'partes baixas junto ao rio'.",
+   "camadas": [
+    "rótulo ESQUEMA · SEM COTA",
+    "selo fixo HIPÓTESE · ESTUDO UFPR 2024",
+    "citação 'NÃO É RODEADO DE PLANÍCIES' (estudo)"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b31",
+   "cap": "4 · O CÂNION",
+   "t_est": 369.9,
+   "dur_est": 11.3,
+   "estilo": "A",
+   "transicao": "voo contínuo rio abaixo",
+   "plano": "ASSINATURA 3: a câmera segue o rio com Paraguai e Argentina dos lados; fatias aparecem em Eldorado (156), Corpus (75) e Candelaria (60).",
+   "camadas": [
+    "ELDORADO 156 m",
+    "CORPUS 75 m",
+    "CANDELARIA 60 m"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/perfis_vale.json",
+     "gatilho": "cânion continua",
+     "formato": "perfis"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b32",
+   "cap": "4 · O CÂNION",
+   "t_est": 381.2,
+   "dur_est": 10.9,
+   "estilo": "A",
+   "transicao": "câmera sobe de novo sobre a fronteira",
+   "plano": "As cinco cidades da tríplice fronteira com pinos e população somada.",
+   "camadas": [
+    "≈ 825 MIL PESSOAS",
+    "pinos 5 CIDADES"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/C03.jpg",
+     "gatilho": "cidades",
+     "formato": "inserto 2 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b33",
+   "cap": "5 · ONDE O CÂNION ACABA",
+   "t_est": 392.1,
+   "dur_est": 8.2,
+   "estilo": "A",
+   "transicao": "voo longo rio abaixo com marcos de km",
+   "plano": "ASSINATURA 3: marcos da hidrovia 1927 → 1585 passando; pouso em Posadas–Encarnación.",
+   "camadas": [
+    "aba 5 · ONDE O CÂNION ACABA",
+    "km 1927 → km 1585 (≈ 340 km)",
+    "cartão POSADAS · ENCARNACIÓN"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/posadas-encarnacion.jpg",
+     "gatilho": "Posadas",
+     "formato": "foto 1240 px, 2,5 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b34",
+   "cap": "5 · ONDE O CÂNION ACABA",
+   "t_est": 400.3,
+   "dur_est": 12.7,
+   "estilo": "G",
+   "transicao": "",
+   "plano": "A fatia de Posadas–Encarnación: bordas a ~15 m; uma linha +20 m mostra o vale passando de 9 km de largura; comparação com a fatia da barragem (135 m).",
+   "camadas": [
+    "BORDAS ~15 m",
+    "+20 m → > 9 km",
+    "É ALI QUE O CÂNION ACABA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/perfis_vale.json",
+     "gatilho": "acaba",
+     "formato": "perfil"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b35",
+   "cap": "5 · ONDE O CÂNION ACABA",
+   "t_est": 413.0,
+   "dur_est": 16.5,
+   "estilo": "B",
+   "transicao": "",
+   "plano": "Relevo editorial: a área do modelo do estudo (412 km) acesa; Yacyretá logo abaixo e tudo depois dela apagado.",
+   "camadas": [
+    "MODELO: 412 km",
+    "YACYRETÁ: FORA DO MODELO",
+    "SEM CONTA PÚBLICA DAQUI PARA BAIXO"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b36",
+   "cap": "5 · ONDE O CÂNION ACABA",
+   "t_est": 429.5,
+   "dur_est": 8.2,
+   "estilo": "B",
+   "transicao": "0,5 s sem trilha",
+   "plano": "O trecho apagado pisca uma vez (paga o loop do b12).",
+   "camadas": [
+    "O TRECHO QUE NINGUÉM CALCULOU"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b37",
+   "cap": "5 · ONDE O CÂNION ACABA",
+   "t_est": 437.6,
+   "dur_est": 16.8,
+   "estilo": "A",
+   "transicao": "voo para o sul sobre as planícies",
+   "plano": "Satélite de 1983 da cheia real no Paraná (Corrientes/Resistencia), legenda com o ano; a câmera mostra a planície.",
+   "camadas": [
+    "cartão ARGENTINA · CHEIA DE 1982–83",
+    "≈ 4 MILHÕES DE ha",
+    "≈ 300 MIL PESSOAS FORA DE CASA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/sat/landsat-1983-corrientes.jpg",
+     "gatilho": "planícies",
+     "formato": "tela cheia 4 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b38",
+   "cap": "5 · ONDE O CÂNION ACABA",
+   "t_est": 454.5,
+   "dur_est": 15.1,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Duas barras de escala em papel claro: CÂNION (centenas de ha, estudo) × PLANÍCIE (milhões de ha, cheia real de 1983); a de cima quase some.",
+   "camadas": [
+    "CENTENAS × MILHÕES",
+    "chip A MAIOR INCERTEZA"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/J05.jpg",
+     "gatilho": "cânion",
+     "formato": "inserto 1,5 s"
+    },
+    {
+     "arquivo": "dl/sat/landsat-1983-corrientes.jpg",
+     "gatilho": "planície",
+     "formato": "inserto 1,5 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b39",
+   "cap": "6 · QUEM VIGIA",
+   "t_est": 469.5,
+   "dur_est": 13.7,
+   "estilo": "A",
+   "transicao": "corte para a barragem",
+   "plano": "A barragem em satélite claro; ícones simples (instrumento, dreno, sismógrafo) contam; foto real da parede de jusante.",
+   "camadas": [
+    "aba 6 · QUEM VIGIA",
+    "≈ 3 MIL INSTRUMENTOS · ≈ 5 MIL DRENOS",
+    "7 ESTAÇÕES SISMOLÓGICAS · DESDE 1978"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/J02.jpg",
+     "gatilho": "barragem",
+     "formato": "foto 1240 px, 2,5 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b40",
+   "cap": "6 · QUEM VIGIA",
+   "t_est": 483.2,
+   "dur_est": 14.4,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Linha do tempo em papel claro de 1975 a 2026 com 24 marcas; a última acende.",
+   "camadas": [
+    "24ª AVALIAÇÃO · 27 NOV 2026",
+    "SEM ANOMALIAS"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b41",
+   "cap": "6 · QUEM VIGIA",
+   "t_est": 497.6,
+   "dur_est": 23.7,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Os dois boatos como documentos: a nota de desmentido da Itaipu (29/09/2026) e o selo FALSO do Chequeado (14/10/2026).",
+   "camadas": [
+    "29 SET 2026 · DESMENTIDO",
+    "14 OUT 2026 · FALSO"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/docs/itaipu-nota-2026-09-29.png",
+     "gatilho": "desmentiu",
+     "formato": "documento 2 s"
+    },
+    {
+     "arquivo": "dl/docs/chequeado-2026-10-14.png",
+     "gatilho": "Chequeado",
+     "formato": "documento 2 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b42",
+   "cap": "A RESPOSTA",
+   "t_est": 521.3,
+   "dur_est": 13.4,
+   "estilo": "G",
+   "transicao": "câmera alta, depois mergulha no cânion",
+   "plano": "A RESPOSTA: o caminho inteiro em um só movimento: lago → crista → corte do cânion (+100 m).",
+   "camadas": [
+    "aba A RESPOSTA",
+    "MAIS DE 100 m"
+   ],
+   "midias": [
+    {
+     "arquivo": "dados/perfis_vale.json",
+     "gatilho": "cânion",
+     "formato": "perfil"
+    },
+    {
+     "arquivo": "dl/fotos/J06.jpg",
+     "gatilho": "rocha",
+     "formato": "foto 1240 px, 2 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b43",
+   "cap": "A RESPOSTA",
+   "t_est": 534.7,
+   "dur_est": 20.3,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "As três colunas por cidade juntas (ASSINATURA 4), com o selo de hipótese.",
+   "camadas": [
+    "selo fixo HIPÓTESE · ESTUDO UFPR 2024",
+    "FOZ +338 · CDE +469 · PI +144"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b44",
+   "cap": "A RESPOSTA",
+   "t_est": 555.0,
+   "dur_est": 14.0,
+   "estilo": "A",
+   "transicao": "voo rio abaixo até Posadas",
+   "plano": "Pouso em Posadas–Encarnación; o trecho depois fica apagado; inserto do satélite de 1983 (milhões de ha).",
+   "camadas": [
+    "O TRECHO QUE NINGUÉM CALCULOU"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/sat/landsat-1983-corrientes.jpg",
+     "gatilho": "1983",
+     "formato": "inserto 1,5 s"
+    }
+   ],
+   "flash_de": null
+  },
+  {
+   "id": "b45",
+   "cap": "A RESPOSTA",
+   "t_est": 569.0,
+   "dur_est": 14.7,
+   "estilo": "doc",
+   "transicao": "",
+   "plano": "Duas colunas em papel claro: O QUE SE SABE × O QUE NÃO SE SABE (3 itens cada).",
+   "camadas": [
+    "SE SABE: RELEVO · ESTUDO · CHEIA REAL",
+    "NÃO SE SABE: TEMPO · OUTROS MODOS · DEPOIS DO CÂNION"
+   ],
+   "midias": [],
+   "flash_de": null
+  },
+  {
+   "id": "b46",
+   "cap": "A RESPOSTA",
+   "t_est": 583.7,
+   "dur_est": 19.6,
+   "estilo": "A",
+   "transicao": "câmera sobe devagar sobre a tríplice fronteira ao entardecer",
+   "plano": "Fecho: a fronteira em satélite; cartão do SMS; 'confira no site da Itaipu'; foto real da Ponte da Amizade.",
+   "camadas": [
+    "cartão CEP POR SMS → 40199",
+    "chip CONFIRA NO SITE DA ITAIPU",
+    "pinos FOZ · CDE · PUERTO IGUAZÚ"
+   ],
+   "midias": [
+    {
+     "arquivo": "dl/fotos/J12.jpg",
+     "gatilho": "Foz",
+     "formato": "foto 1240 px, 3 s"
+    }
+   ],
+   "flash_de": null
+  }
+ ]
+}
